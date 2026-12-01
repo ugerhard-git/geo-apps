@@ -4,7 +4,7 @@
   {
    "id": "Q1139661",
    "name": "Queen Beatrix International Airport",
-   "sl": 30,
+   "sl": 32,
    "file": "Queen Beatrix Airport.jpg",
    "lat": 12.5014,
    "lon": -70.0153,
@@ -168,6 +168,22 @@
    "partOf": null,
    "also": [],
    "cat": "Fort Zoutman, Aruba"
+  },
+  {
+   "id": "Q5502716",
+   "name": "Frenchman's Pass",
+   "sl": 9,
+   "file": "Frenchmans Pass, Aruba 1.jpg",
+   "lat": 12.4858,
+   "lon": -69.9722,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Rooi Frances"
   },
   {
    "id": "Q7268293",

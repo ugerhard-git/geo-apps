@@ -22,7 +22,7 @@
   {
    "id": "Q486324",
    "name": "Ferghana Valley",
-   "sl": 75,
+   "sl": 76,
    "file": "Ferganadall (Satellitebild).jpg",
    "lat": 40.9008,
    "lon": 71.7578,
@@ -60,7 +60,7 @@
   {
    "id": "Q332762",
    "name": "Jengish Chokusu",
-   "sl": 55,
+   "sl": 56,
    "file": "Jengish Chokusu from BC.jpg",
    "lat": 42.0347,
    "lon": 80.1287,
@@ -89,6 +89,7 @@
    "whs": false,
    "partOf": null,
    "also": [
+    "SU",
     "TJ"
    ],
    "cat": "Lenin Peak"
@@ -96,7 +97,7 @@
   {
    "id": "Q750190",
    "name": "Sulaiman-Too",
-   "sl": 45,
+   "sl": 46,
    "file": "Сулайман-Тоо с дрона.jpg",
    "lat": 40.5294,
    "lon": 72.7833,
@@ -131,7 +132,7 @@
   {
    "id": "Q852032",
    "name": "Burana Tower",
-   "sl": 38,
+   "sl": 39,
    "file": "Burana Tower, Kyrgyzstan.jpg",
    "lat": 42.7465,
    "lon": 75.2504,
@@ -141,13 +142,15 @@
    ],
    "whs": true,
    "partOf": null,
-   "also": [],
+   "also": [
+    "SU"
+   ],
    "cat": "Burana tower"
   },
   {
    "id": "Q1764282",
    "name": "Balasagun",
-   "sl": 32,
+   "sl": 34,
    "file": "Balasagun ruins.jpg",
    "lat": 42.7476,
    "lon": 75.2484,
@@ -185,8 +188,8 @@
    "name": "Kyrgyz Alatau",
    "sl": 31,
    "file": "Kyrgyzstan Mounts Kyrgyz Ala Too 001.jpg",
-   "lat": 42.3412,
-   "lon": 76.1437,
+   "lat": 42.5,
+   "lon": 73,
    "kind": "natural",
    "types": [
     "mountain",
@@ -235,7 +238,7 @@
   {
    "id": "Q17277933",
    "name": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
-   "sl": 28,
+   "sl": 29,
    "file": "Yumenguan.jpg",
    "lat": 34.3044,
    "lon": 108.8572,
@@ -250,6 +253,24 @@
     "KZ"
    ],
    "cat": "Silk Roads (World Heritage)"
+  },
+  {
+   "id": "Q1143302",
+   "name": "Torugart Pass",
+   "sl": 29,
+   "file": "Torugartcrossing.jpg",
+   "lat": 40.5833,
+   "lon": 75.4167,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CN"
+   ],
+   "cat": "Torugart Pass"
   },
   {
    "id": "Q2282164",
@@ -281,7 +302,8 @@
    "whs": false,
    "partOf": null,
    "also": [
-    "KZ"
+    "KZ",
+    "SU"
    ],
    "cat": ""
   },
@@ -320,6 +342,22 @@
    "cat": "Ala-Archa National Park"
   },
   {
+   "id": "Q3108699",
+   "name": "Spartak Stadium",
+   "sl": 22,
+   "file": "Dölön-Ömürsakow-Stadion, Bishkek.jpg",
+   "lat": 42.8802,
+   "lon": 74.5979,
+   "kind": "built",
+   "types": [
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q1280576",
    "name": "Talas Alatau",
    "sl": 22,
@@ -340,22 +378,6 @@
    "cat": ""
   },
   {
-   "id": "Q3108699",
-   "name": "Spartak Stadium",
-   "sl": 21,
-   "file": "Dölön-Ömürsakow-Stadion, Bishkek.jpg",
-   "lat": 42.8802,
-   "lon": 74.5979,
-   "kind": "built",
-   "types": [
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q2988303",
    "name": "Ala-Too Square",
    "sl": 20,
@@ -370,6 +392,23 @@
    "partOf": null,
    "also": [],
    "cat": "Ala-Too Square"
+  },
+  {
+   "id": "Q1973845",
+   "name": "Tash Rabat",
+   "sl": 20,
+   "file": "Tash Rabat in mountains.jpg",
+   "lat": 40.8231,
+   "lon": 75.2889,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "caravanserai"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tash Rabat"
   },
   {
    "id": "Q2026772",
@@ -423,21 +462,37 @@
    "cat": "Sary Chelek"
   },
   {
-   "id": "Q1973845",
-   "name": "Tash Rabat",
+   "id": "Q2426665",
+   "name": "Kant Air Base",
    "sl": 18,
-   "file": "Tash Rabat in mountains.jpg",
-   "lat": 40.8231,
-   "lon": 75.2889,
+   "file": "Kant (air base) 12.jpg",
+   "lat": 42.8531,
+   "lon": 74.8464,
    "kind": "built",
    "types": [
-    "archaeological site",
-    "caravanserai"
+    "airbase"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Tash Rabat"
+   "cat": "Kant (air base)"
+  },
+  {
+   "id": "Q1498647",
+   "name": "Vladimir Putin Peak",
+   "sl": 18,
+   "file": "Putin Peak.jpg",
+   "lat": 42.4717,
+   "lon": 74.1583,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "summit"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q2047083",
@@ -475,22 +530,6 @@
    "cat": "Great Fergana Canal"
   },
   {
-   "id": "Q2426665",
-   "name": "Kant Air Base",
-   "sl": 17,
-   "file": "Kant (air base) 12.jpg",
-   "lat": 42.8531,
-   "lon": 74.8464,
-   "kind": "built",
-   "types": [
-    "airbase"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kant (air base)"
-  },
-  {
    "id": "Q2621561",
    "name": "Saymaluu-Tash State Nature Park",
    "sl": 17,
@@ -525,26 +564,9 @@
    "cat": ""
   },
   {
-   "id": "Q1498647",
-   "name": "Vladimir Putin Peak",
-   "sl": 17,
-   "file": "Putin Peak.jpg",
-   "lat": 42.4717,
-   "lon": 74.1583,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "summit"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q1066932",
    "name": "White House",
-   "sl": 16,
+   "sl": 17,
    "file": "Бишкек, парламент сверху (1).jpg",
    "lat": 42.8773,
    "lon": 74.6002,
@@ -556,6 +578,25 @@
    "partOf": null,
    "also": [],
    "cat": "White House (Bishkek)"
+  },
+  {
+   "id": "Q4534118",
+   "name": "Engilchek Glacier",
+   "sl": 15,
+   "file": "South Inylchek Base Camp.jpg",
+   "lat": 42.18,
+   "lon": 79.82,
+   "kind": "natural",
+   "types": [
+    "glacier"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CN",
+    "KZ"
+   ],
+   "cat": "Inylchek"
   },
   {
    "id": "Q60744348",
@@ -574,23 +615,20 @@
    "cat": "Uzgen Minaret"
   },
   {
-   "id": "Q4534118",
-   "name": "Engilchek Glacier",
+   "id": "Q495589",
+   "name": "Taldyk Pass",
    "sl": 14,
-   "file": "South Inylchek Base Camp.jpg",
-   "lat": 42.18,
-   "lon": 79.82,
+   "file": "Taldyk pass (3600 m).jpg",
+   "lat": 39.765,
+   "lon": 73.1683,
    "kind": "natural",
    "types": [
-    "glacier"
+    "mountain pass"
    ],
    "whs": false,
    "partOf": null,
-   "also": [
-    "CN",
-    "KZ"
-   ],
-   "cat": "Inylchek"
+   "also": [],
+   "cat": "Taldyk Pass"
   },
   {
    "id": "Q278196",
@@ -610,6 +648,56 @@
    "cat": ""
   },
   {
+   "id": "Q16508570",
+   "name": "Toktogul Reservoir",
+   "sl": 14,
+   "file": "Toktogul Lake.jpg",
+   "lat": 41.8064,
+   "lon": 72.8742,
+   "kind": "both",
+   "types": [
+    "reservoir"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Toktogul Reservoir"
+  },
+  {
+   "id": "Q2042820",
+   "name": "Ak-Baital Pass",
+   "sl": 13,
+   "file": "Ak Baital Pass 2.jpg",
+   "lat": 38.5609,
+   "lon": 73.5975,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "TJ"
+   ],
+   "cat": "Ak-Baital Pass"
+  },
+  {
+   "id": "Q48945129",
+   "name": "Bishkek Central Mosque",
+   "sl": 13,
+   "file": "View of Bishkek with the Central Mosque in the background (2017).jpg",
+   "lat": 42.8836,
+   "lon": 74.62,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bishkek Central Mosque"
+  },
+  {
    "id": "Q4362539",
    "name": "Semyonov peak",
    "sl": 13,
@@ -626,38 +714,6 @@
     "KZ"
    ],
    "cat": ""
-  },
-  {
-   "id": "Q16508570",
-   "name": "Toktogul Reservoir",
-   "sl": 13,
-   "file": "Toktogul Lake.jpg",
-   "lat": 41.8064,
-   "lon": 72.8742,
-   "kind": "both",
-   "types": [
-    "reservoir"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Toktogul Reservoir"
-  },
-  {
-   "id": "Q48945129",
-   "name": "Bishkek Central Mosque",
-   "sl": 12,
-   "file": "View of Bishkek with the Central Mosque in the background (2017).jpg",
-   "lat": 42.8836,
-   "lon": 74.62,
-   "kind": "built",
-   "types": [
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bishkek Central Mosque"
   },
   {
    "id": "Q6125855",
@@ -698,8 +754,8 @@
    "name": "Lake Merzbacher",
    "sl": 12,
    "file": "Lake Merzbacher from the ISS.jpg",
-   "lat": 42.2,
-   "lon": 79.8667,
+   "lat": 42.2069,
+   "lon": 79.8475,
    "kind": "natural",
    "types": [
     "lake"
@@ -777,6 +833,23 @@
    "cat": "Boris Yeltsin Peak"
   },
   {
+   "id": "Q6380919",
+   "name": "Kazarman Airport",
+   "sl": 11,
+   "file": "Kazarman Airport.jpg",
+   "lat": 41.4103,
+   "lon": 74.0442,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kazarman Airport"
+  },
+  {
    "id": "Q4300340",
    "name": "Moldo Too",
    "sl": 11,
@@ -794,29 +867,44 @@
    "cat": ""
   },
   {
-   "id": "Q6380919",
-   "name": "Kazarman Airport",
-   "sl": 10,
-   "file": "Kazarman Airport.jpg",
-   "lat": 41.4103,
-   "lon": 74.0442,
+   "id": "Q6079811",
+   "name": "Razzaqov Airport",
+   "sl": 11,
+   "file": "Razzakov Airport terminal.jpg",
+   "lat": 39.8247,
+   "lon": 69.5686,
    "kind": "built",
    "types": [
-    "airport",
-    "commercial traffic aerodrome"
+    "airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Kazarman Airport"
+   "cat": "Razzakov Airport"
+  },
+  {
+   "id": "Q2886552",
+   "name": "Transit Center at Manas",
+   "sl": 11,
+   "file": "070617-F-8133W-001 KC-135s on ramp at Manas AB.jpg",
+   "lat": 43.0503,
+   "lon": 74.4694,
+   "kind": "built",
+   "types": [
+    "airbase"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Transit Center at Manas"
   },
   {
    "id": "Q13642455",
    "name": "Köl-Suu",
    "sl": 10,
    "file": "Кель-Суу - panoramio (3).jpg",
-   "lat": 40.6389,
-   "lon": 76.4056,
+   "lat": 40.6431,
+   "lon": 76.395,
    "kind": "natural",
    "types": [
     "lake"
@@ -843,6 +931,23 @@
    "cat": "State History Museum (Bishkek)"
   },
   {
+   "id": "Q6966527",
+   "name": "Naryn Airport",
+   "sl": 10,
+   "file": "Naryn airport.jpg",
+   "lat": 41.4414,
+   "lon": 76.1306,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Naryn Airport"
+  },
+  {
    "id": "Q7105044",
    "name": "Orto-Tokoy Reservoir",
    "sl": 10,
@@ -857,22 +962,6 @@
    "partOf": null,
    "also": [],
    "cat": "Orto-Tokoy Reservoir"
-  },
-  {
-   "id": "Q6079811",
-   "name": "Razzaqov Airport",
-   "sl": 10,
-   "file": "Razzakov Airport terminal.jpg",
-   "lat": 39.8247,
-   "lon": 69.5686,
-   "kind": "built",
-   "types": [
-    "airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Razzakov Airport"
   },
   {
    "id": "Q6034718",
@@ -906,22 +995,6 @@
    "partOf": null,
    "also": [],
    "cat": "Suusamyr Valley"
-  },
-  {
-   "id": "Q2886552",
-   "name": "Transit Center at Manas",
-   "sl": 10,
-   "file": "070617-F-8133W-001 KC-135s on ramp at Manas AB.jpg",
-   "lat": 43.0503,
-   "lon": 74.4694,
-   "kind": "built",
-   "types": [
-    "airbase"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Transit Center at Manas"
   },
   {
    "id": "Q6360000",
@@ -996,8 +1069,8 @@
    "name": "Lednik Petrova",
    "sl": 9,
    "file": "Petrov Lake - panoramio.jpg",
-   "lat": 41.8955,
-   "lon": 78.3083,
+   "lat": 41.9003,
+   "lon": 78.2608,
    "kind": "natural",
    "types": [
     "glacier"
@@ -1006,23 +1079,6 @@
    "partOf": null,
    "also": [],
    "cat": "Petrov Glacier"
-  },
-  {
-   "id": "Q6966527",
-   "name": "Naryn Airport",
-   "sl": 9,
-   "file": "Naryn airport.jpg",
-   "lat": 41.4414,
-   "lon": 76.1306,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Naryn Airport"
   },
   {
    "id": "Q12555944",
@@ -1149,22 +1205,21 @@
    "cat": "Great Chuy channel"
   },
   {
-   "id": "Q1186384",
-   "name": "Issyk-Kul State Nature Reserve",
+   "id": "Q6393700",
+   "name": "Kerben Airport",
    "sl": 8,
-   "file": "Оттук, лебедь на воде (2).jpg",
-   "lat": 42.4194,
-   "lon": 77.2641,
-   "kind": "natural",
+   "file": "Kerben Airport.jpg",
+   "lat": 41.4844,
+   "lon": 71.7336,
+   "kind": "built",
    "types": [
-    "biosphere reserve",
-    "nature reserve",
-    "protected area"
+    "airport",
+    "commercial traffic aerodrome"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Issyk-Kul nature reserve"
+   "cat": "Kerben Airport"
   },
   {
    "id": "Q4221744",
@@ -1225,6 +1280,22 @@
    "kind": "built",
    "types": [
     "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
+   "id": "Q9363823",
+   "name": "Töö Ashuu",
+   "sl": 8,
+   "file": "Too-Ashuu.jpg",
+   "lat": 42.3436,
+   "lon": 73.8067,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
    ],
    "whs": false,
    "partOf": null,

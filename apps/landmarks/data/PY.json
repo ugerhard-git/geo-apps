@@ -4,7 +4,7 @@
   {
    "id": "Q157603",
    "name": "Pantanal",
-   "sl": 71,
+   "sl": 72,
    "file": "Pantanal, south-central South America 5170.jpg",
    "lat": -17.4,
    "lon": -57.5,
@@ -25,7 +25,7 @@
   },
   {
    "id": "Q244169",
-   "name": "Itaipu Dam",
+   "name": "Itaipu Hydroelectric Power Plant",
    "sl": 57,
    "file": "ItaipuAerea2AAL.jpg",
    "lat": -25.4078,
@@ -164,7 +164,7 @@
   {
    "id": "Q1055965",
    "name": "Cerro Tres Kandú",
-   "sl": 23,
+   "sl": 24,
    "file": "Cerro Tres Kandu Paraguay.jpg",
    "lat": -25.9017,
    "lon": -56.16,

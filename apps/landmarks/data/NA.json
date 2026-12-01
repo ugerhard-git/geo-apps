@@ -4,7 +4,7 @@
   {
    "id": "Q131377",
    "name": "Namib",
-   "sl": 89,
+   "sl": 90,
    "file": "Namib Desert surface.jpg",
    "lat": -23,
    "lon": 15,
@@ -52,7 +52,7 @@
   {
    "id": "Q1773441",
    "name": "Namib-Naukluft National Park",
-   "sl": 35,
+   "sl": 36,
    "file": "NamibNaukluftParkDunes.JPG",
    "lat": -24.5464,
    "lon": 15.3297,
@@ -68,7 +68,7 @@
   {
    "id": "Q667326",
    "name": "Windhoek Hosea Kutako International Airport",
-   "sl": 31,
+   "sl": 34,
    "file": "Hosea Kutako International Airport, Namibia.jpg",
    "lat": -22.48,
    "lon": 17.4708,
@@ -101,6 +101,22 @@
    "cat": "Epupa Falls"
   },
   {
+   "id": "Q1932730",
+   "name": "Sossusvlei",
+   "sl": 29,
+   "file": "2011-02-09 066.JPG",
+   "lat": -24.7398,
+   "lon": 15.2877,
+   "kind": "natural",
+   "types": [
+    "valley"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sossusvlei"
+  },
+  {
    "id": "Q897834",
    "name": "Brandberg",
    "sl": 28,
@@ -117,22 +133,6 @@
    "partOf": null,
    "also": [],
    "cat": "Brandberg"
-  },
-  {
-   "id": "Q1932730",
-   "name": "Sossusvlei",
-   "sl": 28,
-   "file": "2011-02-09 066.JPG",
-   "lat": -24.7398,
-   "lon": 15.2877,
-   "kind": "natural",
-   "types": [
-    "valley"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sossusvlei"
   },
   {
    "id": "Q1101379",
@@ -322,6 +322,23 @@
    "cat": "Katima Mulilo Airport"
   },
   {
+   "id": "Q263097",
+   "name": "The White Lady",
+   "sl": 15,
+   "file": "Weiße Dame Brandberg.JPG",
+   "lat": -21.1106,
+   "lon": 14.6627,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "cave with prehistoric art"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q281035",
    "name": "Hardap Dam",
    "sl": 14,
@@ -424,23 +441,6 @@
    "cat": "Sperrgebiet"
   },
   {
-   "id": "Q263097",
-   "name": "The White Lady",
-   "sl": 14,
-   "file": "Weiße Dame Brandberg.JPG",
-   "lat": -21.1106,
-   "lon": 14.6627,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "cave with prehistoric art"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q325241",
    "name": "Alte Feste",
    "sl": 13,
@@ -449,8 +449,8 @@
    "lon": 17.0884,
    "kind": "built",
    "types": [
-    "national museum",
-    "schloss country house museum"
+    "castle museum",
+    "national museum"
    ],
    "whs": false,
    "partOf": null,
@@ -494,8 +494,8 @@
    "name": "Tsumeb Airport",
    "sl": 13,
    "file": "Tsumeb-Airport.JPG",
-   "lat": -19.2619,
-   "lon": 17.7325,
+   "lat": -19.2592,
+   "lon": 17.7256,
    "kind": "built",
    "types": [
     "airport"
@@ -542,8 +542,8 @@
    "name": "Ondangwa Airport",
    "sl": 12,
    "file": "Ondangwa Airport.jpg",
-   "lat": -17.8781,
-   "lon": 15.9525,
+   "lat": -17.8772,
+   "lon": 15.95,
    "kind": "built",
    "types": [
     "airport",
@@ -585,6 +585,22 @@
    "partOf": null,
    "also": [],
    "cat": "Grootfontein Air Force Base"
+  },
+  {
+   "id": "Q523085",
+   "name": "Independence Stadium",
+   "sl": 11,
+   "file": "Independence Stadium Windhoek Namibia Main Gate.jpg",
+   "lat": -22.6076,
+   "lon": 17.091,
+   "kind": "built",
+   "types": [
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q851725",
@@ -704,8 +720,8 @@
    "name": "Dikwillem",
    "sl": 10,
    "file": "Dikwillem (Namibia).jpg",
-   "lat": -26.4675,
-   "lon": 16.0192,
+   "lat": -26.4667,
+   "lon": 16.0167,
    "kind": "natural",
    "types": [
     "mountain"
@@ -748,22 +764,6 @@
    "partOf": null,
    "also": [],
    "cat": "Gobabis Airport"
-  },
-  {
-   "id": "Q523085",
-   "name": "Independence Stadium",
-   "sl": 10,
-   "file": "Independence Stadium Windhoek Namibia Main Gate.jpg",
-   "lat": -22.6076,
-   "lon": 17.091,
-   "kind": "built",
-   "types": [
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q488794",
@@ -848,6 +848,23 @@
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q317319",
+   "name": "Namutoni",
+   "sl": 9,
+   "file": "Namuntomi.jpg",
+   "lat": -18.8081,
+   "lon": 16.9403,
+   "kind": "built",
+   "types": [
+    "campsite",
+    "citadel"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Namutoni, Namibia"
   },
   {
    "id": "Q2142113",
@@ -961,23 +978,6 @@
    "partOf": null,
    "also": [],
    "cat": "Duwisib"
-  },
-  {
-   "id": "Q317319",
-   "name": "Namutoni",
-   "sl": 8,
-   "file": "Namuntomi.jpg",
-   "lat": -18.8081,
-   "lon": 16.9403,
-   "kind": "built",
-   "types": [
-    "campsite",
-    "citadel"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Namutoni, Namibia"
   },
   {
    "id": "Q2023172",

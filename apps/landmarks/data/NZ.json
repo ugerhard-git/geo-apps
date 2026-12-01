@@ -89,7 +89,7 @@
   {
    "id": "Q202845",
    "name": "Tongariro National Park",
-   "sl": 47,
+   "sl": 48,
    "file": "Tongariro Mahuia River n.jpg",
    "lat": -39.2,
    "lon": 175.5833,
@@ -121,7 +121,7 @@
   {
    "id": "Q45938",
    "name": "Auckland Airport",
-   "sl": 41,
+   "sl": 42,
    "file": "Auckland International Airport 2017 aerial.png",
    "lat": -37.0081,
    "lon": 174.7917,
@@ -206,6 +206,24 @@
    "cat": "Nukunonu"
   },
   {
+   "id": "Q1061330",
+   "name": "Christchurch International Airport",
+   "sl": 38,
+   "file": "CHC airport.jpg",
+   "lat": -43.4894,
+   "lon": 172.5322,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Christchurch International Airport"
+  },
+  {
    "id": "Q122795",
    "name": "Mount Tongariro",
    "sl": 38,
@@ -238,24 +256,6 @@
    "cat": "Sky Tower (Auckland)"
   },
   {
-   "id": "Q1061330",
-   "name": "Christchurch International Airport",
-   "sl": 37,
-   "file": "CHC airport.jpg",
-   "lat": -43.4894,
-   "lon": 172.5322,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Christchurch International Airport"
-  },
-  {
    "id": "Q1950336",
    "name": "Aoraki / Mount Cook National Park",
    "sl": 36,
@@ -277,7 +277,7 @@
   {
    "id": "Q312411",
    "name": "Eden Park",
-   "sl": 35,
+   "sl": 36,
    "file": "Eden Park at Dusk, 2013.jpg",
    "lat": -36.8753,
    "lon": 174.745,
@@ -294,7 +294,7 @@
   {
    "id": "Q318357",
    "name": "Abel Tasman National Park",
-   "sl": 34,
+   "sl": 35,
    "file": "View south over Anatakapau Bay and Mutton Cove.jpg",
    "lat": -40.9,
    "lon": 172.9715,
@@ -343,25 +343,9 @@
    "cat": "Mount Tarawera"
   },
   {
-   "id": "Q1348677",
-   "name": "Wellington Regional Stadium",
-   "sl": 32,
-   "file": "Wellington Westpac Stadium in 2010.jpg",
-   "lat": -41.2731,
-   "lon": 174.7858,
-   "kind": "built",
-   "types": [
-    "Multi-purpose stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Wellington Regional Stadium"
-  },
-  {
    "id": "Q1150574",
    "name": "Wellington Airport",
-   "sl": 31,
+   "sl": 32,
    "file": "Wellington airport aerial.jpg",
    "lat": -41.329,
    "lon": 174.8117,
@@ -374,6 +358,22 @@
    "partOf": null,
    "also": [],
    "cat": "Wellington International Airport"
+  },
+  {
+   "id": "Q1348677",
+   "name": "Wellington Regional Stadium",
+   "sl": 32,
+   "file": "Wellington Westpac Stadium in 2010.jpg",
+   "lat": -41.2731,
+   "lon": 174.7858,
+   "kind": "built",
+   "types": [
+    "multi-purpose stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wellington Regional Stadium"
   },
   {
    "id": "Q1053661",
@@ -460,6 +460,22 @@
    "cat": "Franz Josef Glacier / Kā Roimata o Hine Hukatere"
   },
   {
+   "id": "Q1429722",
+   "name": "Kahurangi National Park",
+   "sl": 28,
+   "file": "00 1171 Kahurangi National Park - NZ.jpg",
+   "lat": -41.13,
+   "lon": 172.61,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kahurangi National Park"
+  },
+  {
    "id": "Q119196",
    "name": "Kermadec Trench",
    "sl": 28,
@@ -474,22 +490,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kermadec Trench"
-  },
-  {
-   "id": "Q1429722",
-   "name": "Kahurangi National Park",
-   "sl": 27,
-   "file": "00 1171 Kahurangi National Park - NZ.jpg",
-   "lat": -41.13,
-   "lon": 172.61,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kahurangi National Park"
   },
   {
    "id": "Q1194022",
@@ -704,6 +704,22 @@
    "cat": "Arthur's Pass National Park"
   },
   {
+   "id": "Q508612",
+   "name": "North Harbour Stadium",
+   "sl": 24,
+   "file": "North harbour stadium.JPG",
+   "lat": -36.7269,
+   "lon": 174.7017,
+   "kind": "built",
+   "types": [
+    "multi-purpose stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "North Harbour Stadium"
+  },
+  {
    "id": "Q38408",
    "name": "Sutherland Falls",
    "sl": 24,
@@ -752,22 +768,6 @@
    "cat": "Lake Manapouri"
   },
   {
-   "id": "Q508612",
-   "name": "North Harbour Stadium",
-   "sl": 23,
-   "file": "North harbour stadium.JPG",
-   "lat": -36.7269,
-   "lon": 174.7017,
-   "kind": "built",
-   "types": [
-    "Multi-purpose stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "North Harbour Stadium"
-  },
-  {
    "id": "Q87172",
    "name": "Te Urewera National Park",
    "sl": 23,
@@ -803,6 +803,24 @@
    "cat": "Doubtful Sound"
   },
   {
+   "id": "Q1364375",
+   "name": "Dunedin International Airport",
+   "sl": 22,
+   "file": "Dunedin Airport From the air.JPG",
+   "lat": -45.9281,
+   "lon": 170.1983,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Dunedin International Airport"
+  },
+  {
    "id": "Q1800949",
    "name": "Lake Hauroko",
    "sl": 22,
@@ -833,6 +851,24 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Aspiring / Tititea"
+  },
+  {
+   "id": "Q1204970",
+   "name": "Queenstown Airport",
+   "sl": 22,
+   "file": "Queenstown Airport view from Deer Park.jpg",
+   "lat": -45.0211,
+   "lon": 168.7392,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Queenstown Airport"
   },
   {
    "id": "Q1752309",
@@ -867,6 +903,24 @@
    "partOf": null,
    "also": [],
    "cat": "Christchurch Mosque"
+  },
+  {
+   "id": "Q758638",
+   "name": "Auckland Harbour Bridge",
+   "sl": 21,
+   "file": "Auckland Harbour Bridge Watchman.jpg",
+   "lat": -36.8294,
+   "lon": 174.7464,
+   "kind": "built",
+   "types": [
+    "box truss",
+    "cantilever bridge",
+    "road bridge"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Auckland Harbour Bridge"
   },
   {
    "id": "Q812091",
@@ -904,42 +958,6 @@
    "cat": "Cape Reinga"
   },
   {
-   "id": "Q1364375",
-   "name": "Dunedin International Airport",
-   "sl": 21,
-   "file": "Dunedin Airport From the air.JPG",
-   "lat": -45.9281,
-   "lon": 170.1983,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Dunedin International Airport"
-  },
-  {
-   "id": "Q1204970",
-   "name": "Queenstown Airport",
-   "sl": 21,
-   "file": "Queenstown Airport view from Deer Park.jpg",
-   "lat": -45.0211,
-   "lon": 168.7392,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Queenstown Airport"
-  },
-  {
    "id": "Q948790",
    "name": "Rangipo Desert",
    "sl": 21,
@@ -972,6 +990,38 @@
    "cat": "Lake Ohau"
   },
   {
+   "id": "Q1426996",
+   "name": "Mount Smart Stadium",
+   "sl": 20,
+   "file": "EricssonStadium00.jpg",
+   "lat": -36.9183,
+   "lon": 174.8125,
+   "kind": "built",
+   "types": [
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Smart Stadium"
+  },
+  {
+   "id": "Q3775494",
+   "name": "Taupō Volcano",
+   "sl": 20,
+   "file": "Mount Tauhara from Lake Taupo.jpg",
+   "lat": -38.8056,
+   "lon": 175.9008,
+   "kind": "natural",
+   "types": [
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q1440831",
    "name": "Waimangu Geyser",
    "sl": 20,
@@ -987,24 +1037,6 @@
    "partOf": null,
    "also": [],
    "cat": "Waimangu Geyser"
-  },
-  {
-   "id": "Q758638",
-   "name": "Auckland Harbour Bridge",
-   "sl": 19,
-   "file": "Auckland Harbour Bridge Watchman.jpg",
-   "lat": -36.8294,
-   "lon": 174.7464,
-   "kind": "built",
-   "types": [
-    "box truss",
-    "cantilever bridge",
-    "road bridge"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Auckland Harbour Bridge"
   },
   {
    "id": "Q1077977",
@@ -1094,22 +1126,6 @@
    "cat": "Lancaster Park"
   },
   {
-   "id": "Q3775494",
-   "name": "Taupō Volcano",
-   "sl": 19,
-   "file": "Mount Tauhara from Lake Taupo.jpg",
-   "lat": -38.8056,
-   "lon": 175.9008,
-   "kind": "natural",
-   "types": [
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q1186221",
    "name": "Te Oneroa-a-Tōhē / Ninety Mile Beach",
    "sl": 19,
@@ -1143,20 +1159,53 @@
    "cat": "Hamilton International Airport"
   },
   {
-   "id": "Q1426996",
-   "name": "Mount Smart Stadium",
+   "id": "Q1898689",
+   "name": "Lake Mapourika",
    "sl": 18,
-   "file": "EricssonStadium00.jpg",
-   "lat": -36.9183,
-   "lon": 174.8125,
-   "kind": "built",
+   "file": "Lake mapourika NZ.jpeg",
+   "lat": -43.3167,
+   "lon": 170.2,
+   "kind": "natural",
    "types": [
-    "stadium"
+    "lake"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Mount Smart Stadium"
+   "cat": "Lake Mapourika"
+  },
+  {
+   "id": "Q4819492",
+   "name": "Auckland Art Gallery",
+   "sl": 17,
+   "file": "Auckland Art Gallery Toi o Tāmaki - Joy of Museums - External 2.jpg",
+   "lat": -36.8514,
+   "lon": 174.7662,
+   "kind": "built",
+   "types": [
+    "art museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Auckland Art Gallery"
+  },
+  {
+   "id": "Q758657",
+   "name": "Auckland War Memorial Museum Tāmaki Paenga Hira",
+   "sl": 17,
+   "file": "Auckland War Memorial Museum in 2021 (cropped square).jpg",
+   "lat": -36.8606,
+   "lon": 174.7778,
+   "kind": "built",
+   "types": [
+    "military museum",
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Auckland War Memorial Museum"
   },
   {
    "id": "Q37305",
@@ -1175,20 +1224,20 @@
    "cat": ""
   },
   {
-   "id": "Q1898689",
-   "name": "Lake Mapourika",
+   "id": "Q1723186",
+   "name": "Maungakiekie / One Tree Hill",
    "sl": 17,
-   "file": "Lake mapourika NZ.jpeg",
-   "lat": -43.3167,
-   "lon": 170.2,
+   "file": "One Tree Hill, Auckland.jpg",
+   "lat": -36.9,
+   "lon": 174.7831,
    "kind": "natural",
    "types": [
-    "lake"
+    "mountain"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Lake Mapourika"
+   "cat": "Maungakiekie / One Tree Hill"
   },
   {
    "id": "Q2743469",
@@ -1224,39 +1273,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mitre Peak (New Zealand)"
-  },
-  {
-   "id": "Q4819492",
-   "name": "Auckland Art Gallery",
-   "sl": 16,
-   "file": "Auckland Art Gallery Toi o Tāmaki - Joy of Museums - External 2.jpg",
-   "lat": -36.8514,
-   "lon": 174.7662,
-   "kind": "built",
-   "types": [
-    "art museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Auckland Art Gallery"
-  },
-  {
-   "id": "Q758657",
-   "name": "Auckland War Memorial Museum Tāmaki Paenga Hira",
-   "sl": 16,
-   "file": "Auckland War Memorial Museum in 2021 (cropped square).jpg",
-   "lat": -36.8606,
-   "lon": 174.7778,
-   "kind": "built",
-   "types": [
-    "military museum",
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Auckland War Memorial Museum"
   },
   {
    "id": "Q1033769",
@@ -1322,22 +1338,6 @@
    "partOf": null,
    "also": [],
    "cat": "Linwood Islamic Centre, Chistchurch, New Zealand"
-  },
-  {
-   "id": "Q580585",
-   "name": "Taupō Volcanic Zone",
-   "sl": 16,
-   "file": "00 1055 Taupo Volcanic Zone - Tikitere (Hell's Gate).jpg",
-   "lat": -38.8167,
-   "lon": 176,
-   "kind": "natural",
-   "types": [
-    "volcanic landform"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Taupo Volcanic Zone"
   }
  ]
 }

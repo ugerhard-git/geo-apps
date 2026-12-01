@@ -4,7 +4,7 @@
   {
    "id": "Q42798",
    "name": "Borobudur Temple",
-   "sl": 99,
+   "sl": 103,
    "file": "Borobudur-Nothwest-view.jpg",
    "lat": -7.6079,
    "lon": 110.2038,
@@ -42,7 +42,7 @@
   {
    "id": "Q134108",
    "name": "Merapi",
-   "sl": 79,
+   "sl": 80,
    "file": "Mount Merapi Not Just a Legend and Mythology.jpg",
    "lat": -7.5414,
    "lon": 110.4461,
@@ -88,6 +88,24 @@
    "cat": "Puncak Jaya"
   },
   {
+   "id": "Q47721",
+   "name": "Prambanan Temple",
+   "sl": 73,
+   "file": "Prambanan Complex 1.jpg",
+   "lat": -7.752,
+   "lon": 110.4912,
+   "kind": "built",
+   "types": [
+    "Candi",
+    "cultural heritage of Sleman Regency",
+    "Hindu temple"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Prambanan"
+  },
+  {
    "id": "Q168714",
    "name": "Tambora",
    "sl": 73,
@@ -106,27 +124,9 @@
    "cat": "Mount Tambora"
   },
   {
-   "id": "Q47721",
-   "name": "Prambanan Temple",
-   "sl": 71,
-   "file": "Prambanan Complex 1.jpg",
-   "lat": -7.752,
-   "lon": 110.4912,
-   "kind": "built",
-   "types": [
-    "Candi",
-    "cultural heritage of Sleman Regency",
-    "Hindu temple"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Prambanan"
-  },
-  {
    "id": "Q4520",
    "name": "Komodo National Park",
-   "sl": 65,
+   "sl": 67,
    "file": "Komodo dragon at Komodo National Park.jpg",
    "lat": -8.6516,
    "lon": 119.5766,
@@ -142,7 +142,7 @@
   {
    "id": "Q4516",
    "name": "Lorentz National Park",
-   "sl": 62,
+   "sl": 65,
    "file": "Taman Nasional Lorentz.jpg",
    "lat": -4.75,
    "lon": 137.8333,
@@ -208,6 +208,22 @@
    "cat": "Semeru"
   },
   {
+   "id": "Q4522",
+   "name": "Ujung Kulon National Park",
+   "sl": 55,
+   "file": "Ujung Kulon National Park, 2014.jpg",
+   "lat": -6.75,
+   "lon": 105.3333,
+   "kind": "natural",
+   "types": [
+    "national park of Indonesia"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Ujung Kulon National Park"
+  },
+  {
    "id": "Q4521",
    "name": "Tropical Rainforest Heritage of Sumatra",
    "sl": 54,
@@ -222,22 +238,6 @@
    "partOf": null,
    "also": [],
    "cat": "Tropical rainforest heritage of Sumatra"
-  },
-  {
-   "id": "Q4522",
-   "name": "Ujung Kulon National Park",
-   "sl": 52,
-   "file": "Ujung Kulon National Park, 2014.jpg",
-   "lat": -6.75,
-   "lon": 105.3333,
-   "kind": "natural",
-   "types": [
-    "national park of Indonesia"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Ujung Kulon National Park"
   },
   {
    "id": "Q207678",
@@ -256,6 +256,23 @@
    "cat": "Mount Sinabung"
   },
   {
+   "id": "Q679590",
+   "name": "Mount Bromo",
+   "sl": 47,
+   "file": "Mount Bromo closeup on sunrise 2.jpg",
+   "lat": -7.9431,
+   "lon": 112.9539,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Bromo"
+  },
+  {
    "id": "Q827728",
    "name": "Mount Kerinci",
    "sl": 47,
@@ -272,26 +289,9 @@
    "cat": "Mount Kerinci"
   },
   {
-   "id": "Q679590",
-   "name": "Mount Bromo",
-   "sl": 46,
-   "file": "Mount Bromo closeup on sunrise 2.jpg",
-   "lat": -7.9431,
-   "lon": 112.9539,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Bromo"
-  },
-  {
    "id": "Q847323",
    "name": "Rinjani",
-   "sl": 46,
+   "sl": 47,
    "file": "Gunung Rinjani dari Jalur Sembalun.jpg",
    "lat": -8.4167,
    "lon": 116.4667,
@@ -326,7 +326,7 @@
   {
    "id": "Q475379",
    "name": "Istiqlal Mosque",
-   "sl": 41,
+   "sl": 42,
    "file": "View to the northeast from Monas.jpg",
    "lat": -6.1697,
    "lon": 106.8308,
@@ -342,7 +342,7 @@
   {
    "id": "Q842328",
    "name": "Sangiran",
-   "sl": 41,
+   "sl": 42,
    "file": "Sangiran 17-02.JPG",
    "lat": -7.45,
    "lon": 110.85,
@@ -355,6 +355,25 @@
    "partOf": null,
    "also": [],
    "cat": "Sangiran"
+  },
+  {
+   "id": "Q1335616",
+   "name": "Gunung Leuser National Park",
+   "sl": 39,
+   "file": "Bukit Indonesia Entrance.JPG",
+   "lat": 3.5,
+   "lon": 97.5,
+   "kind": "natural",
+   "types": [
+    "national park of Indonesia"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q4521",
+    "name": "Tropical Rainforest Heritage of Sumatra"
+   },
+   "also": [],
+   "cat": "Gunung Leuser National Park"
   },
   {
    "id": "Q513216",
@@ -372,25 +391,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Kelud"
-  },
-  {
-   "id": "Q1335616",
-   "name": "Gunung Leuser National Park",
-   "sl": 37,
-   "file": "Bukit Indonesia Entrance.JPG",
-   "lat": 3.5,
-   "lon": 97.5,
-   "kind": "natural",
-   "types": [
-    "national park of Indonesia"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q4521",
-    "name": "Tropical Rainforest Heritage of Sumatra"
-   },
-   "also": [],
-   "cat": "Gunung Leuser National Park"
   },
   {
    "id": "Q548489",
@@ -428,7 +428,7 @@
   {
    "id": "Q4273083",
    "name": "Kualanamu International Airport",
-   "sl": 34,
+   "sl": 35,
    "file": "KNO Medan apron.JPG",
    "lat": 3.6417,
    "lon": 98.878,
@@ -446,7 +446,7 @@
   {
    "id": "Q1960702",
    "name": "Marapi",
-   "sl": 34,
+   "sl": 35,
    "file": "Gunung Marapi dalam sensasi Dua Warna (cropped).jpg",
    "lat": -0.3806,
    "lon": 100.4733,
@@ -459,6 +459,41 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Marapi"
+  },
+  {
+   "id": "Q1431631",
+   "name": "Juanda International Airport",
+   "sl": 34,
+   "file": "Juanda Airport.jpg",
+   "lat": -7.38,
+   "lon": 112.7855,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Juanda International Airport"
+  },
+  {
+   "id": "Q829418",
+   "name": "Besakih",
+   "sl": 33,
+   "file": "Pura Besakih Sunrise 01.jpg",
+   "lat": -8.3741,
+   "lon": 115.4522,
+   "kind": "built",
+   "types": [
+    "Balinese temple",
+    "Hindu temple"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Pura Besakih"
   },
   {
    "id": "Q911748",
@@ -476,24 +511,6 @@
    "partOf": null,
    "also": [],
    "cat": "Galunggung"
-  },
-  {
-   "id": "Q1431631",
-   "name": "Juanda International Airport",
-   "sl": 33,
-   "file": "Juanda Airport.jpg",
-   "lat": -7.38,
-   "lon": 112.7855,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Juanda International Airport"
   },
   {
    "id": "Q1467125",
@@ -530,21 +547,71 @@
    "cat": "Pura Tanah Lot"
   },
   {
-   "id": "Q829418",
-   "name": "Besakih",
+   "id": "Q1135025",
+   "name": "Bromo Tengger Semeru National Park",
    "sl": 32,
-   "file": "Pura Besakih Sunrise 01.jpg",
-   "lat": -8.3741,
-   "lon": 115.4522,
-   "kind": "built",
+   "file": "Andhika bayu nugraha-taman nasional bromo tengger semeru.jpg",
+   "lat": -8.0252,
+   "lon": 112.9607,
+   "kind": "natural",
    "types": [
-    "Balinese temple",
-    "Hindu temple"
+    "biosphere reserve",
+    "national park of Indonesia"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Pura Besakih"
+   "cat": "Bromo Tengger Semeru National Park"
+  },
+  {
+   "id": "Q1068044",
+   "name": "Gelora Bung Karno Stadium",
+   "sl": 32,
+   "file": "Jakartacityofindonesia (cropped).jpg",
+   "lat": -6.2186,
+   "lon": 106.8025,
+   "kind": "built",
+   "types": [
+    "association football venue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gelora Bung Karno Stadium"
+  },
+  {
+   "id": "Q2033748",
+   "name": "Gunung Raung",
+   "sl": 32,
+   "file": "Mount Raung.jpg",
+   "lat": -8.125,
+   "lon": 114.0417,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Raung"
+  },
+  {
+   "id": "Q521503",
+   "name": "Madura Strait",
+   "sl": 32,
+   "file": "Bahari Nusantara Madura Strait.JPG",
+   "lat": -7.0011,
+   "lon": 112.6742,
+   "kind": "natural",
+   "types": [
+    "sound",
+    "strait"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Madura Strait"
   },
   {
    "id": "Q580131",
@@ -570,7 +637,7 @@
    "file": "Around Monas Jakarta (2025) (cropped).jpg",
    "lat": -6.1754,
    "lon": 106.8271,
-   "kind": "built",
+   "kind": "both",
    "types": [
     "memorial",
     "museum",
@@ -581,40 +648,6 @@
    "partOf": null,
    "also": [],
    "cat": "Monumen Nasional"
-  },
-  {
-   "id": "Q2033748",
-   "name": "Gunung Raung",
-   "sl": 31,
-   "file": "Mount Raung.jpg",
-   "lat": -8.125,
-   "lon": 114.0417,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Raung"
-  },
-  {
-   "id": "Q521503",
-   "name": "Madura Strait",
-   "sl": 31,
-   "file": "Bahari Nusantara Madura Strait.JPG",
-   "lat": -7.0011,
-   "lon": 112.6742,
-   "kind": "natural",
-   "types": [
-    "sound",
-    "strait"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Madura Strait"
   },
   {
    "id": "Q43876",
@@ -634,6 +667,22 @@
    "cat": "Mount Batur"
   },
   {
+   "id": "Q181737",
+   "name": "Baluran National Park",
+   "sl": 30,
+   "file": "Wild Deers near Bama Point, Baluran.jpg",
+   "lat": -7.8333,
+   "lon": 114.3667,
+   "kind": "natural",
+   "types": [
+    "national park of Indonesia"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Baluran National Park"
+  },
+  {
    "id": "Q598893",
    "name": "Mountain Merbabu",
    "sl": 30,
@@ -649,23 +698,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Merbabu"
-  },
-  {
-   "id": "Q1135025",
-   "name": "Bromo Tengger Semeru National Park",
-   "sl": 29,
-   "file": "Andhika bayu nugraha-taman nasional bromo tengger semeru.jpg",
-   "lat": -8.0252,
-   "lon": 112.9607,
-   "kind": "natural",
-   "types": [
-    "biosphere reserve",
-    "national park of Indonesia"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bromo Tengger Semeru National Park"
   },
   {
    "id": "Q1186618",
@@ -685,6 +717,22 @@
    "cat": "Mount Dempo"
   },
   {
+   "id": "Q669559",
+   "name": "Mount Salak",
+   "sl": 29,
+   "file": "Mount Salak.JPG",
+   "lat": -6.7158,
+   "lon": 106.7336,
+   "kind": "natural",
+   "types": [
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Salak"
+  },
+  {
    "id": "Q1512836",
    "name": "Puncak Mandala",
    "sl": 29,
@@ -701,20 +749,58 @@
    "cat": "Puncak Mandala"
   },
   {
-   "id": "Q181737",
-   "name": "Baluran National Park",
+   "id": "Q2037360",
+   "name": "Goa Gajah",
    "sl": 28,
-   "file": "Wild Deers near Bama Point, Baluran.jpg",
-   "lat": -7.8333,
-   "lon": 114.3667,
-   "kind": "natural",
+   "file": "Goa Gajah Front.JPG",
+   "lat": -8.5234,
+   "lon": 115.2863,
+   "kind": "built",
    "types": [
-    "national park of Indonesia"
+    "archaeological site",
+    "sanctuary"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Baluran National Park"
+   "cat": "Goa Gajah"
+  },
+  {
+   "id": "Q1032934",
+   "name": "Halim Perdanakusuma International Airport",
+   "sl": 28,
+   "file": "Halim airport.jpg",
+   "lat": -6.2664,
+   "lon": 106.8911,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Halim Perdanakusuma Airport"
+  },
+  {
+   "id": "Q1467901",
+   "name": "Kerinci Seblat National Park",
+   "sl": 28,
+   "file": "Kerinci Seblat river.jpg",
+   "lat": -2.4167,
+   "lon": 101.4833,
+   "kind": "natural",
+   "types": [
+    "national park of Indonesia"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q4521",
+    "name": "Tropical Rainforest Heritage of Sumatra"
+   },
+   "also": [],
+   "cat": "Kerinci Seblat National Park"
   },
   {
    "id": "Q2729991",
@@ -733,20 +819,52 @@
    "cat": "Lewotobi"
   },
   {
-   "id": "Q669559",
-   "name": "Mount Salak",
+   "id": "Q1789991",
+   "name": "Sanur Beach",
    "sl": 28,
-   "file": "Mount Salak.JPG",
-   "lat": -6.7158,
-   "lon": 106.7336,
-   "kind": "natural",
+   "file": "Pemandangan Pantai Sanur.jpg",
+   "lat": -8.6833,
+   "lon": 115.2667,
+   "kind": "built",
    "types": [
-    "stratovolcano"
+    "beach"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Mount Salak"
+   "cat": "Sanur"
+  },
+  {
+   "id": "Q1381311",
+   "name": "West Bali National Park",
+   "sl": 28,
+   "file": "Bali Barat NP 2009.jpg",
+   "lat": -8.15,
+   "lon": 114.5,
+   "kind": "natural",
+   "types": [
+    "national park of Indonesia"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "West Bali National Park"
+  },
+  {
+   "id": "Q1517532",
+   "name": "Bunaken",
+   "sl": 27,
+   "file": "Feather Stars (Comatulida) (6059124438).jpg",
+   "lat": 1.6667,
+   "lon": 124.65,
+   "kind": "natural",
+   "types": [
+    "national park of Indonesia"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bunaken National Park"
   },
   {
    "id": "Q1467910",
@@ -766,47 +884,79 @@
    "cat": "Gamalama"
   },
   {
-   "id": "Q2037360",
-   "name": "Goa Gajah",
+   "id": "Q2417904",
+   "name": "Lake Matano",
    "sl": 27,
-   "file": "Goa Gajah Front.JPG",
-   "lat": -8.5234,
-   "lon": 115.2863,
-   "kind": "built",
+   "file": "Matano Sunset.jpg",
+   "lat": -2.4714,
+   "lon": 121.3298,
+   "kind": "natural",
    "types": [
-    "archaeological site",
-    "sanctuary"
+    "lake",
+    "tectonic lake"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Goa Gajah"
+   "cat": "Lake Matano"
   },
   {
-   "id": "Q1032934",
-   "name": "Halim Perdanakusuma International Airport",
+   "id": "Q1381933",
+   "name": "Pura Luhur",
    "sl": 27,
-   "file": "Halim airport.jpg",
-   "lat": -6.2664,
-   "lon": 106.8911,
+   "file": "Uluwatu Temple.jpg",
+   "lat": -8.8294,
+   "lon": 115.0844,
    "kind": "built",
    "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
+    "Balinese temple",
+    "Hindu temple"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Halim Perdanakusuma Airport"
+   "cat": "Pura Luhur Uluwatu"
   },
   {
-   "id": "Q1467901",
-   "name": "Kerinci Seblat National Park",
-   "sl": 27,
-   "file": "Kerinci Seblat river.jpg",
-   "lat": -2.4167,
-   "lon": 101.4833,
+   "id": "Q678744",
+   "name": "Alas Purwo National Park",
+   "sl": 26,
+   "file": "Merak Jawa.jpg",
+   "lat": -8.6833,
+   "lon": 114.4667,
+   "kind": "natural",
+   "types": [
+    "national park of Indonesia"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Alas Purwo National Park"
+  },
+  {
+   "id": "Q1548318",
+   "name": "Baiturrahman Grand Mosque",
+   "sl": 26,
+   "file": "Meuseujid Raya Bayturrahman.JPG",
+   "lat": 5.5536,
+   "lon": 95.3172,
+   "kind": "built",
+   "types": [
+    "grand mosque",
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Baiturrahman Mosque"
+  },
+  {
+   "id": "Q1309771",
+   "name": "Bukit Barisan Selatan National Park",
+   "sl": 26,
+   "file": "DJI 0762 danau minyak dan danau asam.jpg",
+   "lat": -5.25,
+   "lon": 104.1667,
    "kind": "natural",
    "types": [
     "national park of Indonesia"
@@ -817,39 +967,7 @@
     "name": "Tropical Rainforest Heritage of Sumatra"
    },
    "also": [],
-   "cat": "Kerinci Seblat National Park"
-  },
-  {
-   "id": "Q1789991",
-   "name": "Sanur Beach",
-   "sl": 27,
-   "file": "Pemandangan Pantai Sanur.jpg",
-   "lat": -8.6833,
-   "lon": 115.2667,
-   "kind": "built",
-   "types": [
-    "beach"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sanur"
-  },
-  {
-   "id": "Q1381311",
-   "name": "West Bali National Park",
-   "sl": 27,
-   "file": "Bali Barat NP 2009.jpg",
-   "lat": -8.15,
-   "lon": 114.5,
-   "kind": "natural",
-   "types": [
-    "national park of Indonesia"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "West Bali National Park"
+   "cat": "Bukit Barisan Selatan National Park"
   },
   {
    "id": "Q1220857",
@@ -888,21 +1006,20 @@
    "cat": "Mount Lokon"
   },
   {
-   "id": "Q2417904",
-   "name": "Lake Matano",
+   "id": "Q1517521",
+   "name": "Lore Lindu National Park",
    "sl": 26,
-   "file": "Matano Sunset.jpg",
-   "lat": -2.4714,
-   "lon": 121.3298,
+   "file": "Danau Lindu w bird 2007.jpg",
+   "lat": -1.23,
+   "lon": 119.85,
    "kind": "natural",
    "types": [
-    "lake",
-    "tectonic lake"
+    "national park of Indonesia"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Lake Matano"
+   "cat": "Lore Lindu National Park"
   },
   {
    "id": "Q1073134",
@@ -938,6 +1055,23 @@
    "cat": "Suramadu Bridge"
   },
   {
+   "id": "Q1190569",
+   "name": "Tangkuban Perahu",
+   "sl": 26,
+   "file": "Vulkaan Tangkuban Perahu.jpg",
+   "lat": -6.77,
+   "lon": 107.6,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tangkuban Perahu"
+  },
+  {
    "id": "Q1378379",
    "name": "Tanjung Puting",
    "sl": 26,
@@ -953,74 +1087,6 @@
    "partOf": null,
    "also": [],
    "cat": "Tanjung Puting National Park"
-  },
-  {
-   "id": "Q678744",
-   "name": "Alas Purwo National Park",
-   "sl": 25,
-   "file": "Merak Jawa.jpg",
-   "lat": -8.6833,
-   "lon": 114.4667,
-   "kind": "natural",
-   "types": [
-    "national park of Indonesia"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Alas Purwo National Park"
-  },
-  {
-   "id": "Q1548318",
-   "name": "Baiturrahman Grand Mosque",
-   "sl": 25,
-   "file": "Meuseujid Raya Bayturrahman.JPG",
-   "lat": 5.5536,
-   "lon": 95.3172,
-   "kind": "built",
-   "types": [
-    "grand mosque",
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Baiturrahman Mosque"
-  },
-  {
-   "id": "Q1309771",
-   "name": "Bukit Barisan Selatan National Park",
-   "sl": 25,
-   "file": "DJI 0762 danau minyak dan danau asam.jpg",
-   "lat": -5.25,
-   "lon": 104.1667,
-   "kind": "natural",
-   "types": [
-    "national park of Indonesia"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q4521",
-    "name": "Tropical Rainforest Heritage of Sumatra"
-   },
-   "also": [],
-   "cat": "Bukit Barisan Selatan National Park"
-  },
-  {
-   "id": "Q1517532",
-   "name": "Bunaken",
-   "sl": 25,
-   "file": "Feather Stars (Comatulida) (6059124438).jpg",
-   "lat": 1.6667,
-   "lon": 124.65,
-   "kind": "natural",
-   "types": [
-    "national park of Indonesia"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bunaken National Park"
   },
   {
    "id": "Q1524354",
@@ -1040,45 +1106,49 @@
    "cat": "Gili Islands"
   },
   {
-   "id": "Q1517521",
-   "name": "Lore Lindu National Park",
+   "id": "Q3120910",
+   "name": "Gunung Padang Megalithic Site",
    "sl": 25,
-   "file": "Danau Lindu w bird 2007.jpg",
-   "lat": -1.23,
-   "lon": 119.85,
-   "kind": "natural",
-   "types": [
-    "national park of Indonesia"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lore Lindu National Park"
-  },
-  {
-   "id": "Q1381933",
-   "name": "Pura Luhur",
-   "sl": 25,
-   "file": "Uluwatu Temple.jpg",
-   "lat": -8.8294,
-   "lon": 115.0844,
+   "file": "Gunung Padang Site.jpg",
+   "lat": -6.9938,
+   "lon": 107.0561,
    "kind": "built",
    "types": [
-    "Balinese temple",
-    "Hindu temple"
+    "archaeological site",
+    "megalithic site"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Pura Luhur Uluwatu"
+   "cat": "Gunung Padang Megalithic Site"
   },
   {
-   "id": "Q1190569",
-   "name": "Tangkuban Perahu",
+   "id": "Q2746626",
+   "name": "Mendut Temple",
    "sl": 25,
-   "file": "Vulkaan Tangkuban Perahu.jpg",
-   "lat": -6.77,
-   "lon": 107.6,
+   "file": "Candi Mendut - facade north (2025) - img 01.jpg",
+   "lat": -7.6048,
+   "lon": 110.2301,
+   "kind": "built",
+   "types": [
+    "Buddhist temple",
+    "Candi"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q29070",
+    "name": "Borobudur Temple Compounds"
+   },
+   "also": [],
+   "cat": "Candi Mendut"
+  },
+  {
+   "id": "Q1145123",
+   "name": "Mount Gede",
+   "sl": 25,
+   "file": "Gede seen from Cilaku.jpg",
+   "lat": -6.7883,
+   "lon": 106.9817,
    "kind": "natural",
    "types": [
     "mountain",
@@ -1087,7 +1157,42 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Tangkuban Perahu"
+   "cat": "Mount Gede"
+  },
+  {
+   "id": "Q963098",
+   "name": "Way Kambas National Park",
+   "sl": 25,
+   "file": "Sumatran Rhinoceros Way Kambas 2008.jpg",
+   "lat": -4.9359,
+   "lon": 105.757,
+   "kind": "natural",
+   "types": [
+    "national park of Indonesia"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Way Kambas National Park"
+  },
+  {
+   "id": "Q665399",
+   "name": "Arjuno-Welirang",
+   "sl": 24,
+   "file": "Mount Arjuna.jpg",
+   "lat": -7.765,
+   "lon": 112.5897,
+   "kind": "natural",
+   "types": [
+    "hill",
+    "mountain",
+    "mountain range",
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Arjuno-Welirang"
   },
   {
    "id": "Q2340739",
@@ -1105,23 +1210,6 @@
    "partOf": null,
    "also": [],
    "cat": "Dukono"
-  },
-  {
-   "id": "Q3120910",
-   "name": "Gunung Padang Megalithic Site",
-   "sl": 24,
-   "file": "Gunung Padang Site.jpg",
-   "lat": -6.9938,
-   "lon": 107.0561,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "megalithic site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gunung Padang Megalithic Site"
   },
   {
    "id": "Q781529",
@@ -1156,26 +1244,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Karangetang"
-  },
-  {
-   "id": "Q2746626",
-   "name": "Mendut Temple",
-   "sl": 24,
-   "file": "Candi Mendut - facade north (2025) - img 01.jpg",
-   "lat": -7.6048,
-   "lon": 110.2301,
-   "kind": "built",
-   "types": [
-    "Buddhist temple",
-    "Candi"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q29070",
-    "name": "Borobudur Temple Compounds"
-   },
-   "also": [],
-   "cat": "Candi Mendut"
   },
   {
    "id": "Q1139728",
@@ -1243,23 +1311,6 @@
    "cat": "Mount Gamkonora"
   },
   {
-   "id": "Q1145123",
-   "name": "Mount Gede",
-   "sl": 24,
-   "file": "Gede seen from Cilaku.jpg",
-   "lat": -6.7883,
-   "lon": 106.9817,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Gede"
-  },
-  {
    "id": "Q2302908",
    "name": "Mount Sibayak",
    "sl": 24,
@@ -1277,90 +1328,37 @@
    "cat": "Sibayak"
   },
   {
-   "id": "Q963098",
-   "name": "Way Kambas National Park",
+   "id": "Q962410",
+   "name": "Trowulan Temple",
    "sl": 24,
-   "file": "Sumatran Rhinoceros Way Kambas 2008.jpg",
-   "lat": -4.9359,
-   "lon": 105.757,
-   "kind": "natural",
-   "types": [
-    "national park of Indonesia"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Way Kambas National Park"
-  },
-  {
-   "id": "Q665399",
-   "name": "Arjuno-Welirang",
-   "sl": 23,
-   "file": "Mount Arjuna.jpg",
-   "lat": -7.765,
-   "lon": 112.5897,
-   "kind": "natural",
-   "types": [
-    "hill",
-    "mountain",
-    "mountain range",
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Arjuno-Welirang"
-  },
-  {
-   "id": "Q1249761",
-   "name": "Gunung Palung National Park",
-   "sl": 23,
-   "file": "Gunung Palung Jungle.jpg",
-   "lat": -1.24,
-   "lon": 110.2392,
-   "kind": "natural",
-   "types": [
-    "national park of Indonesia"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gunung Palung National Park"
-  },
-  {
-   "id": "Q177844",
-   "name": "Minangkabau International Airport",
-   "sl": 23,
-   "file": "Minangkabau Airport.JPG",
-   "lat": -0.7867,
-   "lon": 100.2806,
+   "file": "Bajang Ratu Gate Trowulan.jpg",
+   "lat": -7.55,
+   "lon": 112.3667,
    "kind": "built",
    "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
+    "archaeological site",
+    "Candi"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Minangkabau International Airport"
+   "cat": "Trowulan"
   },
   {
-   "id": "Q277598",
-   "name": "Nusa Dua",
+   "id": "Q1517526",
+   "name": "Berbak National Park",
    "sl": 23,
-   "file": "Nusa Dua Beach (171041167).jpg",
-   "lat": -8.8025,
-   "lon": 115.2275,
-   "kind": "both",
+   "file": "Berbak National Park 2012.jpg",
+   "lat": -1.3833,
+   "lon": 104.3333,
+   "kind": "natural",
    "types": [
-    "peninsula",
-    "seaside resort"
+    "national park of Indonesia"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Nusa Dua"
+   "cat": "Berbak National Park"
   }
  ]
 }

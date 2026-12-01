@@ -84,7 +84,7 @@
   {
    "id": "Q1142389",
    "name": "Skopje International Airport",
-   "sl": 42,
+   "sl": 43,
    "file": "Skopje aeroport.jpg",
    "lat": 41.9611,
    "lon": 21.6269,
@@ -404,7 +404,7 @@
    "name": "Heraclea Lyncestis",
    "sl": 23,
    "file": "Ancientbitola.jpg",
-   "lat": 41.0108,
+   "lat": 41.0111,
    "lon": 21.3425,
    "kind": "built",
    "types": [
@@ -971,6 +971,25 @@
    "cat": "Museum of the City of Skopje"
   },
   {
+   "id": "Q20568528",
+   "name": "Velika Rudoka",
+   "sl": 18,
+   "file": "Рудока.jpg",
+   "lat": 41.9185,
+   "lon": 20.7765,
+   "kind": "natural",
+   "types": [
+    "plateau",
+    "summit"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "XK"
+   ],
+   "cat": ""
+  },
+  {
    "id": "Q2946074",
    "name": "Boris Trajkovski Sports Center",
    "sl": 17,
@@ -1036,25 +1055,6 @@
    "partOf": null,
    "also": [],
    "cat": "Skopje train station"
-  },
-  {
-   "id": "Q20568528",
-   "name": "Velika Rudoka",
-   "sl": 17,
-   "file": "Рудока.jpg",
-   "lat": 41.9185,
-   "lon": 20.7765,
-   "kind": "natural",
-   "types": [
-    "plateau",
-    "summit"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "XK"
-   ],
-   "cat": ""
   },
   {
    "id": "Q2593389",
@@ -1310,8 +1310,8 @@
    "name": "Museum of the Macedonian Struggle",
    "sl": 14,
    "file": "Museum of the Macedonian Struggle.jpg",
-   "lat": 41.998,
-   "lon": 21.4332,
+   "lat": 41.9981,
+   "lon": 21.4331,
    "kind": "built",
    "types": [
     "museum"
@@ -1338,21 +1338,22 @@
    "cat": "Osogovo Monastery"
   },
   {
-   "id": "Q3406442",
-   "name": "Robevi family house",
+   "id": "Q1425677",
+   "name": "Qafë Thanë",
    "sl": 14,
-   "file": "Robevci house.jpg",
-   "lat": 41.1123,
-   "lon": 20.7963,
-   "kind": "built",
+   "file": "Fusha e Domosdovës.jpg",
+   "lat": 41.0653,
+   "lon": 20.6086,
+   "kind": "natural",
    "types": [
-    "built structure",
-    "museum"
+    "mountain pass"
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Robevi house"
+   "also": [
+    "AL"
+   ],
+   "cat": "Thana pass"
   }
  ]
 }

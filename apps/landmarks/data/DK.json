@@ -78,7 +78,7 @@
   {
    "id": "Q213962",
    "name": "Great Belt Fixed Link",
-   "sl": 49,
+   "sl": 50,
    "file": "Storebæltsbroen from Sjælland.jpg",
    "lat": 55.3333,
    "lon": 10.9667,
@@ -95,7 +95,7 @@
   {
    "id": "Q209705",
    "name": "Roskilde Cathedral",
-   "sl": 48,
+   "sl": 49,
    "file": "Roskilde Cathedral aerial crop.jpg",
    "lat": 55.6427,
    "lon": 12.0803,
@@ -130,7 +130,7 @@
   {
    "id": "Q211053",
    "name": "Amalienborg",
-   "sl": 44,
+   "sl": 45,
    "file": "Amalienborg panorama juli 2013.jpg",
    "lat": 55.684,
    "lon": 12.5933,
@@ -212,6 +212,25 @@
    "cat": "Tivoli Gardens (Copenhagen)"
   },
   {
+   "id": "Q828071",
+   "name": "Ilulissat Icefjord",
+   "sl": 38,
+   "file": "Greenland Ilulissat1.jpg",
+   "lat": 69.15,
+   "lon": -49.55,
+   "kind": "natural",
+   "types": [
+    "fjord",
+    "protected area"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [
+    "GL"
+   ],
+   "cat": "Ilulissat"
+  },
+  {
    "id": "Q723999",
    "name": "Jelling stones",
    "sl": 38,
@@ -283,7 +302,7 @@
   {
    "id": "Q689106",
    "name": "Møllehøj",
-   "sl": 34,
+   "sl": 35,
    "file": "Møllehøj from Ejer Bavnehøj.jpg",
    "lat": 55.9775,
    "lon": 9.8263,
@@ -296,6 +315,24 @@
    "partOf": null,
    "also": [],
    "cat": "Møllehøj"
+  },
+  {
+   "id": "Q598121",
+   "name": "Billund Airport",
+   "sl": 34,
+   "file": "Billund Airport from NE.jpg",
+   "lat": 55.7403,
+   "lon": 9.1519,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Billund Airport"
   },
   {
    "id": "Q648166",
@@ -334,24 +371,6 @@
    "cat": "Bay of Kiel"
   },
   {
-   "id": "Q598121",
-   "name": "Billund Airport",
-   "sl": 33,
-   "file": "Billund Airport from NE.jpg",
-   "lat": 55.7403,
-   "lon": 9.1519,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Billund Airport"
-  },
-  {
    "id": "Q857504",
    "name": "Egeskov Castle",
    "sl": 33,
@@ -367,6 +386,22 @@
    "partOf": null,
    "also": [],
    "cat": "Egeskov Slot"
+  },
+  {
+   "id": "Q1059672",
+   "name": "Seikilos epitaph",
+   "sl": 33,
+   "file": "Seikilos1.tif",
+   "lat": 37.8599,
+   "lon": 27.8351,
+   "kind": "built",
+   "types": [
+    "stele"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Seikilos epitaph"
   },
   {
    "id": "Q671384",
@@ -385,25 +420,9 @@
    "cat": "Statens Museum for Kunst"
   },
   {
-   "id": "Q1059672",
-   "name": "Seikilos epitaph",
-   "sl": 32,
-   "file": "Seikilos1.tif",
-   "lat": 37.8599,
-   "lon": 27.8351,
-   "kind": "built",
-   "types": [
-    "stele"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Seikilos epitaph"
-  },
-  {
    "id": "Q1614152",
    "name": "Stevns Klint",
-   "sl": 32,
+   "sl": 33,
    "file": "Stevns Klint chalk cliffs 4.jpg",
    "lat": 55.2822,
    "lon": 12.45,
@@ -432,6 +451,23 @@
    "partOf": null,
    "also": [],
    "cat": "Ny Carlsberg Glyptotek"
+  },
+  {
+   "id": "Q478620",
+   "name": "Aalborg Airport",
+   "sl": 30,
+   "file": "Aalborg Lufthavn indgang.JPG",
+   "lat": 57.0928,
+   "lon": 9.8492,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Aalborg Airport"
   },
   {
    "id": "Q838297",
@@ -533,12 +569,12 @@
    "cat": "Rundetårn"
   },
   {
-   "id": "Q478620",
-   "name": "Aalborg Airport",
+   "id": "Q835129",
+   "name": "Bornholm Airport",
    "sl": 28,
-   "file": "Aalborg Lufthavn indgang.JPG",
-   "lat": 57.0928,
-   "lon": 9.8492,
+   "file": "Bornholms Lufthavn asv2024-07 img2.jpg",
+   "lat": 55.0633,
+   "lon": 14.7594,
    "kind": "built",
    "types": [
     "airport",
@@ -547,7 +583,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Aalborg Airport"
+   "cat": "Bornholm Airport"
   },
   {
    "id": "Q1166029",
@@ -586,12 +622,12 @@
    "cat": "Skagen Painters"
   },
   {
-   "id": "Q835129",
-   "name": "Bornholm Airport",
-   "sl": 26,
-   "file": "Bornholms Lufthavn asv2024-07 img2.jpg",
-   "lat": 55.0633,
-   "lon": 14.7594,
+   "id": "Q1341664",
+   "name": "Aarhus Airport",
+   "sl": 27,
+   "file": "Aarhus Airport.jpg",
+   "lat": 56.3042,
+   "lon": 10.6192,
    "kind": "built",
    "types": [
     "airport",
@@ -600,7 +636,24 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Bornholm Airport"
+   "cat": "Aarhus Airport"
+  },
+  {
+   "id": "Q127148",
+   "name": "Esbjerg Airport",
+   "sl": 27,
+   "file": "Esbjerg Airport.jpg",
+   "lat": 55.5258,
+   "lon": 8.5533,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Esbjerg Airport"
   },
   {
    "id": "Q1066641",
@@ -668,23 +721,6 @@
    "cat": "Little Belt Bridge (1970)"
   },
   {
-   "id": "Q1341664",
-   "name": "Aarhus Airport",
-   "sl": 25,
-   "file": "Aarhus Airport.jpg",
-   "lat": 56.3042,
-   "lon": 10.6192,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Aarhus Airport"
-  },
-  {
    "id": "Q1495052",
    "name": "Copenhagen Central Station",
    "sl": 25,
@@ -704,12 +740,12 @@
    "cat": "Copenhagen Central Station"
   },
   {
-   "id": "Q127148",
-   "name": "Esbjerg Airport",
-   "sl": 25,
-   "file": "Esbjerg Airport.jpg",
-   "lat": 55.5258,
-   "lon": 8.5533,
+   "id": "Q127331",
+   "name": "Midtjylland Airport",
+   "sl": 24,
+   "file": "Karup Airport 20130618.JPG",
+   "lat": 56.3105,
+   "lon": 9.1216,
    "kind": "built",
    "types": [
     "airport",
@@ -718,7 +754,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Esbjerg Airport"
+   "cat": "Midtjyllands Lufthavn"
   },
   {
    "id": "Q1432961",
@@ -817,6 +853,23 @@
    "cat": "Vor Frelsers Kirke (Christianshavn)"
   },
   {
+   "id": "Q2896204",
+   "name": "Hans Christian Andersen Airport",
+   "sl": 23,
+   "file": "Odense Lufthavn 2008.jpg",
+   "lat": 55.4767,
+   "lon": 10.3308,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Hans Christian Andersen Airport"
+  },
+  {
    "id": "Q1557426",
    "name": "MCH Arena",
    "sl": 23,
@@ -866,38 +919,21 @@
    "cat": "Copenhagen Zoo"
   },
   {
-   "id": "Q2896204",
-   "name": "Hans Christian Andersen Airport",
+   "id": "Q607681",
+   "name": "Royal Danish Theatre",
    "sl": 22,
-   "file": "Odense Lufthavn 2008.jpg",
-   "lat": 55.4767,
-   "lon": 10.3308,
+   "file": "Royal Danish Theatre, Copenhagen.jpg",
+   "lat": 55.6797,
+   "lon": 12.5863,
    "kind": "built",
    "types": [
-    "airport",
-    "commercial traffic aerodrome"
+    "opera house",
+    "theatre building"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Hans Christian Andersen Airport"
-  },
-  {
-   "id": "Q127331",
-   "name": "Midtjylland Airport",
-   "sl": 22,
-   "file": "Karup Airport 20130618.JPG",
-   "lat": 56.3105,
-   "lon": 9.1216,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Midtjyllands Lufthavn"
+   "cat": "Royal Danish Theatre"
   },
   {
    "id": "Q1412797",
@@ -930,6 +966,23 @@
    "partOf": null,
    "also": [],
    "cat": "Hammershus"
+  },
+  {
+   "id": "Q221812",
+   "name": "Kastellet",
+   "sl": 21,
+   "file": "Kastellet aerial.jpg",
+   "lat": 55.6916,
+   "lon": 12.5936,
+   "kind": "built",
+   "types": [
+    "citadel",
+    "star fort"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kastellet"
   },
   {
    "id": "Q529888",
@@ -1046,23 +1099,6 @@
    "cat": "Grenen"
   },
   {
-   "id": "Q221812",
-   "name": "Kastellet",
-   "sl": 20,
-   "file": "Kastellet aerial.jpg",
-   "lat": 55.6916,
-   "lon": 12.5936,
-   "kind": "built",
-   "types": [
-    "citadel",
-    "star fort"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kastellet"
-  },
-  {
    "id": "Q1368515",
    "name": "Lake Esrum",
    "sl": 20,
@@ -1077,6 +1113,23 @@
    "partOf": null,
    "also": [],
    "cat": "Esrum Sø"
+  },
+  {
+   "id": "Q1431775",
+   "name": "Roskilde Airport",
+   "sl": 20,
+   "file": "EKRK Terminal.jpg",
+   "lat": 55.5856,
+   "lon": 12.1314,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Roskilde Airport"
   },
   {
    "id": "Q1440151",
@@ -1096,6 +1149,23 @@
    "partOf": null,
    "also": [],
    "cat": "Royal Copenhagen"
+  },
+  {
+   "id": "Q1432970",
+   "name": "Sønderborg Airport",
+   "sl": 20,
+   "file": "Sdblufthavn2.JPG",
+   "lat": 54.9644,
+   "lon": 9.7917,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sønderborg Airport"
   },
   {
    "id": "Q491260",
@@ -1122,7 +1192,8 @@
    "lon": 12.5739,
    "kind": "built",
    "types": [
-    "amusement park"
+    "amusement park",
+    "business"
    ],
    "whs": false,
    "partOf": null,
@@ -1165,23 +1236,6 @@
    "cat": "Little Belt Bridge (1935)"
   },
   {
-   "id": "Q1431775",
-   "name": "Roskilde Airport",
-   "sl": 19,
-   "file": "EKRK Terminal.jpg",
-   "lat": 55.5856,
-   "lon": 12.1314,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Roskilde Airport"
-  },
-  {
    "id": "Q5168452",
    "name": "Royal Arena",
    "sl": 19,
@@ -1212,23 +1266,6 @@
    "partOf": null,
    "also": [],
    "cat": "Rubjerg Knude Fyr"
-  },
-  {
-   "id": "Q1432970",
-   "name": "Sønderborg Airport",
-   "sl": 19,
-   "file": "Sdblufthavn2.JPG",
-   "lat": 54.9644,
-   "lon": 9.7917,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sønderborg Airport"
   },
   {
    "id": "Q892711",
@@ -1268,7 +1305,7 @@
    "id": "Q3351830",
    "name": "Wadden Sea National Park",
    "sl": 19,
-   "file": "Vadehavet.jpg",
+   "file": "Nationalpark Vadehavet 43.jpg",
    "lat": 55.25,
    "lon": 8.4833,
    "kind": "natural",
@@ -1312,41 +1349,6 @@
    "partOf": null,
    "also": [],
    "cat": "Brorfelde Observatory"
-  },
-  {
-   "id": "Q3306889",
-   "name": "Copenhagen Castle",
-   "sl": 18,
-   "file": "Copenhagen Castle 1698.jpg",
-   "lat": 55.6772,
-   "lon": 12.58,
-   "kind": "built",
-   "types": [
-    "castle ruin",
-    "destroyed building or structure"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Copenhagen Castle"
-  },
-  {
-   "id": "Q645678",
-   "name": "Flensburg Firth",
-   "sl": 18,
-   "file": "Aerial image of Flensburg Firth (view from the south).jpg",
-   "lat": 54.8667,
-   "lon": 9.55,
-   "kind": "natural",
-   "types": [
-    "fjord"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "DE"
-   ],
-   "cat": "Flensburg Firth"
   }
  ]
 }

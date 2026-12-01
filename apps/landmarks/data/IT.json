@@ -130,7 +130,7 @@
   {
    "id": "Q15523",
    "name": "Lake Como",
-   "sl": 86,
+   "sl": 87,
    "file": "Panoramic view of Como Lake (Lago di Como), seen from the mountain Monte Grona - Plesio (Como) 2015-10-25.JPG",
    "lat": 46,
    "lon": 9.2667,
@@ -152,7 +152,7 @@
    "lon": 9.1239,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "Olympic stadium"
    ],
    "whs": false,
@@ -246,7 +246,6 @@
    "kind": "natural",
    "types": [
     "caldera",
-    "mountain range",
     "volcanic field"
    ],
    "whs": false,
@@ -271,6 +270,24 @@
    "cat": "Teatro alla Scala"
   },
   {
+   "id": "Q51252",
+   "name": "Uffizi Gallery",
+   "sl": 74,
+   "file": "Florence, Italy - panoramio (125).jpg",
+   "lat": 43.7683,
+   "lon": 11.2553,
+   "kind": "built",
+   "types": [
+    "art museum",
+    "museum building",
+    "palace"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Uffizi"
+  },
+  {
    "id": "Q159884",
    "name": "Stadio Olimpico",
    "sl": 73,
@@ -287,24 +304,6 @@
    "partOf": null,
    "also": [],
    "cat": "Stadio Olimpico (Rome)"
-  },
-  {
-   "id": "Q51252",
-   "name": "Uffizi Gallery",
-   "sl": 73,
-   "file": "Florence, Italy - panoramio (125).jpg",
-   "lat": 43.7683,
-   "lon": 11.2553,
-   "kind": "built",
-   "types": [
-    "art museum",
-    "museum building",
-    "palace"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Uffizi"
   },
   {
    "id": "Q178813",
@@ -371,7 +370,7 @@
   {
    "id": "Q34925",
    "name": "Capitoline Hill",
-   "sl": 68,
+   "sl": 69,
    "file": "Aracoeli-fachada.jpg",
    "lat": 41.8933,
    "lon": 12.4831,
@@ -665,6 +664,43 @@
    "cat": "Castel Sant'Angelo (Rome)"
   },
   {
+   "id": "Q60910",
+   "name": "Milan–Malpensa \"Silvio Berlusconi\" Airport",
+   "sl": 58,
+   "file": "Aerial photograph of Milan Malpensa airport.jpg",
+   "lat": 45.63,
+   "lon": 8.7231,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Milan Malpensa Airport"
+  },
+  {
+   "id": "Q212946",
+   "name": "Brenner Pass",
+   "sl": 57,
+   "file": "Brennerpass from north.JPG",
+   "lat": 47.0071,
+   "lon": 11.5065,
+   "kind": "natural",
+   "types": [
+    "border crossing",
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "AT"
+   ],
+   "cat": "Brennerpass"
+  },
+  {
    "id": "Q119206",
    "name": "Julian Alps",
    "sl": 57,
@@ -682,24 +718,6 @@
     "SI"
    ],
    "cat": "Julian Alps"
-  },
-  {
-   "id": "Q60910",
-   "name": "Milan–Malpensa \"Silvio Berlusconi\" Airport",
-   "sl": 57,
-   "file": "Aerial photograph of Milan Malpensa airport.jpg",
-   "lat": 45.63,
-   "lon": 8.7231,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Milan Malpensa Airport"
   },
   {
    "id": "Q329967",
@@ -978,7 +996,7 @@
    "lon": 14.193,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -1076,6 +1094,25 @@
    "cat": "Lake Iseo"
   },
   {
+   "id": "Q208633",
+   "name": "Ponte Vecchio",
+   "sl": 51,
+   "file": "Ponte Vecchio from Ponte alle Grazie.jpg",
+   "lat": 43.768,
+   "lon": 11.2532,
+   "kind": "built",
+   "types": [
+    "arched bridge",
+    "built-on bridge",
+    "deck arch bridge",
+    "footbridge"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ponte Vecchio (Florence)"
+  },
+  {
    "id": "Q849347",
    "name": "Venice Marco Polo Airport",
    "sl": 51,
@@ -1094,21 +1131,22 @@
    "cat": "Venice Marco Polo Airport"
   },
   {
-   "id": "Q1012797",
-   "name": "Ostia",
+   "id": "Q5786",
+   "name": "Arch of Constantine",
    "sl": 50,
-   "file": "Frigidarium Terme del Foro Ostia Antica 2006-09-08.jpg",
-   "lat": 41.7542,
-   "lon": 12.2875,
+   "file": "Arch of Constantine (Rome) - South side, from Via triumphalis.jpg",
+   "lat": 41.8898,
+   "lon": 12.4906,
    "kind": "built",
    "types": [
-    "ancient city",
-    "archaeological site"
+    "archaeological site",
+    "real property",
+    "triumphal arch"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Ostia Antica"
+   "cat": "Arch of Constantine (Rome)"
   },
   {
    "id": "Q750245",
@@ -1142,24 +1180,6 @@
    "partOf": null,
    "also": [],
    "cat": "Velia (ancient town)"
-  },
-  {
-   "id": "Q5786",
-   "name": "Arch of Constantine",
-   "sl": 49,
-   "file": "Arch of Constantine (Rome) - South side, from Via triumphalis.jpg",
-   "lat": 41.8898,
-   "lon": 12.4906,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "real property",
-    "triumphal arch"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Arch of Constantine (Rome)"
   },
   {
    "id": "Q207486",
@@ -1214,23 +1234,21 @@
    "cat": "Lake Bolsena"
   },
   {
-   "id": "Q208633",
-   "name": "Ponte Vecchio",
+   "id": "Q1012797",
+   "name": "Ostia",
    "sl": 49,
-   "file": "Ponte Vecchio from Ponte alle Grazie.jpg",
-   "lat": 43.768,
-   "lon": 11.2532,
+   "file": "Frigidarium Terme del Foro Ostia Antica 2006-09-08.jpg",
+   "lat": 41.7542,
+   "lon": 12.2875,
    "kind": "built",
    "types": [
-    "arched bridge",
-    "built-on bridge",
-    "deck arch bridge",
-    "footbridge"
+    "ancient city",
+    "archaeological site"
    ],
-   "whs": true,
+   "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Ponte Vecchio (Florence)"
+   "cat": "Ostia Antica"
   },
   {
    "id": "Q625149",
@@ -1250,6 +1268,24 @@
    "partOf": null,
    "also": [],
    "cat": "Aurelian Walls"
+  },
+  {
+   "id": "Q828386",
+   "name": "Linate Airport",
+   "sl": 48,
+   "file": "Terminal Linate.jpg",
+   "lat": 45.4609,
+   "lon": 9.28,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Milan Linate Airport"
   },
   {
    "id": "Q271928",
@@ -1345,24 +1381,6 @@
    "cat": "Galleria Borghese"
   },
   {
-   "id": "Q828386",
-   "name": "Linate Airport",
-   "sl": 47,
-   "file": "Terminal Linate.jpg",
-   "lat": 45.4609,
-   "lon": 9.28,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Milan Linate Airport"
-  },
-  {
    "id": "Q463400",
    "name": "Piazza Navona",
    "sl": 47,
@@ -1387,7 +1405,7 @@
    "lon": 7.65,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "Olympic stadium"
    ],
    "whs": false,
@@ -1429,25 +1447,6 @@
    "partOf": null,
    "also": [],
    "cat": "Val d'Orcia"
-  },
-  {
-   "id": "Q746063",
-   "name": "Villa d'Este",
-   "sl": 47,
-   "file": "Villa d'Este 01.jpg",
-   "lat": 41.9625,
-   "lon": 12.7961,
-   "kind": "built",
-   "types": [
-    "fountain",
-    "Giardino all'italiana",
-    "historical park museum",
-    "Italian national museum"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Villa d'Este (Tivoli)"
   }
  ]
 }

@@ -42,7 +42,7 @@
   {
    "id": "Q644978",
    "name": "Ahmed Sékou Touré International Airport",
-   "sl": 29,
+   "sl": 31,
    "file": "Entre de l'aéroport de Conakry.jpg",
    "lat": 9.5769,
    "lon": -13.6119,
@@ -214,7 +214,7 @@
    "lon": -13.6856,
    "kind": "built",
    "types": [
-    "Ilag"
+    "internment camp"
    ],
    "whs": false,
    "partOf": null,

@@ -133,16 +133,16 @@
   {
    "id": "Q151510",
    "name": "Heidelberg University",
-   "sl": 84,
+   "sl": 85,
    "file": "Alte Universitaet.JPG",
    "lat": 49.4103,
    "lon": 8.7064,
    "kind": "built",
    "types": [
-    "campus",
     "comprehensive university",
     "open-access publisher",
-    "public research university"
+    "public research university",
+    "University of Excellence"
    ],
    "whs": false,
    "partOf": null,
@@ -159,13 +159,32 @@
    "kind": "built",
    "types": [
     "association football venue",
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "stadium"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
    "cat": "Allianz Arena"
+  },
+  {
+   "id": "Q3375",
+   "name": "Zugspitze",
+   "sl": 76,
+   "file": "Zugspitzmassiv-von-Almkopf-2024.jpg",
+   "lat": 47.4211,
+   "lon": 10.9854,
+   "kind": "natural",
+   "types": [
+    "highest point",
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "AT"
+   ],
+   "cat": "Zugspitze"
   },
   {
    "id": "Q151897",
@@ -183,25 +202,6 @@
    "partOf": null,
    "also": [],
    "cat": "Reichstag (building)"
-  },
-  {
-   "id": "Q3375",
-   "name": "Zugspitze",
-   "sl": 75,
-   "file": "Zugspitzmassiv-von-Almkopf-2024.jpg",
-   "lat": 47.4212,
-   "lon": 10.9863,
-   "kind": "natural",
-   "types": [
-    "highest point",
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "AT"
-   ],
-   "cat": "Zugspitze"
   },
   {
    "id": "Q151374",
@@ -292,6 +292,26 @@
    "cat": "Sudetes"
   },
   {
+   "id": "Q4198",
+   "name": "Ore Mountains",
+   "sl": 61,
+   "file": "Auersberg panorama (aka).jpg",
+   "lat": 50.5,
+   "lon": 13,
+   "kind": "natural",
+   "types": [
+    "cultural landscape",
+    "low mountain range",
+    "mesoregion"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CZ"
+   ],
+   "cat": "Ore Mountains"
+  },
+  {
    "id": "Q157298",
    "name": "Pergamon Museum",
    "sl": 61,
@@ -325,26 +345,6 @@
    "cat": "Westfalenstadion"
   },
   {
-   "id": "Q4198",
-   "name": "Ore Mountains",
-   "sl": 60,
-   "file": "Auersberg panorama (aka).jpg",
-   "lat": 50.5,
-   "lon": 13,
-   "kind": "natural",
-   "types": [
-    "cultural landscape",
-    "low mountain range",
-    "mesoregion"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "CZ"
-   ],
-   "cat": "Ore Mountains"
-  },
-  {
    "id": "Q150961",
    "name": "Arena AufSchalke",
    "sl": 58,
@@ -360,6 +360,22 @@
    "partOf": null,
    "also": [],
    "cat": "Veltins-Arena"
+  },
+  {
+   "id": "Q4138",
+   "name": "Chiemsee",
+   "sl": 58,
+   "file": "Aerial image of the Chiemsee (view from the southwest).jpg",
+   "lat": 47.89,
+   "lon": 12.47,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Chiemsee (lake)"
   },
   {
    "id": "Q151356",
@@ -396,22 +412,6 @@
    "partOf": null,
    "also": [],
    "cat": "Wartburg Castle"
-  },
-  {
-   "id": "Q4138",
-   "name": "Chiemsee",
-   "sl": 57,
-   "file": "Aerial image of the Chiemsee (view from the southwest).jpg",
-   "lat": 47.89,
-   "lon": 12.47,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Chiemsee (lake)"
   },
   {
    "id": "Q22720",
@@ -499,25 +499,6 @@
    "partOf": null,
    "also": [],
    "cat": "Deutsches Museum"
-  },
-  {
-   "id": "Q26082",
-   "name": "Ishtar Gate",
-   "sl": 55,
-   "file": "Ishtar Gate at Berlin Museum.jpg",
-   "lat": 32.5433,
-   "lon": 44.4222,
-   "kind": "built",
-   "types": [
-    "arch",
-    "city gate"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "IQ"
-   ],
-   "cat": "Ishtar Gate"
   },
   {
    "id": "Q152349",
@@ -715,6 +696,42 @@
    "cat": "Berlin Cathedral"
   },
   {
+   "id": "Q58226",
+   "name": "Düsseldorf Airport",
+   "sl": 51,
+   "file": "Aerial image of the Düsseldorf Airport.jpg",
+   "lat": 51.2809,
+   "lon": 6.7573,
+   "kind": "built",
+   "types": [
+    "commercial airport",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Düsseldorf Airport"
+  },
+  {
+   "id": "Q156971",
+   "name": "EuroAirport Basel-Mulhouse-Freiburg",
+   "sl": 51,
+   "file": "Euroairport from the air (7262130986).jpg",
+   "lat": 47.5997,
+   "lon": 7.5316,
+   "kind": "built",
+   "types": [
+    "airport straddling borders",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "FR"
+   ],
+   "cat": "Bâle-Mulhouse Airport"
+  },
+  {
    "id": "Q44562",
    "name": "Ulm Minster",
    "sl": 51,
@@ -747,42 +764,6 @@
    "cat": "Checkpoint Charlie"
   },
   {
-   "id": "Q58226",
-   "name": "Düsseldorf Airport",
-   "sl": 50,
-   "file": "Aerial image of the Düsseldorf Airport.jpg",
-   "lat": 51.2809,
-   "lon": 6.7573,
-   "kind": "built",
-   "types": [
-    "commercial airport",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Düsseldorf Airport"
-  },
-  {
-   "id": "Q156971",
-   "name": "EuroAirport Basel-Mulhouse-Freiburg",
-   "sl": 50,
-   "file": "Euroairport from the air (7262130986).jpg",
-   "lat": 47.5997,
-   "lon": 7.5316,
-   "kind": "built",
-   "types": [
-    "airport straddling borders",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "FR"
-   ],
-   "cat": "Bâle-Mulhouse Airport"
-  },
-  {
    "id": "Q152252",
    "name": "Potsdamer Platz",
    "sl": 50,
@@ -804,8 +785,8 @@
    "name": "Teutoburg Forest",
    "sl": 50,
    "file": "Bielstein (Teutoburger Wald).jpg",
-   "lat": 51.8956,
-   "lon": 8.8136,
+   "lat": 51.9633,
+   "lon": 8.6315,
    "kind": "natural",
    "types": [
     "forest",
@@ -885,6 +866,22 @@
    "cat": "Führerbunker"
   },
   {
+   "id": "Q131615",
+   "name": "Lake Starnberg",
+   "sl": 49,
+   "file": "Aerial image of Lake Starnberg (view from the south).jpg",
+   "lat": 47.9039,
+   "lon": 11.3072,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Starnberger See"
+  },
+  {
    "id": "Q152339",
    "name": "Porta Nigra",
    "sl": 49,
@@ -918,6 +915,22 @@
    "partOf": null,
    "also": [],
    "cat": "Red Bull Arena (Leipzig)"
+  },
+  {
+   "id": "Q153085",
+   "name": "Rhine-Main-Danube Canal",
+   "sl": 49,
+   "file": "Kanal-Fuerth 20080720 SK 0005.jpg",
+   "lat": 49.1917,
+   "lon": 11.2508,
+   "kind": "built",
+   "types": [
+    "canal"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Main-Danube Canal"
   },
   {
    "id": "Q1097",
@@ -971,36 +984,20 @@
    "cat": "Königssee"
   },
   {
-   "id": "Q131615",
-   "name": "Lake Starnberg",
+   "id": "Q4168",
+   "name": "Loreley",
    "sl": 48,
-   "file": "Aerial image of Lake Starnberg (view from the south).jpg",
-   "lat": 47.9039,
-   "lon": 11.3072,
+   "file": "Loreley 2025.jpg",
+   "lat": 50.1393,
+   "lon": 7.7287,
    "kind": "natural",
    "types": [
-    "lake"
+    "mountain"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Starnberger See"
-  },
-  {
-   "id": "Q153085",
-   "name": "Rhine-Main-Danube Canal",
-   "sl": 48,
-   "file": "Kanal-Fuerth 20080720 SK 0005.jpg",
-   "lat": 49.1917,
-   "lon": 11.2508,
-   "kind": "built",
-   "types": [
-    "canal"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Main-Danube Canal"
+   "cat": "Loreley"
   },
   {
    "id": "Q158732",
@@ -1052,22 +1049,6 @@
    "partOf": null,
    "also": [],
    "cat": "Hohenzollern Castle"
-  },
-  {
-   "id": "Q4168",
-   "name": "Loreley",
-   "sl": 47,
-   "file": "Loreley 2025.jpg",
-   "lat": 50.1394,
-   "lon": 7.7289,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Loreley"
   },
   {
    "id": "Q155351",
@@ -1313,6 +1294,24 @@
    "cat": "Muskau Park"
   },
   {
+   "id": "Q154987",
+   "name": "Siegessäule",
+   "sl": 45,
+   "file": "Siegessaeule Berlin09072023.png",
+   "lat": 52.5145,
+   "lon": 13.3501,
+   "kind": "built",
+   "types": [
+    "sculpture",
+    "victory column",
+    "war memorial"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Berlin Victory Column"
+  },
+  {
    "id": "Q156675",
    "name": "Wieskirche",
    "sl": 45,
@@ -1359,7 +1358,7 @@
     "art museum",
     "history museum"
    ],
-   "whs": true,
+   "whs": false,
    "partOf": null,
    "also": [],
    "cat": "Altes Museum (Berlin)"

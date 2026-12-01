@@ -20,6 +20,23 @@
    "cat": "Emlembe"
   },
   {
+   "id": "Q2285574",
+   "name": "King Mswati III International Airport",
+   "sl": 24,
+   "file": "King Mswati III International Airport - Terminal.jpg",
+   "lat": -26.3586,
+   "lon": 31.7169,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "King Mswati III International Airport"
+  },
+  {
    "id": "Q652974",
    "name": "Matsapha Airport",
    "sl": 23,
@@ -34,23 +51,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mastapha Airport"
-  },
-  {
-   "id": "Q2285574",
-   "name": "King Mswati III International Airport",
-   "sl": 21,
-   "file": "King Mswati III International Airport - Terminal.jpg",
-   "lat": -26.3586,
-   "lon": 31.7169,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "King Mswati III International Airport"
   },
   {
    "id": "Q178248",
@@ -96,7 +96,7 @@
    "lon": 31.1041,
    "kind": "built",
    "types": [
-    "building",
+    "boarding school",
     "international school"
    ],
    "whs": false,

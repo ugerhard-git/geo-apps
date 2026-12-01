@@ -4,7 +4,7 @@
   {
    "id": "Q681134",
    "name": "Bujumbura International Airport",
-   "sl": 34,
+   "sl": 36,
    "file": "BujumburaAirport.jpg",
    "lat": -3.324,
    "lon": 29.3185,
@@ -22,7 +22,7 @@
   {
    "id": "Q1808777",
    "name": "Lake Rweru",
-   "sl": 24,
+   "sl": 26,
    "file": "Lakes of Burundi.jpg",
    "lat": -2.3778,
    "lon": 30.3236,
@@ -36,6 +36,22 @@
     "RW"
    ],
    "cat": "Lake Rweru"
+  },
+  {
+   "id": "Q1649074",
+   "name": "Mount Heha",
+   "sl": 24,
+   "file": "Mont Heha Cropped.jpg",
+   "lat": -3.6033,
+   "lon": 29.4992,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mont Heha"
   },
   {
    "id": "Q3084668",
@@ -52,22 +68,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kibira National Park"
-  },
-  {
-   "id": "Q1649074",
-   "name": "Mount Heha",
-   "sl": 23,
-   "file": "Mont Heha Cropped.jpg",
-   "lat": -3.6033,
-   "lon": 29.4992,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mont Heha"
   },
   {
    "id": "Q3084675",
@@ -105,7 +105,7 @@
    "id": "Q3214830",
    "name": "Lake Cyohoha South",
    "sl": 16,
-   "file": "Lakes of Burundi.jpg",
+   "file": "Lac Cohoha (redressé et recadré).jpg",
    "lat": -2.4303,
    "lon": 30.1036,
    "kind": "natural",

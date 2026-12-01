@@ -106,6 +106,22 @@
    "cat": "Ruacana Falls"
   },
   {
+   "id": "Q3123422",
+   "name": "Iona National Park",
+   "sl": 24,
+   "file": "Imbondeiro Tree.jpg",
+   "lat": -16.6667,
+   "lon": 12.3333,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Iona National Park"
+  },
+  {
    "id": "Q1370665",
    "name": "Estádio 11 de Novembro",
    "sl": 23,
@@ -120,22 +136,6 @@
    "partOf": null,
    "also": [],
    "cat": "Estadio 11 de Novembro"
-  },
-  {
-   "id": "Q3123422",
-   "name": "Iona National Park",
-   "sl": 23,
-   "file": "Imbondeiro Tree.jpg",
-   "lat": -16.6667,
-   "lon": 12.3333,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Iona National Park"
   },
   {
    "id": "Q2089913",
@@ -207,7 +207,7 @@
   {
    "id": "Q2231318",
    "name": "Albano Machado Airport",
-   "sl": 18,
+   "sl": 19,
    "file": "Boarding 737-200 Huambo.jpg",
    "lat": -12.8089,
    "lon": 15.7606,
@@ -224,7 +224,7 @@
   {
    "id": "Q541858",
    "name": "Dr. Antonio Agostinho Neto International Airport",
-   "sl": 17,
+   "sl": 18,
    "file": "Construction site Angola International Airport1.jpg",
    "lat": -9.0505,
    "lon": 13.5,
@@ -241,7 +241,7 @@
   {
    "id": "Q81569",
    "name": "Catumbela Airport",
-   "sl": 16,
+   "sl": 17,
    "file": "Aeroporto Internacional da Catumbela.jpg",
    "lat": -12.4795,
    "lon": 13.4873,
@@ -266,6 +266,22 @@
    "types": [
     "airport",
     "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
+   "id": "Q6699917",
+   "name": "Luengue-Luiana National Park",
+   "sl": 15,
+   "file": "African bush elephants (Loxodonta africana) female with six-week-old baby.jpg",
+   "lat": -16.5833,
+   "lon": 21.8333,
+   "kind": "natural",
+   "types": [
+    "national park"
    ],
    "whs": false,
    "partOf": null,
@@ -309,22 +325,6 @@
    "cat": "Kaokoveld"
   },
   {
-   "id": "Q6699917",
-   "name": "Luengue-Luiana National Park",
-   "sl": 14,
-   "file": "African bush elephants (Loxodonta africana) female with six-week-old baby.jpg",
-   "lat": -16.5833,
-   "lon": 21.8333,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q1343366",
    "name": "Ombaka National Stadium",
    "sl": 14,
@@ -358,6 +358,22 @@
    "cat": "Fortaleza de São Miguel"
   },
   {
+   "id": "Q607494",
+   "name": "Ilha de Luanda",
+   "sl": 12,
+   "file": "Ilha de Luanda.JPG",
+   "lat": -8.7785,
+   "lon": 13.2437,
+   "kind": "built",
+   "types": [
+    "spit"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ilha do Cabo"
+  },
+  {
    "id": "Q15043323",
    "name": "Church of Our Lady of Remedies",
    "sl": 11,
@@ -373,22 +389,6 @@
    "partOf": null,
    "also": [],
    "cat": "Catedral de Luanda"
-  },
-  {
-   "id": "Q607494",
-   "name": "Ilha de Luanda",
-   "sl": 11,
-   "file": "Ilha de Luanda.JPG",
-   "lat": -8.7785,
-   "lon": 13.2437,
-   "kind": "built",
-   "types": [
-    "spit"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ilha do Cabo"
   },
   {
    "id": "Q24893039",
@@ -416,7 +416,6 @@
    "lon": 13.2385,
    "kind": "built",
    "types": [
-    "cultural heritage",
     "natural history museum"
    ],
    "whs": false,
@@ -433,7 +432,6 @@
    "lon": 13.105,
    "kind": "built",
    "types": [
-    "cultural heritage",
     "museum"
    ],
    "whs": false,
@@ -490,6 +488,22 @@
    "partOf": null,
    "also": [],
    "cat": "Palácio de Ferro"
+  },
+  {
+   "id": "Q21420616",
+   "name": "Port of Luanda",
+   "sl": 8,
+   "file": "Zona do porto de Luanda.JPG",
+   "lat": -8.8019,
+   "lon": 13.2422,
+   "kind": "both",
+   "types": [
+    "port"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Port of Luanda"
   }
  ]
 }

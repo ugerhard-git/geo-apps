@@ -22,7 +22,7 @@
   {
    "id": "Q192215",
    "name": "Khövsgöl Lake",
-   "sl": 61,
+   "sl": 63,
    "file": "Hovsgol.jpg",
    "lat": 51.1,
    "lon": 100.5,
@@ -38,7 +38,7 @@
   {
    "id": "Q1010335",
    "name": "Burkhan Khaldun",
-   "sl": 45,
+   "sl": 47,
    "file": "Burkhan Khaldun mount2.jpg",
    "lat": 48.7833,
    "lon": 109.1667,
@@ -55,7 +55,7 @@
   {
    "id": "Q334704",
    "name": "Orkhon inscriptions",
-   "sl": 36,
+   "sl": 37,
    "file": "Kyzyl orkhon inscription.jpg",
    "lat": 47.5606,
    "lon": 102.8411,
@@ -75,7 +75,7 @@
   {
    "id": "Q1453235",
    "name": "Orkhon Valley",
-   "sl": 36,
+   "sl": 37,
    "file": "Orchon-mongolei.JPG",
    "lat": 47.5567,
    "lon": 102.8314,
@@ -91,7 +91,7 @@
   {
    "id": "Q837745",
    "name": "Buyant-Ukhaa International Airport",
-   "sl": 34,
+   "sl": 35,
    "file": "Buyant-Ukhaa International Airport Front 2023.jpg",
    "lat": 47.8431,
    "lon": 106.7664,
@@ -157,6 +157,40 @@
    "cat": "Khar-Us Lake"
   },
   {
+   "id": "Q1058965",
+   "name": "Erdene Zuu Monastery",
+   "sl": 27,
+   "file": "Niebo nad budynkami klasztoru Erdene Dzuu 02.jpg",
+   "lat": 47.2017,
+   "lon": 102.8433,
+   "kind": "built",
+   "types": [
+    "monastery",
+    "Tibetan Buddhist monastery"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Erdene Zuu Monastery"
+  },
+  {
+   "id": "Q1165021",
+   "name": "Genghis Khan Equestrian Statue",
+   "sl": 27,
+   "file": "Chinggis Khaan statue Complex.jpg",
+   "lat": 47.8081,
+   "lon": 107.5298,
+   "kind": "built",
+   "types": [
+    "colossal statue",
+    "equestrian statue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Genghis Khan Equestrian Statue, Tsonjin Boldog"
+  },
+  {
    "id": "Q1125601",
    "name": "Khyargas Nuur",
    "sl": 27,
@@ -207,38 +241,37 @@
    "cat": "Buir Lake"
   },
   {
-   "id": "Q1058965",
-   "name": "Erdene Zuu Monastery",
-   "sl": 26,
-   "file": "Niebo nad budynkami klasztoru Erdene Dzuu 02.jpg",
-   "lat": 47.2017,
-   "lon": 102.8433,
+   "id": "Q14697701",
+   "name": "Chinggis Khaan International Airport",
+   "sl": 24,
+   "file": "Chinggis Khaan International Airport near Zuunmod.jpg",
+   "lat": 47.6434,
+   "lon": 106.8188,
    "kind": "built",
    "types": [
-    "monastery",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Chinggis Khaan International Airport"
+  },
+  {
+   "id": "Q965633",
+   "name": "Gandantegchinlen Monastery",
+   "sl": 23,
+   "file": "Gandantegchinlen Monastery (2024).jpg",
+   "lat": 47.9231,
+   "lon": 106.895,
+   "kind": "built",
+   "types": [
     "Tibetan Buddhist monastery"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Erdene Zuu Monastery"
-  },
-  {
-   "id": "Q1165021",
-   "name": "Genghis Khan Equestrian Statue",
-   "sl": 26,
-   "file": "Chinggis Khaan statue Complex.jpg",
-   "lat": 47.8081,
-   "lon": 107.5298,
-   "kind": "built",
-   "types": [
-    "colossal statue",
-    "equestrian statue"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Genghis Khan Equestrian Statue, Tsonjin Boldog"
+   "cat": "Gandan Monastery"
   },
   {
    "id": "Q2475401",
@@ -311,37 +344,20 @@
    "cat": "Airag Lake"
   },
   {
-   "id": "Q14697701",
-   "name": "Chinggis Khaan International Airport",
+   "id": "Q1266074",
+   "name": "Gorkhi-Terelj National Park",
    "sl": 22,
-   "file": "Chinggis Khaan International Airport near Zuunmod.jpg",
-   "lat": 47.6434,
-   "lon": 106.8188,
-   "kind": "built",
+   "file": "Gorkhi-Terelj National Park.jpg",
+   "lat": 48.1502,
+   "lon": 107.576,
+   "kind": "natural",
    "types": [
-    "commercial traffic aerodrome",
-    "international airport"
+    "national park"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Chinggis Khaan International Airport"
-  },
-  {
-   "id": "Q965633",
-   "name": "Gandantegchinlen Monastery",
-   "sl": 22,
-   "file": "Gandantegchinlen Monastery (2024).jpg",
-   "lat": 47.9231,
-   "lon": 106.895,
-   "kind": "built",
-   "types": [
-    "Tibetan Buddhist monastery"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gandan Monastery"
+   "cat": "Gorkhi-Terelj National Park"
   },
   {
    "id": "Q1445991",
@@ -376,12 +392,12 @@
    "cat": "Gobi Gurvansaikhan National Park"
   },
   {
-   "id": "Q1266074",
-   "name": "Gorkhi-Terelj National Park",
+   "id": "Q1639106",
+   "name": "Khustain Nuruu National Park",
    "sl": 21,
-   "file": "Gorkhi-Terelj National Park.jpg",
-   "lat": 48.1502,
-   "lon": 107.576,
+   "file": "Parc Hustai - cavall de Przewalski.jpg",
+   "lat": 47.7,
+   "lon": 105.9,
    "kind": "natural",
    "types": [
     "national park"
@@ -389,7 +405,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Gorkhi-Terelj National Park"
+   "cat": "Khustain Nuruu National Park"
   },
   {
    "id": "Q749776",
@@ -438,22 +454,6 @@
    "partOf": null,
    "also": [],
    "cat": "Dörgön Lake"
-  },
-  {
-   "id": "Q1639106",
-   "name": "Khustain Nuruu National Park",
-   "sl": 19,
-   "file": "Parc Hustai - cavall de Przewalski.jpg",
-   "lat": 47.7,
-   "lon": 105.9,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Khustain Nuruu National Park"
   },
   {
    "id": "Q1348864",
@@ -519,6 +519,22 @@
    "partOf": null,
    "also": [],
    "cat": "Mörön Airport"
+  },
+  {
+   "id": "Q2154176",
+   "name": "National Museum of Mongolia",
+   "sl": 17,
+   "file": "National Museum of Mongolia (2023).jpg",
+   "lat": 47.9208,
+   "lon": 106.915,
+   "kind": "built",
+   "types": [
+    "national museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "National Museum of Mongolia"
   },
   {
    "id": "Q2604390",
@@ -603,22 +619,6 @@
    "cat": "MFF Football Centre"
   },
   {
-   "id": "Q2154176",
-   "name": "National Museum of Mongolia",
-   "sl": 16,
-   "file": "National Museum of Mongolia (2023).jpg",
-   "lat": 47.9208,
-   "lon": 106.915,
-   "kind": "built",
-   "types": [
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National Museum of Mongolia"
-  },
-  {
    "id": "Q2525980",
    "name": "Ölgii International Airport",
    "sl": 16,
@@ -701,6 +701,23 @@
    "partOf": null,
    "also": [],
    "cat": "Khorgo volcano"
+  },
+  {
+   "id": "Q1451543",
+   "name": "National Sports Stadium",
+   "sl": 15,
+   "file": "2019 National Sports Stadium (Mongolia) 02.jpg",
+   "lat": 47.9021,
+   "lon": 106.9163,
+   "kind": "built",
+   "types": [
+    "association football venue",
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "National Sports Stadium (Mongolia)"
   },
   {
    "id": "Q16538387",
@@ -816,23 +833,6 @@
    "cat": "Khovd Airport"
   },
   {
-   "id": "Q1451543",
-   "name": "National Sports Stadium",
-   "sl": 14,
-   "file": "2019 National Sports Stadium (Mongolia) 02.jpg",
-   "lat": 47.9021,
-   "lon": 106.9163,
-   "kind": "built",
-   "types": [
-    "association football venue",
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National Sports Stadium (Mongolia)"
-  },
-  {
    "id": "Q2000554",
    "name": "Tolbo Lake",
    "sl": 14,
@@ -880,6 +880,22 @@
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q2154359",
+   "name": "Natural History Museum",
+   "sl": 13,
+   "file": "Natural History Museum (Ulaanbaatar).jpg",
+   "lat": 47.9235,
+   "lon": 106.9058,
+   "kind": "built",
+   "types": [
+    "natural history museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Natural History Museum (Ulaanbaatar)"
   },
   {
    "id": "Q768099",
@@ -1000,22 +1016,6 @@
     "RU"
    ],
    "cat": ""
-  },
-  {
-   "id": "Q2154359",
-   "name": "Natural History Museum",
-   "sl": 12,
-   "file": "Natural History Museum (Ulaanbaatar).jpg",
-   "lat": 47.9235,
-   "lon": 106.9058,
-   "kind": "built",
-   "types": [
-    "natural history museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Natural History Museum (Ulaanbaatar)"
   },
   {
    "id": "Q2000570",
@@ -1148,6 +1148,23 @@
    "cat": ""
   },
   {
+   "id": "Q4499886",
+   "name": "Khorgo-Terkhiin Tsagaan Nuur National Park",
+   "sl": 11,
+   "file": "Khorgo1.jpg",
+   "lat": 48.1708,
+   "lon": 99.7222,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "protected area"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q148612",
    "name": "Manzushir Monastery",
    "sl": 11,
@@ -1243,23 +1260,6 @@
    "partOf": null,
    "also": [],
    "cat": "Khongoryn Els"
-  },
-  {
-   "id": "Q4499886",
-   "name": "Khorgo-Terkhiin Tsagaan Nuur National Park",
-   "sl": 10,
-   "file": "Khorgo1.jpg",
-   "lat": 48.1708,
-   "lon": 99.7222,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "protected area"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q1627007",

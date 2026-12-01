@@ -2,6 +2,24 @@
  "country": "ST",
  "items": [
   {
+   "id": "Q1418267",
+   "name": "São Tomé International Airport",
+   "sl": 31,
+   "file": "Sao Tome Airport 1 (15627228594).jpg",
+   "lat": 0.3781,
+   "lon": 6.7122,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "cultural heritage",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "São Tomé International Airport"
+  },
+  {
    "id": "Q1471391",
    "name": "Pico de São Tomé",
    "sl": 29,
@@ -17,24 +35,6 @@
    "partOf": null,
    "also": [],
    "cat": "Pico de São Tomé"
-  },
-  {
-   "id": "Q1418267",
-   "name": "São Tomé International Airport",
-   "sl": 29,
-   "file": "Sao Tome Airport 1 (15627228594).jpg",
-   "lat": 0.3781,
-   "lon": 6.7122,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "cultural heritage",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "São Tomé International Airport"
   },
   {
    "id": "Q2082148",

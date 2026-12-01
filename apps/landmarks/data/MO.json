@@ -4,7 +4,7 @@
   {
    "id": "Q525486",
    "name": "Macau International Airport",
-   "sl": 33,
+   "sl": 36,
    "file": "Macao airport terminal.jpg",
    "lat": 22.1494,
    "lon": 113.5914,
@@ -124,7 +124,7 @@
   {
    "id": "Q1156708",
    "name": "The Venetian Macao",
-   "sl": 23,
+   "sl": 24,
    "file": "Venetian Macau.jpg",
    "lat": 22.1486,
    "lon": 113.5606,
@@ -154,6 +154,22 @@
    "partOf": null,
    "also": [],
    "cat": "Ponte Governador Nobre de Carvalho"
+  },
+  {
+   "id": "Q3084238",
+   "name": "Macao Science Center",
+   "sl": 18,
+   "file": "Centro de Ciência de Macau.jpg",
+   "lat": 22.1863,
+   "lon": 113.5571,
+   "kind": "built",
+   "types": [
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Macau Science Center"
   },
   {
    "id": "Q4130614",
@@ -270,6 +286,23 @@
    "cat": "Wynn Macau"
   },
   {
+   "id": "Q3078465",
+   "name": "Guia Fortress",
+   "sl": 14,
+   "file": "Macau - Fortaleza de Guia.JPG",
+   "lat": 22.1965,
+   "lon": 113.55,
+   "kind": "built",
+   "types": [
+    "cultural heritage",
+    "fortress"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Guia Fortress"
+  },
+  {
    "id": "Q1106554",
    "name": "Igreja da Sé",
    "sl": 14,
@@ -286,23 +319,6 @@
    "partOf": null,
    "also": [],
    "cat": "Cathedral of the Nativity of Our Lady of Macau"
-  },
-  {
-   "id": "Q3078465",
-   "name": "Guia Fortress",
-   "sl": 13,
-   "file": "Macau - Fortaleza de Guia.JPG",
-   "lat": 22.1965,
-   "lon": 113.55,
-   "kind": "built",
-   "types": [
-    "cultural heritage",
-    "fortress"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Guia Fortress"
   },
   {
    "id": "Q3181816",
@@ -494,7 +510,7 @@
    "sl": 11,
    "file": "Casino Lisboa (5234400075).jpg",
    "lat": 22.1898,
-   "lon": 113.545,
+   "lon": 113.544,
    "kind": "built",
    "types": [
     "hotel"
@@ -800,6 +816,22 @@
    "partOf": null,
    "also": [],
    "cat": "Grand Prix Museum in Macau"
+  },
+  {
+   "id": "Q6685203",
+   "name": "Lotus Square",
+   "sl": 8,
+   "file": "澳门街道景色 - panoramio (87).jpg",
+   "lat": 22.1944,
+   "lon": 113.5533,
+   "kind": "built",
+   "types": [
+    "square"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lotus Square"
   },
   {
    "id": "Q3274095",

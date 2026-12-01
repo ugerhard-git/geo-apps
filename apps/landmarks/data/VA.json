@@ -4,7 +4,7 @@
   {
    "id": "Q12512",
    "name": "St. Peter's Basilica",
-   "sl": 131,
+   "sl": 133,
    "file": "Basilica di San Pietro in Vaticano September 2015-1a.jpg",
    "lat": 41.9022,
    "lon": 12.4534,
@@ -108,6 +108,22 @@
    "cat": "Domus Sanctae Marthae"
   },
   {
+   "id": "Q1053000",
+   "name": "Vatican Hill",
+   "sl": 36,
+   "file": "Vatican hill.jpg",
+   "lat": 41.9036,
+   "lon": 12.4503,
+   "kind": "natural",
+   "types": [
+    "hill"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Vatican hill"
+  },
+  {
    "id": "Q844675",
    "name": "Sistine Chapel ceiling",
    "sl": 35,
@@ -125,25 +141,9 @@
    "cat": "Sistine Chapel ceiling"
   },
   {
-   "id": "Q1053000",
-   "name": "Vatican Hill",
-   "sl": 34,
-   "file": "Vatican hill.jpg",
-   "lat": 41.9036,
-   "lon": 12.4503,
-   "kind": "natural",
-   "types": [
-    "hill"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Vatican hill"
-  },
-  {
    "id": "Q42003",
    "name": "Gardens of Vatican City",
-   "sl": 32,
+   "sl": 34,
    "file": "Vatikanische Gaerten Museen Rom.jpg",
    "lat": 41.9031,
    "lon": 12.4506,
@@ -191,7 +191,7 @@
   {
    "id": "Q370350",
    "name": "Leonine City",
-   "sl": 22,
+   "sl": 23,
    "file": "Torre Giovanni Giardini Vaticani 20110705.jpg",
    "lat": 41.9031,
    "lon": 12.4597,
@@ -338,6 +338,23 @@
    "cat": "Casino di Pio IV"
   },
   {
+   "id": "Q2547111",
+   "name": "Cortile del Belvedere",
+   "sl": 16,
+   "file": "Patio del Belvedere, Ciudad del Vaticano, 2022-09-14, DD 73-75 HDR.jpg",
+   "lat": 41.9042,
+   "lon": 12.4547,
+   "kind": "built",
+   "types": [
+    "courtyard",
+    "square"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cortile del Belvedere"
+  },
+  {
    "id": "Q1693844",
    "name": "Vatican City Heliport",
    "sl": 16,
@@ -352,23 +369,6 @@
    "partOf": null,
    "also": [],
    "cat": "Vatican City Heliport"
-  },
-  {
-   "id": "Q2547111",
-   "name": "Cortile del Belvedere",
-   "sl": 15,
-   "file": "Patio del Belvedere, Ciudad del Vaticano, 2022-09-14, DD 73-75 HDR.jpg",
-   "lat": 41.9042,
-   "lon": 12.4547,
-   "kind": "built",
-   "types": [
-    "courtyard",
-    "square"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cortile del Belvedere"
   },
   {
    "id": "Q2119637",
@@ -586,6 +586,25 @@
    "cat": "Pio Clementino Museum (Vatican Museums)"
   },
   {
+   "id": "Q3908808",
+   "name": "Porta San Pellegrino",
+   "sl": 10,
+   "file": "Porta San Pellegrino.jpg",
+   "lat": 41.9034,
+   "lon": 12.4571,
+   "kind": "built",
+   "types": [
+    "border crossing",
+    "city gate"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "IT"
+   ],
+   "cat": "Porta San Pellegrino"
+  },
+  {
    "id": "Q1808677",
    "name": "tomb of Pope Alexander VII",
    "sl": 10,
@@ -623,7 +642,7 @@
   {
    "id": "Q3057821",
    "name": "Bramante staircases",
-   "sl": 9,
+   "sl": 8,
    "file": "Circular staircase of the Vatican Museums.jpg",
    "lat": 41.9064,
    "lon": 12.4544,
@@ -636,25 +655,6 @@
    "partOf": null,
    "also": [],
    "cat": "Bramante Staircase"
-  },
-  {
-   "id": "Q3908808",
-   "name": "Porta San Pellegrino",
-   "sl": 9,
-   "file": "Porta San Pellegrino.jpg",
-   "lat": 41.9034,
-   "lon": 12.4571,
-   "kind": "built",
-   "types": [
-    "border crossing",
-    "city gate"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "IT"
-   ],
-   "cat": "Porta San Pellegrino"
   },
   {
    "id": "Q13099380",

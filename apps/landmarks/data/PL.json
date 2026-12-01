@@ -4,7 +4,7 @@
   {
    "id": "Q7341",
    "name": "Auschwitz",
-   "sl": 128,
+   "sl": 129,
    "file": "Birkenau múzeum - panoramio (cropped).jpg",
    "lat": 50.0358,
    "lon": 19.1783,
@@ -23,7 +23,7 @@
   {
    "id": "Q194263",
    "name": "Tatra Mountains",
-   "sl": 73,
+   "sl": 74,
    "file": "Dolina Pieciu Stawow Polskich 2023-09-08.jpg",
    "lat": 49.2006,
    "lon": 19.9739,
@@ -238,7 +238,7 @@
    "kind": "built",
    "types": [
     "association football venue",
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "national stadium",
     "stadium"
    ],
@@ -410,6 +410,24 @@
    "cat": "Hel Peninsula"
   },
   {
+   "id": "Q8032604",
+   "name": "Wooden tserkvas of Carpathian region in Poland and Ukraine",
+   "sl": 46,
+   "file": "Zabytkowa cerkiew wpisana na listę UNESCO.jpg",
+   "lat": 49.5339,
+   "lon": 21.0322,
+   "kind": "natural",
+   "types": [
+    "transboundary site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [
+    "UA"
+   ],
+   "cat": "Wooden churches of Carpathian region in Poland and Ukraine"
+  },
+  {
    "id": "Q156308",
    "name": "Muskau Park",
    "sl": 45,
@@ -488,30 +506,12 @@
    "kind": "built",
    "types": [
     "built structure",
-    "headquarters"
+    "Führer Headquarters"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
    "cat": "Wolfsschanze"
-  },
-  {
-   "id": "Q8032604",
-   "name": "Wooden tserkvas of Carpathian region in Poland and Ukraine",
-   "sl": 45,
-   "file": "Zabytkowa cerkiew wpisana na listę UNESCO.jpg",
-   "lat": 49.5339,
-   "lon": 21.0322,
-   "kind": "natural",
-   "types": [
-    "transboundary site"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [
-    "UA"
-   ],
-   "cat": "Wooden churches of Carpathian region in Poland and Ukraine"
   },
   {
    "id": "Q581545",
@@ -692,6 +692,24 @@
    "cat": "Morskie Oko"
   },
   {
+   "id": "Q1143171",
+   "name": "St. Mary's Basilica in Kraków",
+   "sl": 38,
+   "file": "Kosciol mariacki krakow.jpg",
+   "lat": 50.0617,
+   "lon": 19.9392,
+   "kind": "built",
+   "types": [
+    "architectural heritage monument",
+    "church building",
+    "minor basilica"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Saint Mary Basilica in Kraków"
+  },
+  {
    "id": "Q743704",
    "name": "Wawel",
    "sl": 38,
@@ -726,24 +744,6 @@
    "partOf": null,
    "also": [],
    "cat": "Katowice-Pyrzowice Airport"
-  },
-  {
-   "id": "Q1143171",
-   "name": "St. Mary's Basilica in Kraków",
-   "sl": 37,
-   "file": "Kosciol mariacki krakow.jpg",
-   "lat": 50.0617,
-   "lon": 19.9392,
-   "kind": "built",
-   "types": [
-    "architectural heritage monument",
-    "church building",
-    "minor basilica"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Saint Mary Basilica in Kraków"
   },
   {
    "id": "Q779984",
@@ -819,6 +819,22 @@
    "cat": "Słowiński National Park"
   },
   {
+   "id": "Q609353",
+   "name": "Tatra National Park",
+   "sl": 36,
+   "file": "Tatry - panorama z Polskiego Spiszu.jpg",
+   "lat": 49.25,
+   "lon": 19.9333,
+   "kind": "natural",
+   "types": [
+    "National Parks of Poland"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tatra National Park, Poland"
+  },
+  {
    "id": "Q47473",
    "name": "Wilanów Palace",
    "sl": 36,
@@ -850,22 +866,6 @@
    "partOf": null,
    "also": [],
    "cat": "Wrocław-Strachowice Airport"
-  },
-  {
-   "id": "Q609353",
-   "name": "Tatra National Park",
-   "sl": 35,
-   "file": "Tatry - panorama z Polskiego Spiszu.jpg",
-   "lat": 49.25,
-   "lon": 19.9333,
-   "kind": "natural",
-   "types": [
-    "National Parks of Poland"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tatra National Park, Poland"
   },
   {
    "id": "Q810129",
@@ -934,6 +934,22 @@
    "cat": "Mamry"
   },
   {
+   "id": "Q770631",
+   "name": "Main Square",
+   "sl": 33,
+   "file": "Krakow - Cloth Hall from Basilica - 1.jpg",
+   "lat": 50.0617,
+   "lon": 19.9372,
+   "kind": "built",
+   "types": [
+    "market square"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Old Town Market Square in Kraków"
+  },
+  {
    "id": "Q677415",
    "name": "Pieniny",
    "sl": 33,
@@ -951,6 +967,23 @@
     "SK"
    ],
    "cat": "Pieniny"
+  },
+  {
+   "id": "Q1361639",
+   "name": "Poznań-Ławica Airport",
+   "sl": 33,
+   "file": "Poznań-Ławica (widok na terminal).JPG",
+   "lat": 52.421,
+   "lon": 16.8263,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Poznań-Ławica Airport"
   },
   {
    "id": "Q18820",
@@ -987,6 +1020,23 @@
    "cat": "Augustów Canal"
   },
   {
+   "id": "Q613888",
+   "name": "Bieszczady National Park",
+   "sl": 32,
+   "file": "Bieszczady, Połonina Caryńska in the evening 01.jpg",
+   "lat": 49.1125,
+   "lon": 22.6647,
+   "kind": "natural",
+   "types": [
+    "National Parks of Poland",
+    "tourist destination"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bieszczady National Park"
+  },
+  {
    "id": "Q1345416",
    "name": "Jizera Mountains",
    "sl": 32,
@@ -1006,12 +1056,12 @@
    "cat": "Jizera Mountains"
   },
   {
-   "id": "Q1361639",
-   "name": "Poznań-Ławica Airport",
+   "id": "Q1432651",
+   "name": "Rzeszów-Jasionka Airport",
    "sl": 32,
-   "file": "Poznań-Ławica (widok na terminal).JPG",
-   "lat": 52.421,
-   "lon": 16.8263,
+   "file": "Rzeszow Airport-3.jpg",
+   "lat": 50.11,
+   "lon": 22.0189,
    "kind": "built",
    "types": [
     "airport",
@@ -1020,7 +1070,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Poznań-Ławica Airport"
+   "cat": "Rzeszów-Jasionka Airport"
   },
   {
    "id": "Q648754",
@@ -1059,40 +1109,20 @@
    "cat": "Babia Góra"
   },
   {
-   "id": "Q326170",
-   "name": "Bay of Pomerania",
+   "id": "Q609383",
+   "name": "Biebrza National Park",
    "sl": 31,
-   "file": "Zalewszczecinski.jpeg",
-   "lat": 54.067,
-   "lon": 14.083,
+   "file": "Biebrzanski.png",
+   "lat": 53.4666,
+   "lon": 22.6613,
    "kind": "natural",
    "types": [
-    "bay",
-    "cove"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "DE"
-   ],
-   "cat": "Bay of Pomerania"
-  },
-  {
-   "id": "Q613888",
-   "name": "Bieszczady National Park",
-   "sl": 31,
-   "file": "Bieszczady, Połonina Caryńska in the evening 01.jpg",
-   "lat": 49.1125,
-   "lon": 22.6647,
-   "kind": "natural",
-   "types": [
-    "National Parks of Poland",
-    "tourist destination"
+    "National Parks of Poland"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Bieszczady National Park"
+   "cat": "Biebrza National Park"
   },
   {
    "id": "Q376169",
@@ -1130,22 +1160,6 @@
    "cat": "Muzeum Narodowe w Krakowie"
   },
   {
-   "id": "Q770631",
-   "name": "Old town Market Square in Krakow",
-   "sl": 31,
-   "file": "Krakow - Cloth Hall from Basilica - 1.jpg",
-   "lat": 50.0617,
-   "lon": 19.9372,
-   "kind": "built",
-   "types": [
-    "market square"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Old Town Market Square in Kraków"
-  },
-  {
    "id": "Q115155",
    "name": "Podhale",
    "sl": 31,
@@ -1162,29 +1176,31 @@
    "cat": "Podhale"
   },
   {
-   "id": "Q1432651",
-   "name": "Rzeszów-Jasionka Airport",
+   "id": "Q326170",
+   "name": "Pomeranian Bight",
    "sl": 31,
-   "file": "Rzeszow Airport-3.jpg",
-   "lat": 50.11,
-   "lon": 22.0189,
-   "kind": "built",
+   "file": "Zalewszczecinski.jpeg",
+   "lat": 54.067,
+   "lon": 14.083,
+   "kind": "natural",
    "types": [
-    "airport",
-    "commercial traffic aerodrome"
+    "bay",
+    "cove"
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Rzeszów-Jasionka Airport"
+   "also": [
+    "DE"
+   ],
+   "cat": "Bay of Pomerania"
   },
   {
-   "id": "Q609383",
-   "name": "Biebrza National Park",
-   "sl": 30,
-   "file": "Biebrzanski.png",
-   "lat": 53.4666,
-   "lon": 22.6613,
+   "id": "Q620392",
+   "name": "Wolin National Park",
+   "sl": 31,
+   "file": "WPN2.jpg",
+   "lat": 53.9426,
+   "lon": 14.5075,
    "kind": "natural",
    "types": [
     "National Parks of Poland"
@@ -1192,28 +1208,23 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Biebrza National Park"
+   "cat": "Woliński National Park"
   },
   {
-   "id": "Q704453",
-   "name": "Bohemian Massif",
+   "id": "Q606000",
+   "name": "Babia Góra National Park",
    "sl": 30,
-   "file": "Słonecznik Karkonosze.jpg",
-   "lat": 50.1333,
-   "lon": 14.9833,
+   "file": "The Babia Gora Biosphere Reserve, Poland (2).jpg",
+   "lat": 49.5878,
+   "lon": 19.5397,
    "kind": "natural",
    "types": [
-    "highland",
-    "physiographic province",
-    "Truncated upland"
+    "National Parks of Poland"
    ],
    "whs": false,
    "partOf": null,
-   "also": [
-    "AT",
-    "CZ"
-   ],
-   "cat": "Bohemian Massif"
+   "also": [],
+   "cat": "Babia Góra"
   },
   {
    "id": "Q805442",
@@ -1249,6 +1260,23 @@
    "partOf": null,
    "also": [],
    "cat": "Czartoryski Museum"
+  },
+  {
+   "id": "Q619061",
+   "name": "Kampinos National Park",
+   "sl": 30,
+   "file": "Poland Kampinos Alces alces 1.jpg",
+   "lat": 52.3167,
+   "lon": 20.5667,
+   "kind": "natural",
+   "types": [
+    "National Parks of Poland",
+    "tourist destination"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kampinos National Park"
   },
   {
    "id": "Q1051683",
@@ -1306,53 +1334,20 @@
    "cat": "Warsaw radio mast"
   },
   {
-   "id": "Q620392",
-   "name": "Wolin National Park",
-   "sl": 30,
-   "file": "WPN2.jpg",
-   "lat": 53.9426,
-   "lon": 14.5075,
-   "kind": "natural",
-   "types": [
-    "National Parks of Poland"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Woliński National Park"
-  },
-  {
-   "id": "Q606000",
-   "name": "Babia Góra National Park",
+   "id": "Q866393",
+   "name": "Biskupin",
    "sl": 29,
-   "file": "The Babia Gora Biosphere Reserve, Poland (2).jpg",
-   "lat": 49.5878,
-   "lon": 19.5397,
-   "kind": "natural",
+   "file": "Biskupin - gate and wall.jpg",
+   "lat": 52.7884,
+   "lon": 17.7447,
+   "kind": "built",
    "types": [
-    "National Parks of Poland"
+    "archaeological site"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Babia Góra"
-  },
-  {
-   "id": "Q619061",
-   "name": "Kampinos National Park",
-   "sl": 29,
-   "file": "Poland Kampinos Alces alces 1.jpg",
-   "lat": 52.3167,
-   "lon": 20.5667,
-   "kind": "natural",
-   "types": [
-    "National Parks of Poland",
-    "tourist destination"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kampinos National Park"
+   "cat": "Biskupin"
   },
   {
    "id": "Q160408",

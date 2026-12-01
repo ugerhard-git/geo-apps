@@ -24,7 +24,7 @@
   {
    "id": "Q1431925",
    "name": "Lomé-Tokoin Airport",
-   "sl": 27,
+   "sl": 29,
    "file": "Aérogare de l'Aéroport International Gnassingbé Eyadéma 01.jpg",
    "lat": 6.1658,
    "lon": 1.2542,
@@ -74,7 +74,7 @@
   {
    "id": "Q1964585",
    "name": "Nangbeto Dam",
-   "sl": 14,
+   "sl": 15,
    "file": "Barrage -de Nangbéto 07.jpg",
    "lat": 7.4236,
    "lon": 1.4348,
@@ -102,6 +102,22 @@
    "partOf": null,
    "also": [],
    "cat": "Kéran National Park"
+  },
+  {
+   "id": "Q3082452",
+   "name": "Stade de Kégué",
+   "sl": 13,
+   "file": "Stade de Kegué 01.jpg",
+   "lat": 6.2022,
+   "lon": 1.2397,
+   "kind": "built",
+   "types": [
+    "association football venue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q144029",

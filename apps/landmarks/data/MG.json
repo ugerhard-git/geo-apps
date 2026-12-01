@@ -63,7 +63,8 @@
    "lon": 49.7025,
    "kind": "",
    "types": [
-    "rainforest"
+    "group of protected areas",
+    "World Heritage Site"
    ],
    "whs": true,
    "partOf": null,
@@ -106,7 +107,7 @@
   {
    "id": "Q670038",
    "name": "Ivato Airport",
-   "sl": 33,
+   "sl": 36,
    "file": "Ivato Intl Airport Antananarivo Madagascar.jpg",
    "lat": -18.7964,
    "lon": 47.4761,
@@ -179,6 +180,23 @@
    "cat": "Masoala National Park"
   },
   {
+   "id": "Q120414",
+   "name": "Isalo National Park",
+   "sl": 28,
+   "file": "IsaloRock.jpg",
+   "lat": -22.4351,
+   "lon": 45.2884,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "national park of Madagascar"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Isalo National Park"
+  },
+  {
    "id": "Q1116933",
    "name": "Andringitra National Park",
    "sl": 27,
@@ -200,7 +218,7 @@
   {
    "id": "Q788084",
    "name": "Avenue of the Baobabs",
-   "sl": 26,
+   "sl": 25,
    "file": "Baobab Avenue Morondava Madagascar - panoramio.jpg",
    "lat": -20.2508,
    "lon": 44.4183,
@@ -212,23 +230,6 @@
    "partOf": null,
    "also": [],
    "cat": "Avenue of the Baobabs"
-  },
-  {
-   "id": "Q120414",
-   "name": "Isalo National Park",
-   "sl": 26,
-   "file": "IsaloRock.jpg",
-   "lat": -22.4351,
-   "lon": 45.2884,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "national park of Madagascar"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Isalo National Park"
   },
   {
    "id": "Q1498242",
@@ -528,7 +529,7 @@
    "sl": 14,
    "file": "Aeroporto di Morondava.jpg",
    "lat": -20.2848,
-   "lon": 44.3177,
+   "lon": 44.3174,
    "kind": "built",
    "types": [
     "airport",
@@ -555,6 +556,24 @@
    "partOf": null,
    "also": [],
    "cat": "Sainte Marie Airport"
+  },
+  {
+   "id": "Q1657683",
+   "name": "Amborovy Airport",
+   "sl": 13,
+   "file": "Aéroport Philbert Tsiranana de Mahajunga.jpg",
+   "lat": -15.6666,
+   "lon": 46.3511,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q1609060",
@@ -587,24 +606,6 @@
    "partOf": null,
    "also": [],
    "cat": "Nosy Alagnagna Lighthouse"
-  },
-  {
-   "id": "Q1657683",
-   "name": "Amborovy Airport",
-   "sl": 12,
-   "file": "Aéroport Philbert Tsiranana de Mahajunga.jpg",
-   "lat": -15.6669,
-   "lon": 46.3517,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q15278794",
@@ -759,6 +760,22 @@
    "cat": "Andafiavaratra Palace"
   },
   {
+   "id": "Q2940854",
+   "name": "Sakaleona Falls",
+   "sl": 10,
+   "file": "Sakaleona.jpg",
+   "lat": -20.5272,
+   "lon": 47.9964,
+   "kind": "natural",
+   "types": [
+    "waterfall"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sakaleona Falls"
+  },
+  {
    "id": "Q3606099",
    "name": "Toliara Airport",
    "sl": 10,
@@ -874,20 +891,20 @@
    "cat": "Cathédrale de l'Immaculée-Conception d'Antananarivo"
   },
   {
-   "id": "Q2940854",
-   "name": "Sakaleona Falls",
-   "sl": 9,
-   "file": "Sakaleona.jpg",
-   "lat": -20.5272,
-   "lon": 47.9964,
-   "kind": "natural",
+   "id": "Q3398447",
+   "name": "Port d'Ehola",
+   "sl": 8,
+   "file": "MG-ehoala-hafen.jpg",
+   "lat": -25.0674,
+   "lon": 46.9637,
+   "kind": "both",
    "types": [
-    "waterfall"
+    "port"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Sakaleona Falls"
+   "cat": ""
   }
  ]
 }

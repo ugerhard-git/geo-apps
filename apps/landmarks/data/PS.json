@@ -165,25 +165,6 @@
    "cat": "Church of the Nativity (Bethlehem)"
   },
   {
-   "id": "Q204200",
-   "name": "Cavern of the Patriarchs",
-   "sl": 53,
-   "file": "Hebron Cave of the Patriarchs.jpg",
-   "lat": 31.5247,
-   "lon": 35.1108,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "cave",
-    "mausoleum",
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cave of the Patriarchs"
-  },
-  {
    "id": "Q223399",
    "name": "Qumran",
    "sl": 51,
@@ -252,25 +233,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Gerizim"
-  },
-  {
-   "id": "Q524253",
-   "name": "Israeli West Bank barrier",
-   "sl": 40,
-   "file": "Qalandia checkpoint - panoramio (535).jpg",
-   "lat": 31.8907,
-   "lon": 35.1617,
-   "kind": "built",
-   "types": [
-    "defense line",
-    "separation barrier"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "IL"
-   ],
-   "cat": "Israeli West Bank barrier"
   },
   {
    "id": "Q947597",
@@ -344,40 +306,20 @@
    "cat": "Jaffa Gate"
   },
   {
-   "id": "Q985542",
-   "name": "Shiloh",
-   "sl": 34,
-   "file": "Flickr - RonAlmog - תל שילה (6).jpg",
-   "lat": 32.0557,
-   "lon": 35.2895,
-   "kind": "both",
-   "types": [
-    "ancient city",
-    "archaeological site",
-    "biblical place",
-    "tell"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tel Shilo"
-  },
-  {
-   "id": "Q1177765",
-   "name": "Tower of David",
-   "sl": 34,
-   "file": "מגדל -דוד.jpg",
-   "lat": 31.7761,
-   "lon": 35.2278,
+   "id": "Q739415",
+   "name": "Great Mosque of Gaza",
+   "sl": 32,
+   "file": "المسجد العمري الكبير في غزة بعد القصف والدمار.jpg",
+   "lat": 31.504,
+   "lon": 34.4644,
    "kind": "built",
    "types": [
-    "citadel",
-    "museum"
+    "mosque"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Tower of David"
+   "cat": "Great Mosque of Gaza"
   },
   {
    "id": "Q1059946",
@@ -446,22 +388,6 @@
    },
    "also": [],
    "cat": "Golden Gate (Jerusalem)"
-  },
-  {
-   "id": "Q739415",
-   "name": "Great Mosque of Gaza",
-   "sl": 31,
-   "file": "المسجد العمري الكبير في غزة بعد القصف والدمار.jpg",
-   "lat": 31.504,
-   "lon": 34.4644,
-   "kind": "built",
-   "types": [
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Great Mosque of Gaza"
   },
   {
    "id": "Q913099",
@@ -535,6 +461,41 @@
    "cat": "Mary's Tomb"
   },
   {
+   "id": "Q773726",
+   "name": "Chapel of the Ascension",
+   "sl": 28,
+   "file": "5035-20080122-jerusalem-mt-olives-ascension-edicule.jpg",
+   "lat": 31.779,
+   "lon": 35.245,
+   "kind": "built",
+   "types": [
+    "chapel",
+    "heritage site",
+    "mosque",
+    "sanctuary"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Chapel of the Ascension"
+  },
+  {
+   "id": "Q333594",
+   "name": "Church of Mary Magdalene",
+   "sl": 28,
+   "file": "Church of Mary Magdalene1.jpg",
+   "lat": 31.7789,
+   "lon": 35.2407,
+   "kind": "built",
+   "types": [
+    "Eastern Orthodox church building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Saint Mary Magdalene Church (Jerusalem)"
+  },
+  {
    "id": "Q3584217",
    "name": "Church of Saint Porphyrius",
    "sl": 28,
@@ -573,25 +534,6 @@
    "cat": "Saladin Corridor"
   },
   {
-   "id": "Q773726",
-   "name": "Chapel of the Ascension",
-   "sl": 27,
-   "file": "5035-20080122-jerusalem-mt-olives-ascension-edicule.jpg",
-   "lat": 31.779,
-   "lon": 35.245,
-   "kind": "built",
-   "types": [
-    "chapel",
-    "heritage site",
-    "mosque",
-    "sanctuary"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Chapel of the Ascension"
-  },
-  {
    "id": "Q1331689",
    "name": "Church of All Nations",
    "sl": 27,
@@ -611,22 +553,6 @@
     "IL"
    ],
    "cat": "Church of All Nations (Jerusalem)"
-  },
-  {
-   "id": "Q333594",
-   "name": "Church of Mary Magdalene",
-   "sl": 27,
-   "file": "كنيسة مريم المجدلية (الكنيسة الروسية).jpg",
-   "lat": 31.7789,
-   "lon": 35.2407,
-   "kind": "built",
-   "types": [
-    "church building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Saint Mary Magdalene Church (Jerusalem)"
   },
   {
    "id": "Q1297538",
@@ -739,7 +665,7 @@
   {
    "id": "Q121610806",
    "name": "Masjid Al-Aqsa",
-   "sl": 23,
+   "sl": 24,
    "file": "Jerusalem-2013-Aerial-Temple Mount 02.jpg",
    "lat": 31.778,
    "lon": 35.236,
@@ -756,6 +682,40 @@
    "cat": "Al-Aqsa"
   },
   {
+   "id": "Q2402267",
+   "name": "Tell es-Sultan",
+   "sl": 24,
+   "file": "Tell es-sultan.jpg",
+   "lat": 31.8717,
+   "lon": 35.4446,
+   "kind": "built",
+   "types": [
+    "Bronze Age settlement",
+    "Neolithic settlement",
+    "proto-city"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Tell es-Sultan"
+  },
+  {
+   "id": "Q2892250",
+   "name": "Milk Grotto Chapel",
+   "sl": 23,
+   "file": "A Churches in Bethlehem3.jpg",
+   "lat": 31.7034,
+   "lon": 35.2088,
+   "kind": "built",
+   "types": [
+    "chapel"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Milk Grotto in Bethlehem"
+  },
+  {
    "id": "Q10742877",
    "name": "Mount of Temptation",
    "sl": 23,
@@ -770,24 +730,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mount of Temptation"
-  },
-  {
-   "id": "Q2402267",
-   "name": "Tell es-Sultan",
-   "sl": 23,
-   "file": "Tell es-sultan.jpg",
-   "lat": 31.8717,
-   "lon": 35.4446,
-   "kind": "built",
-   "types": [
-    "Bronze Age settlement",
-    "Neolithic settlement",
-    "proto-city"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Tell es-Sultan"
   },
   {
    "id": "Q712133",
@@ -809,22 +751,6 @@
     "JO"
    ],
    "cat": "Allenby Bridge"
-  },
-  {
-   "id": "Q2892250",
-   "name": "Milk Grotto Chapel",
-   "sl": 22,
-   "file": "A Churches in Bethlehem3.jpg",
-   "lat": 31.7034,
-   "lon": 35.2088,
-   "kind": "built",
-   "types": [
-    "chapel"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Milk Grotto in Bethlehem"
   },
   {
    "id": "Q2424300",
@@ -860,6 +786,22 @@
    "cat": "Dome of the Chain"
   },
   {
+   "id": "Q2667420",
+   "name": "Mosque of Omar",
+   "sl": 21,
+   "file": "Bethlehem.JPG",
+   "lat": 31.7045,
+   "lon": 35.2055,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mosque of Omar (Bethlehem)"
+  },
+  {
    "id": "Q1574073",
    "name": "Qasr al-Yahud",
    "sl": 21,
@@ -893,22 +835,6 @@
    "cat": "Tower of Jericho"
   },
   {
-   "id": "Q2667420",
-   "name": "Mosque of Omar",
-   "sl": 20,
-   "file": "Bethlehem.JPG",
-   "lat": 31.7045,
-   "lon": 35.2055,
-   "kind": "built",
-   "types": [
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mosque of Omar (Bethlehem)"
-  },
-  {
    "id": "Q1551966",
    "name": "Saint Anne's Church",
    "sl": 20,
@@ -923,6 +849,39 @@
    "partOf": null,
    "also": [],
    "cat": "Church of St Anne (Jerusalem)"
+  },
+  {
+   "id": "Q2002121",
+   "name": "Tirzah",
+   "sl": 20,
+   "file": "Tirzah (Tell el-Far'ah North) from Mount Kabir.jpg",
+   "lat": 32.2874,
+   "lon": 35.3378,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "town"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tirzah (Tell el-Far'ah North)"
+  },
+  {
+   "id": "Q1499131",
+   "name": "Church of the Flagellation",
+   "sl": 19,
+   "file": "Geisselungskapelle BW 1.JPG",
+   "lat": 31.7805,
+   "lon": 35.2344,
+   "kind": "built",
+   "types": [
+    "Catholic church building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Church of the Flagellation"
   },
   {
    "id": "Q2456319",
@@ -958,9 +917,7 @@
     "id": "Q121610806",
     "name": "Masjid Al-Aqsa"
    },
-   "also": [
-    "IL"
-   ],
+   "also": [],
    "cat": "Islamic Museum, al-Aqsa"
   },
   {
@@ -980,20 +937,23 @@
    "cat": "Monastery of the Temptation"
   },
   {
-   "id": "Q1499131",
-   "name": "Church of the Flagellation",
+   "id": "Q1962200",
+   "name": "Alexander",
    "sl": 18,
-   "file": "Geisselungskapelle BW 1.JPG",
-   "lat": 31.7805,
-   "lon": 35.2344,
-   "kind": "built",
+   "file": "Alexander Stream.JPG",
+   "lat": 32.2164,
+   "lon": 35.0946,
+   "kind": "natural",
    "types": [
-    "Catholic church building"
+    "national park",
+    "river"
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Church of the Flagellation"
+   "also": [
+    "IL"
+   ],
+   "cat": "Alexander Stream"
   },
   {
    "id": "Q15958519",
@@ -1012,23 +972,22 @@
    "cat": "Holy Family church in Gaza City"
   },
   {
-   "id": "Q1962200",
-   "name": "Alexander",
-   "sl": 17,
-   "file": "Alexander Stream.JPG",
-   "lat": 32.2164,
-   "lon": 35.0946,
-   "kind": "natural",
+   "id": "Q1355780",
+   "name": "Lutheran Church of the Redeemer",
+   "sl": 18,
+   "file": "Lutheran Church of the Redeemer (2008).JPG",
+   "lat": 31.7778,
+   "lon": 35.2306,
+   "kind": "built",
    "types": [
-    "national park",
-    "river"
+    "church building"
    ],
    "whs": false,
    "partOf": null,
    "also": [
     "IL"
    ],
-   "cat": "Alexander Stream"
+   "cat": "Lutheran Church of the Redeemer"
   },
   {
    "id": "Q2568172",
@@ -1067,22 +1026,57 @@
    "cat": "Erez crossing"
   },
   {
-   "id": "Q1355780",
-   "name": "Lutheran Church of the Redeemer",
+   "id": "Q123140218",
+   "name": "Saint Hilarion monastery",
    "sl": 17,
-   "file": "Lutheran Church of the Redeemer (2008).JPG",
-   "lat": 31.7778,
-   "lon": 35.2306,
+   "file": "GAZA003.jpg",
+   "lat": 31.4472,
+   "lon": 34.3663,
    "kind": "built",
    "types": [
-    "church building"
+    "monastery",
+    "religious complex"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q7697530",
+    "name": "Tell Umm el-'Amr"
+   },
+   "also": [],
+   "cat": "Tell Umm Amer"
+  },
+  {
+   "id": "Q601742",
+   "name": "Alexandreion",
+   "sl": 16,
+   "file": "Heart shaped stone.jpg",
+   "lat": 32.0958,
+   "lon": 35.4614,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "fortress"
    ],
    "whs": false,
    "partOf": null,
-   "also": [
-    "IL"
+   "also": [],
+   "cat": "Sartaba"
+  },
+  {
+   "id": "Q3275388",
+   "name": "Gaza Airstrip",
+   "sl": 16,
+   "file": "Gush Katif AIrport.jpg",
+   "lat": 31.3671,
+   "lon": 34.2947,
+   "kind": "built",
+   "types": [
+    "airport"
    ],
-   "cat": "Lutheran Church of the Redeemer"
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q4022315",
@@ -1117,59 +1111,6 @@
     "IL"
    ],
    "cat": "Kerem Shalom crossing"
-  },
-  {
-   "id": "Q123140218",
-   "name": "Saint Hilarion monastery",
-   "sl": 16,
-   "file": "GAZA003.jpg",
-   "lat": 31.4472,
-   "lon": 34.3663,
-   "kind": "built",
-   "types": [
-    "monastery",
-    "religious complex"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q7697530",
-    "name": "Tell Umm el-'Amr"
-   },
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q601742",
-   "name": "Alexandreion",
-   "sl": 15,
-   "file": "Heart shaped stone.jpg",
-   "lat": 32.0958,
-   "lon": 35.4614,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "fortress"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sartaba"
-  },
-  {
-   "id": "Q3275388",
-   "name": "Gaza Airstrip",
-   "sl": 15,
-   "file": "Gush Katif AIrport.jpg",
-   "lat": 31.3671,
-   "lon": 34.2947,
-   "kind": "built",
-   "types": [
-    "airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q2917385",
@@ -1257,24 +1198,6 @@
    "cat": "Solomon's Pools"
   },
   {
-   "id": "Q492091",
-   "name": "Tomb of Zechariah",
-   "sl": 15,
-   "file": "Jerusalem - Pyramide de Zacharie.jpg",
-   "lat": 31.7762,
-   "lon": 35.2391,
-   "kind": "built",
-   "types": [
-    "tomb"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "IL"
-   ],
-   "cat": "Tomb of Zechariah"
-  },
-  {
    "id": "Q6863203",
    "name": "Bab al-Asbat Minaret",
    "sl": 14,
@@ -1307,39 +1230,6 @@
    "cat": "Church of Saint Catherine of Alexandria at the Basilica of the Nativity"
   },
   {
-   "id": "Q1761639",
-   "name": "Church of the Condemnation and Imposition of the Cross",
-   "sl": 14,
-   "file": "Church of the Condemnation IMG 1582.jpg",
-   "lat": 31.7804,
-   "lon": 35.2337,
-   "kind": "built",
-   "types": [
-    "church building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Church of the Condemnation and Imposition of the Cross"
-  },
-  {
-   "id": "Q2916407",
-   "name": "Dothan",
-   "sl": 14,
-   "file": "Dothan, where Joseph was sold by his brethren American Colony, Jerusalem.jpg",
-   "lat": 32.4135,
-   "lon": 35.2399,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "biblical place"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tel Dothan"
-  },
-  {
    "id": "Q1953449",
    "name": "Mukataa Ramallah",
    "sl": 14,
@@ -1370,6 +1260,22 @@
    "partOf": null,
    "also": [],
    "cat": "Port of Gaza"
+  },
+  {
+   "id": "Q24039683",
+   "name": "Shepherds' Field Chapel",
+   "sl": 14,
+   "file": "Beit-Sahour-Shepherds-Catholic-056.jpg",
+   "lat": 31.7073,
+   "lon": 35.2301,
+   "kind": "built",
+   "types": [
+    "chapel"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Shepherds Field Chapel, Roman Catholic (Beit Sahour)"
   },
   {
    "id": "Q2917302",
@@ -1422,6 +1328,86 @@
     "IL"
    ],
    "cat": "Bnei Hazir tomb"
+  },
+  {
+   "id": "Q2474899",
+   "name": "Abraham's Oak Holy Trinity Monastery",
+   "sl": 13,
+   "file": "Russian monastery in Hebron.jpg",
+   "lat": 31.5379,
+   "lon": 35.085,
+   "kind": "built",
+   "types": [
+    "eastern orthodox monastery"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Abraham's Oak Holy Trinity Monastery"
+  },
+  {
+   "id": "Q4702683",
+   "name": "Al-Khadra Mosque",
+   "sl": 13,
+   "file": "Al-Khadra Mosque.jpg",
+   "lat": 32.2124,
+   "lon": 35.2709,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Al-Khadra Mosque"
+  },
+  {
+   "id": "Q2030638",
+   "name": "An-Nasr Mosque",
+   "sl": 13,
+   "file": "Nasr Mosque Nablus.JPG",
+   "lat": 32.2189,
+   "lon": 35.2614,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "An-Nasr Mosque"
+  },
+  {
+   "id": "Q1475353",
+   "name": "Augusta Victoria Hospital",
+   "sl": 13,
+   "file": "מתחם אַוּגוּסְטֶה ויקטוֹריה.jpg",
+   "lat": 31.7867,
+   "lon": 35.2492,
+   "kind": "built",
+   "types": [
+    "hospital"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Augusta Victoria"
+  },
+  {
+   "id": "Q5437849",
+   "name": "Fatima Khatun Mosque",
+   "sl": 13,
+   "file": "Great Mosque of Jenin6.jpg",
+   "lat": 32.4623,
+   "lon": 35.3015,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Fatima Khatun Mosque"
   }
  ]
 }

@@ -4,7 +4,7 @@
   {
    "id": "Q650872",
    "name": "Okavango Delta",
-   "sl": 66,
+   "sl": 67,
    "file": "Okavango11.jpg",
    "lat": -19.4,
    "lon": 22.9,
@@ -69,6 +69,24 @@
    "cat": "Central Kalahari Game Reserve"
   },
   {
+   "id": "Q1327949",
+   "name": "Sir Seretse Khama International Airport",
+   "sl": 32,
+   "file": "KhamaInterior.jpg",
+   "lat": -24.5558,
+   "lon": 25.9231,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sir Seretse Khama Airport"
+  },
+  {
    "id": "Q849108",
    "name": "Lake Ngami",
    "sl": 31,
@@ -118,24 +136,6 @@
     "ZA"
    ],
    "cat": "Kgalagadi Transfrontier Park"
-  },
-  {
-   "id": "Q1327949",
-   "name": "Sir Seretse Khama International Airport",
-   "sl": 30,
-   "file": "KhamaInterior.jpg",
-   "lat": -24.5558,
-   "lon": 25.9231,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sir Seretse Khama Airport"
   },
   {
    "id": "Q20808678",
@@ -421,6 +421,23 @@
    "partOf": null,
    "also": [],
    "cat": "Khama Rhino Sanctuary, Botswana"
+  },
+  {
+   "id": "Q477491",
+   "name": "Kubu Island",
+   "sl": 8,
+   "file": "KubuIsland 02.jpg",
+   "lat": -20.893,
+   "lon": 25.819,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "hill"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kubu Island"
   },
   {
    "id": "Q1747195",

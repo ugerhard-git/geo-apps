@@ -4,7 +4,7 @@
   {
    "id": "Q1484",
    "name": "Mayon Volcano",
-   "sl": 70,
+   "sl": 71,
    "file": "Mayon Volcano as of March 2020.jpg",
    "lat": 13.2567,
    "lon": 123.685,
@@ -41,7 +41,7 @@
   {
    "id": "Q455963",
    "name": "Mount Apo",
-   "sl": 56,
+   "sl": 57,
    "file": "The Ring of Mt. Apo.jpg",
    "lat": 6.9875,
    "lon": 125.2708,
@@ -93,7 +93,7 @@
   {
    "id": "Q824602",
    "name": "Puerto Princesa Subterranean River National Park",
-   "sl": 50,
+   "sl": 51,
    "file": "Puerto Princesa Underground River.jpg",
    "lat": 10.1667,
    "lon": 118.9167,
@@ -109,7 +109,7 @@
   {
    "id": "Q927108",
    "name": "Tubbataha Reef",
-   "sl": 43,
+   "sl": 44,
    "file": "Tubbataha Shark.jpg",
    "lat": 8.9533,
    "lon": 119.8675,
@@ -141,7 +141,7 @@
   {
    "id": "Q47136",
    "name": "Laguna de Bay",
-   "sl": 38,
+   "sl": 39,
    "file": "Laguna de Bay zoom.jpg",
    "lat": 14.3,
    "lon": 121.27,
@@ -256,6 +256,25 @@
    "cat": "Lake Lanao"
   },
   {
+   "id": "Q1306513",
+   "name": "San Agustin Church",
+   "sl": 31,
+   "file": "Ph-mm-manila-intramuros-san agustin church (2014).JPG",
+   "lat": 14.5889,
+   "lon": 120.9754,
+   "kind": "built",
+   "types": [
+    "Catholic church building"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q808563",
+    "name": "Baroque Churches of the Philippines"
+   },
+   "also": [],
+   "cat": "San Agustin Church (Manila)"
+  },
+  {
    "id": "Q692279",
    "name": "Clark International Airport",
    "sl": 30,
@@ -272,6 +291,22 @@
    "partOf": null,
    "also": [],
    "cat": "Clark International Airport"
+  },
+  {
+   "id": "Q1503858",
+   "name": "Rice Terraces of the Philippine Cordilleras",
+   "sl": 30,
+   "file": "Batad Rice Terraces after the rain.JPG",
+   "lat": 16.9339,
+   "lon": 121.1367,
+   "kind": "",
+   "types": [
+    "group of physical objects"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Rice terraces in the Philippines"
   },
   {
    "id": "Q537695",
@@ -309,23 +344,20 @@
    "cat": "Francisco Bangoy International Airport"
   },
   {
-   "id": "Q1306513",
-   "name": "San Agustin Church",
+   "id": "Q948670",
+   "name": "Mount Pulag",
    "sl": 29,
-   "file": "Ph-mm-manila-intramuros-san agustin church (2014).JPG",
-   "lat": 14.5889,
-   "lon": 120.9754,
-   "kind": "built",
+   "file": "Ph mtpulag.jpg",
+   "lat": 16.5836,
+   "lon": 120.8836,
+   "kind": "natural",
    "types": [
-    "Catholic church building"
+    "mountain"
    ],
-   "whs": true,
-   "partOf": {
-    "id": "Q808563",
-    "name": "Baroque Churches of the Philippines"
-   },
+   "whs": false,
+   "partOf": null,
    "also": [],
-   "cat": "San Agustin Church (Manila)"
+   "cat": "Mount Pulag"
   },
   {
    "id": "Q826551",
@@ -345,38 +377,6 @@
    },
    "also": [],
    "cat": "Banaue Rice Terraces"
-  },
-  {
-   "id": "Q948670",
-   "name": "Mount Pulag",
-   "sl": 28,
-   "file": "Ph mtpulag.jpg",
-   "lat": 16.5836,
-   "lon": 120.8836,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Pulag"
-  },
-  {
-   "id": "Q1503858",
-   "name": "Rice Terraces of the Philippine Cordilleras",
-   "sl": 28,
-   "file": "Batad Rice Terraces after the rain.JPG",
-   "lat": 16.9339,
-   "lon": 121.1367,
-   "kind": "",
-   "types": [
-    "group of physical objects"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Rice terraces in the Philippines"
   },
   {
    "id": "Q3085934",
@@ -448,6 +448,25 @@
    "cat": "Mount Banahaw"
   },
   {
+   "id": "Q2796994",
+   "name": "Paoay Church",
+   "sl": 25,
+   "file": "Paoay Church of Ilocos Norte, Philippines.JPG",
+   "lat": 18.0615,
+   "lon": 120.5216,
+   "kind": "built",
+   "types": [
+    "Catholic parish church"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q808563",
+    "name": "Baroque Churches of the Philippines"
+   },
+   "also": [],
+   "cat": "Paoay Church"
+  },
+  {
    "id": "Q533235",
    "name": "Ateneo de Manila University",
    "sl": 24,
@@ -480,25 +499,6 @@
    "partOf": null,
    "also": [],
    "cat": "Malacañang Palace"
-  },
-  {
-   "id": "Q2796994",
-   "name": "Paoay Church",
-   "sl": 24,
-   "file": "Paoay Church of Ilocos Norte, Philippines.JPG",
-   "lat": 18.0615,
-   "lon": 120.5216,
-   "kind": "built",
-   "types": [
-    "Catholic parish church"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q808563",
-    "name": "Baroque Churches of the Philippines"
-   },
-   "also": [],
-   "cat": "Paoay Church"
   },
   {
    "id": "Q7184961",
@@ -608,6 +608,24 @@
    "cat": "Manila Cathedral"
   },
   {
+   "id": "Q626809",
+   "name": "Mount Arayat",
+   "sl": 22,
+   "file": "JfCambaHiway0001PostArayat,Pampangafvf 11.JPG",
+   "lat": 15.2,
+   "lon": 120.742,
+   "kind": "natural",
+   "types": [
+    "extinct volcano",
+    "mountain",
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Arayat"
+  },
+  {
    "id": "Q6743990",
    "name": "SM Mall of Asia Arena",
    "sl": 22,
@@ -664,7 +682,7 @@
    "sl": 21,
    "file": "BGC Taguig at night (Jopet Sy) - Flickr.jpg",
    "lat": 14.5566,
-   "lon": 121.0519,
+   "lon": 121.0497,
    "kind": "built",
    "types": [
     "hotel",
@@ -674,24 +692,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q626809",
-   "name": "Mount Arayat",
-   "sl": 21,
-   "file": "JfCambaHiway0001PostArayat,Pampangafvf 11.JPG",
-   "lat": 15.2,
-   "lon": 120.742,
-   "kind": "natural",
-   "types": [
-    "extinct volcano",
-    "mountain",
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Arayat"
   },
   {
    "id": "Q1319819",
@@ -797,6 +797,55 @@
    "cat": "San Juanico Bridge"
   },
   {
+   "id": "Q38221",
+   "name": "Maria Cristina Falls",
+   "sl": 19,
+   "file": "Maria Cristina Falls 2.jpg",
+   "lat": 8.1833,
+   "lon": 124.1944,
+   "kind": "natural",
+   "types": [
+    "waterfall"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Maria Cristina Falls"
+  },
+  {
+   "id": "Q1570683",
+   "name": "Mount Halcon",
+   "sl": 19,
+   "file": "Mount Halcon.jpg",
+   "lat": 13.25,
+   "lon": 120.9833,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Halcon"
+  },
+  {
+   "id": "Q1432981",
+   "name": "Tagbilaran Airport",
+   "sl": 19,
+   "file": "Tagbilaran Airport 1.JPG",
+   "lat": 9.6641,
+   "lon": 123.8532,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tagbilaran Airport"
+  },
+  {
    "id": "Q1417648",
    "name": "Masjid Al-Dahab",
    "sl": 18,
@@ -813,22 +862,6 @@
    "cat": "Manila Golden Mosque"
   },
   {
-   "id": "Q1570683",
-   "name": "Mount Halcon",
-   "sl": 18,
-   "file": "Mount Halcon.jpg",
-   "lat": 13.25,
-   "lon": 120.9833,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Halcon"
-  },
-  {
    "id": "Q1435577",
    "name": "SM Mall of Asia",
    "sl": 18,
@@ -837,7 +870,7 @@
    "lon": 120.9822,
    "kind": "built",
    "types": [
-    "shopping center"
+    "SM mall"
    ],
    "whs": false,
    "partOf": null,
@@ -862,23 +895,6 @@
    "cat": "Tabon Caves"
   },
   {
-   "id": "Q1432981",
-   "name": "Tagbilaran Airport",
-   "sl": 18,
-   "file": "Tagbilaran Airport 1.JPG",
-   "lat": 9.6641,
-   "lon": 123.8532,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tagbilaran Airport"
-  },
-  {
    "id": "Q3344188",
    "name": "Legazpi Airport",
    "sl": 17,
@@ -896,20 +912,23 @@
    "cat": "Legazpi Airport"
   },
   {
-   "id": "Q38221",
-   "name": "Maria Cristina Falls",
+   "id": "Q2660525",
+   "name": "Miagao Church",
    "sl": 17,
-   "file": "Maria Cristina Falls 2.jpg",
-   "lat": 8.1833,
-   "lon": 124.1944,
-   "kind": "natural",
+   "file": "Miag-ao Church 2010.jpg",
+   "lat": 10.6419,
+   "lon": 122.2355,
+   "kind": "built",
    "types": [
-    "waterfall"
+    "Catholic parish church"
    ],
-   "whs": false,
-   "partOf": null,
+   "whs": true,
+   "partOf": {
+    "id": "Q808563",
+    "name": "Baroque Churches of the Philippines"
+   },
    "also": [],
-   "cat": "Maria Cristina Falls"
+   "cat": "Miag-ao Church"
   },
   {
    "id": "Q2232625",
@@ -927,6 +946,22 @@
    "partOf": null,
    "also": [],
    "cat": "Thitu Island"
+  },
+  {
+   "id": "Q38832",
+   "name": "Pagsanjan Falls",
+   "sl": 17,
+   "file": "Pagsanjan Falls.jpg",
+   "lat": 14.2626,
+   "lon": 121.5,
+   "kind": "natural",
+   "types": [
+    "waterfall"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Pagsanjan Falls"
   },
   {
    "id": "Q174968",
@@ -980,25 +1015,6 @@
    "cat": "Clark Air Base"
   },
   {
-   "id": "Q2660525",
-   "name": "Miagao Church",
-   "sl": 16,
-   "file": "Miag-ao Church 2010.jpg",
-   "lat": 10.6419,
-   "lon": 122.2355,
-   "kind": "built",
-   "types": [
-    "Catholic parish church"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q808563",
-    "name": "Baroque Churches of the Philippines"
-   },
-   "also": [],
-   "cat": "Miag-ao Church"
-  },
-  {
    "id": "Q1551536",
    "name": "Mount Makiling",
    "sl": 16,
@@ -1014,22 +1030,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Makiling"
-  },
-  {
-   "id": "Q38832",
-   "name": "Pagsanjan Falls",
-   "sl": 16,
-   "file": "Pagsanjan Falls.jpg",
-   "lat": 14.2626,
-   "lon": 121.5,
-   "kind": "natural",
-   "types": [
-    "waterfall"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Pagsanjan Falls"
   },
   {
    "id": "Q1914841",
@@ -1097,6 +1097,23 @@
    "partOf": null,
    "also": [],
    "cat": "Butuan Airport"
+  },
+  {
+   "id": "Q1025749",
+   "name": "Cagua Volcano",
+   "sl": 15,
+   "file": "Volcanic vent on the forested floor of the Mt. Cagua crater - ZooKeys-266-001-g012.jpg",
+   "lat": 18.2217,
+   "lon": 122.1233,
+   "kind": "natural",
+   "types": [
+    "active volcano",
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cagua volcano"
   },
   {
    "id": "Q3500743",
@@ -1203,21 +1220,20 @@
    "cat": "Sibulan Airport"
   },
   {
-   "id": "Q1025749",
-   "name": "Cagua Volcano",
+   "id": "Q1586619",
+   "name": "Mount Kitanglad",
    "sl": 14,
-   "file": "Volcanic vent on the forested floor of the Mt. Cagua crater - ZooKeys-266-001-g012.jpg",
-   "lat": 18.2217,
-   "lon": 122.1233,
+   "file": "Mt kitanglad.jpg",
+   "lat": 8.1428,
+   "lon": 124.9125,
    "kind": "natural",
    "types": [
-    "active volcano",
-    "stratovolcano"
+    "mountain"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Cagua volcano"
+   "cat": "Mount Kitanglad"
   },
   {
    "id": "Q1966846",
@@ -1285,6 +1301,23 @@
    "cat": "Philippine Sports Stadium"
   },
   {
+   "id": "Q1899439",
+   "name": "Quiapo Church",
+   "sl": 14,
+   "file": "Quiapo Church Facade.jpg",
+   "lat": 14.5988,
+   "lon": 120.9838,
+   "kind": "built",
+   "types": [
+    "Catholic parish church",
+    "minor basilica"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Quiapo Church"
+  },
+  {
    "id": "Q1592368",
    "name": "Tuguegarao Airport",
    "sl": 14,
@@ -1323,8 +1356,8 @@
    "name": "Bohol–Panglao International Airport",
    "sl": 13,
    "file": "Photo shows the exterior of the Bohol-Panglao International Airport.jpg",
-   "lat": 9.5667,
-   "lon": 123.775,
+   "lat": 9.567,
+   "lon": 123.774,
    "kind": "built",
    "types": [
     "commercial traffic aerodrome",
@@ -1334,39 +1367,6 @@
    "partOf": null,
    "also": [],
    "cat": "Bohol-Panglao International Airport"
-  },
-  {
-   "id": "Q5021779",
-   "name": "Callao Cave",
-   "sl": 13,
-   "file": "Callao Cave.jpg",
-   "lat": 17.7033,
-   "lon": 121.8238,
-   "kind": "both",
-   "types": [
-    "show cave"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Callao Cave"
-  },
-  {
-   "id": "Q1961070",
-   "name": "Catarman National Airport",
-   "sl": 13,
-   "file": "Catarman Airport Building.JPG",
-   "lat": 12.5022,
-   "lon": 124.6359,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Catarman National Airport"
   }
  ]
 }

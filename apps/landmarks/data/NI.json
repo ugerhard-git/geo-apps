@@ -35,13 +35,15 @@
   },
   {
    "id": "Q575891",
-   "name": "Volcán Momotombo",
+   "name": "Momotombo",
    "sl": 35,
    "file": "Momotombo.jpg",
    "lat": 12.4247,
    "lon": -86.5385,
    "kind": "natural",
    "types": [
+    "active volcano",
+    "stratovolcano",
     "volcano"
    ],
    "whs": false,
@@ -69,7 +71,7 @@
   {
    "id": "Q530773",
    "name": "Augusto C. Sandino International Airport",
-   "sl": 32,
+   "sl": 33,
    "file": "Sandino International Airport.jpg",
    "lat": 12.1417,
    "lon": -86.169,
@@ -154,7 +156,7 @@
   {
    "id": "Q613424",
    "name": "Volcán Masaya",
-   "sl": 26,
+   "sl": 27,
    "file": "Volcan Masaya2.jpg",
    "lat": 11.9822,
    "lon": -86.1621,
@@ -166,6 +168,22 @@
    "partOf": null,
    "also": [],
    "cat": "Masaya Volcano"
+  },
+  {
+   "id": "Q1537774",
+   "name": "Volcán Mombacho",
+   "sl": 26,
+   "file": "Mombacho1.jpg",
+   "lat": 11.8273,
+   "lon": -85.9599,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mombacho"
   },
   {
    "id": "Q528654",
@@ -182,22 +200,6 @@
    "partOf": null,
    "also": [],
    "cat": "Cosigüina"
-  },
-  {
-   "id": "Q1537774",
-   "name": "Volcán Mombacho",
-   "sl": 25,
-   "file": "Mombacho1.jpg",
-   "lat": 11.8273,
-   "lon": -85.9599,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mombacho"
   },
   {
    "id": "Q1345487",
@@ -266,6 +268,22 @@
    "cat": ""
   },
   {
+   "id": "Q3000329",
+   "name": "Apoyo Lagoon Natural Reserve",
+   "sl": 15,
+   "file": "Laguna de Apoyo.jpg",
+   "lat": 11.9132,
+   "lon": -86.0372,
+   "kind": "natural",
+   "types": [
+    "protected area"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Laguna de Apoyo"
+  },
+  {
    "id": "Q3018368",
    "name": "Reserva de la Biosfera Bosawás",
    "sl": 15,
@@ -282,20 +300,20 @@
    "cat": ""
   },
   {
-   "id": "Q3000329",
-   "name": "Apoyo Lagoon Natural Reserve",
+   "id": "Q1542099",
+   "name": "Old Cathedral of Managua",
    "sl": 14,
-   "file": "Laguna de Apoyo.jpg",
-   "lat": 11.9132,
-   "lon": -86.0372,
-   "kind": "natural",
+   "file": "Antigua catedral de Managua (cropped).jpg",
+   "lat": 12.1563,
+   "lon": -86.2713,
+   "kind": "built",
    "types": [
-    "protected area"
+    "cathedral"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Laguna de Apoyo"
+   "cat": "Old Cathedral of Managua"
   },
   {
    "id": "Q598724",
@@ -364,22 +382,6 @@
    "cat": "Estadio Nacional Dennis Martínez"
   },
   {
-   "id": "Q1542099",
-   "name": "Old Cathedral of Managua",
-   "sl": 12,
-   "file": "Antigua catedral de Managua (cropped).jpg",
-   "lat": 12.1563,
-   "lon": -86.2713,
-   "kind": "built",
-   "types": [
-    "cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Old Cathedral of Managua"
-  },
-  {
    "id": "Q919287",
    "name": "Cerro Rota",
    "sl": 11,
@@ -406,6 +408,22 @@
    "types": [
     "airport",
     "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
+   "id": "Q1369488",
+   "name": "Nicaragua National Football Stadium",
+   "sl": 10,
+   "file": "Nicaragua National Football Stadium.jpg",
+   "lat": 12.1092,
+   "lon": -86.2731,
+   "kind": "built",
+   "types": [
+    "association football venue"
    ],
    "whs": false,
    "partOf": null,
@@ -445,20 +463,20 @@
    "cat": "Fortress of the Immaculate Conception"
   },
   {
-   "id": "Q1369488",
-   "name": "Nicaragua National Football Stadium",
+   "id": "Q6825038",
+   "name": "Immaculate Conception Cathedral, Managua",
    "sl": 9,
-   "file": "Nicaragua National Football Stadium.jpg",
-   "lat": 12.1092,
-   "lon": -86.2731,
+   "file": "Managua Cathedral 2017.jpg",
+   "lat": 12.1326,
+   "lon": -86.266,
    "kind": "built",
    "types": [
-    "association football venue"
+    "cathedral"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": ""
+   "cat": "Immaculate Conception Cathedral, Managua"
   },
   {
    "id": "Q2091580",
@@ -491,22 +509,6 @@
    "partOf": null,
    "also": [],
    "cat": "Our Lady of the Assumption Cathedral in Granada, Nicaragua"
-  },
-  {
-   "id": "Q6825038",
-   "name": "Immaculate Conception Cathedral, Managua",
-   "sl": 8,
-   "file": "Managua Cathedral 2017.jpg",
-   "lat": 12.1326,
-   "lon": -86.266,
-   "kind": "built",
-   "types": [
-    "cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Immaculate Conception Cathedral, Managua"
   },
   {
    "id": "Q3649442",

@@ -21,7 +21,7 @@
   {
    "id": "Q332628",
    "name": "Lake Nyos",
-   "sl": 49,
+   "sl": 50,
    "file": "Nyos Lake correct.jpg",
    "lat": 6.4381,
    "lon": 10.2989,
@@ -73,8 +73,8 @@
   {
    "id": "Q898928",
    "name": "Douala International Airport",
-   "sl": 31,
-   "file": "Aéroport de Douala.jpg",
+   "sl": 33,
+   "file": "Aéroport international de Douala.jpg",
    "lat": 4.0058,
    "lon": 9.7194,
    "kind": "built",
@@ -108,7 +108,7 @@
   {
    "id": "Q1815584",
    "name": "Lobéké National Park",
-   "sl": 26,
+   "sl": 27,
    "file": "Buffle dans le Parc National de Lobéké.jpg",
    "lat": 2.25,
    "lon": 15.75,
@@ -127,7 +127,7 @@
   {
    "id": "Q1019469",
    "name": "Bénoué National Park",
-   "sl": 25,
+   "sl": 26,
    "file": "BénouéNP4.jpg",
    "lat": 8.3333,
    "lon": 13.8333,
@@ -198,12 +198,29 @@
    "lon": 11.5406,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
    "cat": "Paul Biya Stadium"
+  },
+  {
+   "id": "Q2161272",
+   "name": "Garoua International Airport",
+   "sl": 20,
+   "file": "Aéroport International Airport - panoramio (2).jpg",
+   "lat": 9.3358,
+   "lon": 13.37,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Garoua International Airport"
   },
   {
    "id": "Q27516338",
@@ -236,23 +253,6 @@
    "partOf": null,
    "also": [],
    "cat": "Bouba Njida National Park"
-  },
-  {
-   "id": "Q2161272",
-   "name": "Garoua International Airport",
-   "sl": 19,
-   "file": "Aéroport International Airport - panoramio (2).jpg",
-   "lat": 9.3358,
-   "lon": 13.37,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Garoua International Airport"
   },
   {
    "id": "Q1784847",
@@ -371,6 +371,22 @@
    "cat": "Lagdo Reservoir"
   },
   {
+   "id": "Q808581",
+   "name": "Lake Barombi Mbo",
+   "sl": 15,
+   "file": "Manengouba-Tombel.jpg",
+   "lat": 4.6614,
+   "lon": 9.4025,
+   "kind": "natural",
+   "types": [
+    "volcanic crater lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Barombi Mbo"
+  },
+  {
    "id": "Q16649585",
    "name": "Limbe Stadium",
    "sl": 15,
@@ -402,22 +418,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q808581",
-   "name": "Lake Barombi Mbo",
-   "sl": 14,
-   "file": "Manengouba-Tombel.jpg",
-   "lat": 4.6614,
-   "lon": 9.4025,
-   "kind": "natural",
-   "types": [
-    "volcanic crater lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Barombi Mbo"
   },
   {
    "id": "Q1115550",
@@ -617,6 +617,24 @@
    "cat": ""
   },
   {
+   "id": "Q6651058",
+   "name": "Little Mount Cameroon",
+   "sl": 9,
+   "file": "Little Mount Cameroon (Etinde).jpg",
+   "lat": 4.0731,
+   "lon": 9.1158,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "summit",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Etinde"
+  },
+  {
    "id": "Q15961646",
    "name": "Blackitude Museum",
    "sl": 8,
@@ -716,24 +734,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lamido Grand Mosque"
-  },
-  {
-   "id": "Q6651058",
-   "name": "Little Mount Cameroon",
-   "sl": 8,
-   "file": "Little Mount Cameroon (Etinde).jpg",
-   "lat": 4.0731,
-   "lon": 9.1158,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "summit",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Etinde"
   },
   {
    "id": "Q20971100",

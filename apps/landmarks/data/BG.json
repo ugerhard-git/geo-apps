@@ -40,7 +40,7 @@
   {
    "id": "Q651314",
    "name": "Pirin National Park",
-   "sl": 51,
+   "sl": 52,
    "file": "Bansko ski 2025 28.jpg",
    "lat": 41.6722,
    "lon": 23.4878,
@@ -56,7 +56,7 @@
   {
    "id": "Q276553",
    "name": "Boyana Church",
-   "sl": 49,
+   "sl": 50,
    "file": "Boyana Church 2 TB.JPG",
    "lat": 42.6447,
    "lon": 23.2662,
@@ -73,7 +73,7 @@
   {
    "id": "Q319296",
    "name": "Madara Rider",
-   "sl": 48,
+   "sl": 49,
    "file": "JEŹDZIEC Z MADARY.JPG",
    "lat": 43.2774,
    "lon": 27.1189,
@@ -83,6 +83,24 @@
    "partOf": null,
    "also": [],
    "cat": "Madara Rider"
+  },
+  {
+   "id": "Q127951",
+   "name": "Sofia Airport",
+   "sl": 47,
+   "file": "SA-06-NOvember-2015.jpg",
+   "lat": 42.695,
+   "lon": 23.4083,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sofia Airport"
   },
   {
    "id": "Q122082",
@@ -99,24 +117,6 @@
    "partOf": null,
    "also": [],
    "cat": "Srebarna Nature Reserve"
-  },
-  {
-   "id": "Q127951",
-   "name": "Sofia Airport",
-   "sl": 46,
-   "file": "SA-06-NOvember-2015.jpg",
-   "lat": 42.695,
-   "lon": 23.4083,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sofia Airport"
   },
   {
    "id": "Q503387",
@@ -187,7 +187,7 @@
   {
    "id": "Q1324587",
    "name": "Burgas Airport",
-   "sl": 38,
+   "sl": 39,
    "file": "Runway Burgas.JPG",
    "lat": 42.5703,
    "lon": 27.5153,
@@ -240,6 +240,23 @@
    "cat": "Friendship Bridge (Danube)"
   },
   {
+   "id": "Q1423410",
+   "name": "Varna Airport",
+   "sl": 35,
+   "file": "Varna Airport.jpg",
+   "lat": 43.2319,
+   "lon": 27.8253,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Varna Airport"
+  },
+  {
    "id": "Q790052",
    "name": "Banya Bashi Mosque",
    "sl": 34,
@@ -254,23 +271,6 @@
    "partOf": null,
    "also": [],
    "cat": "Banyabaşı Mosque"
-  },
-  {
-   "id": "Q1423410",
-   "name": "Varna Airport",
-   "sl": 34,
-   "file": "Varna Airport.jpg",
-   "lat": 43.2319,
-   "lon": 27.8253,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Varna Airport"
   },
   {
    "id": "Q1887045",
@@ -309,22 +309,6 @@
    "cat": "Vidin-Calafat Bridge"
   },
   {
-   "id": "Q2062471",
-   "name": "Pobiti Kamani",
-   "sl": 33,
-   "file": "Bosque de Piedra, provincia de Varna, Bulgaria, 2016-05-27, DD 73.jpg",
-   "lat": 43.2264,
-   "lon": 27.7067,
-   "kind": "natural",
-   "types": [
-    "IUCN category IV: Habitat/Species Management Area"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Pobiti kamani"
-  },
-  {
    "id": "Q1327903",
    "name": "Vasil Levski National Stadium",
    "sl": 33,
@@ -358,6 +342,22 @@
    "partOf": null,
    "also": [],
    "cat": "Vihren"
+  },
+  {
+   "id": "Q2062471",
+   "name": "Pobiti Kamani",
+   "sl": 32,
+   "file": "Bosque de Piedra, provincia de Varna, Bulgaria, 2016-05-27, DD 73.jpg",
+   "lat": 43.2264,
+   "lon": 27.7067,
+   "kind": "natural",
+   "types": [
+    "IUCN category IV: Habitat/Species Management Area"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Pobiti kamani"
   },
   {
    "id": "Q768480",
@@ -412,6 +412,38 @@
    "cat": "Magura Cave"
   },
   {
+   "id": "Q1370380",
+   "name": "Plovdiv Airport",
+   "sl": 29,
+   "file": "Plovdiv airport - New terminal building.jpg",
+   "lat": 42.0678,
+   "lon": 24.8508,
+   "kind": "built",
+   "types": [
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Plovdiv Airport"
+  },
+  {
+   "id": "Q1333807",
+   "name": "Shipka Pass",
+   "sl": 29,
+   "file": "99 Uitzicht vanuit Shipka.jpeg",
+   "lat": 42.7667,
+   "lon": 25.3167,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Shipka Pass"
+  },
+  {
    "id": "Q59893",
    "name": "Baba Vida",
    "sl": 28,
@@ -427,39 +459,6 @@
    "partOf": null,
    "also": [],
    "cat": "Baba Vida Fortress"
-  },
-  {
-   "id": "Q1370380",
-   "name": "Plovdiv Airport",
-   "sl": 28,
-   "file": "Plovdiv airport - New terminal building.jpg",
-   "lat": 42.0678,
-   "lon": 24.8508,
-   "kind": "built",
-   "types": [
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Plovdiv Airport"
-  },
-  {
-   "id": "Q3042478",
-   "name": "Belogradchik Rocks",
-   "sl": 27,
-   "file": "Червените Белоградчишки скали - Белоградчик.jpg",
-   "lat": 43.6208,
-   "lon": 22.685,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "natural monument"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Belogradchik Rocks"
   },
   {
    "id": "Q1142729",
@@ -495,6 +494,23 @@
    "cat": "Tsarevets"
   },
   {
+   "id": "Q3042478",
+   "name": "Belogradchik Rocks",
+   "sl": 26,
+   "file": "Червените Белоградчишки скали - Белоградчик.jpg",
+   "lat": 43.6208,
+   "lon": 22.685,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "natural monument"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Belogradchik Rocks"
+  },
+  {
    "id": "Q799313",
    "name": "Rozhen Observatory",
    "sl": 26,
@@ -509,6 +525,23 @@
    "partOf": null,
    "also": [],
    "cat": "Rozhen observatory"
+  },
+  {
+   "id": "Q602853",
+   "name": "Saint Sophia Church",
+   "sl": 26,
+   "file": "Basilica of Hagia Sofia, Bulgaria.jpg",
+   "lat": 42.6965,
+   "lon": 23.3315,
+   "kind": "built",
+   "types": [
+    "church building",
+    "Eastern Orthodox church building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Saint Sophia Church, Sofia"
   },
   {
    "id": "Q2915222",
@@ -544,23 +577,6 @@
    "partOf": null,
    "also": [],
    "cat": "National Archaeological Museum, Bulgaria"
-  },
-  {
-   "id": "Q602853",
-   "name": "Saint Sophia Church",
-   "sl": 25,
-   "file": "Basilica of Hagia Sofia, Bulgaria.jpg",
-   "lat": 42.6965,
-   "lon": 23.3315,
-   "kind": "built",
-   "types": [
-    "church building",
-    "Eastern Orthodox church building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Saint Sophia Church, Sofia"
   },
   {
    "id": "Q1291235",
@@ -914,7 +930,7 @@
   },
   {
    "id": "Q2095010",
-   "name": "Sofia railway station",
+   "name": "Sofia",
    "sl": 21,
    "file": "Sofia Railway Station 2026 3.jpg",
    "lat": 42.7121,
@@ -1031,6 +1047,22 @@
    "partOf": null,
    "also": [],
    "cat": "Emine"
+  },
+  {
+   "id": "Q2568141",
+   "name": "Gate of Trajan",
+   "sl": 19,
+   "file": "Крепост Траянови Врата - 2015-09-02.jpg",
+   "lat": 42.3561,
+   "lon": 23.9183,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Trayanovi vrata pass"
   },
   {
    "id": "Q2991256",
@@ -1317,40 +1349,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lions' Bridge, Sofia"
-  },
-  {
-   "id": "Q3269914",
-   "name": "National Palace of Culture",
-   "sl": 17,
-   "file": "National Palace of Culture (23997858848).jpg",
-   "lat": 42.6847,
-   "lon": 23.3189,
-   "kind": "built",
-   "types": [
-    "convention center",
-    "house of culture",
-    "performing arts center"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National Palace of Culture (Bulgaria)"
-  },
-  {
-   "id": "Q873892",
-   "name": "Russian Church, Sofia",
-   "sl": 17,
-   "file": "The Russian Church in Sofia.jpg",
-   "lat": 42.6957,
-   "lon": 23.3291,
-   "kind": "built",
-   "types": [
-    "Eastern Orthodox church building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Saint Nicholas Russian Church, Sofia"
   }
  ]
 }

@@ -49,7 +49,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Volcanoes in Samoa"
+   "cat": "Matavanu"
   },
   {
    "id": "Q5429369",
@@ -66,22 +66,6 @@
    "partOf": null,
    "also": [],
    "cat": "Fagali'i Airport"
-  },
-  {
-   "id": "Q18416912",
-   "name": "Immaculate Conception Cathedral, Apia",
-   "sl": 8,
-   "file": "Immaculate Conception Cathedral, Apia, 2026.jpg",
-   "lat": -13.8321,
-   "lon": -171.7665,
-   "kind": "built",
-   "types": [
-    "cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Apia Cathedral"
   }
  ]
 }

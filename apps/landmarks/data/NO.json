@@ -20,7 +20,7 @@
   {
    "id": "Q193989",
    "name": "Geirangerfjord",
-   "sl": 57,
+   "sl": 58,
    "file": "00 2269 Geiranger - Norway.jpg",
    "lat": 62.0944,
    "lon": 7.0806,
@@ -137,24 +137,6 @@
    "cat": "Beerenberg"
   },
   {
-   "id": "Q216035",
-   "name": "Halti",
-   "sl": 45,
-   "file": "Haltitunturi.jpg",
-   "lat": 69.3128,
-   "lon": 21.2856,
-   "kind": "natural",
-   "types": [
-    "fell"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "FI"
-   ],
-   "cat": "Halti"
-  },
-  {
    "id": "Q212209",
    "name": "Mjøsa",
    "sl": 45,
@@ -170,6 +152,24 @@
    "partOf": null,
    "also": [],
    "cat": "Mjøsa"
+  },
+  {
+   "id": "Q216035",
+   "name": "Halti",
+   "sl": 44,
+   "file": "Haltitunturi.jpg",
+   "lat": 69.3128,
+   "lon": 21.2856,
+   "kind": "natural",
+   "types": [
+    "fell"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "FI"
+   ],
+   "cat": "Halti"
   },
   {
    "id": "Q43280",
@@ -213,7 +213,7 @@
    "sl": 41,
    "file": "Die Nidaros Kathedrale in Trondheim. 05.jpg",
    "lat": 63.4269,
-   "lon": 10.3971,
+   "lon": 10.3969,
    "kind": "built",
    "types": [
     "cathedral",
@@ -399,7 +399,7 @@
   {
    "id": "Q619980",
    "name": "Bergen Airport",
-   "sl": 33,
+   "sl": 34,
    "file": "New Bergen Airport Flesland with old terminal in the background.jpg",
    "lat": 60.2936,
    "lon": 5.2181,
@@ -411,6 +411,24 @@
    "partOf": null,
    "also": [],
    "cat": "Bergen Airport, Flesland"
+  },
+  {
+   "id": "Q2413018",
+   "name": "Tromsø Airport",
+   "sl": 34,
+   "file": "Tromsø airport, Norway.jpg",
+   "lat": 69.6814,
+   "lon": 18.9178,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tromsø Airport"
   },
   {
    "id": "Q1063209",
@@ -445,24 +463,6 @@
    "partOf": null,
    "also": [],
    "cat": "Royal Palace, Oslo"
-  },
-  {
-   "id": "Q2413018",
-   "name": "Tromsø Airport",
-   "sl": 33,
-   "file": "Tromsø airport, Norway.jpg",
-   "lat": 69.6814,
-   "lon": 18.9178,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tromsø Airport"
   },
   {
    "id": "Q841491",
@@ -548,6 +548,22 @@
    "partOf": null,
    "also": [],
    "cat": "Lerkendal Stadion"
+  },
+  {
+   "id": "Q955861",
+   "name": "Rondane National Park",
+   "sl": 31,
+   "file": "DigerMidtHøgrondenFromVeslesmeden.jpg",
+   "lat": 61.8333,
+   "lon": 9.8333,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Rondane nasjonalpark"
   },
   {
    "id": "Q279579",
@@ -648,22 +664,6 @@
    "cat": "Newtontoppen"
   },
   {
-   "id": "Q955861",
-   "name": "Rondane National Park",
-   "sl": 30,
-   "file": "DigerMidtHøgrondenFromVeslesmeden.jpg",
-   "lat": 61.8333,
-   "lon": 9.8333,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Rondane nasjonalpark"
-  },
-  {
    "id": "Q38339",
    "name": "Seven Sisters waterfall",
    "sl": 30,
@@ -679,6 +679,22 @@
    "partOf": null,
    "also": [],
    "cat": "De syv søstrene"
+  },
+  {
+   "id": "Q1355258",
+   "name": "Stavanger Airport",
+   "sl": 30,
+   "file": "Sola lufthavn.jpg",
+   "lat": 58.8767,
+   "lon": 5.6378,
+   "kind": "built",
+   "types": [
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Stavanger Airport, Sola"
   },
   {
    "id": "Q384858",
@@ -761,20 +777,22 @@
    "cat": "Randsfjorden"
   },
   {
-   "id": "Q1355258",
-   "name": "Stavanger Airport",
+   "id": "Q957105",
+   "name": "Sandefjord Airport",
    "sl": 29,
-   "file": "Sola lufthavn.jpg",
-   "lat": 58.8767,
-   "lon": 5.6378,
+   "file": "Sandefjord Airport, Torp.JPG",
+   "lat": 59.1867,
+   "lon": 10.2586,
    "kind": "built",
    "types": [
+    "airport",
+    "commercial traffic aerodrome",
     "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Stavanger Airport, Sola"
+   "cat": "Sandefjord Airport, Torp"
   },
   {
    "id": "Q680291",
@@ -793,22 +811,37 @@
    "cat": "Ullevaal Stadion"
   },
   {
-   "id": "Q957105",
-   "name": "Sandefjord Airport",
+   "id": "Q1020241",
+   "name": "Børgefjell National Park",
    "sl": 28,
-   "file": "Sandefjord Airport, Torp.JPG",
-   "lat": 59.1867,
-   "lon": 10.2586,
-   "kind": "built",
+   "file": "Jetnamsklumpen.jpg",
+   "lat": 65.1833,
+   "lon": 13.9,
+   "kind": "natural",
    "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
+    "national park"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Sandefjord Airport, Torp"
+   "cat": "Børgefjell"
+  },
+  {
+   "id": "Q1352298",
+   "name": "Røssvatnet",
+   "sl": 28,
+   "file": "Røssvatnet with Dårtindan & Lukttinden, 2011 June.jpg",
+   "lat": 65.7841,
+   "lon": 14.0083,
+   "kind": "both",
+   "types": [
+    "lake",
+    "reservoir"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Røssvatnet"
   },
   {
    "id": "Q1512593",
@@ -825,6 +858,23 @@
    "partOf": null,
    "also": [],
    "cat": "Trolltunga"
+  },
+  {
+   "id": "Q729886",
+   "name": "Trondheim Airport",
+   "sl": 28,
+   "file": "Vaernes terminal.jpg",
+   "lat": 63.4575,
+   "lon": 10.9242,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Trondheim Airport, Værnes"
   },
   {
    "id": "Q1753121",
@@ -859,12 +909,28 @@
    "cat": "Vigelandsanlegget"
   },
   {
-   "id": "Q1020241",
-   "name": "Børgefjell National Park",
+   "id": "Q39164",
+   "name": "Bodø Airport",
    "sl": 27,
-   "file": "Jetnamsklumpen.jpg",
-   "lat": 65.1833,
-   "lon": 13.9,
+   "file": "Bodø lufthavn.jpg",
+   "lat": 67.2692,
+   "lon": 14.3653,
+   "kind": "built",
+   "types": [
+    "airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bodø Airport"
+  },
+  {
+   "id": "Q1109724",
+   "name": "Dovrefjell–Sunndalsfjella National Park",
+   "sl": 27,
+   "file": "Snohetta.jpg",
+   "lat": 62.3967,
+   "lon": 9.1731,
    "kind": "natural",
    "types": [
     "national park"
@@ -872,7 +938,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Børgefjell"
+   "cat": "Dovrefjell-Sunndalsfjella National Park"
   },
   {
    "id": "Q941250",
@@ -909,21 +975,21 @@
    "cat": "Nasjonalmuseet for kunst, arkitektur og design"
   },
   {
-   "id": "Q1352298",
-   "name": "Røssvatnet",
+   "id": "Q941120",
+   "name": "Nobel Peace Center",
    "sl": 27,
-   "file": "Røssvatnet with Dårtindan & Lukttinden, 2011 June.jpg",
-   "lat": 65.7841,
-   "lon": 14.0083,
-   "kind": "both",
+   "file": "Centro Nobel Paz.jpg",
+   "lat": 59.9116,
+   "lon": 10.7302,
+   "kind": "built",
    "types": [
-    "lake",
-    "reservoir"
+    "museum",
+    "nonprofit organization"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Røssvatnet"
+   "cat": "Nobel Peace Center"
   },
   {
    "id": "Q1139153",
@@ -946,12 +1012,12 @@
    "cat": "Tripoint Norway Sweden Finland"
   },
   {
-   "id": "Q729886",
-   "name": "Trondheim Airport",
-   "sl": 27,
-   "file": "Vaernes terminal.jpg",
-   "lat": 63.4575,
-   "lon": 10.9242,
+   "id": "Q175897",
+   "name": "Ålesund Airport, Vigra",
+   "sl": 26,
+   "file": "Alesund-lufthavn.jpg",
+   "lat": 62.5625,
+   "lon": 6.1197,
    "kind": "built",
    "types": [
     "airport",
@@ -960,7 +1026,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Trondheim Airport, Værnes"
+   "cat": "Ålesund Airport, Vigra"
   },
   {
    "id": "Q1430778",
@@ -978,38 +1044,6 @@
    "partOf": null,
    "also": [],
    "cat": "Alta Airport"
-  },
-  {
-   "id": "Q39164",
-   "name": "Bodø Airport",
-   "sl": 26,
-   "file": "Bodø lufthavn.jpg",
-   "lat": 67.2692,
-   "lon": 14.3653,
-   "kind": "built",
-   "types": [
-    "airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bodø Airport"
-  },
-  {
-   "id": "Q1109724",
-   "name": "Dovrefjell–Sunndalsfjella National Park",
-   "sl": 26,
-   "file": "Snohetta.jpg",
-   "lat": 62.3967,
-   "lon": 9.1731,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Dovrefjell-Sunndalsfjella National Park"
   },
   {
    "id": "Q852020",
@@ -1044,21 +1078,21 @@
    "cat": "Lysefjorden"
   },
   {
-   "id": "Q941120",
-   "name": "Nobel Peace Center",
+   "id": "Q1618505",
+   "name": "Molde Airport",
    "sl": 26,
-   "file": "Centro Nobel Paz.jpg",
-   "lat": 59.9116,
-   "lon": 10.7302,
+   "file": "Molde Airport.jpg",
+   "lat": 62.7447,
+   "lon": 7.2625,
    "kind": "built",
    "types": [
-    "museum",
-    "nonprofit organization"
+    "airport",
+    "commercial traffic aerodrome"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Nobel Peace Center"
+   "cat": "Molde Airport, Årø"
   },
   {
    "id": "Q961220",
@@ -1092,23 +1126,6 @@
    "partOf": null,
    "also": [],
    "cat": "Vinnufossen"
-  },
-  {
-   "id": "Q175897",
-   "name": "Ålesund Airport, Vigra",
-   "sl": 25,
-   "file": "Alesund-lufthavn.jpg",
-   "lat": 62.5625,
-   "lon": 6.1197,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ålesund Airport, Vigra"
   },
   {
    "id": "Q225004",
@@ -1209,6 +1226,39 @@
    "cat": "Gudbrandsdalen"
   },
   {
+   "id": "Q1140044",
+   "name": "Hardangervidda National Park",
+   "sl": 25,
+   "file": "Hardangerviddaflora.jpg",
+   "lat": 60.1333,
+   "lon": 7.5,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Hardangervidda"
+  },
+  {
+   "id": "Q1431455",
+   "name": "Harstad/Narvik Airport",
+   "sl": 25,
+   "file": "Harstad, Troms fylke, Nord Norge (12267584645).jpg",
+   "lat": 68.4889,
+   "lon": 16.6783,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Harstad/Narvik Airport, Evenes"
+  },
+  {
    "id": "Q1415972",
    "name": "Kon-Tiki Museum",
    "sl": 25,
@@ -1226,21 +1276,22 @@
    "cat": "Kon-Tiki Museum"
   },
   {
-   "id": "Q1618505",
-   "name": "Molde Airport",
+   "id": "Q1431790",
+   "name": "Kristiansand Airport, Kjevik",
    "sl": 25,
-   "file": "Molde Airport.jpg",
-   "lat": 62.7447,
-   "lon": 7.2625,
+   "file": "Kristiansand lufthavn, Kjevik 2013.JPG",
+   "lat": 58.2039,
+   "lon": 8.085,
    "kind": "built",
    "types": [
     "airport",
-    "commercial traffic aerodrome"
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Molde Airport, Årø"
+   "cat": "Kristiansand Airport, Kjevik"
   },
   {
    "id": "Q38588",
@@ -1289,56 +1340,6 @@
    "partOf": null,
    "also": [],
    "cat": "Ånderdalen nasjonalpark"
-  },
-  {
-   "id": "Q940402",
-   "name": "Finnmarksvidda",
-   "sl": 24,
-   "file": "SUC50562.JPG",
-   "lat": 69.3167,
-   "lon": 23.8167,
-   "kind": "natural",
-   "types": [
-    "plateau",
-    "vidde"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Finnmarksvidda"
-  },
-  {
-   "id": "Q1140044",
-   "name": "Hardangervidda National Park",
-   "sl": 24,
-   "file": "Hardangerviddaflora.jpg",
-   "lat": 60.1333,
-   "lon": 7.5,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Hardangervidda"
-  },
-  {
-   "id": "Q1431455",
-   "name": "Harstad/Narvik Airport",
-   "sl": 24,
-   "file": "Harstad, Troms fylke, Nord Norge (12267584645).jpg",
-   "lat": 68.4889,
-   "lon": 16.6783,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Harstad/Narvik Airport, Evenes"
   }
  ]
 }

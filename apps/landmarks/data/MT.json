@@ -39,6 +39,24 @@
    "cat": "Hypogeum of Ħal-Saflieni"
   },
   {
+   "id": "Q672289",
+   "name": "Malta International Airport",
+   "sl": 46,
+   "file": "Malta International Airport from tarmac.JPG",
+   "lat": 35.8575,
+   "lon": 14.4775,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Malta International Airport"
+  },
+  {
    "id": "Q753383",
    "name": "Megalithic Temples of Malta",
    "sl": 46,
@@ -54,24 +72,6 @@
    "partOf": null,
    "also": [],
    "cat": "Megalithic Temples of Malta"
-  },
-  {
-   "id": "Q672289",
-   "name": "Malta International Airport",
-   "sl": 45,
-   "file": "Malta International Airport from tarmac.JPG",
-   "lat": 35.8575,
-   "lon": 14.4775,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Malta International Airport"
   },
   {
    "id": "Q794354",
@@ -231,6 +231,22 @@
    "cat": "Grandmaster's Palace"
   },
   {
+   "id": "Q2499012",
+   "name": "Auberge de Castille",
+   "sl": 26,
+   "file": "Auberge de Castille, Valletta 001.jpg",
+   "lat": 35.8958,
+   "lon": 14.5114,
+   "kind": "built",
+   "types": [
+    "auberge"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Auberge de Castille (Valletta)"
+  },
+  {
    "id": "Q2044535",
    "name": "City Gate",
    "sl": 26,
@@ -262,22 +278,6 @@
    "partOf": null,
    "also": [],
    "cat": "St. Paul's Cathedral, Mdina"
-  },
-  {
-   "id": "Q2499012",
-   "name": "Auberge de Castille",
-   "sl": 25,
-   "file": "Auberge de Castille, Valletta 001.jpg",
-   "lat": 35.8958,
-   "lon": 14.5114,
-   "kind": "built",
-   "types": [
-    "auberge"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Auberge de Castille (Valletta)"
   },
   {
    "id": "Q19401632",
@@ -354,6 +354,7 @@
    "lon": 14.5186,
    "kind": "built",
    "types": [
+    "military museum",
     "star fort"
    ],
    "whs": false,
@@ -376,6 +377,22 @@
    "partOf": null,
    "also": [],
    "cat": "Church of Our Lady of Victory (Valletta)"
+  },
+  {
+   "id": "Q19882533",
+   "name": "Parliament House",
+   "sl": 22,
+   "file": "Parlimentmalta34.jpg",
+   "lat": 35.8961,
+   "lon": 14.5097,
+   "kind": "built",
+   "types": [
+    "building of public administration"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Parliament House (Malta)"
   },
   {
    "id": "Q991637",
@@ -412,22 +429,6 @@
    "partOf": null,
    "also": [],
    "cat": "Cittadella (Gozo)"
-  },
-  {
-   "id": "Q19882533",
-   "name": "Parliament House",
-   "sl": 21,
-   "file": "Parlimentmalta34.jpg",
-   "lat": 35.8961,
-   "lon": 14.5097,
-   "kind": "built",
-   "types": [
-    "building of public administration"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Parliament House (Malta)"
   },
   {
    "id": "Q1859009",
@@ -587,6 +588,23 @@
    "cat": "Skorba Temples"
   },
   {
+   "id": "Q1639436",
+   "name": "Dwejra Inland Sea",
+   "sl": 17,
+   "file": "Dwejra Inland Sea Tunnel 1.jpg",
+   "lat": 36.0537,
+   "lon": 14.1912,
+   "kind": "natural",
+   "types": [
+    "lagoon",
+    "natural arch"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Inland Sea, Gozo"
+  },
+  {
    "id": "Q2898298",
    "name": "National Museum of Archaeology",
    "sl": 17,
@@ -639,23 +657,6 @@
    "partOf": null,
    "also": [],
    "cat": "Verdala Palace"
-  },
-  {
-   "id": "Q1639436",
-   "name": "Dwejra Inland Sea",
-   "sl": 16,
-   "file": "Dwejra Inland Sea Tunnel 1.jpg",
-   "lat": 36.0537,
-   "lon": 14.1912,
-   "kind": "natural",
-   "types": [
-    "lagoon",
-    "natural arch"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Inland Sea, Gozo"
   },
   {
    "id": "Q576800",
@@ -736,7 +737,7 @@
    "lon": 14.5643,
    "kind": "built",
    "types": [
-    "tower"
+    "coastal tower"
    ],
    "whs": false,
    "partOf": null,
@@ -818,7 +819,7 @@
    "lon": 14.4541,
    "kind": "built",
    "types": [
-    "fortification"
+    "defense line"
    ],
    "whs": false,
    "partOf": null,
@@ -866,7 +867,7 @@
    "lon": 14.3425,
    "kind": "built",
    "types": [
-    "tower"
+    "coastal tower"
    ],
    "whs": false,
    "partOf": null,

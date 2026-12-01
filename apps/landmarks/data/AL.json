@@ -836,6 +836,23 @@
    "cat": "Spaç Prison"
   },
   {
+   "id": "Q2474224",
+   "name": "Tirana Clock Tower",
+   "sl": 19,
+   "file": "Tirana - Clock Tower (by Pudelek).JPG",
+   "lat": 41.3277,
+   "lon": 19.8196,
+   "kind": "built",
+   "types": [
+    "clock tower",
+    "historic site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tirana Clock Tower"
+  },
+  {
    "id": "Q65349",
    "name": "Bashtovë Fortress",
    "sl": 18,
@@ -985,6 +1002,23 @@
    "cat": "Resurrection of Christ Orthodox Cathedral of Tirana"
   },
   {
+   "id": "Q1796350",
+   "name": "Royal Tombs of Selca e Poshtme",
+   "sl": 18,
+   "file": "Selca e Poshtme Tombs1-3.jpg",
+   "lat": 40.9905,
+   "lon": 20.5187,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "cemetery"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tombs of Selca e Poshtme"
+  },
+  {
    "id": "Q1630016",
    "name": "Tanners' Bridge",
    "sl": 18,
@@ -1002,23 +1036,6 @@
    "partOf": null,
    "also": [],
    "cat": "Tanner's Bridge, Tirana"
-  },
-  {
-   "id": "Q2474224",
-   "name": "Tirana Clock Tower",
-   "sl": 18,
-   "file": "Tirana - Clock Tower (by Pudelek).JPG",
-   "lat": 41.3277,
-   "lon": 19.8196,
-   "kind": "built",
-   "types": [
-    "clock tower",
-    "historic site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tirana Clock Tower"
   },
   {
    "id": "Q13040753",
@@ -1092,7 +1109,7 @@
   },
   {
    "id": "Q1580877",
-   "name": "Palace of Culture of Tirana",
+   "name": "Palace of Culture",
    "sl": 17,
    "file": "Palacio de Cultura, Tirana, Albania, 2014-04-17, DD 11.JPG",
    "lat": 41.3288,
@@ -1125,23 +1142,6 @@
     "XK"
    ],
    "cat": "Pashtrik"
-  },
-  {
-   "id": "Q1796350",
-   "name": "Royal Tombs of Selca e Poshtme",
-   "sl": 17,
-   "file": "Selca e Poshtme Tombs1-3.jpg",
-   "lat": 40.9905,
-   "lon": 20.5187,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "cemetery"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tombs of Selca e Poshtme"
   },
   {
    "id": "Q609021",

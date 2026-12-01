@@ -157,7 +157,7 @@
   {
    "id": "Q1148353",
    "name": "Museum of Islamic Art",
-   "sl": 27,
+   "sl": 28,
    "file": "IslamicArtMuseumDohaSkyline.jpg",
    "lat": 25.295,
    "lon": 51.5393,
@@ -204,22 +204,6 @@
    "cat": "Jassim Bin Hamad Stadium"
   },
   {
-   "id": "Q3084218",
-   "name": "National Museum of Qatar",
-   "sl": 24,
-   "file": "Nmoq.jpg",
-   "lat": 25.2868,
-   "lon": 51.5497,
-   "kind": "built",
-   "types": [
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National Museum of Qatar"
-  },
-  {
    "id": "Q6181753",
    "name": "Lekhwiya Sports Stadium",
    "sl": 23,
@@ -234,6 +218,22 @@
    "partOf": null,
    "also": [],
    "cat": "Abdullah bin Khalifa Stadium"
+  },
+  {
+   "id": "Q3084218",
+   "name": "National Museum of Qatar",
+   "sl": 23,
+   "file": "Nmoq.jpg",
+   "lat": 25.2868,
+   "lon": 51.5497,
+   "kind": "built",
+   "types": [
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "National Museum of Qatar"
   },
   {
    "id": "Q428177",
@@ -341,7 +341,7 @@
    "lon": 51.4926,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -478,6 +478,22 @@
    "cat": "Doha Corniche"
   },
   {
+   "id": "Q1908321",
+   "name": "Mathaf",
+   "sl": 13,
+   "file": "Steve Sabella Mathaf.jpg",
+   "lat": 25.3106,
+   "lon": 51.4197,
+   "kind": "built",
+   "types": [
+    "art museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mathaf: Arab Museum of Modern Art"
+  },
+  {
    "id": "Q20313129",
    "name": "Al Khor Islands",
    "sl": 12,
@@ -492,22 +508,6 @@
    "partOf": null,
    "also": [],
    "cat": "Al Khor Island"
-  },
-  {
-   "id": "Q1908321",
-   "name": "Mathaf",
-   "sl": 12,
-   "file": "Steve Sabella Mathaf.jpg",
-   "lat": 25.3106,
-   "lon": 51.4197,
-   "kind": "built",
-   "types": [
-    "art museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mathaf: Arab Museum of Modern Art"
   },
   {
    "id": "Q30754661",

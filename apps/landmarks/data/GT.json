@@ -10,6 +10,7 @@
    "lon": -89.6236,
    "kind": "built",
    "types": [
+    "ancient city",
     "archaeological site"
    ],
    "whs": true,
@@ -55,7 +56,7 @@
   },
   {
    "id": "Q273276",
-   "name": "Lago de Atitlán",
+   "name": "Lake Atitlán",
    "sl": 41,
    "file": "Lago de Atitlan seen from orbit.jpg",
    "lat": 14.7,
@@ -581,8 +582,8 @@
    "name": "Cancuén",
    "sl": 18,
    "file": "Cancuenpanel3.jpg",
-   "lat": 16.0142,
-   "lon": -90.039,
+   "lat": 16.0167,
+   "lon": -90.05,
    "kind": "built",
    "types": [
     "archaeological site"
@@ -823,6 +824,22 @@
    "cat": "Laguna Petexbatún"
   },
   {
+   "id": "Q1753887",
+   "name": "Torre del Reformador",
+   "sl": 15,
+   "file": "LaTorreDelReformador2.jpg",
+   "lat": 14.613,
+   "lon": -90.5168,
+   "kind": "built",
+   "types": [
+    "built structure"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Torre del Reformador, Guatemala"
+  },
+  {
    "id": "Q1324484",
    "name": "El Pilar",
    "sl": 14,
@@ -894,22 +911,6 @@
    "cat": "Motul de San José"
   },
   {
-   "id": "Q1753887",
-   "name": "Torre del Reformador",
-   "sl": 14,
-   "file": "LaTorreDelReformador2.jpg",
-   "lat": 14.613,
-   "lon": -90.5168,
-   "kind": "built",
-   "types": [
-    "built structure"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Torre del Reformador, Guatemala"
-  },
-  {
    "id": "Q672368",
    "name": "Castillo de San Felipe de Lara",
    "sl": 13,
@@ -924,6 +925,22 @@
    "partOf": null,
    "also": [],
    "cat": "Castillo de San Felipe de Lara"
+  },
+  {
+   "id": "Q2942341",
+   "name": "Cathedral of Guatemala City",
+   "sl": 13,
+   "file": "CatedralGuatemala.jpg",
+   "lat": 14.6417,
+   "lon": -90.512,
+   "kind": "built",
+   "types": [
+    "Catholic cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Catedral de Guatemala"
   },
   {
    "id": "Q1410761",
@@ -1011,22 +1028,6 @@
    "partOf": null,
    "also": [],
    "cat": "Altar de Sacrificios"
-  },
-  {
-   "id": "Q2942341",
-   "name": "Cathedral of Guatemala City",
-   "sl": 12,
-   "file": "CatedralGuatemala.jpg",
-   "lat": 14.6417,
-   "lon": -90.512,
-   "kind": "built",
-   "types": [
-    "Catholic cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Catedral de Guatemala"
   },
   {
    "id": "Q2885449",
@@ -1238,6 +1239,39 @@
    "cat": "Tamarindito"
   },
   {
+   "id": "Q4002533",
+   "name": "Ucanal",
+   "sl": 11,
+   "file": "Carved altar at Maya site of Caracol, Belize, showing captives from Bital and Ucanal.jpg",
+   "lat": 16.8667,
+   "lon": -89.35,
+   "kind": "built",
+   "types": [
+    "archaeological site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ucanal"
+  },
+  {
+   "id": "Q5031651",
+   "name": "Candelaria Caves",
+   "sl": 10,
+   "file": "CuevasCandelaria1.JPG",
+   "lat": 15.8662,
+   "lon": -90.0434,
+   "kind": "natural",
+   "types": [
+    "cave",
+    "national park of Guatemala"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Candelaria Caves"
+  },
+  {
    "id": "Q4515807",
    "name": "Chicabal",
    "sl": 10,
@@ -1284,39 +1318,6 @@
    "partOf": null,
    "also": [],
    "cat": "Laguna de Ayarza"
-  },
-  {
-   "id": "Q14474061",
-   "name": "Puerto Quetzal",
-   "sl": 10,
-   "file": "Puerto Quetzal and Volcano Fuego.jpg",
-   "lat": 13.9206,
-   "lon": -90.7878,
-   "kind": "both",
-   "types": [
-    "port"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Puerto Quetzal"
-  },
-  {
-   "id": "Q6063031",
-   "name": "Tikal National Park",
-   "sl": 10,
-   "file": "Parque Tikal Guatemala 2019.jpg",
-   "lat": 17.2167,
-   "lon": -89.6167,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "national park of Guatemala"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Tikal National Park"
   }
  ]
 }

@@ -20,7 +20,7 @@
   {
    "id": "Q494869",
    "name": "Barlavento Islands",
-   "sl": 34,
+   "sl": 35,
    "file": "Satellite image of Cape Verde in December 2002.jpg",
    "lat": 16.5833,
    "lon": -24.3333,
@@ -38,7 +38,7 @@
   {
    "id": "Q500453",
    "name": "Sotavento Islands",
-   "sl": 32,
+   "sl": 33,
    "file": "Satellite image of Cape Verde in December 2002.jpg",
    "lat": 15,
    "lon": -24,
@@ -74,7 +74,7 @@
   {
    "id": "Q1191196",
    "name": "Praia International Airport",
-   "sl": 28,
+   "sl": 30,
    "file": "Praia International Airport.jpg",
    "lat": 14.9411,
    "lon": -23.4847,
@@ -87,6 +87,24 @@
    "partOf": null,
    "also": [],
    "cat": "Praia International Airport"
+  },
+  {
+   "id": "Q1430965",
+   "name": "Aristides Pereira International Airport",
+   "sl": 24,
+   "file": "Aeroporto-Internacional-Aristides-Pereira-Terminal-2012.JPG",
+   "lat": 16.1372,
+   "lon": -22.8886,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Rabil Airport"
   },
   {
    "id": "Q674514",
@@ -105,24 +123,6 @@
    "partOf": null,
    "also": [],
    "cat": "Cesária Évora Airport"
-  },
-  {
-   "id": "Q1430965",
-   "name": "Aristides Pereira International Airport",
-   "sl": 22,
-   "file": "Aeroporto-Internacional-Aristides-Pereira-Terminal-2012.JPG",
-   "lat": 16.1372,
-   "lon": -22.8886,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Rabil Airport"
   },
   {
    "id": "Q1953794",
@@ -216,7 +216,7 @@
    "lon": -23.5307,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -323,6 +323,22 @@
    "cat": "Dona Maria Pia Lighthouse"
   },
   {
+   "id": "Q3321728",
+   "name": "Monte Cara",
+   "sl": 10,
+   "file": "Mindelo-MontCara2000.jpg",
+   "lat": 16.875,
+   "lon": -25.0375,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Monte Cara"
+  },
+  {
    "id": "Q484829",
    "name": "Monte Estância",
    "sl": 10,
@@ -385,22 +401,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q3321728",
-   "name": "Monte Cara",
-   "sl": 9,
-   "file": "Mindelo-MontCara2000.jpg",
-   "lat": 16.875,
-   "lon": -25.0375,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Monte Cara"
   },
   {
    "id": "Q3322536",

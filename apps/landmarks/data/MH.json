@@ -39,7 +39,7 @@
   {
    "id": "Q700138",
    "name": "Bokak Atoll",
-   "sl": 26,
+   "sl": 27,
    "file": "Bokak Atoll.png",
    "lat": 14.5333,
    "lon": 169,
@@ -57,7 +57,7 @@
   {
    "id": "Q650373",
    "name": "Marshall Islands International Airport",
-   "sl": 26,
+   "sl": 27,
    "file": "Majuro (40325973).jpg",
    "lat": 7.0688,
    "lon": 171.2828,
@@ -215,6 +215,22 @@
    "cat": "Toke Atoll"
   },
   {
+   "id": "Q697812",
+   "name": "Bikar Atoll",
+   "sl": 22,
+   "file": "Bikar Atoll Large.jpg",
+   "lat": 12.2333,
+   "lon": 170.1333,
+   "kind": "natural",
+   "types": [
+    "atoll"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bikar Atoll"
+  },
+  {
    "id": "Q697802",
    "name": "Ujae Atoll",
    "sl": 22,
@@ -231,22 +247,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q697812",
-   "name": "Bikar Atoll",
-   "sl": 21,
-   "file": "Bikar Atoll Large.jpg",
-   "lat": 12.2333,
-   "lon": 170.1333,
-   "kind": "natural",
-   "types": [
-    "atoll"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bikar Atoll"
   },
   {
    "id": "Q703618",

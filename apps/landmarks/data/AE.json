@@ -20,7 +20,7 @@
   },
   {
    "id": "Q62939",
-   "name": "Burj al-Arab",
+   "name": "Jumeirah Burj Al Arab",
    "sl": 78,
    "file": "Burj Al Arab and Jumeirah Beach (9601659067).jpg",
    "lat": 25.1414,
@@ -405,7 +405,7 @@
    "sl": 27,
    "file": "Ahmed Abdul Rahim Al Attar Tower Under Construction on 7 March 2008.jpg",
    "lat": 25.2125,
-   "lon": 55.2772,
+   "lon": 55.2768,
    "kind": "built",
    "types": [
     "hotel"
@@ -414,6 +414,22 @@
    "partOf": null,
    "also": [],
    "cat": "Ahmed Abdul Rahim Al Attar Tower"
+  },
+  {
+   "id": "Q1470076",
+   "name": "HHHR Tower",
+   "sl": 27,
+   "file": "H.H.H. Tower Under Construction on 28 December 2007.jpg",
+   "lat": 25.2211,
+   "lon": 55.2808,
+   "kind": "built",
+   "types": [
+    "skyscraper"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "HHHR Tower"
   },
   {
    "id": "Q283849",
@@ -457,7 +473,7 @@
    "lon": 54.4536,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "stadium"
    ],
    "whs": false,
@@ -532,28 +548,12 @@
    "cat": "Ferrari World"
   },
   {
-   "id": "Q1470076",
-   "name": "HHHR Tower",
-   "sl": 26,
-   "file": "H.H.H. Tower Under Construction on 28 December 2007.jpg",
-   "lat": 25.2211,
-   "lon": 55.2808,
-   "kind": "built",
-   "types": [
-    "skyscraper"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "HHHR Tower"
-  },
-  {
    "id": "Q1244144",
    "name": "JW Marriott Marquis Dubai",
    "sl": 26,
    "file": "Зимний Дубаи - panoramio.jpg",
-   "lat": 25.1853,
-   "lon": 55.2585,
+   "lat": 25.1857,
+   "lon": 55.2581,
    "kind": "built",
    "types": [
     "hotel",
@@ -792,7 +792,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Millennium Tower (Wrocław)"
+   "cat": ""
   },
   {
    "id": "Q22948398",
@@ -828,22 +828,36 @@
    "cat": ""
   },
   {
-   "id": "Q1972281",
-   "name": "Dubai Islands",
+   "id": "Q1332229",
+   "name": "Emirates Towers",
    "sl": 21,
-   "file": "Palm Deira on 1 May 2007.jpg",
-   "lat": 25.313,
-   "lon": 55.3103,
-   "kind": "both",
+   "file": "Emirates towers.jpg",
+   "lat": 25.2176,
+   "lon": 55.2831,
+   "kind": "built",
    "types": [
-    "artificial island",
-    "island group",
-    "urban development project"
+    "building complex"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Palm Deira"
+   "cat": "Emirates Towers"
+  },
+  {
+   "id": "Q1371570",
+   "name": "Etihad Towers",
+   "sl": 21,
+   "file": "- Abu Dhabi 2013 - panoramio.jpg",
+   "lat": 24.4593,
+   "lon": 54.3213,
+   "kind": "built",
+   "types": [
+    "building complex"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Etihad Towers"
   },
   {
    "id": "Q1261870",
@@ -862,6 +876,24 @@
     "OM"
    ],
    "cat": "Jebel Hafeet"
+  },
+  {
+   "id": "Q1972281",
+   "name": "Palm Deira",
+   "sl": 21,
+   "file": "Palm Deira on 1 May 2007.jpg",
+   "lat": 25.313,
+   "lon": 55.3103,
+   "kind": "both",
+   "types": [
+    "artificial island",
+    "island group",
+    "urban development project"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Palm Deira"
   },
   {
    "id": "Q509588",
@@ -888,7 +920,7 @@
    "lon": 55.3606,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "stadium"
    ],
    "whs": false,
@@ -928,6 +960,23 @@
    "partOf": null,
    "also": [],
    "cat": "Al Dhafra Air Base"
+  },
+  {
+   "id": "Q6172505",
+   "name": "Jabal Al Fayah",
+   "sl": 20,
+   "file": "Jebel Faya.jpg",
+   "lat": 25.1114,
+   "lon": 55.839,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "hill"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Jabal Al-Fayah"
   },
   {
    "id": "Q647585",
@@ -971,12 +1020,28 @@
    "lon": 55.3131,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q910493",
+   "name": "Dubai Sports City",
+   "sl": 19,
+   "file": "Dubai Sports City on 1 May 2007 Pict 2.jpg",
+   "lat": 25.0469,
+   "lon": 55.2192,
+   "kind": "built",
+   "types": [
+    "building complex"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Dubai Sports City"
   },
   {
    "id": "Q25002",
@@ -1010,23 +1075,6 @@
    "partOf": null,
    "also": [],
    "cat": "Guggenheim Abu Dhabi"
-  },
-  {
-   "id": "Q6172505",
-   "name": "Jabal Al Fayah",
-   "sl": 19,
-   "file": "Jebel Faya.jpg",
-   "lat": 25.1114,
-   "lon": 55.839,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "hill"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Jabal Al-Fayah"
   },
   {
    "id": "Q575128",
@@ -1094,6 +1142,22 @@
    "cat": "The Landmark (Abu Dhabi)"
   },
   {
+   "id": "Q2538723",
+   "name": "Wadi Wurayah",
+   "sl": 18,
+   "file": "Wadi Wurayah - Lower course, just before the dam - 1.jpg",
+   "lat": 25.4226,
+   "lon": 56.3635,
+   "kind": "natural",
+   "types": [
+    "wadi"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Wadi Wurayah"
+  },
+  {
    "id": "Q18066085",
    "name": "Sheikh Zayed Road",
    "sl": 17,
@@ -1126,22 +1190,6 @@
    "partOf": null,
    "also": [],
    "cat": "Dubai Tower"
-  },
-  {
-   "id": "Q2538723",
-   "name": "Wadi Wurayah",
-   "sl": 17,
-   "file": "Wadi Wurayah - Lower course, just before the dam - 1.jpg",
-   "lat": 25.4226,
-   "lon": 56.3635,
-   "kind": "natural",
-   "types": [
-    "wadi"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Wadi Wurayah"
   },
   {
    "id": "Q1069161",
@@ -1272,55 +1320,6 @@
    "partOf": null,
    "also": [],
    "cat": "Marina Pinnacle"
-  },
-  {
-   "id": "Q2701976",
-   "name": "Za'abeel Stadium",
-   "sl": 15,
-   "file": "Campo de juego del estadio Zabeel.jpg",
-   "lat": 25.2189,
-   "lon": 55.3171,
-   "kind": "built",
-   "types": [
-    "association football venue"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q936043",
-   "name": "Al Kazim Towers",
-   "sl": 14,
-   "file": "Dust storm Dubai.JPG",
-   "lat": 25.1002,
-   "lon": 55.1693,
-   "kind": "built",
-   "types": [
-    "built structure"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q1436004",
-   "name": "Khalid Al Attar Tower 2",
-   "sl": 14,
-   "file": "Khalid Al Attar Tower 2 Under Construction on 28 December 2007.jpg",
-   "lat": 25.2176,
-   "lon": 55.2785,
-   "kind": "built",
-   "types": [
-    "skyscraper",
-    "tower block"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Khalid Al Attar Tower 2"
   }
  ]
 }

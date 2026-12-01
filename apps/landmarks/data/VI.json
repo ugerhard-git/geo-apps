@@ -103,6 +103,22 @@
    "cat": "Blackbeard's Castle"
   },
   {
+   "id": "Q3005470",
+   "name": "Crown Mountain",
+   "sl": 9,
+   "file": "Crown Mountain from Charlotte Amalie.jpg",
+   "lat": 18.3572,
+   "lon": -64.9747,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q4994594",
    "name": "Fort Frederik",
    "sl": 9,
@@ -117,22 +133,6 @@
    "partOf": null,
    "also": [],
    "cat": "Fort Frederik"
-  },
-  {
-   "id": "Q3005470",
-   "name": "Crown Mountain",
-   "sl": 8,
-   "file": "Crown Mountain from Charlotte Amalie.jpg",
-   "lat": 18.3572,
-   "lon": -64.9747,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q3945820",

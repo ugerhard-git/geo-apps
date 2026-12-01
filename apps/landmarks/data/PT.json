@@ -48,7 +48,7 @@
    "id": "Q169175",
    "name": "Cabo da Roca",
    "sl": 55,
-   "file": "Cabo da Roca on sunset.jpg",
+   "file": "Coasts of Cabo da Roca 13.jpg",
    "lat": 38.7808,
    "lon": -9.5006,
    "kind": "natural",
@@ -245,6 +245,27 @@
    "cat": "Mosteiro de Alcobaça"
   },
   {
+   "id": "Q69513",
+   "name": "Pena Palace",
+   "sl": 41,
+   "file": "Sintra - Palacio da Pena (20332995770).jpg",
+   "lat": 38.7878,
+   "lon": -9.3906,
+   "kind": "built",
+   "types": [
+    "convent",
+    "cultural heritage",
+    "palace"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q3848197",
+    "name": "Cultural Landscape of Sintra"
+   },
+   "also": [],
+   "cat": "Palácio Nacional da Pena"
+  },
+  {
    "id": "Q639161",
    "name": "Madeira Cristiano-Ronaldo Airport",
    "sl": 40,
@@ -285,7 +306,7 @@
    "id": "Q736692",
    "name": "Convent of Christ",
    "sl": 39,
-   "file": "Convento Cristo December 2008-8.jpg",
+   "file": "Casa do Capítulo, Convento de Cristo 81.jpg",
    "lat": 39.6036,
    "lon": -8.4193,
    "kind": "built",
@@ -316,27 +337,6 @@
    "partOf": null,
    "also": [],
    "cat": "Estádio Alvalade XXI"
-  },
-  {
-   "id": "Q69513",
-   "name": "Pena Palace",
-   "sl": 39,
-   "file": "Sintra - Palacio da Pena (20332995770).jpg",
-   "lat": 38.7878,
-   "lon": -9.3906,
-   "kind": "built",
-   "types": [
-    "convent",
-    "cultural heritage",
-    "palace"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q3848197",
-    "name": "Cultural Landscape of Sintra"
-   },
-   "also": [],
-   "cat": "Palácio Nacional da Pena"
   },
   {
    "id": "Q667001",
@@ -377,7 +377,7 @@
   {
    "id": "Q721152",
    "name": "25 de Abril Bridge",
-   "sl": 33,
+   "sl": 34,
    "file": "25 De Abril Bridge (226290561).jpeg",
    "lat": 38.6942,
    "lon": -9.1781,
@@ -396,7 +396,7 @@
   {
    "id": "Q849239",
    "name": "Estádio Municipal de Braga",
-   "sl": 33,
+   "sl": 34,
    "file": "Estadio Braga.JPG",
    "lat": 41.5624,
    "lon": -8.4308,
@@ -446,7 +446,9 @@
     "id": "Q39258498",
     "name": "Prehistoric Rock-Art Site of the Côa Valley and Siega Verde"
    },
-   "also": [],
+   "also": [
+    "ES"
+   ],
    "cat": "Conjunto dos sítios arqueológicos no Vale do Rio Côa"
   },
   {
@@ -504,13 +506,14 @@
    "id": "Q432290",
    "name": "Lisbon Cathedral",
    "sl": 32,
-   "file": "Lisboa May 2013-1.jpg",
+   "file": "West facade of Lisbon Cathedral (retouched).jpg",
    "lat": 38.7099,
    "lon": -9.133,
    "kind": "built",
    "types": [
     "Catholic cathedral",
-    "cultural heritage"
+    "cultural heritage",
+    "parish church"
    ],
    "whs": false,
    "partOf": null,
@@ -586,10 +589,32 @@
    "cat": "Castelo de São Jorge"
   },
   {
+   "id": "Q1322447",
+   "name": "Luiz I Bridge",
+   "sl": 31,
+   "file": "Puente Don Luis I, Oporto, Portugal, 2012-05-09, DD 13.JPG",
+   "lat": 41.1397,
+   "lon": -8.6094,
+   "kind": "built",
+   "types": [
+    "cultural heritage",
+    "deck arch bridge",
+    "industrial heritage site",
+    "iron bridge"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q3848157",
+    "name": "Historic Centre of Porto"
+   },
+   "also": [],
+   "cat": "Luiz I bridge"
+  },
+  {
    "id": "Q599223",
    "name": "Palace of Mafra",
    "sl": 31,
-   "file": "Mafra May 2013-2.jpg",
+   "file": "Europa - Portugal - Lisboa - Mafra - Palacio (cropped).jpg",
    "lat": 38.9369,
    "lon": -9.3264,
    "kind": "built",
@@ -624,28 +649,6 @@
    "cat": "Pico Ruivo"
   },
   {
-   "id": "Q1322447",
-   "name": "Luiz I Bridge",
-   "sl": 30,
-   "file": "Puente Don Luis I, Oporto, Portugal, 2012-05-09, DD 13.JPG",
-   "lat": 41.1397,
-   "lon": -8.6094,
-   "kind": "built",
-   "types": [
-    "cultural heritage",
-    "deck arch bridge",
-    "industrial heritage site",
-    "iron bridge"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q3848157",
-    "name": "Historic Centre of Porto"
-   },
-   "also": [],
-   "cat": "Luiz I bridge"
-  },
-  {
    "id": "Q1327324",
    "name": "Estádio Nacional",
    "sl": 29,
@@ -663,10 +666,27 @@
    "cat": "Estádio Nacional do Jamor"
   },
   {
+   "id": "Q1432424",
+   "name": "João Paulo II Airport",
+   "sl": 29,
+   "file": "Ponta Delgada Airport1.JPG",
+   "lat": 37.7419,
+   "lon": -25.6978,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ponta Delgada-João Paulo II International Airport"
+  },
+  {
    "id": "Q2707216",
    "name": "Bom Jesus do Monte",
    "sl": 28,
-   "file": "Treppenaufgang Bom Jesus do Monte.jpg",
+   "file": "Stairs in Bom Jesus from miradouro 03.jpg",
    "lat": 41.5546,
    "lon": -8.3775,
    "kind": "built",
@@ -680,23 +700,6 @@
    "partOf": null,
    "also": [],
    "cat": "Santuário do Bom Jesus do Monte"
-  },
-  {
-   "id": "Q1432424",
-   "name": "João Paulo II Airport",
-   "sl": 28,
-   "file": "Ponta Delgada Airport1.JPG",
-   "lat": 37.7419,
-   "lon": -25.6978,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ponta Delgada-João Paulo II International Airport"
   },
   {
    "id": "Q1463929",
@@ -782,10 +785,28 @@
    "cat": "Estádio Municipal de Aveiro – Mário Duarte"
   },
   {
+   "id": "Q1432485",
+   "name": "Porto Santo Airport",
+   "sl": 27,
+   "file": "Porto Santo Airport.jpg",
+   "lat": 33.0711,
+   "lon": -16.3495,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "cultural heritage"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Porto Santo Airport"
+  },
+  {
    "id": "Q211262",
    "name": "Calouste Gulbenkian Museum",
    "sl": 26,
-   "file": "Museu Calouste Gulbenkian (Main Entrance).jpg",
+   "file": "Calouste Gulbenkian Museum Exterior 37.jpg",
    "lat": 38.7367,
    "lon": -9.1542,
    "kind": "built",
@@ -801,13 +822,12 @@
    "id": "Q917274",
    "name": "Casa da Música",
    "sl": 26,
-   "file": "86724-Porto (49052540207).jpg",
+   "file": "General views of Casa da Música 66.jpg",
    "lat": 41.1589,
    "lon": -8.6307,
    "kind": "built",
    "types": [
     "concert hall",
-    "organization",
     "theatre building"
    ],
    "whs": false,
@@ -865,24 +885,6 @@
    "partOf": null,
    "also": [],
    "cat": "Palácio Nacional de Queluz"
-  },
-  {
-   "id": "Q1432485",
-   "name": "Porto Santo Airport",
-   "sl": 26,
-   "file": "Porto Santo Airport.jpg",
-   "lat": 33.0711,
-   "lon": -16.3495,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "cultural heritage"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Porto Santo Airport"
   },
   {
    "id": "Q168001",
@@ -990,10 +992,29 @@
    "cat": "Pico do Areeiro"
   },
   {
+   "id": "Q1550899",
+   "name": "Ponte de D. Maria Pia",
+   "sl": 23,
+   "file": "Ponte d maria pia.jpg",
+   "lat": 41.1398,
+   "lon": -8.597,
+   "kind": "built",
+   "types": [
+    "cultural heritage",
+    "industrial heritage site",
+    "iron bridge",
+    "railway bridge"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ponte de D. Maria Pia"
+  },
+  {
    "id": "Q1441255",
    "name": "Porto Cathedral",
    "sl": 23,
-   "file": "Porto.Cathedral01.jpg",
+   "file": "Catedral de Oporto, Portugal, 2012-05-09, DD 13.JPG",
    "lat": 41.1428,
    "lon": -8.6112,
    "kind": "built",
@@ -1041,6 +1062,26 @@
    "cat": "Castelo de Guimarães"
   },
   {
+   "id": "Q1049008",
+   "name": "Castle of the Moors",
+   "sl": 22,
+   "file": "Castelo dos Mouros. Sintra, Portugal.jpg",
+   "lat": 38.7925,
+   "lon": -9.3896,
+   "kind": "built",
+   "types": [
+    "castle",
+    "cultural heritage"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q3848197",
+    "name": "Cultural Landscape of Sintra"
+   },
+   "also": [],
+   "cat": "Castelo dos Mouros"
+  },
+  {
    "id": "Q2448665",
    "name": "Landscape of the Pico Island Vineyard Culture",
    "sl": 22,
@@ -1059,29 +1100,10 @@
    "cat": "Landscape of the Pico Island vineyard culture"
   },
   {
-   "id": "Q1550899",
-   "name": "Ponte de D. Maria Pia",
-   "sl": 22,
-   "file": "Ponte d maria pia.jpg",
-   "lat": 41.1398,
-   "lon": -8.597,
-   "kind": "built",
-   "types": [
-    "cultural heritage",
-    "industrial heritage site",
-    "iron bridge",
-    "railway bridge"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ponte de D. Maria Pia"
-  },
-  {
    "id": "Q2630165",
    "name": "Quinta da Regaleira",
    "sl": 22,
-   "file": "Quinta da Regaleira, Sintra, Portugal, 2019-05-25, DD 69.jpg",
+   "file": "Exterior of the Quinta da Regaleira 20.jpg",
    "lat": 38.7964,
    "lon": -9.396,
    "kind": "built",
@@ -1115,26 +1137,6 @@
    "partOf": null,
    "also": [],
    "cat": "Torre Vasco da Gama"
-  },
-  {
-   "id": "Q1049008",
-   "name": "Castle of the Moors",
-   "sl": 21,
-   "file": "Castelo dos Mouros. Sintra, Portugal.jpg",
-   "lat": 38.7925,
-   "lon": -9.3896,
-   "kind": "built",
-   "types": [
-    "castle",
-    "cultural heritage"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q3848197",
-    "name": "Cultural Landscape of Sintra"
-   },
-   "also": [],
-   "cat": "Castelo dos Mouros"
   },
   {
    "id": "Q1371109",
@@ -1177,14 +1179,15 @@
    "id": "Q513902",
    "name": "Braga Cathedral",
    "sl": 20,
-   "file": "Se Catedral de Braga.jpg",
+   "file": "Braga Cathedral (1).jpg",
    "lat": 41.55,
    "lon": -8.427,
    "kind": "built",
    "types": [
     "Catholic cathedral",
     "church archive",
-    "cultural heritage"
+    "cultural heritage",
+    "parish church"
    ],
    "whs": false,
    "partOf": null,
@@ -1213,7 +1216,7 @@
    "id": "Q650037",
    "name": "Cathedral of Évora",
    "sl": 20,
-   "file": "Sé Évora.JPG",
+   "file": "Main facade of Sé Catedral de Évora 98.jpg",
    "lat": 38.5717,
    "lon": -7.9067,
    "kind": "built",
@@ -1230,10 +1233,45 @@
    "cat": "Sé Catedral de Évora"
   },
   {
+   "id": "Q1431519",
+   "name": "Horta Airport",
+   "sl": 20,
+   "file": "FAI HOR Airport CasteloBranco.JPG",
+   "lat": 38.52,
+   "lon": -28.7164,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Horta Airport (Azores)"
+  },
+  {
+   "id": "Q1432755",
+   "name": "Santa Maria Airport",
+   "sl": 20,
+   "file": "Aerop s maria (37).jpg",
+   "lat": 36.9734,
+   "lon": -25.1653,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "cultural heritage"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Santa Maria Airport (Azores)"
+  },
+  {
    "id": "Q579250",
    "name": "São Bento railway station",
    "sl": 20,
-   "file": "Estação São Bento Porto.JPG",
+   "file": "Exterior of São Bento train station 01.jpg",
    "lat": 41.1454,
    "lon": -8.6104,
    "kind": "built",
@@ -1267,27 +1305,10 @@
    "cat": "Aqueduto das Águas Livres"
   },
   {
-   "id": "Q2781524",
-   "name": "Church of Saint Ildefonso",
-   "sl": 19,
-   "file": "Iglesia de San Ildefonso, Oporto, Portugal, 2012-05-09, DD 01.JPG",
-   "lat": 41.1463,
-   "lon": -8.6065,
-   "kind": "built",
-   "types": [
-    "church building",
-    "cultural heritage"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Igreja de Santo Ildefonso"
-  },
-  {
    "id": "Q1549939",
    "name": "Church of São Francisco",
    "sl": 19,
-   "file": "Porto - Igreja da Ordem de São Francisco1536.jpg",
+   "file": "West façade of Igreja de São Francisco (Porto) 11.jpg",
    "lat": 41.141,
    "lon": -8.616,
    "kind": "built",
@@ -1302,12 +1323,12 @@
    "cat": "Igreja de São Francisco (Porto)"
   },
   {
-   "id": "Q1431519",
-   "name": "Horta Airport",
+   "id": "Q1431141",
+   "name": "Corvo Airport",
    "sl": 19,
-   "file": "FAI HOR Airport CasteloBranco.JPG",
-   "lat": 38.52,
-   "lon": -28.7164,
+   "file": "Flughafen Corvo.jpg",
+   "lat": 39.6708,
+   "lon": -31.1128,
    "kind": "built",
    "types": [
     "airport",
@@ -1316,7 +1337,43 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Horta Airport (Azores)"
+   "cat": "Aeródromo do Corvo"
+  },
+  {
+   "id": "Q1431319",
+   "name": "Flores Airport",
+   "sl": 19,
+   "file": "2010-08-09 Flores Airport 01.jpg",
+   "lat": 39.4591,
+   "lon": -31.1311,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "cultural heritage"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Flores Airport (Azores)"
+  },
+  {
+   "id": "Q2781524",
+   "name": "Igreja de Santo Ildefonso",
+   "sl": 19,
+   "file": "Main facade of the Igreja de Santo Ildefonso 47.jpg",
+   "lat": 41.1463,
+   "lon": -8.6065,
+   "kind": "built",
+   "types": [
+    "church building",
+    "cultural heritage",
+    "parish church"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Igreja de Santo Ildefonso"
   },
   {
    "id": "Q11257230",
@@ -1375,7 +1432,7 @@
    "id": "Q1478288",
    "name": "Palace of Ajuda",
    "sl": 19,
-   "file": "Palacio Ajuda Lisboa 5.JPG",
+   "file": "Main façade of Palácio Nacional da Ajuda 043.jpg",
    "lat": 38.7075,
    "lon": -9.1978,
    "kind": "built",
@@ -1387,60 +1444,6 @@
    "partOf": null,
    "also": [],
    "cat": "Palácio Nacional da Ajuda"
-  },
-  {
-   "id": "Q1432755",
-   "name": "Santa Maria Airport",
-   "sl": 19,
-   "file": "Aerop s maria (37).jpg",
-   "lat": 36.9734,
-   "lon": -25.1653,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "cultural heritage"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Santa Maria Airport (Azores)"
-  },
-  {
-   "id": "Q1146936",
-   "name": "Teatro Nacional de São Carlos",
-   "sl": 19,
-   "file": "Teatro Nacional de São Carlos 2021-04-20.png",
-   "lat": 38.7094,
-   "lon": -9.1417,
-   "kind": "built",
-   "types": [
-    "cultural heritage",
-    "opera house",
-    "theatre building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Teatro Nacional de São Carlos"
-  },
-  {
-   "id": "Q63378387",
-   "name": "Cabo Espichel",
-   "sl": 18,
-   "file": "Cabo Espichel, Portugal, 2012-08-18, DD 08.JPG",
-   "lat": 38.414,
-   "lon": -9.222,
-   "kind": "natural",
-   "types": [
-    "headland",
-    "Natura 2000 site",
-    "Special Protection Area"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cabo Espichel"
   }
  ]
 }

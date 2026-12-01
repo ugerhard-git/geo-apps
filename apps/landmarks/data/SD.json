@@ -116,7 +116,7 @@
   {
    "id": "Q1050244",
    "name": "Khartoum International Airport",
-   "sl": 32,
+   "sl": 34,
    "file": "Khartoum International Airport.jpg",
    "lat": 15.5895,
    "lon": 32.5532,
@@ -185,6 +185,26 @@
    "cat": "El-Kurru"
   },
   {
+   "id": "Q2119839",
+   "name": "Nuri",
+   "sl": 23,
+   "file": "Pyramids of Nuri.jpg",
+   "lat": 18.5667,
+   "lon": 31.9167,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "village"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q15278408",
+    "name": "Gebel Barkal and the Sites of the Napatan Region"
+   },
+   "also": [],
+   "cat": "Pyramids of Nuri"
+  },
+  {
    "id": "Q433112",
    "name": "Old Dongola",
    "sl": 23,
@@ -239,24 +259,21 @@
    "cat": "Kingdom of Kerma"
   },
   {
-   "id": "Q2119839",
-   "name": "Nuri",
+   "id": "Q1431022",
+   "name": "Port Sudan New International Airport",
    "sl": 22,
-   "file": "Pyramids of Nuri.jpg",
-   "lat": 18.5667,
-   "lon": 31.9167,
+   "file": "Port Sudan Airport.jpg",
+   "lat": 19.4336,
+   "lon": 37.2341,
    "kind": "built",
    "types": [
-    "archaeological site",
-    "village"
+    "commercial traffic aerodrome",
+    "international airport"
    ],
-   "whs": true,
-   "partOf": {
-    "id": "Q15278408",
-    "name": "Gebel Barkal and the Sites of the Napatan Region"
-   },
+   "whs": false,
+   "partOf": null,
    "also": [],
-   "cat": "Pyramids of Nuri"
+   "cat": "Port Sudan New International Airport"
   },
   {
    "id": "Q584387",
@@ -278,21 +295,21 @@
    "cat": "Faras"
   },
   {
-   "id": "Q1431022",
-   "name": "Port Sudan New International Airport",
-   "sl": 21,
-   "file": "Port Sudan Airport.jpg",
-   "lat": 19.4336,
-   "lon": 37.2341,
+   "id": "Q1265064",
+   "name": "Roseires Dam",
+   "sl": 20,
+   "file": "Roseires Dam.jpg",
+   "lat": 11.7997,
+   "lon": 34.3886,
    "kind": "built",
    "types": [
-    "commercial traffic aerodrome",
-    "international airport"
+    "dam",
+    "hydroelectric power station"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Port Sudan New International Airport"
+   "cat": "Roseires Dam"
   },
   {
    "id": "Q643453",
@@ -309,23 +326,6 @@
    "partOf": null,
    "also": [],
    "cat": "National Museum of Sudan"
-  },
-  {
-   "id": "Q1265064",
-   "name": "Roseires Dam",
-   "sl": 19,
-   "file": "Roseires Dam.jpg",
-   "lat": 11.7997,
-   "lon": 34.3886,
-   "kind": "built",
-   "types": [
-    "dam",
-    "hydroelectric power station"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Roseires Dam"
   },
   {
    "id": "Q2538740",
@@ -467,6 +467,22 @@
    "cat": ""
   },
   {
+   "id": "Q1457914",
+   "name": "Soleb",
+   "sl": 15,
+   "file": "Soleb1.jpg",
+   "lat": 20.4333,
+   "lon": 30.3333,
+   "kind": "built",
+   "types": [
+    "archaeological site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Soleb"
+  },
+  {
    "id": "Q2829383",
    "name": "Al-Merrikh Stadium",
    "sl": 14,
@@ -499,22 +515,6 @@
    "partOf": null,
    "also": [],
    "cat": "Saï (island)"
-  },
-  {
-   "id": "Q1457914",
-   "name": "Soleb",
-   "sl": 14,
-   "file": "Soleb1.jpg",
-   "lat": 20.4333,
-   "lon": 30.3333,
-   "kind": "built",
-   "types": [
-    "archaeological site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Soleb"
   },
   {
    "id": "Q8065496",

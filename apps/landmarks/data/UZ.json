@@ -22,7 +22,7 @@
   {
    "id": "Q486324",
    "name": "Ferghana Valley",
-   "sl": 75,
+   "sl": 76,
    "file": "Ferganadall (Satellitebild).jpg",
    "lat": 40.9008,
    "lon": 71.7578,
@@ -60,7 +60,7 @@
   {
    "id": "Q1373583",
    "name": "Registan",
-   "sl": 56,
+   "sl": 57,
    "file": "Registan 01.jpg",
    "lat": 39.6547,
    "lon": 66.9756,
@@ -118,7 +118,7 @@
   {
    "id": "Q257416",
    "name": "Sarygamysh Lake",
-   "sl": 46,
+   "sl": 47,
    "file": "Sarykamysh02.jpg",
    "lat": 42,
    "lon": 57.3333,
@@ -136,7 +136,7 @@
   {
    "id": "Q860952",
    "name": "Tashkent International Airport",
-   "sl": 46,
+   "sl": 47,
    "file": "Tashkent Airport Wallner.jpg",
    "lat": 41.2579,
    "lon": 69.2812,
@@ -188,7 +188,7 @@
   {
    "id": "Q280771",
    "name": "Aydar Lake",
-   "sl": 36,
+   "sl": 37,
    "file": "Aidar-Kul.JPG",
    "lat": 40.9167,
    "lon": 66.75,
@@ -204,7 +204,7 @@
   {
    "id": "Q4294007",
    "name": "Kalyan Minaret",
-   "sl": 32,
+   "sl": 33,
    "file": "Kalyan Minaret, Bukhara (Минарет Калян в Бухаре, Minorai Kalon).jpg",
    "lat": 39.7757,
    "lon": 64.415,
@@ -354,6 +354,22 @@
    "cat": "Ark Fortress in Bukhara"
   },
   {
+   "id": "Q492144",
+   "name": "Ulugh Beg Madrasa",
+   "sl": 25,
+   "file": "Ulugh-beg Madrassa courtyard.JPG",
+   "lat": 39.6547,
+   "lon": 66.9747,
+   "kind": "built",
+   "types": [
+    "madrasa"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ulugh Beg Madrasa"
+  },
+  {
    "id": "Q509824",
    "name": "Afghanistan–Uzbekistan Friendship Bridge",
    "sl": 24,
@@ -445,22 +461,6 @@
    "cat": "Teshik-Tash"
   },
   {
-   "id": "Q492144",
-   "name": "Ulugh Beg Madrasa",
-   "sl": 24,
-   "file": "Ulugh-beg Madrassa courtyard.JPG",
-   "lat": 39.6547,
-   "lon": 66.9747,
-   "kind": "built",
-   "types": [
-    "madrasa"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ulugh Beg Madrasa"
-  },
-  {
    "id": "Q493304",
    "name": "Kukeldash Madrasah",
    "sl": 22,
@@ -536,7 +536,7 @@
    "sl": 20,
    "file": "Amir Temur Muzeyi.jpg",
    "lat": 41.3136,
-   "lon": 69.279,
+   "lon": 69.2789,
    "kind": "built",
    "types": [
     "architectural landmark",
@@ -581,6 +581,22 @@
    "cat": "Tilakari Madrasa"
   },
   {
+   "id": "Q2335733",
+   "name": "Zaamin National Park",
+   "sl": 20,
+   "file": "Zaamin National Park Entrance, Uzbekistan.jpg",
+   "lat": 39.613,
+   "lon": 68.501,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Zaamin national park"
+  },
+  {
    "id": "Q13409233",
    "name": "Chorsu Bazaar",
    "sl": 19,
@@ -614,22 +630,6 @@
    "cat": "Urgench International Airport"
   },
   {
-   "id": "Q2335733",
-   "name": "Zaamin National Park",
-   "sl": 19,
-   "file": "Zaamin National Park Entrance, Uzbekistan.jpg",
-   "lat": 39.613,
-   "lon": 68.501,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Zaamin national park"
-  },
-  {
    "id": "Q4273754",
    "name": "Bahoutdin Architectural Complex",
    "sl": 18,
@@ -658,7 +658,9 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
+   "also": [
+    "SU"
+   ],
    "cat": "Charvak Reservoir"
   },
   {
@@ -696,6 +698,23 @@
    "cat": "Fergana Airport"
   },
   {
+   "id": "Q978313",
+   "name": "Namangan Airport",
+   "sl": 18,
+   "file": "Namangan xalqaro aeroporti.jpg",
+   "lat": 40.9844,
+   "lon": 71.5567,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Namangan International Airport"
+  },
+  {
    "id": "Q3354568",
    "name": "Navoi Theater",
    "sl": 18,
@@ -711,6 +730,23 @@
    "partOf": null,
    "also": [],
    "cat": "Alisher Navoi Opera and Ballet Theatre"
+  },
+  {
+   "id": "Q976276",
+   "name": "Nukus Airport",
+   "sl": 18,
+   "file": "20230607 khiva028.jpg",
+   "lat": 42.482,
+   "lon": 59.6173,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nukus International Airport"
   },
   {
    "id": "Q122666385",
@@ -730,6 +766,23 @@
     "TM"
    ],
    "cat": "Silk Roads: Zarafshan-Karakum Corridor"
+  },
+  {
+   "id": "Q4146885",
+   "name": "State Art Museum of Uzbekistan",
+   "sl": 18,
+   "file": "Государственный музей искусств Узбекистана (42052).jpg",
+   "lat": 41.3028,
+   "lon": 69.2778,
+   "kind": "built",
+   "types": [
+    "art museum",
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "State Art Museum of Uzbekistan"
   },
   {
    "id": "Q10988029",
@@ -920,23 +973,6 @@
    "cat": "Markaziy Stadium"
   },
   {
-   "id": "Q976276",
-   "name": "Nukus Airport",
-   "sl": 17,
-   "file": "20230607 khiva028.jpg",
-   "lat": 42.482,
-   "lon": 59.6173,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Nukus International Airport"
-  },
-  {
    "id": "Q1705802",
    "name": "Paikend",
    "sl": 17,
@@ -952,23 +988,6 @@
    "partOf": null,
    "also": [],
    "cat": "Paikend archaeological site"
-  },
-  {
-   "id": "Q4146885",
-   "name": "State Art Museum of Uzbekistan",
-   "sl": 17,
-   "file": "Государственный музей искусств Узбекистана (42052).jpg",
-   "lat": 41.3028,
-   "lon": 69.2778,
-   "kind": "built",
-   "types": [
-    "art museum",
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "State Art Museum of Uzbekistan"
   },
   {
    "id": "Q2495429",
@@ -1005,6 +1024,24 @@
    "cat": "Bolo Haouz mosque"
   },
   {
+   "id": "Q355590",
+   "name": "Mount Adelung",
+   "sl": 16,
+   "file": "Пик Аделунга, 4301, Пскемский хребет, Узбекистан.JPG",
+   "lat": 42.1167,
+   "lon": 70.9667,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "SU"
+   ],
+   "cat": "Mount Adelung"
+  },
+  {
    "id": "Q3390317",
    "name": "Mustaqillik Maydoni",
    "sl": 16,
@@ -1019,23 +1056,6 @@
    "partOf": null,
    "also": [],
    "cat": "Independence Square, Tashkent"
-  },
-  {
-   "id": "Q978313",
-   "name": "Namangan Airport",
-   "sl": 16,
-   "file": "Namangan xalqaro aeroporti.jpg",
-   "lat": 40.9844,
-   "lon": 71.5567,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q1432150",
@@ -1151,24 +1171,10 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Mir-i-Arab madrasa"
-  },
-  {
-   "id": "Q355590",
-   "name": "Mount Adelung",
-   "sl": 15,
-   "file": "Пик Аделунга, 4301, Пскемский хребет, Узбекистан.JPG",
-   "lat": 42.1167,
-   "lon": 70.9667,
-   "kind": "natural",
-   "types": [
-    "mountain"
+   "also": [
+    "SU"
    ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Adelung"
+   "cat": "Mir-i-Arab madrasa"
   },
   {
    "id": "Q4103586",
@@ -1256,6 +1262,22 @@
    "cat": "Hazrat-Hyzr Mosque"
   },
   {
+   "id": "Q569986",
+   "name": "Holy Assumption Cathedral Church",
+   "sl": 14,
+   "file": "Успенский кафедральный собор в Ташкенте.JPG",
+   "lat": 41.2908,
+   "lon": 69.2788,
+   "kind": "built",
+   "types": [
+    "Eastern Orthodox cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Holy Assumption Cathedral Church (Tashkent)"
+  },
+  {
    "id": "Q3271671",
    "name": "JAR Stadium",
    "sl": 14,
@@ -1305,6 +1327,22 @@
    "cat": "Namazgoh Mosque, Bukhara"
   },
   {
+   "id": "Q2942916",
+   "name": "Sacred Heart Cathedral",
+   "sl": 14,
+   "file": "Вид спереди на собор Святейшего Сердца Иисуса.jpg",
+   "lat": 41.3056,
+   "lon": 69.2958,
+   "kind": "built",
+   "types": [
+    "cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sacred Heart Cathedral, Tashkent"
+  },
+  {
    "id": "Q4287957",
    "name": "Divanbegi Madrasa",
    "sl": 13,
@@ -1336,38 +1374,6 @@
    "partOf": null,
    "also": [],
    "cat": "Khodja Akhrar Vali Mosque"
-  },
-  {
-   "id": "Q569986",
-   "name": "Holy Assumption Cathedral Church",
-   "sl": 13,
-   "file": "Успенский кафедральный собор в Ташкенте.JPG",
-   "lat": 41.2908,
-   "lon": 69.2788,
-   "kind": "built",
-   "types": [
-    "Eastern Orthodox cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Holy Assumption Cathedral Church (Tashkent)"
-  },
-  {
-   "id": "Q1444594",
-   "name": "Karshi-Khanabad Air Base",
-   "sl": 13,
-   "file": "Russian-built Antonov AN-12.JPEG",
-   "lat": 38.7833,
-   "lon": 65.75,
-   "kind": "built",
-   "types": [
-    "airbase"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Karshi-Khanabad Air Base"
   }
  ]
 }

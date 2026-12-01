@@ -21,7 +21,7 @@
   {
    "id": "Q119294",
    "name": "Tonga Trench",
-   "sl": 37,
+   "sl": 38,
    "file": "Kermadec Arc.jpg",
    "lat": -22.9447,
    "lon": -174.7331,
@@ -140,6 +140,22 @@
    "cat": ""
   },
   {
+   "id": "Q1433433",
+   "name": "Ha'amonga 'a Maui",
+   "sl": 10,
+   "file": "Haʻamonga.jpg",
+   "lat": -21.1367,
+   "lon": -175.0481,
+   "kind": "built",
+   "types": [
+    "trilithon"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Megaliths in Tonga"
+  },
+  {
    "id": "Q651525",
    "name": "Niuafoʻou Airport",
    "sl": 10,
@@ -171,22 +187,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q1433433",
-   "name": "Ha'amonga 'a Maui",
-   "sl": 9,
-   "file": "Haʻamonga.jpg",
-   "lat": -21.1367,
-   "lon": -175.0481,
-   "kind": "built",
-   "types": [
-    "trilithon"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Megaliths in Tonga"
   }
  ]
 }

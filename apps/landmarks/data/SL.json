@@ -2,6 +2,23 @@
  "country": "SL",
  "items": [
   {
+   "id": "Q1453722",
+   "name": "Lungi International Airport",
+   "sl": 26,
+   "file": "New Freetown International Airport airside.jpg",
+   "lat": 8.6164,
+   "lon": -13.1955,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lungi International Airport"
+  },
+  {
    "id": "Q769525",
    "name": "Mount Bintumani",
    "sl": 26,
@@ -16,23 +33,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Bintumani"
-  },
-  {
-   "id": "Q1453722",
-   "name": "Lungi International Airport",
-   "sl": 24,
-   "file": "New Freetown International Airport airside.jpg",
-   "lat": 8.6164,
-   "lon": -13.1955,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lungi International Airport"
   },
   {
    "id": "Q1503980",

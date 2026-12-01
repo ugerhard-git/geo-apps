@@ -2,6 +2,24 @@
  "country": "GQ",
  "items": [
   {
+   "id": "Q655320",
+   "name": "Malabo International Airport",
+   "sl": 29,
+   "file": "Aeropuerto de Malabo.jpg",
+   "lat": 3.755,
+   "lon": 8.7086,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Malabo International Airport"
+  },
+  {
    "id": "Q1518286",
    "name": "Pico Basilé",
    "sl": 28,
@@ -17,24 +35,6 @@
    "partOf": null,
    "also": [],
    "cat": "Pico Basilé"
-  },
-  {
-   "id": "Q655320",
-   "name": "Malabo International Airport",
-   "sl": 27,
-   "file": "Aeropuerto de Malabo.jpg",
-   "lat": 3.755,
-   "lon": 8.7086,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Malabo International Airport"
   },
   {
    "id": "Q2707180",
@@ -91,8 +91,8 @@
    "name": "Muni",
    "sl": 19,
    "file": "Muni beschriftet OSM.png",
-   "lat": 0.9883,
-   "lon": 9.7833,
+   "lat": 1.0167,
+   "lon": 9.6,
    "kind": "natural",
    "types": [
     "bay",

@@ -55,7 +55,7 @@
   {
    "id": "Q4930049",
    "name": "Blue and John Crow Mountains National Park",
-   "sl": 20,
+   "sl": 21,
    "file": "Blue Mountains, Jamaica.jpg",
    "lat": 18.0775,
    "lon": -76.5711,
@@ -171,8 +171,8 @@
    "name": "James Bond Beach",
    "sl": 10,
    "file": "JamesBondBeach3.jpg",
-   "lat": 18.4061,
-   "lon": -76.9481,
+   "lat": 18.4115,
+   "lon": -77.0934,
    "kind": "built",
    "types": [
     "beach"

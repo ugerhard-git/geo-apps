@@ -4,7 +4,7 @@
   {
    "id": "Q9202",
    "name": "Statue of Liberty",
-   "sl": 158,
+   "sl": 159,
    "file": "Statue of Liberty and a sightseeing boat, Liberty Island, New York.jpg",
    "lat": 40.6892,
    "lon": -74.0444,
@@ -132,7 +132,7 @@
   {
    "id": "Q44440",
    "name": "Golden Gate Bridge",
-   "sl": 110,
+   "sl": 111,
    "file": "GoldenGateBridge-001.jpg",
    "lat": 37.8197,
    "lon": -122.4786,
@@ -147,6 +147,23 @@
    "partOf": null,
    "also": [],
    "cat": "Golden Gate Bridge"
+  },
+  {
+   "id": "Q11235",
+   "name": "World Trade Center",
+   "sl": 109,
+   "file": "World Trade Center circa fall 1993.jpg",
+   "lat": 40.7114,
+   "lon": -74.0125,
+   "kind": "built",
+   "types": [
+    "building complex",
+    "destroyed building or structure"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "World Trade Center (1970–2001)"
   },
   {
    "id": "Q1062",
@@ -167,23 +184,6 @@
    "cat": "Lake Ontario"
   },
   {
-   "id": "Q11235",
-   "name": "World Trade Center",
-   "sl": 108,
-   "file": "World Trade Center circa fall 1993.jpg",
-   "lat": 40.7114,
-   "lon": -74.0125,
-   "kind": "built",
-   "types": [
-    "building complex",
-    "destroyed building or structure"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "World Trade Center (1970–2001)"
-  },
-  {
    "id": "Q1169",
    "name": "Lake Michigan",
    "sl": 107,
@@ -198,22 +198,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Michigan"
-  },
-  {
-   "id": "Q510",
-   "name": "Mariana Trench",
-   "sl": 104,
-   "file": "Marianatrenchmap.png",
-   "lat": 11.35,
-   "lon": 142.2,
-   "kind": "natural",
-   "types": [
-    "oceanic trench"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mariana Trench"
   },
   {
    "id": "Q5492",
@@ -320,6 +304,25 @@
    "cat": "Mount Rushmore"
   },
   {
+   "id": "Q160236",
+   "name": "Metropolitan Museum of Art",
+   "sl": 90,
+   "file": "Metropolitan Museum of Art (The Met) - Central Park, NYC.jpg",
+   "lat": 40.7794,
+   "lon": -73.9633,
+   "kind": "built",
+   "types": [
+    "art museum",
+    "nonprofit organization",
+    "production company",
+    "publishing house"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Metropolitan Museum of Art"
+  },
+  {
    "id": "Q127091",
    "name": "Pearl Harbor",
    "sl": 89,
@@ -337,28 +340,9 @@
    "cat": "Pearl Harbor"
   },
   {
-   "id": "Q160236",
-   "name": "Metropolitan Museum of Art",
-   "sl": 88,
-   "file": "Metropolitan Museum of Art (The Met) - Central Park, NYC.jpg",
-   "lat": 40.7794,
-   "lon": -73.9633,
-   "kind": "built",
-   "types": [
-    "art museum",
-    "museum",
-    "nonprofit organization",
-    "production company"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Metropolitan Museum of Art"
-  },
-  {
    "id": "Q160409",
    "name": "Central Park",
-   "sl": 87,
+   "sl": 88,
    "file": "Southwest corner of Central Park, looking east, NYC.jpg",
    "lat": 40.7825,
    "lon": -73.9661,
@@ -529,6 +513,22 @@
    "cat": "Mauna Loa"
   },
   {
+   "id": "Q11274",
+   "name": "Chrysler Building",
+   "sl": 77,
+   "file": "Chrysler Building by David Shankbone Retouched.jpg",
+   "lat": 40.7514,
+   "lon": -73.9757,
+   "kind": "built",
+   "types": [
+    "skyscraper"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Chrysler Building"
+  },
+  {
    "id": "Q54109",
    "name": "United States Capitol",
    "sl": 77,
@@ -561,22 +561,6 @@
    "partOf": null,
    "also": [],
    "cat": "Hollywood Walk of Fame"
-  },
-  {
-   "id": "Q11274",
-   "name": "Chrysler Building",
-   "sl": 75,
-   "file": "Chrysler Building by David Shankbone Retouched.jpg",
-   "lat": 40.7514,
-   "lon": -73.9757,
-   "kind": "built",
-   "types": [
-    "skyscraper"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Chrysler Building"
   },
   {
    "id": "Q11245",
@@ -794,7 +778,7 @@
    "id": "Q213717",
    "name": "O'Hare International Airport",
    "sl": 67,
-   "file": "O'Hare International Airport (USGS).png",
+   "file": "O'Hare International Airport (Iss069e037725) (cropped).jpg",
    "lat": 41.9786,
    "lon": -87.9047,
    "kind": "built",
@@ -826,6 +810,22 @@
     "MX"
    ],
    "cat": "Sonoran Desert"
+  },
+  {
+   "id": "Q11260",
+   "name": "Broadway",
+   "sl": 65,
+   "file": "Broadway 38th Street at dus.jpg",
+   "lat": 40.7701,
+   "lon": -73.9821,
+   "kind": "built",
+   "types": [
+    "street"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Broadway (Manhattan)"
   },
   {
    "id": "Q459578",
@@ -861,20 +861,23 @@
    "cat": "Kīlauea"
   },
   {
-   "id": "Q11260",
-   "name": "Broadway",
+   "id": "Q216344",
+   "name": "Arlington National Cemetery",
    "sl": 64,
-   "file": "Broadway 38th Street at dus.jpg",
-   "lat": 40.7701,
-   "lon": -73.9821,
+   "file": "Arlington House.jpg",
+   "lat": 38.8781,
+   "lon": -77.0688,
    "kind": "built",
    "types": [
-    "street"
+    "cemetery",
+    "Direct Reporting Unit",
+    "United States national cemetery",
+    "war cemetery"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Broadway (Manhattan)"
+   "cat": "Arlington National Cemetery"
   },
   {
    "id": "Q357",
@@ -909,25 +912,6 @@
    "cat": "Palomar Observatory"
   },
   {
-   "id": "Q216344",
-   "name": "Arlington National Cemetery",
-   "sl": 63,
-   "file": "Arlington House.jpg",
-   "lat": 38.8781,
-   "lon": -77.0688,
-   "kind": "built",
-   "types": [
-    "cemetery",
-    "Direct Reporting Unit",
-    "United States national cemetery",
-    "war cemetery"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Arlington National Cemetery"
-  },
-  {
    "id": "Q179191",
    "name": "Rock and Roll Hall of Fame",
    "sl": 63,
@@ -947,6 +931,23 @@
    "cat": "Rock and Roll Hall of Fame"
   },
   {
+   "id": "Q219562",
+   "name": "Bryce Canyon National Park",
+   "sl": 62,
+   "file": "USA 10654 Bryce Canyon Luca Galuzzi 2007.jpg",
+   "lat": 37.64,
+   "lon": -112.17,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "National Park of the United States"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bryce Canyon National Park"
+  },
+  {
    "id": "Q220289",
    "name": "Grand Canyon National Park",
    "sl": 62,
@@ -962,6 +963,22 @@
    "partOf": null,
    "also": [],
    "cat": "Grand Canyon National Park"
+  },
+  {
+   "id": "Q235539",
+   "name": "Mount Whitney",
+   "sl": 62,
+   "file": "Mount Whitney 2003-03-25.jpg",
+   "lat": 36.5786,
+   "lon": -118.2919,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Whitney"
   },
   {
    "id": "Q9219",
@@ -983,21 +1000,21 @@
    "cat": "United States Military Academy"
   },
   {
-   "id": "Q219562",
-   "name": "Bryce Canyon National Park",
+   "id": "Q193401",
+   "name": "Cape Canaveral",
    "sl": 61,
-   "file": "USA 10654 Bryce Canyon Luca Galuzzi 2007.jpg",
-   "lat": 37.64,
-   "lon": -112.17,
+   "file": "Cape canaveral.jpg",
+   "lat": 28.4556,
+   "lon": -80.5278,
    "kind": "natural",
    "types": [
-    "national park",
-    "National Park of the United States"
+    "cape",
+    "headland"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Bryce Canyon National Park"
+   "cat": "Cape Canaveral"
   },
   {
    "id": "Q463179",
@@ -1020,22 +1037,6 @@
    "cat": "Fallingwater"
   },
   {
-   "id": "Q235539",
-   "name": "Mount Whitney",
-   "sl": 61,
-   "file": "Mount Whitney 2003-03-25.jpg",
-   "lat": 36.5786,
-   "lon": -118.2919,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Whitney"
-  },
-  {
    "id": "Q217717",
    "name": "American Museum of Natural History",
    "sl": 60,
@@ -1054,23 +1055,6 @@
    "cat": "American Museum of Natural History"
   },
   {
-   "id": "Q193401",
-   "name": "Cape Canaveral",
-   "sl": 60,
-   "file": "Cape canaveral.jpg",
-   "lat": 28.4556,
-   "lon": -80.5278,
-   "kind": "natural",
-   "types": [
-    "cape",
-    "headland"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cape Canaveral"
-  },
-  {
    "id": "Q169962",
    "name": "Lake Tahoe",
    "sl": 60,
@@ -1085,6 +1069,23 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Tahoe"
+  },
+  {
+   "id": "Q186125",
+   "name": "Madison Square Garden",
+   "sl": 60,
+   "file": "Madison Square Garden (MSG) - Full (48124330357).jpg",
+   "lat": 40.7505,
+   "lon": -73.9935,
+   "kind": "built",
+   "types": [
+    "indoor arena",
+    "multi-purpose hall"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Madison Square Garden"
   },
   {
    "id": "Q237128",
@@ -1165,7 +1166,7 @@
    "id": "Q192017",
    "name": "Monument Valley",
    "sl": 59,
-   "file": "Monumentvalleyviewfromnorth.jpg",
+   "file": "Forrest Gump Point Monument Valley November 2018 001.jpg",
    "lat": 36.9833,
    "lon": -110.1,
    "kind": "natural",
@@ -1197,44 +1198,9 @@
    "cat": "San Francisco International Airport"
   },
   {
-   "id": "Q319654",
-   "name": "LaGuardia Airport",
-   "sl": 58,
-   "file": "LaGuardia Airport.JPG",
-   "lat": 40.775,
-   "lon": -73.875,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "LaGuardia Airport"
-  },
-  {
-   "id": "Q186125",
-   "name": "Madison Square Garden",
-   "sl": 58,
-   "file": "Madison Square Garden (MSG) - Full (48124330357).jpg",
-   "lat": 40.7505,
-   "lon": -73.9935,
-   "kind": "built",
-   "types": [
-    "indoor arena",
-    "multi-purpose hall"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Madison Square Garden"
-  },
-  {
    "id": "Q373567",
    "name": "Glacier National Park",
-   "sl": 57,
+   "sl": 58,
    "file": "Saint Mary Lake and Wildgoose Island.jpg",
    "lat": 48.755,
    "lon": -113.8,
@@ -1253,9 +1219,27 @@
    "cat": "Glacier National Park"
   },
   {
+   "id": "Q319654",
+   "name": "LaGuardia Airport",
+   "sl": 58,
+   "file": "LaGuardia Airport.JPG",
+   "lat": 40.775,
+   "lon": -73.875,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "LaGuardia Airport"
+  },
+  {
    "id": "Q205325",
    "name": "Zion National Park",
-   "sl": 57,
+   "sl": 58,
    "file": "Zion angels landing view.jpg",
    "lat": 37.2026,
    "lon": -112.9878,
@@ -1320,6 +1304,25 @@
    "cat": "Dallas-Fort Worth International Airport"
   },
   {
+   "id": "Q217136",
+   "name": "Denali National Park and Preserve",
+   "sl": 55,
+   "file": "Wonder Lake, Denali2.jpg",
+   "lat": 63.2,
+   "lon": -150.3,
+   "kind": "both",
+   "types": [
+    "biosphere reserve",
+    "creative residency",
+    "National Park of the United States",
+    "protected area"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Denali National Park"
+  },
+  {
    "id": "Q205952",
    "name": "Hawaiʻi Volcanoes National Park",
    "sl": 55,
@@ -1355,46 +1358,9 @@
    "cat": "Olympic National Park"
   },
   {
-   "id": "Q217136",
-   "name": "Denali National Park and Preserve",
-   "sl": 54,
-   "file": "Wonder Lake, Denali2.jpg",
-   "lat": 63.2,
-   "lon": -150.3,
-   "kind": "both",
-   "types": [
-    "biosphere reserve",
-    "creative residency",
-    "National Park of the United States",
-    "protected area"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Denali National Park"
-  },
-  {
-   "id": "Q466786",
-   "name": "Newark Liberty International Airport",
-   "sl": 54,
-   "file": "Newark Liberty International Airport from the Air.jpg",
-   "lat": 40.6925,
-   "lon": -74.1686,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Newark Liberty International Airport"
-  },
-  {
    "id": "Q125673",
    "name": "Verrazzano-Narrows Bridge",
-   "sl": 54,
+   "sl": 55,
    "file": "Verrazano Bridge2.jpg",
    "lat": 40.6064,
    "lon": -74.0456,
@@ -1409,6 +1375,40 @@
    "partOf": null,
    "also": [],
    "cat": "Verrazzano-Narrows Bridge"
+  },
+  {
+   "id": "Q250937",
+   "name": "Black Hills",
+   "sl": 54,
+   "file": "Needles Highway 05.jpg",
+   "lat": 44,
+   "lon": -104,
+   "kind": "natural",
+   "types": [
+    "mountain range",
+    "sacred place"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Black Hills"
+  },
+  {
+   "id": "Q212862",
+   "name": "East River",
+   "sl": 54,
+   "file": "New York City Midtown from the East River UN.jpg",
+   "lat": 40.7869,
+   "lon": -73.9175,
+   "kind": "natural",
+   "types": [
+    "estuary",
+    "strait"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "East River (New York)"
   }
  ]
 }

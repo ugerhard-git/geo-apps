@@ -41,7 +41,7 @@
   {
    "id": "Q44856",
    "name": "Taoyuan International Airport",
-   "sl": 53,
+   "sl": 54,
    "file": "Control tower at Taiwan Taoyuan International Airport, 2023.jpg",
    "lat": 25.0764,
    "lon": 121.2239,
@@ -55,6 +55,23 @@
    "partOf": null,
    "also": [],
    "cat": "Taiwan Taoyuan International Airport"
+  },
+  {
+   "id": "Q540668",
+   "name": "National Palace Museum",
+   "sl": 52,
+   "file": "NationalPalace MuseumFrontView.jpg",
+   "lat": 25.1022,
+   "lon": 121.5486,
+   "kind": "built",
+   "types": [
+    "cultural heritage monument in Taipei",
+    "national museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "National Palace Museum"
   },
   {
    "id": "Q500275",
@@ -71,23 +88,6 @@
    "partOf": null,
    "also": [],
    "cat": "Yushan Main Peak"
-  },
-  {
-   "id": "Q540668",
-   "name": "National Palace Museum",
-   "sl": 50,
-   "file": "NationalPalace MuseumFrontView.jpg",
-   "lat": 25.1022,
-   "lon": 121.5486,
-   "kind": "built",
-   "types": [
-    "cultural heritage monument in Taipei",
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National Palace Museum"
   },
   {
    "id": "Q918799",
@@ -124,6 +124,24 @@
    "cat": "Tuntex Sky Tower"
   },
   {
+   "id": "Q715869",
+   "name": "Legislative Yuan",
+   "sl": 36,
+   "file": "立法院議場二.jpg",
+   "lat": 25.0442,
+   "lon": 121.5197,
+   "kind": "built",
+   "types": [
+    "legislative house",
+    "parliament building",
+    "unicameral legislature"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Legislative Yuan"
+  },
+  {
    "id": "Q716206",
    "name": "Sun Moon Lake",
    "sl": 36,
@@ -140,27 +158,9 @@
    "cat": "Sun Moon Lake"
   },
   {
-   "id": "Q715869",
-   "name": "Legislative Yuan",
-   "sl": 35,
-   "file": "立法院議場二.jpg",
-   "lat": 25.0442,
-   "lon": 121.5197,
-   "kind": "built",
-   "types": [
-    "legislative house",
-    "parliament building",
-    "unicameral legislature"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Legislative Yuan"
-  },
-  {
    "id": "Q707427",
    "name": "Taroko National Park",
-   "sl": 34,
+   "sl": 35,
    "file": "Eternal Spring Shrine in Taroko.JPG",
    "lat": 24.1667,
    "lon": 121.3333,
@@ -194,7 +194,7 @@
   {
    "id": "Q702019",
    "name": "Taipei Songshan Airport",
-   "sl": 30,
+   "sl": 31,
    "file": "Taipei Songshan Airport 1st Terminal Building 20090926.JPG",
    "lat": 25.0694,
    "lon": 121.5517,
@@ -762,7 +762,7 @@
    "lon": 121.5511,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -821,6 +821,23 @@
    "cat": "Eluanbi"
   },
   {
+   "id": "Q4984158",
+   "name": "Fo Guang Shan Buddha Museum",
+   "sl": 15,
+   "file": "Fo Guang Shan Buddha Museum 佛光山佛陀紀念館 .jpg",
+   "lat": 22.7571,
+   "lon": 120.4414,
+   "kind": "built",
+   "types": [
+    "Buddhist temple",
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Fo Guang Shan Buddha Museum"
+  },
+  {
    "id": "Q714431",
    "name": "Fort Provintia",
    "sl": 15,
@@ -873,21 +890,21 @@
    "cat": "Qimei Airport"
   },
   {
-   "id": "Q4984158",
-   "name": "Fo Guang Shan Buddha Museum",
+   "id": "Q704502",
+   "name": "Sanzhi UFO houses",
    "sl": 14,
-   "file": "Fo Guang Shan Buddha Museum 佛光山佛陀紀念館 .jpg",
-   "lat": 22.7571,
-   "lon": 120.4414,
+   "file": "三芝飛碟屋.jpg",
+   "lat": 25.2608,
+   "lon": 121.4775,
    "kind": "built",
    "types": [
-    "Buddhist temple",
-    "museum"
+    "destroyed building or structure",
+    "resort"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Fo Guang Shan Buddha Museum"
+   "cat": "Sanzhi UFO Houses"
   },
   {
    "id": "Q710183",
@@ -898,7 +915,7 @@
    "lon": 121.5501,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -1172,23 +1189,6 @@
    "cat": "National Taiwan Museum"
   },
   {
-   "id": "Q704502",
-   "name": "Sanzhi UFO houses",
-   "sl": 12,
-   "file": "三芝飛碟屋.jpg",
-   "lat": 25.2608,
-   "lon": 121.4775,
-   "kind": "built",
-   "types": [
-    "destroyed building or structure",
-    "resort"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sanzhi UFO Houses"
-  },
-  {
    "id": "Q15941118",
    "name": "South Penghu Marine National Park",
    "sl": 12,
@@ -1203,6 +1203,38 @@
    "partOf": null,
    "also": [],
    "cat": "South Penghu Marine National Park"
+  },
+  {
+   "id": "Q858333",
+   "name": "Taipei Dome",
+   "sl": 12,
+   "file": "Interior of Taipei Dome 20231118 01.jpg",
+   "lat": 25.0423,
+   "lon": 121.5601,
+   "kind": "built",
+   "types": [
+    "sports venue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Taipei Dome"
+  },
+  {
+   "id": "Q24837610",
+   "name": "Ama Museum",
+   "sl": 11,
+   "file": "Ama Museum 20160723.jpg",
+   "lat": 25.0644,
+   "lon": 121.5181,
+   "kind": "built",
+   "types": [
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ama Museum"
   },
   {
    "id": "Q697518",
@@ -1323,38 +1355,6 @@
    "partOf": null,
    "also": [],
    "cat": "Longgang Mosque"
-  },
-  {
-   "id": "Q3870130",
-   "name": "Nanhu Mountain",
-   "sl": 11,
-   "file": "NanhuMountain 02.jpg",
-   "lat": 24.3618,
-   "lon": 121.4394,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Nanhu Mountain"
-  },
-  {
-   "id": "Q7267977",
-   "name": "Qixingshan",
-   "sl": 11,
-   "file": "Chihsingshan, Tatun volcanoes.jpg",
-   "lat": 25.1708,
-   "lon": 121.5533,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Qixing"
   }
  ]
 }

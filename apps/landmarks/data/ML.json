@@ -57,7 +57,7 @@
   {
    "id": "Q721258",
    "name": "Bamako-Sénou International Airport",
-   "sl": 29,
+   "sl": 32,
    "file": "L'aéroport international Président Modibo Keïta de Bamako-Senou.jpg",
    "lat": 12.5378,
    "lon": -7.9431,
@@ -164,7 +164,7 @@
   {
    "id": "Q764032",
    "name": "Timbuktu Airport",
-   "sl": 19,
+   "sl": 20,
    "file": "Timbuktu Airport (6916639).jpg",
    "lat": 16.7306,
    "lon": -3.0075,
@@ -176,6 +176,22 @@
    "partOf": null,
    "also": [],
    "cat": "Timbuktu Airport"
+  },
+  {
+   "id": "Q241370",
+   "name": "Mopti Airport",
+   "sl": 19,
+   "file": "SevareMoptiAirport.jpg",
+   "lat": 14.5128,
+   "lon": -4.0794,
+   "kind": "built",
+   "types": [
+    "airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mopti Airport"
   },
   {
    "id": "Q583804",
@@ -195,25 +211,9 @@
    "cat": "Manantali Dam"
   },
   {
-   "id": "Q241370",
-   "name": "Mopti Airport",
-   "sl": 18,
-   "file": "SevareMoptiAirport.jpg",
-   "lat": 14.5128,
-   "lon": -4.0794,
-   "kind": "built",
-   "types": [
-    "airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mopti Airport"
-  },
-  {
    "id": "Q3083185",
    "name": "Gao International Airport",
-   "sl": 16,
+   "sl": 17,
    "file": "Boeing C-17 landing at Gao Airport, Mali.jpg",
    "lat": 16.2483,
    "lon": -0.0058,
@@ -431,7 +431,7 @@
   {
    "id": "Q6588400",
    "name": "Tessalit Airport",
-   "sl": 9,
+   "sl": 10,
    "file": "Malian Prime Minister Soumeylou Boubeye Maïga in Tessalit, 22 March 2018 01.jpg",
    "lat": 20.243,
    "lon": 0.9773,
@@ -443,6 +443,22 @@
    "partOf": null,
    "also": [],
    "cat": "Tessalit Airport"
+  },
+  {
+   "id": "Q8215714",
+   "name": "Kidal Airport",
+   "sl": 9,
+   "file": "Manifestation devant l’aéroport de Kidal, Mali, 18 avril 2016.jpg",
+   "lat": 18.433,
+   "lon": 1.417,
+   "kind": "built",
+   "types": [
+    "airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q3115100",
@@ -459,22 +475,6 @@
    "partOf": null,
    "also": [],
    "cat": "Great Mosque of Niono"
-  },
-  {
-   "id": "Q8215714",
-   "name": "Kidal Airport",
-   "sl": 8,
-   "file": "Manifestation devant l’aéroport de Kidal, Mali, 18 avril 2016.jpg",
-   "lat": 18.433,
-   "lon": 1.417,
-   "kind": "built",
-   "types": [
-    "airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q2942903",

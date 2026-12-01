@@ -1,4 +1,256 @@
 {
  "country": "AX",
- "items": []
+ "items": [
+  {
+   "id": "Q23038",
+   "name": "Fasta Åland",
+   "sl": 31,
+   "file": "Fasta Åland.jpg",
+   "lat": 60.1481,
+   "lon": 19.7883,
+   "kind": "natural",
+   "types": [
+    "island",
+    "mainland"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Fasta Åland"
+  },
+  {
+   "id": "Q1031590",
+   "name": "Mariehamn Airport",
+   "sl": 27,
+   "file": "Mariehamn Airport.jpg",
+   "lat": 60.1219,
+   "lon": 19.8964,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mariehamn Airport"
+  },
+  {
+   "id": "Q2031587",
+   "name": "Orrdalsklint",
+   "sl": 20,
+   "file": "Orrdalsklint july 2018.jpg",
+   "lat": 60.3283,
+   "lon": 20.1211,
+   "kind": "natural",
+   "types": [
+    "highest point",
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Orrdalsklint"
+  },
+  {
+   "id": "Q1735335",
+   "name": "Kastelholm Castle",
+   "sl": 19,
+   "file": "Kastelholmi linnus.jpg",
+   "lat": 60.2329,
+   "lon": 20.0807,
+   "kind": "built",
+   "types": [
+    "castle",
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kastelholm Castle"
+  },
+  {
+   "id": "Q2356485",
+   "name": "Åland Museum",
+   "sl": 14,
+   "file": "Åland Museum 2022.jpg",
+   "lat": 60.0969,
+   "lon": 19.9447,
+   "kind": "built",
+   "types": [
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Åland Museum"
+  },
+  {
+   "id": "Q2414122",
+   "name": "Wiklöf Holding Arena",
+   "sl": 13,
+   "file": "Wiklöf Holding Arena 4.7.2017.jpg",
+   "lat": 60.1022,
+   "lon": 19.9353,
+   "kind": "built",
+   "types": [
+    "association football venue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wiklöf Holding Arena"
+  },
+  {
+   "id": "Q834336",
+   "name": "Bomarsund",
+   "sl": 12,
+   "file": "Bomarsund jemte Skarpans befästade kaserner - Johan Knutson - Finland framställdt i teckningar - 20.jpg",
+   "lat": 60.2122,
+   "lon": 20.2383,
+   "kind": "built",
+   "types": [
+    "fortress",
+    "historic site",
+    "ruins"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bomarsund fortress area"
+  },
+  {
+   "id": "Q1879364",
+   "name": "Långnäs",
+   "sl": 11,
+   "file": "Långnäs, 20230502, 02.jpg",
+   "lat": 60.1169,
+   "lon": 20.298,
+   "kind": "both",
+   "types": [
+    "passenger ship terminal",
+    "port"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Långnäs"
+  },
+  {
+   "id": "Q4357413",
+   "name": "Åland Maritime Museum",
+   "sl": 10,
+   "file": "Åland Maritime Museum, 2019 (01).jpg",
+   "lat": 60.0969,
+   "lon": 19.9264,
+   "kind": "built",
+   "types": [
+    "building",
+    "maritime museum",
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Åland Maritime Museum"
+  },
+  {
+   "id": "Q3504365",
+   "name": "Kumlinge Airfield",
+   "sl": 10,
+   "file": "Kumlinge overview.jpg",
+   "lat": 60.2469,
+   "lon": 20.8047,
+   "kind": "built",
+   "types": [
+    "airstrip"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kumlinge Airfield"
+  },
+  {
+   "id": "Q1877311",
+   "name": "Lumparn",
+   "sl": 10,
+   "file": "Lumparn 2011-06-28.jpg",
+   "lat": 60.1589,
+   "lon": 20.142,
+   "kind": "natural",
+   "types": [
+    "fjard",
+    "impact crater"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lumparn"
+  },
+  {
+   "id": "Q1775746",
+   "name": "Pommern",
+   "sl": 10,
+   "file": "Pommern ship image 2005.jpg",
+   "lat": 60.097,
+   "lon": 19.9248,
+   "kind": "built",
+   "types": [
+    "four-masted barque",
+    "museum ship"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Pommern (ship, 1903)"
+  },
+  {
+   "id": "Q991398",
+   "name": "Church of St. Olaf",
+   "sl": 9,
+   "file": "Jomala kyrka 2021-06-29 image31.jpg",
+   "lat": 60.155,
+   "lon": 19.9485,
+   "kind": "built",
+   "types": [
+    "church building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Jomala Church"
+  },
+  {
+   "id": "Q718266",
+   "name": "Saint George Church",
+   "sl": 9,
+   "file": "Kyrkan i Mariehamn 1..jpg",
+   "lat": 60.0973,
+   "lon": 19.9348,
+   "kind": "built",
+   "types": [
+    "church building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sankt Görans kyrka, Mariehamn"
+  },
+  {
+   "id": "Q2687905",
+   "name": "Önningeby artists colony",
+   "sl": 8,
+   "file": "Önningebykolonin.jpg",
+   "lat": 60.1183,
+   "lon": 20.0068,
+   "kind": "built",
+   "types": [
+    "art colony"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Önningebykolonin"
+  }
+ ]
 }

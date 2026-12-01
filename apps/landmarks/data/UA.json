@@ -4,7 +4,7 @@
   {
    "id": "Q2652980",
    "name": "Crimean Bridge",
-   "sl": 68,
+   "sl": 69,
    "file": "Крымский мост 13 сентября 2019 года (1).jpg",
    "lat": 45.3086,
    "lon": 36.5061,
@@ -55,11 +55,8 @@
     "cultural property",
     "historic site"
    ],
-   "whs": true,
-   "partOf": {
-    "id": "Q64532917",
-    "name": "Ancient City of Tauric Chersonese and its Chora"
-   },
+   "whs": false,
+   "partOf": null,
    "also": [],
    "cat": "Chersonesos Taurica"
   },
@@ -85,6 +82,24 @@
    "cat": "Saint Sophia Cathedral in Kyiv"
   },
   {
+   "id": "Q477677",
+   "name": "Boryspil International Airport",
+   "sl": 61,
+   "file": "Аэропрт Борисполь стоянки самолетов. Фото Виктора Белоусова - panoramio (1).jpg",
+   "lat": 50.3447,
+   "lon": 30.8933,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Boryspil International Airport"
+  },
+  {
    "id": "Q84151",
    "name": "Taras Shevchenko National University of Kyiv",
    "sl": 61,
@@ -102,24 +117,6 @@
    "partOf": null,
    "also": [],
    "cat": "Taras Shevchenko National University of Kyiv"
-  },
-  {
-   "id": "Q477677",
-   "name": "Boryspil International Airport",
-   "sl": 60,
-   "file": "Аэропрт Борисполь стоянки самолетов. Фото Виктора Белоусова - panoramio (1).jpg",
-   "lat": 50.3447,
-   "lon": 30.8933,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Boryspil International Airport"
   },
   {
    "id": "Q627508",
@@ -160,7 +157,7 @@
    "lon": 30.5217,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -250,8 +247,28 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
+   "also": [
+    "SU"
+   ],
    "cat": "St. Michael's Golden-Domed Monastery in Kyiv"
+  },
+  {
+   "id": "Q8032604",
+   "name": "Wooden tserkvas of Carpathian region in Poland and Ukraine",
+   "sl": 46,
+   "file": "Zabytkowa cerkiew wpisana na listę UNESCO.jpg",
+   "lat": 49.5339,
+   "lon": 21.0322,
+   "kind": "natural",
+   "types": [
+    "transboundary site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [
+    "PL"
+   ],
+   "cat": "Wooden churches of Carpathian region in Poland and Ukraine"
   },
   {
    "id": "Q1440653",
@@ -287,24 +304,6 @@
    "partOf": null,
    "also": [],
    "cat": "Livadiya palace"
-  },
-  {
-   "id": "Q8032604",
-   "name": "Wooden tserkvas of Carpathian region in Poland and Ukraine",
-   "sl": 45,
-   "file": "Zabytkowa cerkiew wpisana na listę UNESCO.jpg",
-   "lat": 49.5339,
-   "lon": 21.0322,
-   "kind": "natural",
-   "types": [
-    "transboundary site"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [
-    "PL"
-   ],
-   "cat": "Wooden churches of Carpathian region in Poland and Ukraine"
   },
   {
    "id": "Q215399",
@@ -653,27 +652,9 @@
    "cat": "Kyiv International Airport (Zhuliany)"
   },
   {
-   "id": "Q735948",
-   "name": "North Crimean Canal",
-   "sl": 37,
-   "file": "Северо-Крымский канал - panoramio.jpg",
-   "lat": 45.3367,
-   "lon": 36.0411,
-   "kind": "built",
-   "types": [
-    "irrigation canal"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "RU"
-   ],
-   "cat": "North Crimean Canal"
-  },
-  {
    "id": "Q988400",
    "name": "Mangup",
-   "sl": 36,
+   "sl": 37,
    "file": "Mangup-Kale, Old citadel, Castle, Baba-Dag, Crimea.jpg",
    "lat": 44.5931,
    "lon": 33.8014,
@@ -690,6 +671,42 @@
    "cat": "Mangup"
   },
   {
+   "id": "Q735948",
+   "name": "North Crimean Canal",
+   "sl": 37,
+   "file": "Северо-Крымский канал - panoramio.jpg",
+   "lat": 46.7653,
+   "lon": 33.3944,
+   "kind": "built",
+   "types": [
+    "irrigation canal"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "RU"
+   ],
+   "cat": "North Crimean Canal"
+  },
+  {
+   "id": "Q2092607",
+   "name": "Roman-Kosh",
+   "sl": 36,
+   "file": "Roman-Kosh (Crimea) top2.jpg",
+   "lat": 44.6128,
+   "lon": 34.2422,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "RU"
+   ],
+   "cat": "Roman-Kosh"
+  },
+  {
    "id": "Q1774485",
    "name": "Saint George's Cathedral",
    "sl": 36,
@@ -698,7 +715,7 @@
    "lon": 24.0131,
    "kind": "built",
    "types": [
-    "cathedral"
+    "Catholic cathedral"
    ],
    "whs": false,
    "partOf": null,
@@ -740,22 +757,6 @@
    "cat": "Potemkin Stairs"
   },
   {
-   "id": "Q2092607",
-   "name": "Roman-Kosh",
-   "sl": 35,
-   "file": "Roman-Kosh (Crimea) top2.jpg",
-   "lat": 44.6128,
-   "lon": 34.2422,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Roman-Kosh"
-  },
-  {
    "id": "Q1432871",
    "name": "Simferopol International Airport",
    "sl": 35,
@@ -787,7 +788,9 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
+   "also": [
+    "SU"
+   ],
    "cat": "Sviatohirsk Lavra"
   },
   {
@@ -1092,7 +1095,7 @@
    "id": "Q2105249",
    "name": "Kyiv-Pasazhyrskyi railway station",
    "sl": 30,
-   "file": "Вокзал залізничний. Вид з готелю \"Експрес\".jpg",
+   "file": "Kiev railway station.jpg",
    "lat": 50.4405,
    "lon": 30.489,
    "kind": "built",
@@ -1373,11 +1376,12 @@
    "id": "Q1595364",
    "name": "Pochayiv Lavra",
    "sl": 27,
-   "file": "Панорама Почаївська лавра 02.jpg",
-   "lat": 50.005,
-   "lon": 25.5067,
+   "file": "Pochaev.jpg",
+   "lat": 50.0055,
+   "lon": 25.5077,
    "kind": "built",
    "types": [
+    "cultural property",
     "monastery"
    ],
    "whs": false,

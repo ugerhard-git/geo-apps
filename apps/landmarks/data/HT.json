@@ -61,7 +61,7 @@
   },
   {
    "id": "Q1971319",
-   "name": "Peak la Selle",
+   "name": "Pic la Selle",
    "sl": 23,
    "file": "Pic La Selle, point culminant d'Haïti.jpg",
    "lat": 18.3667,
@@ -114,8 +114,8 @@
    "name": "Cap-Haitien International Airport",
    "sl": 19,
    "file": "International Airport Cap Haitien (8070547595).jpg",
-   "lat": 19.7331,
-   "lon": -72.1947,
+   "lat": 19.7333,
+   "lon": -72.2,
    "kind": "built",
    "types": [
     "commercial traffic aerodrome",
@@ -177,6 +177,22 @@
    "cat": ""
   },
   {
+   "id": "Q755784",
+   "name": "Stade Sylvio Cator",
+   "sl": 18,
+   "file": "US Navy 100117-N-4275C-190 Haitian citizens seek refuge at the Stade Sylvio Cator, the national soccer stadium, in Port-au-Prince, Haiti.jpg",
+   "lat": 18.5361,
+   "lon": -72.3425,
+   "kind": "built",
+   "types": [
+    "multi-purpose stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q2875847",
    "name": "Jérémie Airport",
    "sl": 17,
@@ -209,22 +225,6 @@
    "partOf": null,
    "also": [],
    "cat": "Aéroport de Jacmel"
-  },
-  {
-   "id": "Q755784",
-   "name": "Stade Sylvio Cator",
-   "sl": 14,
-   "file": "US Navy 100117-N-4275C-190 Haitian citizens seek refuge at the Stade Sylvio Cator, the national soccer stadium, in Port-au-Prince, Haiti.jpg",
-   "lat": 18.5359,
-   "lon": -72.3426,
-   "kind": "built",
-   "types": [
-    "Multi-purpose stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q3038517",

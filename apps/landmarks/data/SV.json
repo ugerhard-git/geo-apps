@@ -181,6 +181,22 @@
    "cat": "Terrorism Confinement Center"
   },
   {
+   "id": "Q1369159",
+   "name": "Estadio Cuscatlán",
+   "sl": 20,
+   "file": "El-salvador san-salvador Estadio-Cuscatlán 2.JPG",
+   "lat": 13.6811,
+   "lon": -89.2223,
+   "kind": "built",
+   "types": [
+    "association football venue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Estadio Cuscatlán"
+  },
+  {
    "id": "Q1809388",
    "name": "Chingo",
    "sl": 19,
@@ -197,22 +213,6 @@
     "GT"
    ],
    "cat": "Chingo"
-  },
-  {
-   "id": "Q1369159",
-   "name": "Estadio Cuscatlán",
-   "sl": 19,
-   "file": "El-salvador san-salvador Estadio-Cuscatlán 2.JPG",
-   "lat": 13.6811,
-   "lon": -89.2223,
-   "kind": "built",
-   "types": [
-    "association football venue"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Estadio Cuscatlán"
   },
   {
    "id": "Q780752",
@@ -414,7 +414,7 @@
   {
    "id": "Q2942929",
    "name": "Metropolitan Cathedral of San Salvador",
-   "sl": 10,
+   "sl": 11,
    "file": "San Salvador - El Salvador (50899440617).jpg",
    "lat": 13.6986,
    "lon": -89.1911,

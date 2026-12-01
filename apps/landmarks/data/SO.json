@@ -21,7 +21,7 @@
   {
    "id": "Q1119032",
    "name": "Aden Adde International Airport",
-   "sl": 32,
+   "sl": 34,
    "file": "Mogadishu International Airport.jpg",
    "lat": 2.0136,
    "lon": 45.3047,
@@ -38,7 +38,7 @@
   {
    "id": "Q15564",
    "name": "Hargeisa International Airport",
-   "sl": 24,
+   "sl": 25,
    "file": "Somaliland and Hargeisa (29482568932).jpg",
    "lat": 9.5182,
    "lon": 44.0888,
@@ -252,6 +252,22 @@
    "cat": "Garowe International Airport"
   },
   {
+   "id": "Q17069440",
+   "name": "Port of Mogadishu",
+   "sl": 10,
+   "file": "Aerial view of the port of Mogadishu.JPEG",
+   "lat": 2.025,
+   "lon": 45.334,
+   "kind": "both",
+   "types": [
+    "port"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Port of Mogadishu"
+  },
+  {
    "id": "Q3545656",
    "name": "Banadir Stadium",
    "sl": 9,
@@ -266,22 +282,6 @@
    "partOf": null,
    "also": [],
    "cat": "Banadir Stadium"
-  },
-  {
-   "id": "Q17069440",
-   "name": "Port of Mogadishu",
-   "sl": 9,
-   "file": "Aerial view of the port of Mogadishu.JPEG",
-   "lat": 2.025,
-   "lon": 45.334,
-   "kind": "both",
-   "types": [
-    "port"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Port of Mogadishu"
   },
   {
    "id": "Q4853766",
@@ -304,8 +304,8 @@
    "name": "Nugaal",
    "sl": 8,
    "file": "Nugaal river flow through SSC Waqooyi Bari (red).png",
-   "lat": 7.9608,
-   "lon": 49.8483,
+   "lat": 8.1842,
+   "lon": 48.4833,
    "kind": "natural",
    "types": [
     "river",

@@ -41,7 +41,7 @@
   {
    "id": "Q275491",
    "name": "Rif",
-   "sl": 56,
+   "sl": 57,
    "file": "RifMountainsInTheChefchaouenProvince.jpg",
    "lat": 35,
    "lon": -4,
@@ -106,28 +106,9 @@
    "cat": "Volubilis"
   },
   {
-   "id": "Q1137533",
-   "name": "Koutoubia Mosque",
-   "sl": 42,
-   "file": "Mosquée de la Koutoubia - marakesh.jpg",
-   "lat": 31.6241,
-   "lon": -7.9935,
-   "kind": "built",
-   "types": [
-    "mosque"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q966780",
-    "name": "Medina of Marrakesh"
-   },
-   "also": [],
-   "cat": "Koutoubia Mosque"
-  },
-  {
    "id": "Q955433",
    "name": "Mohammed V International Airport",
-   "sl": 41,
+   "sl": 43,
    "file": "Avion Royal Air Maroc à l'aéroport de Casablanca.jpg",
    "lat": 33.3642,
    "lon": -7.5817,
@@ -141,6 +122,25 @@
    "partOf": null,
    "also": [],
    "cat": "Mohammed V International Airport"
+  },
+  {
+   "id": "Q1137533",
+   "name": "Koutoubia Mosque",
+   "sl": 42,
+   "file": "Mosquée de la Koutoubia - marakesh.jpg",
+   "lat": 31.6241,
+   "lon": -7.9935,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q966780",
+    "name": "Medina of Marrakech"
+   },
+   "also": [],
+   "cat": "Koutoubia Mosque"
   },
   {
    "id": "Q258348",
@@ -460,7 +460,7 @@
    "whs": true,
    "partOf": {
     "id": "Q966780",
-    "name": "Medina of Marrakesh"
+    "name": "Medina of Marrakech"
    },
    "also": [],
    "cat": "Ben Youssef Madrasa"
@@ -614,7 +614,7 @@
    "whs": true,
    "partOf": {
     "id": "Q966780",
-    "name": "Medina of Marrakesh"
+    "name": "Medina of Marrakech"
    },
    "also": [],
    "cat": "Menara Garden"
@@ -720,7 +720,7 @@
    "whs": true,
    "partOf": {
     "id": "Q966780",
-    "name": "Medina of Marrakesh"
+    "name": "Medina of Marrakech"
    },
    "also": [],
    "cat": "El Badi Palace"
@@ -757,7 +757,7 @@
    "whs": true,
    "partOf": {
     "id": "Q966780",
-    "name": "Medina of Marrakesh"
+    "name": "Medina of Marrakech"
    },
    "also": [],
    "cat": "Bab Agnaou"
@@ -890,7 +890,7 @@
    "whs": true,
    "partOf": {
     "id": "Q966780",
-    "name": "Medina of Marrakesh"
+    "name": "Medina of Marrakech"
    },
    "also": [],
    "cat": "Almoravid Koubba"
@@ -930,7 +930,7 @@
    "whs": true,
    "partOf": {
     "id": "Q966780",
-    "name": "Medina of Marrakesh"
+    "name": "Medina of Marrakech"
    },
    "also": [],
    "cat": "Bahia Palace"
@@ -989,8 +989,8 @@
    "name": "Errachidia Moulay Ali Cherif Airport",
    "sl": 18,
    "file": "Learjet-45-errachidia-02.jpg",
-   "lat": 31.9475,
-   "lon": -4.3983,
+   "lat": 31.9482,
+   "lon": -4.4007,
    "kind": "built",
    "types": [
     "airport",
@@ -1168,7 +1168,7 @@
    "whs": true,
    "partOf": {
     "id": "Q966780",
-    "name": "Medina of Marrakesh"
+    "name": "Medina of Marrakech"
    },
    "also": [],
    "cat": "Saadian Tombs"
@@ -1239,6 +1239,40 @@
    "cat": "Agdal Gardens"
   },
   {
+   "id": "Q2884929",
+   "name": "Al Massira Dam",
+   "sl": 16,
+   "file": "Airplane view of Moroccan dam 2020.jpg",
+   "lat": 32.4755,
+   "lon": -7.6376,
+   "kind": "built",
+   "types": [
+    "gravity dam",
+    "hydroelectric power station"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Al Massira Dam"
+  },
+  {
+   "id": "Q12192954",
+   "name": "Great Mosque of Tinmal",
+   "sl": 16,
+   "file": "المسجد الأعظم تينمل 18 (cropped).jpg",
+   "lat": 30.9849,
+   "lon": -8.2283,
+   "kind": "built",
+   "types": [
+    "heritage",
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Great Mosque of Tinmel"
+  },
+  {
    "id": "Q11824510",
    "name": "Guelmim Airport",
    "sl": 16,
@@ -1269,7 +1303,7 @@
    "whs": true,
    "partOf": {
     "id": "Q966780",
-    "name": "Medina of Marrakesh"
+    "name": "Medina of Marrakech"
    },
    "also": [],
    "cat": "Ali Ben Youssef Mosque"
@@ -1304,7 +1338,7 @@
    "whs": true,
    "partOf": {
     "id": "Q966780",
-    "name": "Medina of Marrakesh"
+    "name": "Medina of Marrakech"
    },
    "also": [],
    "cat": "Marrakech Museum"
@@ -1340,42 +1374,6 @@
    "partOf": null,
    "also": [],
    "cat": "Tanger Med"
-  },
-  {
-   "id": "Q2884929",
-   "name": "Al Massira Dam",
-   "sl": 15,
-   "file": "Airplane view of Moroccan dam 2020.jpg",
-   "lat": 32.4755,
-   "lon": -7.6376,
-   "kind": "built",
-   "types": [
-    "gravity dam",
-    "hydroelectric power station"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Al Massira Dam"
-  },
-  {
-   "id": "Q1948938",
-   "name": "Al-Mansour Mosque",
-   "sl": 15,
-   "file": "Marrakesh Kasbah Mosque view from roof level.jpg",
-   "lat": 31.6177,
-   "lon": -7.9889,
-   "kind": "built",
-   "types": [
-    "mosque"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q966780",
-    "name": "Medina of Marrakesh"
-   },
-   "also": [],
-   "cat": "Kasbah Mosque, Marrakech"
   }
  ]
 }

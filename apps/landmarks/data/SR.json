@@ -135,7 +135,7 @@
   },
   {
    "id": "Q2736107",
-   "name": "Saint Peter and Paul Cathedral",
+   "name": "Saint Peter and Paul Cathedral Basilica",
    "sl": 15,
    "file": "Saints Peter and Paul Cathedral Paramaribo.jpg",
    "lat": 5.8287,
@@ -247,6 +247,22 @@
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q2340083",
+   "name": "Dr. Ir. Franklin Essed Stadion",
+   "sl": 8,
+   "file": "Essedstadion2016.jpg",
+   "lat": 5.8115,
+   "lon": -55.2073,
+   "kind": "built",
+   "types": [
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Essedstadion"
   },
   {
    "id": "Q2033540",

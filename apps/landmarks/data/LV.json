@@ -248,6 +248,23 @@
    "cat": "Kolkasrags"
   },
   {
+   "id": "Q1395739",
+   "name": "Ķemeri National Park",
+   "sl": 29,
+   "file": "Liela Kemeru taka 5jul03.JPG",
+   "lat": 56.9517,
+   "lon": 23.5125,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "Natura 2000 site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ķemeri National Park"
+  },
+  {
    "id": "Q1282738",
    "name": "Lake Lubāns",
    "sl": 29,
@@ -264,26 +281,9 @@
    "cat": "Lake Lubāns"
   },
   {
-   "id": "Q1395739",
-   "name": "Ķemeri National Park",
-   "sl": 28,
-   "file": "Liela Kemeru taka 5jul03.JPG",
-   "lat": 56.9517,
-   "lon": 23.5125,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "Natura 2000 site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ķemeri National Park"
-  },
-  {
    "id": "Q549295",
    "name": "Rāzna National Park",
-   "sl": 28,
+   "sl": 29,
    "file": "Raznas ezers.JPG",
    "lat": 56.2667,
    "lon": 27.5,
@@ -296,6 +296,22 @@
    "partOf": null,
    "also": [],
    "cat": "Rāzna National Park"
+  },
+  {
+   "id": "Q1586390",
+   "name": "Museum of the Occupation of Latvia",
+   "sl": 27,
+   "file": "Museum of the Occupation of Latvia (09.09.2022).jpg",
+   "lat": 56.9469,
+   "lon": 24.1064,
+   "kind": "built",
+   "types": [
+    "history museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "The museum of the Occupation of Latvia"
   },
   {
    "id": "Q864764",
@@ -312,22 +328,6 @@
    "partOf": null,
    "also": [],
    "cat": "North Vidzeme Biosphere Reserve"
-  },
-  {
-   "id": "Q1586390",
-   "name": "Museum of the Occupation of Latvia",
-   "sl": 26,
-   "file": "Museum of the Occupation of Latvia (09.09.2022).jpg",
-   "lat": 56.9469,
-   "lon": 24.1064,
-   "kind": "built",
-   "types": [
-    "history museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "The museum of the Occupation of Latvia"
   },
   {
    "id": "Q654904",
@@ -405,7 +405,7 @@
    "kind": "built",
    "types": [
     "association football venue",
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -444,6 +444,22 @@
    "partOf": null,
    "also": [],
    "cat": "Kaiserwald memorial (Riga)"
+  },
+  {
+   "id": "Q282196",
+   "name": "Three Brothers",
+   "sl": 22,
+   "file": "3 Brueder.jpg",
+   "lat": 56.9503,
+   "lon": 24.1043,
+   "kind": "built",
+   "types": [
+    "building complex"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Three Brothers (Riga)"
   },
   {
    "id": "Q1258906",
@@ -657,6 +673,22 @@
    "cat": "Daugavpils Airport"
   },
   {
+   "id": "Q3018073",
+   "name": "Freeport of Riga",
+   "sl": 19,
+   "file": "Coronado(Valetta)vessel-inRiga(Latvia).JPG",
+   "lat": 56.9569,
+   "lon": 24.1039,
+   "kind": "both",
+   "types": [
+    "port"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Water transport in Riga"
+  },
+  {
    "id": "Q186097",
    "name": "Powder Tower",
    "sl": 19,
@@ -720,22 +752,6 @@
    "partOf": null,
    "also": [],
    "cat": "Irbene RT32 radiotelescope"
-  },
-  {
-   "id": "Q3018073",
-   "name": "Freeport of Riga",
-   "sl": 18,
-   "file": "Coronado(Valetta)vessel-inRiga(Latvia).JPG",
-   "lat": 56.9569,
-   "lon": 24.1039,
-   "kind": "both",
-   "types": [
-    "port"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Water transport in Riga"
   },
   {
    "id": "Q16355736",
@@ -957,7 +973,7 @@
    "kind": "built",
    "types": [
     "association football venue",
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -1081,6 +1097,22 @@
    "cat": "Church of Saint Alexander Nevsky in Riga"
   },
   {
+   "id": "Q2660396",
+   "name": "Swedish Gate",
+   "sl": 14,
+   "file": "Svenskporten Riga.jpg",
+   "lat": 56.9514,
+   "lon": 24.1064,
+   "kind": "built",
+   "types": [
+    "gate"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Swedish Gate (Riga)"
+  },
+  {
    "id": "Q7920355",
    "name": "Ventspils Castle",
    "sl": 14,
@@ -1095,22 +1127,6 @@
    "partOf": null,
    "also": [],
    "cat": "Ventspils Castle"
-  },
-  {
-   "id": "Q6541959",
-   "name": "Zunda Towers",
-   "sl": 14,
-   "file": "Riga Constructions (82409277).jpeg",
-   "lat": 56.9473,
-   "lon": 24.0801,
-   "kind": "built",
-   "types": [
-    "skyscraper"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Zunda Towers"
   },
   {
    "id": "Q458599",
@@ -1177,22 +1193,6 @@
    "cat": "Lake Sivers"
   },
   {
-   "id": "Q2660396",
-   "name": "Swedish Gate",
-   "sl": 13,
-   "file": "Svenskporten Riga.jpg",
-   "lat": 56.9514,
-   "lon": 24.1064,
-   "kind": "built",
-   "types": [
-    "gate"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Swedish Gate (Riga)"
-  },
-  {
    "id": "Q2041341",
    "name": "Akmens tilts",
    "sl": 12,
@@ -1210,9 +1210,9 @@
   },
   {
    "id": "Q2687278",
-   "name": "Albert Street",
+   "name": "Alberta iela",
    "sl": 12,
-   "file": "Edificio modernista en Alberta iela 2a, Riga, Letonia, 2012-08-07, DD 02.JPG",
+   "file": "La rue Alberta (Riga) (7581842090).jpg",
    "lat": 56.959,
    "lon": 24.1097,
    "kind": "built",

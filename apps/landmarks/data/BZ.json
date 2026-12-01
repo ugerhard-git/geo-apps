@@ -21,7 +21,7 @@
   {
    "id": "Q86486",
    "name": "Great Blue Hole",
-   "sl": 46,
+   "sl": 47,
    "file": "Great Blue Hole.jpg",
    "lat": 17.3156,
    "lon": -87.5344,
@@ -526,6 +526,26 @@
    "cat": ""
   },
   {
+   "id": "Q766270",
+   "name": "Sapodilla Cayes",
+   "sl": 9,
+   "file": "FacingSouthHuntingCaye.JPG",
+   "lat": 16.146,
+   "lon": -88.281,
+   "kind": "natural",
+   "types": [
+    "island group",
+    "protected area"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q28361",
+    "name": "Belize Barrier Reef"
+   },
+   "also": [],
+   "cat": "Sapodilla Cayes"
+  },
+  {
    "id": "Q7588335",
    "name": "St. Herman's Blue Hole National Park",
    "sl": 9,
@@ -590,26 +610,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q766270",
-   "name": "Sapodilla Cayes",
-   "sl": 8,
-   "file": "FacingSouthHuntingCaye.JPG",
-   "lat": 16.146,
-   "lon": -88.281,
-   "kind": "natural",
-   "types": [
-    "island group",
-    "protected area"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q28361",
-    "name": "Belize Barrier Reef"
-   },
-   "also": [],
-   "cat": "Sapodilla Cayes"
   },
   {
    "id": "Q4163413",

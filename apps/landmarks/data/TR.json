@@ -42,7 +42,7 @@
   {
    "id": "Q22647",
    "name": "Troy",
-   "sl": 121,
+   "sl": 123,
    "file": "Walls of Troy (2).jpg",
    "lat": 39.9575,
    "lon": 26.2389,
@@ -79,10 +79,10 @@
   {
    "id": "Q47611",
    "name": "Ephesus",
-   "sl": 96,
+   "sl": 97,
    "file": "Ephesus Celsus Library Façade.jpg",
-   "lat": 37.9397,
-   "lon": 27.3408,
+   "lat": 37.9406,
+   "lon": 27.3394,
    "kind": "built",
    "types": [
     "Ancient Greek archaeological site",
@@ -192,6 +192,23 @@
    "cat": "Antioch"
   },
   {
+   "id": "Q214944",
+   "name": "Göbekli Tepe",
+   "sl": 80,
+   "file": "Göbekli Tepe, Urfa.jpg",
+   "lat": 37.2231,
+   "lon": 38.9225,
+   "kind": "both",
+   "types": [
+    "Neolithic settlement",
+    "tell"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Göbekli Tepe"
+  },
+  {
    "id": "Q170495",
    "name": "Topkapı Palace",
    "sl": 79,
@@ -211,23 +228,6 @@
    },
    "also": [],
    "cat": "Topkapı Palace"
-  },
-  {
-   "id": "Q214944",
-   "name": "Göbekli Tepe",
-   "sl": 78,
-   "file": "Göbekli Tepe, Urfa.jpg",
-   "lat": 37.2231,
-   "lon": 38.9225,
-   "kind": "both",
-   "types": [
-    "Neolithic settlement",
-    "tell"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Göbekli Tepe"
   },
   {
    "id": "Q86473",
@@ -263,6 +263,26 @@
    "cat": "Miletus"
   },
   {
+   "id": "Q181007",
+   "name": "Hattusa",
+   "sl": 72,
+   "file": "Lion Gate, Hattusa 13 (cropped).jpg",
+   "lat": 40.0197,
+   "lon": 34.6153,
+   "kind": "built",
+   "types": [
+    "ancient city",
+    "archaeological site"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q64699502",
+    "name": "Hattusha: the Hittite Capital"
+   },
+   "also": [],
+   "cat": "Hattusa"
+  },
+  {
    "id": "Q18986",
    "name": "Pergamon",
    "sl": 72,
@@ -284,23 +304,22 @@
    "cat": "Pergamon"
   },
   {
-   "id": "Q181007",
-   "name": "Hattusa",
+   "id": "Q192522",
+   "name": "Çatalhöyük",
    "sl": 71,
-   "file": "Lion Gate, Hattusa 13 (cropped).jpg",
-   "lat": 40.0197,
-   "lon": 34.6153,
-   "kind": "built",
+   "file": "CatalHoyukSouthArea.JPG",
+   "lat": 37.6675,
+   "lon": 32.8283,
+   "kind": "both",
    "types": [
-    "archaeological site"
+    "Neolithic settlement",
+    "proto-city",
+    "tell"
    ],
    "whs": true,
-   "partOf": {
-    "id": "Q64699502",
-    "name": "Hattusha: the Hittite Capital"
-   },
+   "partOf": null,
    "also": [],
-   "cat": "Hattusa"
+   "cat": "Çatalhöyük"
   },
   {
    "id": "Q81492",
@@ -317,24 +336,6 @@
    "partOf": null,
    "also": [],
    "cat": "Rams Park"
-  },
-  {
-   "id": "Q192522",
-   "name": "Çatalhöyük",
-   "sl": 70,
-   "file": "CatalHoyukSouthArea.JPG",
-   "lat": 37.6675,
-   "lon": 32.8283,
-   "kind": "both",
-   "types": [
-    "Neolithic settlement",
-    "proto-city",
-    "tell"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Çatalhöyük"
   },
   {
    "id": "Q178643",
@@ -413,7 +414,7 @@
   {
    "id": "Q207917",
    "name": "Mount Nemrut",
-   "sl": 61,
+   "sl": 62,
    "file": "Nemrut Mountain Peak.JPG",
    "lat": 37.9807,
    "lon": 38.7408,
@@ -427,6 +428,23 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Nemrut"
+  },
+  {
+   "id": "Q91274",
+   "name": "Galata Tower",
+   "sl": 59,
+   "file": "Istanbul asv2020-02 img48 Galata Tower.jpg",
+   "lat": 41.0256,
+   "lon": 28.9742,
+   "kind": "built",
+   "types": [
+    "museum",
+    "tower"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Galata Tower"
   },
   {
    "id": "Q232615",
@@ -470,23 +488,6 @@
    "cat": "Bosphorus Bridge"
   },
   {
-   "id": "Q91274",
-   "name": "Galata Tower",
-   "sl": 58,
-   "file": "Istanbul asv2020-02 img48 Galata Tower.jpg",
-   "lat": 41.0256,
-   "lon": 28.9742,
-   "kind": "built",
-   "types": [
-    "museum",
-    "tower"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Galata Tower"
-  },
-  {
    "id": "Q723622",
    "name": "Istanbul Sabiha Gökçen International Airport",
    "sl": 56,
@@ -505,28 +506,9 @@
    "cat": "Sabiha Gökçen International Airport"
   },
   {
-   "id": "Q7428276",
-   "name": "Hierapolis",
-   "sl": 54,
-   "file": "The Roman theatre, built in the 2nd century AD under Hadrian on the ruins of an earlier theatre, later renovated under Septimius Severus, Hierapolis, Turkey - 17033895960.jpg",
-   "lat": 37.9074,
-   "lon": 29.146,
-   "kind": "built",
-   "types": [
-    "archaeological site"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q15924669",
-    "name": "Hierapolis-Pamukkale"
-   },
-   "also": [],
-   "cat": "Hierapolis"
-  },
-  {
    "id": "Q274141",
    "name": "Dolmabahçe Palace",
-   "sl": 53,
+   "sl": 54,
    "file": "Palacio de Dolmabahçe, Estambul, Turquía, 2024-09-29, DD 24.jpg",
    "lat": 41.0394,
    "lon": 29.0017,
@@ -540,9 +522,45 @@
    "cat": "Dolmabahçe Palace"
   },
   {
+   "id": "Q7428276",
+   "name": "Hierapolis",
+   "sl": 54,
+   "file": "The Roman theatre, built in the 2nd century AD under Hadrian on the ruins of an earlier theatre, later renovated under Septimius Severus, Hierapolis, Turkey - 17033895960.jpg",
+   "lat": 37.9074,
+   "lon": 29.146,
+   "kind": "built",
+   "types": [
+    "ancient city",
+    "archaeological site"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q15924669",
+    "name": "Hierapolis-Pamukkale"
+   },
+   "also": [],
+   "cat": "Hierapolis"
+  },
+  {
+   "id": "Q739037",
+   "name": "Nicaea",
+   "sl": 54,
+   "file": "Nicaea theatre 990.jpg",
+   "lat": 40.429,
+   "lon": 29.7195,
+   "kind": "built",
+   "types": [
+    "ancient city"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nicaea"
+  },
+  {
    "id": "Q615404",
    "name": "Anıtkabir",
-   "sl": 52,
+   "sl": 53,
    "file": "Ankara asv2021-10 img04 Anıtkabir.jpg",
    "lat": 39.925,
    "lon": 32.8369,
@@ -576,20 +594,22 @@
    "cat": "Halicarnassus"
   },
   {
-   "id": "Q739037",
-   "name": "Nicaea",
-   "sl": 52,
-   "file": "Nicaea theatre 990.jpg",
-   "lat": 40.429,
-   "lon": 29.7195,
-   "kind": "built",
+   "id": "Q126804",
+   "name": "Mount Erciyes",
+   "sl": 50,
+   "file": "Turkey.Mount Erciyes01.jpg",
+   "lat": 38.5317,
+   "lon": 35.45,
+   "kind": "natural",
    "types": [
-    "ancient city"
+    "mountain",
+    "stratovolcano",
+    "volcano"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Nicaea"
+   "cat": "Mount Erciyes"
   },
   {
    "id": "Q18871",
@@ -641,24 +661,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Tuz"
-  },
-  {
-   "id": "Q126804",
-   "name": "Mount Erciyes",
-   "sl": 49,
-   "file": "Turkey.Mount Erciyes01.jpg",
-   "lat": 38.5317,
-   "lon": 35.45,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "stratovolcano",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Erciyes"
   },
   {
    "id": "Q387548",
@@ -784,6 +786,27 @@
    "cat": "Antalya Airport"
   },
   {
+   "id": "Q849489",
+   "name": "Chora Church",
+   "sl": 45,
+   "file": "Chora Church 2024.jpg",
+   "lat": 41.0311,
+   "lon": 28.9392,
+   "kind": "built",
+   "types": [
+    "church building",
+    "mosque",
+    "museum"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q5773394",
+    "name": "Historic Areas of Istanbul"
+   },
+   "also": [],
+   "cat": "Kariye Mosque"
+  },
+  {
    "id": "Q848397",
    "name": "Maiden's Tower",
    "sl": 45,
@@ -812,7 +835,7 @@
    "kind": "built",
    "types": [
     "association football venue",
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -839,27 +862,6 @@
    "cat": "Carchemish"
   },
   {
-   "id": "Q849489",
-   "name": "Chora Church",
-   "sl": 44,
-   "file": "Chora Church 2024.jpg",
-   "lat": 41.0311,
-   "lon": 28.9392,
-   "kind": "built",
-   "types": [
-    "church building",
-    "mosque",
-    "museum"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q5773394",
-    "name": "Historic Areas of Istanbul"
-   },
-   "also": [],
-   "cat": "Kariye Mosque"
-  },
-  {
    "id": "Q430490",
    "name": "Ankara Esenboğa Airport",
    "sl": 43,
@@ -875,6 +877,48 @@
    "partOf": null,
    "also": [],
    "cat": "Ankara Esenboğa Airport"
+  },
+  {
+   "id": "Q618495",
+   "name": "Aphrodisias",
+   "sl": 43,
+   "file": "Aphrodisias turkey.jpg",
+   "lat": 37.7083,
+   "lon": 28.7236,
+   "kind": "built",
+   "types": [
+    "ancient city",
+    "archaeological site",
+    "polis"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q64699201",
+    "name": "Aphrodisias"
+   },
+   "also": [],
+   "cat": "Aphrodisias"
+  },
+  {
+   "id": "Q744406",
+   "name": "Library of Celsus",
+   "sl": 43,
+   "file": "Ephesus Celsus Library Façade.jpg",
+   "lat": 37.9391,
+   "lon": 27.3408,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "library",
+    "sepulchral monument"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q64699469",
+    "name": "Ephesus"
+   },
+   "also": [],
+   "cat": "Library of Celsus"
   },
   {
    "id": "Q644677",
@@ -916,27 +960,6 @@
    "cat": "Xanthos"
   },
   {
-   "id": "Q618495",
-   "name": "Aphrodisias",
-   "sl": 42,
-   "file": "Aphrodisias turkey.jpg",
-   "lat": 37.7083,
-   "lon": 28.7236,
-   "kind": "built",
-   "types": [
-    "ancient city",
-    "archaeological site",
-    "polis"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q64699201",
-    "name": "Aphrodisias"
-   },
-   "also": [],
-   "cat": "Aphrodisias"
-  },
-  {
    "id": "Q369967",
    "name": "Fatih Sultan Mehmet Bridge",
    "sl": 42,
@@ -973,25 +996,21 @@
    "cat": "Basilica Cistern"
   },
   {
-   "id": "Q744406",
-   "name": "Library of Celsus",
+   "id": "Q754322",
+   "name": "Museum of Anatolian Civilizations",
    "sl": 41,
-   "file": "Ephesus Celsus Library Façade.jpg",
-   "lat": 37.9391,
-   "lon": 27.3408,
+   "file": "Museum of Anatolian Civilizations001.jpg",
+   "lat": 39.9383,
+   "lon": 32.8619,
    "kind": "built",
    "types": [
-    "archaeological site",
-    "library",
-    "sepulchral monument"
+    "archaeological museum",
+    "national museum"
    ],
-   "whs": true,
-   "partOf": {
-    "id": "Q64699469",
-    "name": "Ephesus"
-   },
+   "whs": false,
+   "partOf": null,
    "also": [],
-   "cat": "Library of Celsus"
+   "cat": "Museum of Anatolian Civilizations"
   },
   {
    "id": "Q652024",
@@ -1083,23 +1102,6 @@
    "cat": "Kocatepe Mosque"
   },
   {
-   "id": "Q754322",
-   "name": "Museum of Anatolian Civilizations",
-   "sl": 40,
-   "file": "Museum of Anatolian Civilizations001.jpg",
-   "lat": 39.9383,
-   "lon": 32.8619,
-   "kind": "built",
-   "types": [
-    "archaeological museum",
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Museum of Anatolian Civilizations"
-  },
-  {
    "id": "Q89917",
    "name": "Walls of Constantinople",
    "sl": 40,
@@ -1115,6 +1117,23 @@
    "partOf": null,
    "also": [],
    "cat": "Walls of Constantinople"
+  },
+  {
+   "id": "Q756189",
+   "name": "Fatih Istanbul Mosque",
+   "sl": 39,
+   "file": "Fatih Cami on a beautiful spring day.jpg",
+   "lat": 41.0197,
+   "lon": 28.9497,
+   "kind": "built",
+   "types": [
+    "historic building",
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Fatih Mosque"
   },
   {
    "id": "Q81523",
@@ -1153,6 +1172,23 @@
    "cat": "Hagia Irene"
   },
   {
+   "id": "Q176380",
+   "name": "Ortaköy Mosque",
+   "sl": 39,
+   "file": "Istanbul asv2020-02 img61 Ortaköy Mosque.jpg",
+   "lat": 41.0473,
+   "lon": 29.0268,
+   "kind": "built",
+   "types": [
+    "historic building",
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ortaköy Mosque"
+  },
+  {
    "id": "Q14914703",
    "name": "Beşiktaş Stadium",
    "sl": 38,
@@ -1169,38 +1205,22 @@
    "cat": "Vodafone Park"
   },
   {
-   "id": "Q756189",
-   "name": "Fatih Istanbul Mosque",
+   "id": "Q1302768",
+   "name": "Mount Hasan",
    "sl": 38,
-   "file": "Fatih Cami on a beautiful spring day.jpg",
-   "lat": 41.0197,
-   "lon": 28.9497,
-   "kind": "built",
+   "file": "Vulkan Hasan Bagi.jpg",
+   "lat": 38.1265,
+   "lon": 34.1651,
+   "kind": "natural",
    "types": [
-    "historic building",
-    "mosque"
+    "mountain",
+    "stratovolcano",
+    "volcano"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Fatih Mosque"
-  },
-  {
-   "id": "Q176380",
-   "name": "Ortaköy Mosque",
-   "sl": 38,
-   "file": "Istanbul asv2020-02 img61 Ortaköy Mosque.jpg",
-   "lat": 41.0473,
-   "lon": 29.0268,
-   "kind": "built",
-   "types": [
-    "historic building",
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ortaköy Mosque"
+   "cat": "Mount Hasan"
   },
   {
    "id": "Q925688",
@@ -1240,6 +1260,23 @@
    "cat": "Göreme National Park"
   },
   {
+   "id": "Q636978",
+   "name": "Istanbul Archaeology Museums",
+   "sl": 37,
+   "file": "Istanbularcheology.jpg",
+   "lat": 41.0117,
+   "lon": 28.9814,
+   "kind": "built",
+   "types": [
+    "archaeological museum",
+    "national museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Istanbul Archaeological Museums"
+  },
+  {
    "id": "Q703480",
    "name": "Letoon",
    "sl": 37,
@@ -1258,24 +1295,6 @@
    },
    "also": [],
    "cat": "Letoon"
-  },
-  {
-   "id": "Q1302768",
-   "name": "Mount Hasan",
-   "sl": 37,
-   "file": "Vulkan Hasan Bagi.jpg",
-   "lat": 38.1265,
-   "lon": 34.1651,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "stratovolcano",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Hasan"
   },
   {
    "id": "Q720583",
@@ -1314,23 +1333,6 @@
    },
    "also": [],
    "cat": "House of the Virgin Mary"
-  },
-  {
-   "id": "Q636978",
-   "name": "Istanbul Archaeology Museums",
-   "sl": 36,
-   "file": "Istanbularcheology.jpg",
-   "lat": 41.0117,
-   "lon": 28.9814,
-   "kind": "built",
-   "types": [
-    "archaeological museum",
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Istanbul Archaeological Museums"
   },
   {
    "id": "Q344348",
@@ -1384,6 +1386,38 @@
    "cat": "Kültepe"
   },
   {
+   "id": "Q369923",
+   "name": "Lake Beyşehir",
+   "sl": 36,
+   "file": "Lake Beysehir NASA.jpg",
+   "lat": 37.782,
+   "lon": 31.5076,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Beyşehir"
+  },
+  {
+   "id": "Q1334148",
+   "name": "Lake Eğirdir",
+   "sl": 36,
+   "file": "Lake Egirdir.jpg",
+   "lat": 37.9936,
+   "lon": 30.8884,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Eğirdir"
+  },
+  {
    "id": "Q1144576",
    "name": "Little Hagia Sophia",
    "sl": 36,
@@ -1417,38 +1451,6 @@
    "partOf": null,
    "also": [],
    "cat": "Priene"
-  },
-  {
-   "id": "Q369923",
-   "name": "Lake Beyşehir",
-   "sl": 35,
-   "file": "Lake Beysehir NASA.jpg",
-   "lat": 37.782,
-   "lon": 31.5076,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Beyşehir"
-  },
-  {
-   "id": "Q1334148",
-   "name": "Lake Eğirdir",
-   "sl": 35,
-   "file": "Lake Egirdir.jpg",
-   "lat": 37.9936,
-   "lon": 30.8884,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Eğirdir"
   }
  ]
 }

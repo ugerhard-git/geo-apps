@@ -20,6 +20,24 @@
    "cat": "Agalega Islands"
   },
   {
+   "id": "Q36460",
+   "name": "Sir Seewoosagur Ramgoolam International Airport",
+   "sl": 40,
+   "file": "Mauritius 23.08.2009 11-26-52.jpg",
+   "lat": -20.43,
+   "lon": 57.683,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sir Seewoosagur Ramgoolam International Airport"
+  },
+  {
    "id": "Q511859",
    "name": "Cagados Carajos",
    "sl": 38,
@@ -39,31 +57,13 @@
    "cat": "Cargados Carajos Shoals"
   },
   {
-   "id": "Q36460",
-   "name": "Sir Seewoosagur Ramgoolam International Airport",
-   "sl": 37,
-   "file": "Mauritius 23.08.2009 11-26-52.jpg",
-   "lat": -20.43,
-   "lon": 57.683,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sir Seewoosagur Ramgoolam International Airport"
-  },
-  {
    "id": "Q9276",
    "name": "Aapravasi Ghat",
    "sl": 36,
    "file": "Aapravasi Ghat Museum, Mauritius (41).jpg",
    "lat": -20.1586,
    "lon": 57.5031,
-   "kind": "",
+   "kind": "built",
    "types": [
     "building complex"
    ],
@@ -123,6 +123,23 @@
    "cat": "Black River Gorges National Park"
   },
   {
+   "id": "Q2875887",
+   "name": "Sir Gaëtan Duval Airport",
+   "sl": 15,
+   "file": "Aéroport de Plaine Corail.jpg",
+   "lat": -19.7575,
+   "lon": 63.3608,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sir Gaëtan Duval Airport"
+  },
+  {
    "id": "Q1298289",
    "name": "Egmont Islands",
    "sl": 14,
@@ -156,23 +173,6 @@
    "partOf": null,
    "also": [],
    "cat": "Ganga Talao"
-  },
-  {
-   "id": "Q2875887",
-   "name": "Sir Gaëtan Duval Airport",
-   "sl": 14,
-   "file": "Aéroport de Plaine Corail.jpg",
-   "lat": -19.7575,
-   "lon": 63.3608,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sir Gaëtan Duval Airport"
   },
   {
    "id": "Q429442",
@@ -223,25 +223,9 @@
    "cat": "Sir Seewoosagur Ramgoolam Botanical Garden"
   },
   {
-   "id": "Q2398604",
-   "name": "Le Pouce",
-   "sl": 11,
-   "file": "Le Pouce2.jpg",
-   "lat": -20.1972,
-   "lon": 57.5285,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Le Pouce"
-  },
-  {
    "id": "Q11694190",
    "name": "Naval Support Facility Diego Garcia",
-   "sl": 11,
+   "sl": 12,
    "file": "Terminal BIOT.jpg",
    "lat": -7.3133,
    "lon": 72.4111,
@@ -256,6 +240,22 @@
     "GB"
    ],
    "cat": "Naval Support Facility Diego Garcia"
+  },
+  {
+   "id": "Q2398604",
+   "name": "Le Pouce",
+   "sl": 11,
+   "file": "Le Pouce2.jpg",
+   "lat": -20.1972,
+   "lon": 57.5285,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Le Pouce"
   },
   {
    "id": "Q260580",

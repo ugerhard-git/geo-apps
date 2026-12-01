@@ -660,23 +660,6 @@
    "cat": "Cerro Tronador"
   },
   {
-   "id": "Q252081",
-   "name": "Guallatiri, Chile",
-   "sl": 31,
-   "file": "Guallatiri 1990-00-00 SCN 0750 2.jpg",
-   "lat": -18.4236,
-   "lon": -69.0897,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Guallatiri"
-  },
-  {
    "id": "Q389121",
    "name": "Lanín",
    "sl": 31,
@@ -694,6 +677,23 @@
     "AR"
    ],
    "cat": "Lanin"
+  },
+  {
+   "id": "Q252081",
+   "name": "Guallatiri, Chile",
+   "sl": 30,
+   "file": "Guallatiri 1990-00-00 SCN 0750 2.jpg",
+   "lat": -18.4236,
+   "lon": -69.0897,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Guallatiri"
   },
   {
    "id": "Q2005708",
@@ -833,6 +833,23 @@
    "cat": "Las Campanas Observatory"
   },
   {
+   "id": "Q935435",
+   "name": "Lauca National Park",
+   "sl": 28,
+   "file": "Guanaco, Lauca National Park.jpg",
+   "lat": -18.2444,
+   "lon": -69.3539,
+   "kind": "natural",
+   "types": [
+    "biosphere reserve",
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lauca National Park"
+  },
+  {
    "id": "Q422737",
    "name": "Pomerape",
    "sl": 28,
@@ -866,23 +883,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q935435",
-   "name": "Lauca National Park",
-   "sl": 27,
-   "file": "Guanaco, Lauca National Park.jpg",
-   "lat": -18.2444,
-   "lon": -69.3539,
-   "kind": "natural",
-   "types": [
-    "biosphere reserve",
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lauca National Park"
   },
   {
    "id": "Q584570",
@@ -940,7 +940,7 @@
    "id": "Q422765",
    "name": "Socompa",
    "sl": 27,
-   "file": "Volcán Socompa.jpg",
+   "file": "Socompa.jpg",
    "lat": -24.3933,
    "lon": -68.2561,
    "kind": "natural",
@@ -1073,6 +1073,22 @@
    "cat": "Villarrica Lake"
   },
   {
+   "id": "Q1759349",
+   "name": "Alberto de Agostini National Park",
+   "sl": 25,
+   "file": "BeagleChannelGlacier.jpg",
+   "lat": -54.7491,
+   "lon": -70.4397,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Alberto de Agostini National Park"
+  },
+  {
    "id": "Q48783",
    "name": "Lascar",
    "sl": 25,
@@ -1122,22 +1138,6 @@
     "BO"
    ],
    "cat": "Ollagüe Volcano"
-  },
-  {
-   "id": "Q1759349",
-   "name": "Alberto de Agostini National Park",
-   "sl": 24,
-   "file": "BeagleChannelGlacier.jpg",
-   "lat": -54.7491,
-   "lon": -70.4397,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Alberto de Agostini National Park"
   },
   {
    "id": "Q609982",
@@ -1241,6 +1241,23 @@
    "partOf": null,
    "also": [],
    "cat": "San Pedro Volcano (Antofagasta)"
+  },
+  {
+   "id": "Q538601",
+   "name": "Terevaka",
+   "sl": 24,
+   "file": "Maʻunga Terevaka.jpg",
+   "lat": -27.0844,
+   "lon": -109.3794,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Terevaka"
   },
   {
    "id": "Q147206",
@@ -1360,22 +1377,6 @@
    "partOf": null,
    "also": [],
    "cat": "Rano Kau"
-  },
-  {
-   "id": "Q658351",
-   "name": "Sausalito Stadium",
-   "sl": 23,
-   "file": "Estadio Sausalito Everton v Unión La Calera 20230716 03.jpg",
-   "lat": -33.0144,
-   "lon": -71.535,
-   "kind": "built",
-   "types": [
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Estadio Sausalito"
   }
  ]
 }

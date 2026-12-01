@@ -55,6 +55,24 @@
    "cat": "Paro Taktsang"
   },
   {
+   "id": "Q1076018",
+   "name": "Chomolhari",
+   "sl": 35,
+   "file": "Bundesarchiv Bild 135-KA-06-039, Tibetexpedition, Landschaftsaufnahme.jpg",
+   "lat": 27.8242,
+   "lon": 89.27,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CN"
+   ],
+   "cat": "Jomolhari"
+  },
+  {
    "id": "Q866771",
    "name": "Kula Kangri",
    "sl": 35,
@@ -73,27 +91,9 @@
    "cat": "Kula Kangri"
   },
   {
-   "id": "Q1076018",
-   "name": "Chomolhari",
-   "sl": 34,
-   "file": "Bundesarchiv Bild 135-KA-06-039, Tibetexpedition, Landschaftsaufnahme.jpg",
-   "lat": 27.8242,
-   "lon": 89.27,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "CN"
-   ],
-   "cat": "Jomolhari"
-  },
-  {
    "id": "Q1265588",
    "name": "Jigme Dorji National Park",
-   "sl": 30,
+   "sl": 32,
    "file": "Jigme Dorji National Park, Bhutan.JPG",
    "lat": 27.75,
    "lon": 89.5167,
@@ -116,7 +116,7 @@
    "kind": "built",
    "types": [
     "association football venue",
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -124,25 +124,9 @@
    "cat": "Changlimethang Stadium, Thimphu"
   },
   {
-   "id": "Q4280157",
-   "name": "Royal Manas National Park",
-   "sl": 20,
-   "file": "Royal Manas National Park Bhutan.JPG",
-   "lat": 26.8994,
-   "lon": 90.7581,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Royal Manas National Park"
-  },
-  {
    "id": "Q4383728",
    "name": "Punakha Dzong",
-   "sl": 19,
+   "sl": 21,
    "file": "PunakhaDzongInSpring.jpg",
    "lat": 27.5819,
    "lon": 89.8631,
@@ -155,6 +139,22 @@
    "partOf": null,
    "also": [],
    "cat": "Punakha Dzong"
+  },
+  {
+   "id": "Q4280157",
+   "name": "Royal Manas National Park",
+   "sl": 21,
+   "file": "Royal Manas National Park Bhutan.JPG",
+   "lat": 26.8994,
+   "lon": 90.7581,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Royal Manas National Park"
   },
   {
    "id": "Q1896299",
@@ -222,6 +222,54 @@
    "cat": "Simtokha Dzong"
   },
   {
+   "id": "Q4099139",
+   "name": "Bumdeling Wildlife Sanctuary",
+   "sl": 15,
+   "file": "Bridge to Bumdeling Sanctuary.jpg",
+   "lat": 27.7972,
+   "lon": 91.4378,
+   "kind": "natural",
+   "types": [
+    "wildlife refuge"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bumdeling Wildlife Sanctuary"
+  },
+  {
+   "id": "Q3243601",
+   "name": "Jelep La",
+   "sl": 15,
+   "file": "Jelep-la-tibetan-frontier-1936.jpg",
+   "lat": 27.3672,
+   "lon": 88.8657,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
+   "id": "Q4315025",
+   "name": "National Museum of Bhutan",
+   "sl": 15,
+   "file": "National museum of bhutan, paro.jpg",
+   "lat": 27.4287,
+   "lon": 89.4255,
+   "kind": "built",
+   "types": [
+    "national museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "National Museum of Bhutan"
+  },
+  {
    "id": "Q59330112",
    "name": "Rinpung Dzong",
    "sl": 15,
@@ -236,22 +284,6 @@
    "partOf": null,
    "also": [],
    "cat": "Rinpung Dzong"
-  },
-  {
-   "id": "Q4099139",
-   "name": "Bumdeling Wildlife Sanctuary",
-   "sl": 14,
-   "file": "Bridge to Bumdeling Sanctuary.jpg",
-   "lat": 27.7972,
-   "lon": 91.4378,
-   "kind": "natural",
-   "types": [
-    "wildlife refuge"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bumdeling Wildlife Sanctuary"
   },
   {
    "id": "Q4212255",
@@ -270,22 +302,6 @@
     "CN"
    ],
    "cat": ""
-  },
-  {
-   "id": "Q4315025",
-   "name": "National Museum of Bhutan",
-   "sl": 14,
-   "file": "National museum of bhutan, paro.jpg",
-   "lat": 27.4287,
-   "lon": 89.4255,
-   "kind": "built",
-   "types": [
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National Museum of Bhutan"
   },
   {
    "id": "Q18457036",
@@ -486,7 +502,7 @@
    "id": "Q1795009",
    "name": "Kyichu Lhakhang",
    "sl": 9,
-   "file": "Kyichu Lhakhang Temple.jpg",
+   "file": "Paro - Kichu Tempel ab dem 7.Jh..JPG",
    "lat": 27.4411,
    "lon": 89.3756,
    "kind": "built",
@@ -545,6 +561,22 @@
    "partOf": null,
    "also": [],
    "cat": "Drukgyel Dzong"
+  },
+  {
+   "id": "Q1507850",
+   "name": "Phibsoo Wildlife Sanctuary",
+   "sl": 8,
+   "file": "Shy Chital Stags.jpg",
+   "lat": 26.7833,
+   "lon": 90.0333,
+   "kind": "natural",
+   "types": [
+    "protected area"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q4463732",

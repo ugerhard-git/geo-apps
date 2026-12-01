@@ -60,7 +60,7 @@
   {
    "id": "Q41068",
    "name": "Paulista Avenue",
-   "sl": 74,
+   "sl": 75,
    "file": "Vista da Avenida Paulista - Sesc Avenida Paulista por Rodrigo Tetsuo Argenton (1).jpg",
    "lat": -23.5614,
    "lon": -46.6564,
@@ -74,25 +74,9 @@
    "cat": "Avenida Paulista"
   },
   {
-   "id": "Q42258",
-   "name": "Mirante do Vale",
-   "sl": 71,
-   "file": "Mirante do vale Building(by felipe mostarda).JPG",
-   "lat": -23.5422,
-   "lon": -46.6354,
-   "kind": "built",
-   "types": [
-    "skyscraper"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mirante do Vale"
-  },
-  {
    "id": "Q157603",
    "name": "Pantanal",
-   "sl": 71,
+   "sl": 72,
    "file": "Pantanal, south-central South America 5170.jpg",
    "lat": -17.4,
    "lon": -57.5,
@@ -110,6 +94,22 @@
     "PY"
    ],
    "cat": "Pantanal"
+  },
+  {
+   "id": "Q42258",
+   "name": "Mirante do Vale",
+   "sl": 71,
+   "file": "Mirante do vale Building(by felipe mostarda).JPG",
+   "lat": -23.5422,
+   "lon": -46.6354,
+   "kind": "built",
+   "types": [
+    "skyscraper"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mirante do Vale"
   },
   {
    "id": "Q82941",
@@ -167,7 +167,7 @@
   },
   {
    "id": "Q244169",
-   "name": "Itaipu Dam",
+   "name": "Itaipu Hydroelectric Power Plant",
    "sl": 57,
    "file": "ItaipuAerea2AAL.jpg",
    "lat": -25.4078,
@@ -597,8 +597,8 @@
    "name": "Chapada dos Veadeiros National Park",
    "sl": 43,
    "file": "Vale do Rio Preto, Parna Chapada dos Veadeiros.jpg",
-   "lat": -14.0833,
-   "lon": -47.6667,
+   "lat": -13.95,
+   "lon": -47.4,
    "kind": "natural",
    "types": [
     "national park"
@@ -649,12 +649,32 @@
    "cat": "Rio de Janeiro (state)/Galeão - Antônio Carlos Jobim International Airport"
   },
   {
+   "id": "Q752218",
+   "name": "Emas National Park",
+   "sl": 42,
+   "file": "Cerrado - Campo Sujo.JPG",
+   "lat": -18.0833,
+   "lon": -52.9167,
+   "kind": "natural",
+   "types": [
+    "list of national parks of Brazil",
+    "national park"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q278512",
+    "name": "Cerrado"
+   },
+   "also": [],
+   "cat": "Parque Nacional das Emas"
+  },
+  {
    "id": "Q742315",
    "name": "Iguaçu National Park",
    "sl": 42,
    "file": "00 1844 South America - Iguazu Falls from the Brazilian side.jpg",
-   "lat": -25.6833,
-   "lon": -54.4333,
+   "lat": -25.5,
+   "lon": -53.95,
    "kind": "natural",
    "types": [
     "national park",
@@ -671,8 +691,8 @@
    "name": "Bananal Island",
    "sl": 41,
    "file": "Ilha cantao.jpg",
-   "lat": -11.3561,
-   "lon": -50.2356,
+   "lat": -11.3333,
+   "lon": -50.4167,
    "kind": "natural",
    "types": [
     "island",
@@ -683,26 +703,6 @@
    "partOf": null,
    "also": [],
    "cat": "Bananal Island"
-  },
-  {
-   "id": "Q752218",
-   "name": "Emas National Park",
-   "sl": 41,
-   "file": "Cerrado - Campo Sujo.JPG",
-   "lat": -18.0833,
-   "lon": -52.9167,
-   "kind": "natural",
-   "types": [
-    "list of national parks of Brazil",
-    "national park"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q278512",
-    "name": "Cerrado"
-   },
-   "also": [],
-   "cat": "Parque Nacional das Emas"
   },
   {
    "id": "Q575822",
@@ -961,26 +961,9 @@
    "cat": "Teatro Amazonas"
   },
   {
-   "id": "Q655175",
-   "name": "Estádio do Pacaembu",
-   "sl": 27,
-   "file": "Estadio Municipal do Pacaembú. - panoramio.jpg",
-   "lat": -23.5486,
-   "lon": -46.6651,
-   "kind": "built",
-   "types": [
-    "Multi-purpose stadium",
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Estádio do Pacaembu"
-  },
-  {
    "id": "Q657271",
    "name": "Manaus International Airport",
-   "sl": 27,
+   "sl": 28,
    "file": "Aeroporto Internacional Eduardo Gomes Manaus.jpg",
    "lat": -3.0411,
    "lon": -60.0506,
@@ -998,7 +981,7 @@
   {
    "id": "Q865475",
    "name": "Santos Dumont Airport",
-   "sl": 27,
+   "sl": 28,
    "file": "Santos Dumont Airport.jpg",
    "lat": -22.91,
    "lon": -43.1625,
@@ -1012,6 +995,42 @@
    "partOf": null,
    "also": [],
    "cat": "Santos Dumont Airport"
+  },
+  {
+   "id": "Q655175",
+   "name": "Estádio do Pacaembu",
+   "sl": 27,
+   "file": "Estadio Municipal do Pacaembú. - panoramio.jpg",
+   "lat": -23.5486,
+   "lon": -46.6651,
+   "kind": "built",
+   "types": [
+    "multi-purpose stadium",
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Estádio do Pacaembu"
+  },
+  {
+   "id": "Q387704",
+   "name": "Recife/Guararapes–Gilberto Freyre International Airport",
+   "sl": 27,
+   "file": "Recife airport.jpg",
+   "lat": -8.1264,
+   "lon": -34.9228,
+   "kind": "built",
+   "types": [
+    "aerodrome",
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Recife/Guararapes-Gilberto Freyre International Airport"
   },
   {
    "id": "Q1974494",
@@ -1049,6 +1068,25 @@
    "cat": "Cais do Valongo"
   },
   {
+   "id": "Q381653",
+   "name": "Viracopos International Airport",
+   "sl": 27,
+   "file": "Aeroporto de Campinas.jpg",
+   "lat": -23.0069,
+   "lon": -47.1344,
+   "kind": "built",
+   "types": [
+    "aerodrome",
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Viracopos-Campinas International Airport"
+  },
+  {
    "id": "Q751824",
    "name": "Eldorado Business Tower",
    "sl": 26,
@@ -1063,25 +1101,6 @@
    "partOf": null,
    "also": [],
    "cat": "Eldorado Business Tower"
-  },
-  {
-   "id": "Q387704",
-   "name": "Recife/Guararapes–Gilberto Freyre International Airport",
-   "sl": 26,
-   "file": "Recife airport.jpg",
-   "lat": -8.1264,
-   "lon": -34.9228,
-   "kind": "built",
-   "types": [
-    "aerodrome",
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Recife/Guararapes-Gilberto Freyre International Airport"
   },
   {
    "id": "Q2411716",
@@ -1100,12 +1119,12 @@
    "cat": "Catedral de São Sebastião do Rio de Janeiro"
   },
   {
-   "id": "Q381653",
-   "name": "Viracopos International Airport",
+   "id": "Q1987608",
+   "name": "Tancredo Neves International Airport",
    "sl": 26,
-   "file": "Aeroporto de Campinas.jpg",
-   "lat": -23.0069,
-   "lon": -47.1344,
+   "file": "Aeroporto Internacional de BH 02.jpg",
+   "lat": -19.6239,
+   "lon": -43.9714,
    "kind": "built",
    "types": [
     "aerodrome",
@@ -1116,11 +1135,46 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Viracopos-Campinas International Airport"
+   "cat": "Tancredo Neves International Airport"
+  },
+  {
+   "id": "Q180464",
+   "name": "Afonso Pena International Airport",
+   "sl": 25,
+   "file": "Afonsopenaairport.jpg",
+   "lat": -25.5317,
+   "lon": -49.1761,
+   "kind": "built",
+   "types": [
+    "aerodrome",
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Afonso Pena International Airport"
+  },
+  {
+   "id": "Q762986",
+   "name": "Belém International Airport",
+   "sl": 25,
+   "file": "Belém International Airport, 2018 (1).jpg",
+   "lat": -1.3847,
+   "lon": -48.4789,
+   "kind": "built",
+   "types": [
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Val de Cães International Airport"
   },
   {
    "id": "Q816119",
-   "name": "Belo Monte Dam",
+   "name": "Belo Monte Hydroelectric Power Plant",
    "sl": 25,
    "file": "09 09 2021 Visita à Usina Hidrelétrica Belo Monte (51443381900).jpg",
    "lat": -3.1278,
@@ -1161,8 +1215,8 @@
    "name": "Itatiaia National Park",
    "sl": 25,
    "file": "Parque Nacional do Itatiaia floresta.jpg",
-   "lat": -22.4958,
-   "lon": -44.5628,
+   "lat": -22.3542,
+   "lon": -44.6533,
    "kind": "both",
    "types": [
     "list of national parks of Brazil",
@@ -1192,6 +1246,60 @@
    "cat": "Lagoa Rodrigo de Freitas"
   },
   {
+   "id": "Q2330391",
+   "name": "Palácio da Alvorada",
+   "sl": 25,
+   "file": "Palácio da Alvorada brasilia.jpg",
+   "lat": -15.7928,
+   "lon": -47.8222,
+   "kind": "built",
+   "types": [
+    "palace"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Palácio da Alvorada"
+  },
+  {
+   "id": "Q2074717",
+   "name": "Pinto Martins – Fortaleza International Airport",
+   "sl": 25,
+   "file": "Vista do Aeroporto Internacional de Fortaleza Pinto Martins.jpg",
+   "lat": -3.7758,
+   "lon": -38.5322,
+   "kind": "built",
+   "types": [
+    "aerodrome",
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Aeroporto Internacional Pinto Martins"
+  },
+  {
+   "id": "Q1432702",
+   "name": "Salgado Filho Porto Alegre International Airport",
+   "sl": 25,
+   "file": "Aeroporto 1 Salgado Filho - panoramio (1).jpg",
+   "lat": -29.9939,
+   "lon": -51.1711,
+   "kind": "built",
+   "types": [
+    "aerodrome",
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Salgado Filho International Airport"
+  },
+  {
    "id": "Q1050668",
    "name": "São Paulo Cathedral",
    "sl": 25,
@@ -1208,42 +1316,20 @@
    "cat": "Catedral Metropolitana de São Paulo"
   },
   {
-   "id": "Q1987608",
-   "name": "Tancredo Neves International Airport",
+   "id": "Q1753496",
+   "name": "Serra dos Órgãos National Park",
    "sl": 25,
-   "file": "Aeroporto Internacional de BH 02.jpg",
-   "lat": -19.6239,
-   "lon": -43.9714,
-   "kind": "built",
+   "file": "Amanhecer no Hercules --.jpg",
+   "lat": -22.4821,
+   "lon": -43.0568,
+   "kind": "natural",
    "types": [
-    "aerodrome",
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
+    "national park"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Tancredo Neves International Airport"
-  },
-  {
-   "id": "Q180464",
-   "name": "Afonso Pena International Airport",
-   "sl": 24,
-   "file": "Afonsopenaairport.jpg",
-   "lat": -25.5317,
-   "lon": -49.1761,
-   "kind": "built",
-   "types": [
-    "aerodrome",
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Afonso Pena International Airport"
+   "cat": "Serra dos Órgãos National Park"
   },
   {
    "id": "Q1051873",
@@ -1261,6 +1347,25 @@
    "partOf": null,
    "also": [],
    "cat": "Parque Nacional Cavernas do Peruaçu"
+  },
+  {
+   "id": "Q926029",
+   "name": "Deputado Luís Eduardo Magalhães International Airport",
+   "sl": 24,
+   "file": "Fachada Aeroporto de Salvador2.jpg",
+   "lat": -12.9086,
+   "lon": -38.3225,
+   "kind": "built",
+   "types": [
+    "aerodrome",
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Deputado Luís Eduardo Magalhães International Airport"
   },
   {
    "id": "Q1300456",
@@ -1294,114 +1399,6 @@
    "partOf": null,
    "also": [],
    "cat": "Ponte Octávio Frias de Oliveira"
-  },
-  {
-   "id": "Q2330391",
-   "name": "Palácio da Alvorada",
-   "sl": 24,
-   "file": "Palácio da Alvorada brasilia.jpg",
-   "lat": -15.7928,
-   "lon": -47.8222,
-   "kind": "built",
-   "types": [
-    "palace"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Palácio da Alvorada"
-  },
-  {
-   "id": "Q2074717",
-   "name": "Pinto Martins – Fortaleza International Airport",
-   "sl": 24,
-   "file": "Vista do Aeroporto Internacional de Fortaleza Pinto Martins.jpg",
-   "lat": -3.7758,
-   "lon": -38.5322,
-   "kind": "built",
-   "types": [
-    "aerodrome",
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Aeroporto Internacional Pinto Martins"
-  },
-  {
-   "id": "Q1432702",
-   "name": "Salgado Filho Porto Alegre International Airport",
-   "sl": 24,
-   "file": "Aeroporto 1 Salgado Filho - panoramio (1).jpg",
-   "lat": -29.9939,
-   "lon": -51.1711,
-   "kind": "built",
-   "types": [
-    "aerodrome",
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Salgado Filho International Airport"
-  },
-  {
-   "id": "Q1595417",
-   "name": "Sanctuary of Bom Jesus de Matosinhos",
-   "sl": 24,
-   "file": "Santuário do Bom Jesus de Matosinhos visão geral.jpg",
-   "lat": -20.5078,
-   "lon": -43.8607,
-   "kind": "built",
-   "types": [
-    "calvary",
-    "church building",
-    "cultural heritage"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Santuário do Bom Jesus de Matosinhos"
-  },
-  {
-   "id": "Q503828",
-   "name": "São Miguel das Missões",
-   "sl": 24,
-   "file": "Ruinas-saomiguel1.jpg",
-   "lat": -28.5491,
-   "lon": -54.5559,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "ruins"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q465960",
-    "name": "Jesuit missions among the Guaraní"
-   },
-   "also": [],
-   "cat": "Ruins of São Miguel das Missões"
-  },
-  {
-   "id": "Q1753496",
-   "name": "Serra dos Órgãos National Park",
-   "sl": 24,
-   "file": "Amanhecer no Hercules --.jpg",
-   "lat": -22.4821,
-   "lon": -43.0568,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Serra dos Órgãos National Park"
   }
  ]
 }

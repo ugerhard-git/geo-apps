@@ -39,7 +39,7 @@
   {
    "id": "Q193325",
    "name": "Merv",
-   "sl": 70,
+   "sl": 72,
    "file": "Merv City Walls (10) (44747325714).jpg",
    "lat": 37.6628,
    "lon": 62.1925,
@@ -75,7 +75,7 @@
   {
    "id": "Q854672",
    "name": "Nisa",
-   "sl": 49,
+   "sl": 50,
    "file": "Nisa.jpg",
    "lat": 37.9511,
    "lon": 58.2124,
@@ -93,7 +93,7 @@
   {
    "id": "Q257416",
    "name": "Sarygamysh Lake",
-   "sl": 46,
+   "sl": 47,
    "file": "Sarykamysh02.jpg",
    "lat": 42,
    "lon": 57.3333,
@@ -113,8 +113,8 @@
    "name": "Karakum Canal",
    "sl": 42,
    "file": "Hanhowuz reservoir 2014.jpg",
-   "lat": 37.5889,
-   "lon": 65.2914,
+   "lat": 38.2544,
+   "lon": 57.8192,
    "kind": "built",
    "types": [
     "canal"
@@ -257,6 +257,23 @@
    "cat": "Altyndepe"
   },
   {
+   "id": "Q967711",
+   "name": "Turkmenabat Airport",
+   "sl": 20,
+   "file": "Turkmenabat Airport.jpg",
+   "lat": 39.0833,
+   "lon": 63.6133,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Türkmenabat Airport"
+  },
+  {
    "id": "Q725281",
    "name": "Ashgabat Stadium",
    "sl": 19,
@@ -271,23 +288,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q967711",
-   "name": "Turkmenabat Airport",
-   "sl": 19,
-   "file": "Turkmenabat Airport.jpg",
-   "lat": 39.0833,
-   "lon": 63.6133,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Türkmenabat Airport"
   },
   {
    "id": "Q3323339",
@@ -307,6 +307,25 @@
    "cat": "Independence Monument, Ashgabat"
   },
   {
+   "id": "Q4393351",
+   "name": "Repetek Biosphere State Reserve",
+   "sl": 18,
+   "file": "Takirs of Karakum Desert.jpg",
+   "lat": 38.34,
+   "lon": 63.11,
+   "kind": "natural",
+   "types": [
+    "nature reserve",
+    "protected area"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "SU"
+   ],
+   "cat": "Cold Winter Deserts of Turan"
+  },
+  {
    "id": "Q122666385",
    "name": "Silk Roads: Zarafshan-Karakum Corridor",
    "sl": 18,
@@ -324,23 +343,6 @@
     "UZ"
    ],
    "cat": "Silk Roads: Zarafshan-Karakum Corridor"
-  },
-  {
-   "id": "Q4393351",
-   "name": "Repetek Biosphere State Reserve",
-   "sl": 17,
-   "file": "Takirs of Karakum Desert.jpg",
-   "lat": 38.34,
-   "lon": 63.11,
-   "kind": "natural",
-   "types": [
-    "nature reserve",
-    "protected area"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cold Winter Deserts of Turan"
   },
   {
    "id": "Q4273784",
@@ -369,6 +371,22 @@
    "kind": "built",
    "types": [
     "aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
+   "id": "Q1835821",
+   "name": "Turkmen Carpet Museum",
+   "sl": 15,
+   "file": "The largest carpet in the world.JPG",
+   "lat": 37.924,
+   "lon": 58.3779,
+   "kind": "built",
+   "types": [
+    "museum"
    ],
    "whs": false,
    "partOf": null,
@@ -406,22 +424,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kutlug Timur Minaret"
-  },
-  {
-   "id": "Q1835821",
-   "name": "Turkmen Carpet Museum",
-   "sl": 14,
-   "file": "The largest carpet in the world.JPG",
-   "lat": 37.924,
-   "lon": 58.3779,
-   "kind": "built",
-   "types": [
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q122731152",
@@ -476,6 +478,22 @@
    "cat": "Djeitun"
   },
   {
+   "id": "Q4225325",
+   "name": "Köw Ata",
+   "sl": 11,
+   "file": "Kow Ata Underground Lake.jpg",
+   "lat": 38.3005,
+   "lon": 57.5191,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kow Ata Underground Lake"
+  },
+  {
    "id": "Q3043695",
    "name": "Oguzhan Palace",
    "sl": 11,
@@ -524,20 +542,21 @@
    "cat": "Gokdepe Mosque"
   },
   {
-   "id": "Q4225325",
-   "name": "Köw Ata",
+   "id": "Q1835360",
+   "name": "The State Museum of the State Cultural Center of Turkmenistan",
    "sl": 10,
-   "file": "Kow Ata Underground Lake.jpg",
-   "lat": 38.3005,
-   "lon": 57.5191,
-   "kind": "natural",
+   "file": "Akdepe (White Hill) 6000-3000 BCE Ceramic Vessel.jpg",
+   "lat": 37.8854,
+   "lon": 58.349,
+   "kind": "built",
    "types": [
-    "lake"
+    "museum building",
+    "national museum"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Kow Ata Underground Lake"
+   "cat": "National museum of Turkmenistan"
   },
   {
    "id": "Q4466116",
@@ -604,23 +623,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q1835360",
-   "name": "The State Museum of the State Cultural Center of Turkmenistan",
-   "sl": 9,
-   "file": "Akdepe (White Hill) 6000-3000 BCE Ceramic Vessel.jpg",
-   "lat": 37.8854,
-   "lon": 58.349,
-   "kind": "built",
-   "types": [
-    "museum building",
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National museum of Turkmenistan"
   },
   {
    "id": "Q7880780",

@@ -4,7 +4,7 @@
   {
    "id": "Q5513",
    "name": "Lake Baikal",
-   "sl": 183,
+   "sl": 185,
    "file": "Olkhon Island and Lake Baikal.jpg",
    "lat": 53.3028,
    "lon": 108.0047,
@@ -74,7 +74,7 @@
   {
    "id": "Q41116",
    "name": "Red Square",
-   "sl": 101,
+   "sl": 102,
    "file": "Kremlin and Red Square.1.jpg",
    "lat": 55.7542,
    "lon": 37.62,
@@ -91,25 +91,9 @@
    "cat": "Red Square"
   },
   {
-   "id": "Q15288",
-   "name": "Lake Ladoga",
-   "sl": 98,
-   "file": "Sortavalan saaristoa.jpg",
-   "lat": 60.8428,
-   "lon": 31.4597,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Ladoga"
-  },
-  {
    "id": "Q133274",
    "name": "Kremlin",
-   "sl": 97,
+   "sl": 99,
    "file": "Moscow 05-2012 Kremlin 22.jpg",
    "lat": 55.7517,
    "lon": 37.6178,
@@ -127,6 +111,22 @@
    },
    "also": [],
    "cat": "Moscow Kremlin"
+  },
+  {
+   "id": "Q15288",
+   "name": "Lake Ladoga",
+   "sl": 99,
+   "file": "Sortavalan saaristoa.jpg",
+   "lat": 60.8428,
+   "lon": 31.4597,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Ladoga"
   },
   {
    "id": "Q132783",
@@ -251,7 +251,7 @@
   {
    "id": "Q2652980",
    "name": "Crimean Bridge",
-   "sl": 68,
+   "sl": 69,
    "file": "Крымский мост 13 сентября 2019 года (1).jpg",
    "lat": 45.3086,
    "lon": 36.5061,
@@ -344,6 +344,22 @@
    "cat": "Kazbek"
   },
   {
+   "id": "Q194474",
+   "name": "Cathedral of Christ the Saviour",
+   "sl": 62,
+   "file": "Moscow July 2011-7a.jpg",
+   "lat": 55.7444,
+   "lon": 37.6056,
+   "kind": "built",
+   "types": [
+    "Eastern Orthodox cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cathedral of Christ the Saviour"
+  },
+  {
    "id": "Q722970",
    "name": "Gazprom Arena",
    "sl": 62,
@@ -412,22 +428,6 @@
    "cat": "West Siberian Plain"
   },
   {
-   "id": "Q194474",
-   "name": "Cathedral of Christ the Saviour",
-   "sl": 61,
-   "file": "Moscow July 2011-7a.jpg",
-   "lat": 55.7444,
-   "lon": 37.6056,
-   "kind": "built",
-   "types": [
-    "Eastern Orthodox cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cathedral of Christ the Saviour"
-  },
-  {
    "id": "Q1149601",
    "name": "Fisht Olympic Stadium",
    "sl": 61,
@@ -452,12 +452,50 @@
    "lon": 37.4403,
    "kind": "built",
    "types": [
-    "association football venue"
+    "association football venue",
+    "music venue"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
    "cat": "Lukoil Arena"
+  },
+  {
+   "id": "Q181324",
+   "name": "Ostankino Tower",
+   "sl": 61,
+   "file": "Останкинская башня вечером.jpg",
+   "lat": 55.8197,
+   "lon": 37.6117,
+   "kind": "built",
+   "types": [
+    "architectural landmark",
+    "observation tower",
+    "television tower"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ostankino Tower"
+  },
+  {
+   "id": "Q1048694",
+   "name": "Russian State Library",
+   "sl": 61,
+   "file": "RIAN archive 169374 Moscow's Russian State Library.jpg",
+   "lat": 55.7517,
+   "lon": 37.609,
+   "kind": "built",
+   "types": [
+    "architectural landmark",
+    "archives",
+    "national library",
+    "public library"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Russian State Library"
   },
   {
    "id": "Q273462",
@@ -479,41 +517,22 @@
    "cat": "Vnukovo International Airport"
   },
   {
-   "id": "Q181324",
-   "name": "Ostankino Tower",
+   "id": "Q211560",
+   "name": "Moscow International Business Center",
    "sl": 60,
-   "file": "Останкинская башня вечером.jpg",
-   "lat": 55.8197,
-   "lon": 37.6117,
+   "file": "MIBC in November 23.jpg (cropped).jpg",
+   "lat": 55.7467,
+   "lon": 37.5369,
    "kind": "built",
    "types": [
-    "architectural landmark",
-    "concert hall",
-    "television tower"
+    "building complex",
+    "city district",
+    "financial center"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Ostankino Tower"
-  },
-  {
-   "id": "Q1048694",
-   "name": "Russian State Library",
-   "sl": 60,
-   "file": "RIAN archive 169374 Moscow's Russian State Library.jpg",
-   "lat": 55.7517,
-   "lon": 37.609,
-   "kind": "built",
-   "types": [
-    "architectural landmark",
-    "archives",
-    "national library",
-    "public library"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Russian State Library"
+   "cat": "Moscow International Business Center"
   },
   {
    "id": "Q183334",
@@ -551,6 +570,25 @@
    "cat": "Kazan Arena"
   },
   {
+   "id": "Q168713",
+   "name": "Aurora",
+   "sl": 58,
+   "file": "Cruiser-Aurora.jpg",
+   "lat": 59.9555,
+   "lon": 30.3378,
+   "kind": "built",
+   "types": [
+    "historic site",
+    "museum ship",
+    "preserved watercraft",
+    "protected cruiser"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Aurora (ship, 1900)"
+  },
+  {
    "id": "Q201843",
    "name": "Khanka",
    "sl": 58,
@@ -570,28 +608,9 @@
    "cat": "Lake Khanka"
   },
   {
-   "id": "Q168713",
-   "name": "Aurora",
-   "sl": 57,
-   "file": "Cruiser-Aurora.jpg",
-   "lat": 59.9555,
-   "lon": 30.3378,
-   "kind": "built",
-   "types": [
-    "historic site",
-    "museum ship",
-    "preserved watercraft",
-    "protected cruiser"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Aurora (ship, 1900)"
-  },
-  {
    "id": "Q2854543",
    "name": "Catherine Palace",
-   "sl": 56,
+   "sl": 57,
    "file": "00 5105 Catherine Palace (Большой Екатерининский дворец) in Pushkin, Russia.jpg",
    "lat": 59.716,
    "lon": 30.3956,
@@ -603,6 +622,23 @@
    "partOf": null,
    "also": [],
    "cat": "Catherine Palace"
+  },
+  {
+   "id": "Q215423",
+   "name": "Saint Isaac's Cathedral",
+   "sl": 57,
+   "file": "Saint Isaac's Cathedral in SPB.jpeg",
+   "lat": 59.934,
+   "lon": 30.306,
+   "kind": "built",
+   "types": [
+    "Eastern Orthodox church building",
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Saint Isaac's Cathedral"
   },
   {
    "id": "Q4439101",
@@ -621,21 +657,24 @@
    "cat": "Rostov Arena"
   },
   {
-   "id": "Q215423",
-   "name": "Saint Isaac's Cathedral",
+   "id": "Q81150",
+   "name": "Uvs Lake",
    "sl": 56,
-   "file": "Saint Isaac's Cathedral in SPB.jpeg",
-   "lat": 59.934,
-   "lon": 30.306,
-   "kind": "built",
+   "file": "Uvs núr.JPG",
+   "lat": 50.3,
+   "lon": 92.7,
+   "kind": "natural",
    "types": [
-    "Eastern Orthodox church building",
-    "museum"
+    "biosphere reserve",
+    "salt lake"
    ],
-   "whs": false,
-   "partOf": null,
+   "whs": true,
+   "partOf": {
+    "id": "Q64797735",
+    "name": "Uvs Nuur Basin"
+   },
    "also": [],
-   "cat": "Saint Isaac's Cathedral"
+   "cat": "Uvs Nuur"
   },
   {
    "id": "Q4533552",
@@ -652,26 +691,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mordovia Arena"
-  },
-  {
-   "id": "Q81150",
-   "name": "Uvs Lake",
-   "sl": 55,
-   "file": "Uvs núr.JPG",
-   "lat": 50.3,
-   "lon": 92.7,
-   "kind": "natural",
-   "types": [
-    "biosphere reserve",
-    "salt lake"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q64797735",
-    "name": "Uvs Nuur Basin"
-   },
-   "also": [],
-   "cat": "Uvs Nuur"
   },
   {
    "id": "Q190779",
@@ -737,7 +756,8 @@
    "whs": false,
    "partOf": null,
    "also": [
-    "GE"
+    "GE",
+    "SU"
    ],
    "cat": "Shkhara"
   },
@@ -761,6 +781,26 @@
    "cat": "The Motherland Calls"
   },
   {
+   "id": "Q724367",
+   "name": "Belukha Mountain",
+   "sl": 53,
+   "file": "2006-07 altaj belucha.jpg",
+   "lat": 49.8069,
+   "lon": 86.5897,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "protected area of Russia"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q155495",
+    "name": "Golden Mountains of Altai"
+   },
+   "also": [],
+   "cat": "Belukha Mountain"
+  },
+  {
    "id": "Q207028",
    "name": "Mariinsky Theatre",
    "sl": 53,
@@ -775,6 +815,41 @@
    "partOf": null,
    "also": [],
    "cat": "Mariinsky Theatre"
+  },
+  {
+   "id": "Q38646",
+   "name": "Peter and Paul Fortress",
+   "sl": 53,
+   "file": "00 4645 Sankt Petersburg - Haseninsel.jpg",
+   "lat": 59.95,
+   "lon": 30.3167,
+   "kind": "built",
+   "types": [
+    "architectural landmark",
+    "citadel",
+    "fortress",
+    "military museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Peter & Paul Fortress"
+  },
+  {
+   "id": "Q19572",
+   "name": "Pozo de Kola, Rusia",
+   "sl": 53,
+   "file": "Kola sverhglubokaya 2020.jpg",
+   "lat": 69.3965,
+   "lon": 30.6099,
+   "kind": "built",
+   "types": [
+    "borehole"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kola Superdeep Borehole"
   },
   {
    "id": "Q1130771",
@@ -813,26 +888,6 @@
    "cat": "Volgograd Arena"
   },
   {
-   "id": "Q724367",
-   "name": "Belukha Mountain",
-   "sl": 52,
-   "file": "2006-07 altaj belucha.jpg",
-   "lat": 49.8069,
-   "lon": 86.5897,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "protected area of Russia"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q155495",
-    "name": "Golden Mountains of Altai"
-   },
-   "also": [],
-   "cat": "Belukha Mountain"
-  },
-  {
    "id": "Q203462",
    "name": "Ilmen",
    "sl": 52,
@@ -847,41 +902,6 @@
    "partOf": null,
    "also": [],
    "cat": "Ilmen Lake"
-  },
-  {
-   "id": "Q38646",
-   "name": "Peter and Paul Fortress",
-   "sl": 52,
-   "file": "00 4645 Sankt Petersburg - Haseninsel.jpg",
-   "lat": 59.95,
-   "lon": 30.3167,
-   "kind": "built",
-   "types": [
-    "architectural landmark",
-    "citadel",
-    "fortress",
-    "military museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Peter & Paul Fortress"
-  },
-  {
-   "id": "Q19572",
-   "name": "Pozo de Kola, Rusia",
-   "sl": 52,
-   "file": "Kola sverhglubokaya 2020.jpg",
-   "lat": 69.3965,
-   "lon": 30.6099,
-   "kind": "built",
-   "types": [
-    "borehole"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kola Superdeep Borehole"
   },
   {
    "id": "Q650495",
@@ -914,7 +934,9 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
+   "also": [
+    "SU"
+   ],
    "cat": "Moscow Conservatory"
   },
   {
@@ -1039,6 +1061,24 @@
    "cat": "Nizhny Novgorod Stadium"
   },
   {
+   "id": "Q603622",
+   "name": "Qazan Kremlin",
+   "sl": 49,
+   "file": "Казанский кремль. Панорама с колеса обозрения.jpg",
+   "lat": 55.7974,
+   "lon": 49.1072,
+   "kind": "built",
+   "types": [
+    "architectural landmark",
+    "kremlin",
+    "World Heritage Site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Kazan Kremlin"
+  },
+  {
    "id": "Q211043",
    "name": "Russian Museum",
    "sl": 49,
@@ -1071,6 +1111,23 @@
    "partOf": null,
    "also": [],
    "cat": "Troitse-Sergiyeva Lavra"
+  },
+  {
+   "id": "Q382500",
+   "name": "Nevsky Prospect",
+   "sl": 48,
+   "file": "Nevsky Prospekt 20240912 114912 MP.jpg",
+   "lat": 59.9367,
+   "lon": 30.315,
+   "kind": "built",
+   "types": [
+    "historic site",
+    "prospekt"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nevsky Avenue"
   },
   {
    "id": "Q1258473",
@@ -1125,24 +1182,6 @@
    "cat": "Putorana Plateau"
   },
   {
-   "id": "Q603622",
-   "name": "Qazan Kremlin",
-   "sl": 48,
-   "file": "Казанский кремль. Панорама с колеса обозрения.jpg",
-   "lat": 55.7974,
-   "lon": 49.1072,
-   "kind": "built",
-   "types": [
-    "architectural landmark",
-    "kremlin",
-    "World Heritage Site"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Kazan Kremlin"
-  },
-  {
    "id": "Q650285",
    "name": "Ufa International Airport",
    "sl": 48,
@@ -1162,6 +1201,39 @@
    "cat": "Ufa International Airport"
   },
   {
+   "id": "Q791652",
+   "name": "Avachinsky",
+   "sl": 47,
+   "file": "Koryaksky volcano Petropavlovsk-Kamchatsky oct-2005.jpg",
+   "lat": 53.255,
+   "lon": 158.8328,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Avachinsky Volcano"
+  },
+  {
+   "id": "Q215208",
+   "name": "Church of the Savior on Blood",
+   "sl": 47,
+   "file": "Собор Воскресения Христова 1.jpg",
+   "lat": 59.94,
+   "lon": 30.3286,
+   "kind": "built",
+   "types": [
+    "Eastern Orthodox church building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Church of the Saviour on the Blood"
+  },
+  {
    "id": "Q1514176",
    "name": "Mount Yamantau",
    "sl": 47,
@@ -1176,23 +1248,6 @@
    "partOf": null,
    "also": [],
    "cat": "Yamantau"
-  },
-  {
-   "id": "Q382500",
-   "name": "Nevsky Prospect",
-   "sl": 47,
-   "file": "Nevsky Prospekt 20240912 114912 MP.jpg",
-   "lat": 59.9367,
-   "lon": 30.315,
-   "kind": "built",
-   "types": [
-    "historic site",
-    "prospekt"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Nevsky Avenue"
   },
   {
    "id": "Q208175",
@@ -1265,39 +1320,6 @@
    "cat": "Lake Taymyr"
   },
   {
-   "id": "Q791652",
-   "name": "Avachinsky",
-   "sl": 46,
-   "file": "Koryaksky volcano Petropavlovsk-Kamchatsky oct-2005.jpg",
-   "lat": 53.255,
-   "lon": 158.8328,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Avachinsky Volcano"
-  },
-  {
-   "id": "Q215208",
-   "name": "Church of the Savior on Blood",
-   "sl": 46,
-   "file": "Собор Воскресения Христова 1.jpg",
-   "lat": 59.94,
-   "lon": 30.3286,
-   "kind": "built",
-   "types": [
-    "Eastern Orthodox church building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Church of the Saviour on the Blood"
-  },
-  {
    "id": "Q404571",
    "name": "Kazan Cathedral",
    "sl": 46,
@@ -1315,8 +1337,27 @@
    "cat": "Kazan Cathedral"
   },
   {
+   "id": "Q277683",
+   "name": "Lena Pillars",
+   "sl": 46,
+   "file": "Белые ночи на территории ЛС.jpg",
+   "lat": 61.1069,
+   "lon": 127.3617,
+   "kind": "natural",
+   "types": [
+    "hoodoo",
+    "natural monument of Russia",
+    "protected area of Russia",
+    "World Heritage Site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Lena Pillars"
+  },
+  {
    "id": "Q217109",
-   "name": "Teletskoe",
+   "name": "Teletskoye",
    "sl": 46,
    "file": "Телецкое озеро с севера.jpg",
    "lat": 51.5292,
@@ -1336,8 +1377,8 @@
    "name": "Volga–Don Canal",
    "sl": 46,
    "file": "Судоходный канал.JPG",
-   "lat": 48.57,
-   "lon": 44.15,
+   "lat": 48.6042,
+   "lon": 43.5206,
    "kind": "built",
    "types": [
     "ship canal"
@@ -1365,43 +1406,6 @@
    "partOf": null,
    "also": [],
    "cat": "Yasnaya Polyana"
-  },
-  {
-   "id": "Q277683",
-   "name": "Lena Pillars",
-   "sl": 45,
-   "file": "Белые ночи на территории ЛС.jpg",
-   "lat": 61.1069,
-   "lon": 127.3617,
-   "kind": "natural",
-   "types": [
-    "hoodoo",
-    "natural monument of Russia",
-    "protected area of Russia",
-    "World Heritage Site"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Lena Pillars"
-  },
-  {
-   "id": "Q736587",
-   "name": "Peter and Paul Cathedral",
-   "sl": 45,
-   "file": "PeterandPaulFortress2.JPG",
-   "lat": 59.9503,
-   "lon": 30.3167,
-   "kind": "built",
-   "types": [
-    "architectural landmark",
-    "Eastern Orthodox cathedral",
-    "Eastern Orthodox church building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Saint Peter & Paul Cathedral"
   }
  ]
 }

@@ -110,7 +110,7 @@
    "lon": 47.9519,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -142,7 +142,7 @@
    "lon": 47.9877,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "stadium"
    ],
    "whs": false,
@@ -167,22 +167,6 @@
    "cat": ""
   },
   {
-   "id": "Q6448885",
-   "name": "Kuwait Water Towers",
-   "sl": 11,
-   "file": "Water towerz kuwait (2).jpg",
-   "lat": 29.3294,
-   "lon": 47.9844,
-   "kind": "built",
-   "types": [
-    "building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kuwait Water Towers"
-  },
-  {
    "id": "Q4115799",
    "name": "Ali Al-Salem Al-Sabah Stadium",
    "sl": 10,
@@ -197,6 +181,22 @@
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q3906657",
+   "name": "Imam Hussein Mosque",
+   "sl": 10,
+   "file": "Imam Hussein Mosque, Kuwait City 1980 01.jpg",
+   "lat": 29.3697,
+   "lon": 47.9783,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Imam Hussein Mosque (Kuwait City)"
   },
   {
    "id": "Q15156679",
@@ -265,20 +265,24 @@
    "cat": ""
   },
   {
-   "id": "Q3906657",
-   "name": "Imam Hussein Mosque",
-   "sl": 9,
-   "file": "Imam Hussein Mosque, Kuwait City 1980 01.jpg",
-   "lat": 29.3697,
-   "lon": 47.9783,
-   "kind": "built",
+   "id": "Q11904604",
+   "name": "Wadi Al-Batin",
+   "sl": 10,
+   "file": "Hafar Al-Batin in Winter 001.jpg",
+   "lat": 29.1014,
+   "lon": 46.5553,
+   "kind": "natural",
    "types": [
-    "mosque"
+    "wadi",
+    "watercourse"
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Imam Hussein Mosque (Kuwait City)"
+   "also": [
+    "IQ",
+    "SA"
+   ],
+   "cat": "Wadi Al-Batin"
   },
   {
    "id": "Q784379",
@@ -295,26 +299,6 @@
    "partOf": null,
    "also": [],
    "cat": "Thamir Stadium"
-  },
-  {
-   "id": "Q11904604",
-   "name": "Wadi Al-Batin",
-   "sl": 9,
-   "file": "Hafar Al-Batin in Winter 001.jpg",
-   "lat": 29.1014,
-   "lon": 46.5553,
-   "kind": "natural",
-   "types": [
-    "wadi",
-    "watercourse"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "IQ",
-    "SA"
-   ],
-   "cat": "Wadi Al-Batin"
   }
  ]
 }

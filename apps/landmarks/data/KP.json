@@ -25,7 +25,7 @@
   {
    "id": "Q29272",
    "name": "Ryugyong Hotel",
-   "sl": 57,
+   "sl": 58,
    "file": "Prázdné slnice a rozestavěný hotel Ryugyong - panoramio.jpg",
    "lat": 39.0367,
    "lon": 125.7308,
@@ -49,7 +49,7 @@
    "lon": 125.7753,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -82,7 +82,6 @@
    "lon": 128.057,
    "kind": "natural",
    "types": [
-    "lake",
     "volcanic crater lake"
    ],
    "whs": false,
@@ -95,7 +94,7 @@
   {
    "id": "Q491767",
    "name": "Pyongyang International Airport",
-   "sl": 42,
+   "sl": 43,
    "file": "North Korea-Pyongyang-Sunan International Airport-02.jpg",
    "lat": 39.2239,
    "lon": 125.67,
@@ -130,7 +129,7 @@
   {
    "id": "Q512139",
    "name": "Changbai Mountains",
-   "sl": 39,
+   "sl": 40,
    "file": "Changbai Mountain,China.jpg",
    "lat": 41.733,
    "lon": 128.067,
@@ -184,7 +183,7 @@
   {
    "id": "Q72218",
    "name": "Kim Il-sung Square",
-   "sl": 34,
+   "sl": 35,
    "file": "Laika ac Juche Tower (12108772354).jpg",
    "lat": 39.0195,
    "lon": 125.7525,
@@ -214,6 +213,24 @@
    "cat": "Arch of Triumph (Pyongyang)"
   },
   {
+   "id": "Q94731",
+   "name": "Arch of Reunification",
+   "sl": 30,
+   "file": "Monument-to-National-Reunification-2014.jpg",
+   "lat": 38.9645,
+   "lon": 125.7158,
+   "kind": "built",
+   "types": [
+    "arch",
+    "former entity",
+    "monument"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Arch of Reunification"
+  },
+  {
    "id": "Q493835",
    "name": "Joint Security Area",
    "sl": 30,
@@ -233,22 +250,21 @@
    "cat": "Joint Security Area, Korea"
   },
   {
-   "id": "Q94731",
-   "name": "Arch of Reunification",
-   "sl": 29,
-   "file": "Monument-to-National-Reunification-2014.jpg",
-   "lat": 38.9645,
-   "lon": 125.7158,
+   "id": "Q1325633",
+   "name": "Mansu Hill Grand Monument",
+   "sl": 28,
+   "file": "Mansudae Grand Monument 18.JPG",
+   "lat": 39.0321,
+   "lon": 125.7531,
    "kind": "built",
    "types": [
-    "arch",
-    "former entity",
-    "monument"
+    "monument",
+    "square"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Arch of Reunification"
+   "cat": "Mansudae Grand Monument"
   },
   {
    "id": "Q1060616",
@@ -270,23 +286,6 @@
     "CN"
    ],
    "cat": "China-North Korea border"
-  },
-  {
-   "id": "Q1325633",
-   "name": "Mansu Hill Grand Monument",
-   "sl": 27,
-   "file": "Mansudae Grand Monument 18.JPG",
-   "lat": 39.0321,
-   "lon": 125.7531,
-   "kind": "built",
-   "types": [
-    "monument",
-    "square"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mansudae Grand Monument"
   },
   {
    "id": "Q1137515",
@@ -360,6 +359,38 @@
    "cat": "Yanggakdo International Hotel"
   },
   {
+   "id": "Q337875",
+   "name": "Mansudae Assembly Hall",
+   "sl": 21,
+   "file": "Mansudae Assembly Hall.JPG",
+   "lat": 39.0285,
+   "lon": 125.7494,
+   "kind": "built",
+   "types": [
+    "parliament building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mansudae Assembly Hall"
+  },
+  {
+   "id": "Q1490655",
+   "name": "Monument to Party Founding",
+   "sl": 21,
+   "file": "Party-Foundation-Monument.jpg",
+   "lat": 39.0279,
+   "lon": 125.7765,
+   "kind": "built",
+   "types": [
+    "built structure"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Monument to the Founding of the Worker's Party"
+  },
+  {
    "id": "Q30901234",
    "name": "Korea–Russia Friendship Bridge",
    "sl": 20,
@@ -381,36 +412,20 @@
    "cat": "Korea Russia Friendship Bridge"
   },
   {
-   "id": "Q337875",
-   "name": "Mansudae Assembly Hall",
+   "id": "Q1326244",
+   "name": "Korean Revolution Museum",
    "sl": 20,
-   "file": "Mansudae Assembly Hall.JPG",
-   "lat": 39.0285,
-   "lon": 125.7494,
+   "file": "Korean Revolution Museum - panoramio.jpg",
+   "lat": 39.0323,
+   "lon": 125.7521,
    "kind": "built",
    "types": [
-    "parliament building"
+    "museum"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Mansudae Assembly Hall"
-  },
-  {
-   "id": "Q1490655",
-   "name": "Monument to Party Founding",
-   "sl": 20,
-   "file": "Party-Foundation-Monument.jpg",
-   "lat": 39.0279,
-   "lon": 125.7765,
-   "kind": "built",
-   "types": [
-    "built structure"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Monument to the Founding of the Worker's Party"
+   "cat": "Korean Revolution Museum"
   },
   {
    "id": "Q708572",
@@ -443,22 +458,6 @@
    "partOf": null,
    "also": [],
    "cat": "International Friendship Exhibition"
-  },
-  {
-   "id": "Q1326244",
-   "name": "Korean Revolution Museum",
-   "sl": 19,
-   "file": "Korean Revolution Museum - panoramio.jpg",
-   "lat": 39.0323,
-   "lon": 125.7521,
-   "kind": "built",
-   "types": [
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Korean Revolution Museum"
   },
   {
    "id": "Q483844",
@@ -561,6 +560,23 @@
    "cat": "Korean Central History Museum"
   },
   {
+   "id": "Q717708",
+   "name": "Samjiyŏn Airport",
+   "sl": 16,
+   "file": "Samjiyon Airport.jpg",
+   "lat": 41.9072,
+   "lon": 128.4099,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Samjiyon Airport"
+  },
+  {
    "id": "Q488368",
    "name": "Kalma Airport",
    "sl": 15,
@@ -592,23 +608,6 @@
    "partOf": null,
    "also": [],
    "cat": "Rungra Islet"
-  },
-  {
-   "id": "Q717708",
-   "name": "Samjiyŏn Airport",
-   "sl": 15,
-   "file": "Samjiyon Airport.jpg",
-   "lat": 41.9072,
-   "lon": 128.4099,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Samjiyon Airport"
   },
   {
    "id": "Q708609",
@@ -692,6 +691,27 @@
    "partOf": null,
    "also": [],
    "cat": "Nampo Dam"
+  },
+  {
+   "id": "Q5045301",
+   "name": "New Yalu River Bridge",
+   "sl": 14,
+   "file": "Boundary River Highway Bridge of Sino-Korean Yalu River.jpg",
+   "lat": 40.0356,
+   "lon": 124.3694,
+   "kind": "built",
+   "types": [
+    "border checkpoint",
+    "cable-stayed bridge",
+    "international bridge",
+    "road bridge"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CN"
+   ],
+   "cat": "New Yalu River Bridge"
   },
   {
    "id": "Q717009",
@@ -957,27 +977,6 @@
    "cat": "Korean Art Gallery"
   },
   {
-   "id": "Q5045301",
-   "name": "New Yalu River Bridge",
-   "sl": 12,
-   "file": "Boundary River Highway Bridge of Sino-Korean Yalu River.jpg",
-   "lat": 40.0356,
-   "lon": 124.3694,
-   "kind": "built",
-   "types": [
-    "border checkpoint",
-    "cable-stayed bridge",
-    "international bridge",
-    "road bridge"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "CN"
-   ],
-   "cat": "New Yalu River Bridge"
-  },
-  {
    "id": "Q1954560",
    "name": "Party Foundation Museum",
    "sl": 12,
@@ -1009,6 +1008,23 @@
    "partOf": null,
    "also": [],
    "cat": "Pyongyang Maternity Hospital"
+  },
+  {
+   "id": "Q16014223",
+   "name": "Sosan Hotel",
+   "sl": 12,
+   "file": "서산호텔-Sosan Hotel 20161203 0826.jpg",
+   "lat": 39.0106,
+   "lon": 125.6922,
+   "kind": "built",
+   "types": [
+    "hotel building",
+    "skyscraper"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sosan Hotel"
   },
   {
    "id": "Q3616346",
@@ -1158,23 +1174,6 @@
    "cat": "Sondok Airport"
   },
   {
-   "id": "Q16014223",
-   "name": "Sosan Hotel",
-   "sl": 11,
-   "file": "서산호텔-Sosan Hotel 20161203 0826.jpg",
-   "lat": 39.0106,
-   "lon": 125.6922,
-   "kind": "built",
-   "types": [
-    "hotel building",
-    "skyscraper"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sosan Hotel"
-  },
-  {
    "id": "Q709266",
    "name": "Tomb of King Kongmin",
    "sl": 11,
@@ -1189,6 +1188,25 @@
    "partOf": null,
    "also": [],
    "cat": "Tomb of King Kongmin"
+  },
+  {
+   "id": "Q8061247",
+   "name": "Unbong Dam",
+   "sl": 11,
+   "file": "ViewFromYunfengDam.jpg",
+   "lat": 41.3808,
+   "lon": 126.5144,
+   "kind": "built",
+   "types": [
+    "gravity dam",
+    "hydroelectric power station"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CN"
+   ],
+   "cat": "Yunfeng Reservoir"
   },
   {
    "id": "Q197713",
@@ -1327,39 +1345,25 @@
    "cat": "Tumen Road Bridge"
   },
   {
-   "id": "Q8061247",
-   "name": "Unbong Dam",
+   "id": "Q5045536",
+   "name": "Tumen River Bridge",
    "sl": 10,
-   "file": "ViewFromYunfengDam.jpg",
-   "lat": 41.3808,
-   "lon": 126.5144,
+   "file": "Hunchun Quanhe Tumen River Bridge.jpg",
+   "lat": 42.5678,
+   "lon": 130.5225,
    "kind": "built",
    "types": [
-    "gravity dam",
-    "hydroelectric power station"
+    "border checkpoint",
+    "international bridge",
+    "river bridge",
+    "road bridge"
    ],
    "whs": false,
    "partOf": null,
    "also": [
     "CN"
    ],
-   "cat": "Yunfeng Reservoir"
-  },
-  {
-   "id": "Q840749",
-   "name": "Bohyeonsa",
-   "sl": 9,
-   "file": "Detail of Temple Architecture.jpg",
-   "lat": 40.0082,
-   "lon": 126.235,
-   "kind": "built",
-   "types": [
-    "Buddhist temple"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Pohyonsa"
+   "cat": ""
   }
  ]
 }

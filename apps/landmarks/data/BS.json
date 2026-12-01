@@ -4,7 +4,7 @@
   {
    "id": "Q1415006",
    "name": "Lynden Pindling International Airport",
-   "sl": 22,
+   "sl": 23,
    "file": "Lyndon Pindling International Airport, Nassau (1976).jpg",
    "lat": 25.0389,
    "lon": -77.4661,
@@ -53,7 +53,7 @@
   {
    "id": "Q3499608",
    "name": "Exuma International Airport",
-   "sl": 14,
+   "sl": 15,
    "file": "Exuma International Airport.jpg",
    "lat": 23.5633,
    "lon": -75.8731,
@@ -116,6 +116,25 @@
    "cat": "The Thomas Robinson National Stadium"
   },
   {
+   "id": "Q14216932",
+   "name": "Ocean Cay Marine Reserve",
+   "sl": 11,
+   "file": "Ocean Cay overview from the south direction (March 12, 2024).jpg",
+   "lat": 25.4209,
+   "lon": -79.2055,
+   "kind": "both",
+   "types": [
+    "artificial island",
+    "cay",
+    "island",
+    "privately owned island"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ocean Cay"
+  },
+  {
    "id": "Q651770",
    "name": "Leonard M. Thompson International Airport",
    "sl": 10,
@@ -133,23 +152,22 @@
    "cat": "Leonard M. Thompson International Airport"
   },
   {
-   "id": "Q14216932",
-   "name": "Ocean Cay Marine Reserve",
+   "id": "Q667980",
+   "name": "North Eleuthera Airport",
    "sl": 10,
-   "file": "Ocean Cay overview from the south direction (March 12, 2024).jpg",
-   "lat": 25.4209,
-   "lon": -79.2055,
-   "kind": "both",
+   "file": "North Eleuthera's Airport - panoramio.jpg",
+   "lat": 25.475,
+   "lon": -76.6836,
+   "kind": "built",
    "types": [
-    "artificial island",
-    "cay",
-    "island",
-    "privately owned island"
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Ocean Cay"
+   "cat": ""
   },
   {
    "id": "Q2901853",
@@ -199,24 +217,6 @@
    "partOf": null,
    "also": [],
    "cat": "Exuma Cays Land and Sea Park"
-  },
-  {
-   "id": "Q667980",
-   "name": "North Eleuthera Airport",
-   "sl": 8,
-   "file": "North Eleuthera's Airport - panoramio.jpg",
-   "lat": 25.475,
-   "lon": -76.6836,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   }
  ]
 }

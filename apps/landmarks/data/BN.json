@@ -4,7 +4,7 @@
   {
    "id": "Q842921",
    "name": "Omar Ali Saifuddien Mosque",
-   "sl": 39,
+   "sl": 40,
    "file": "Sultan Omar Ali Saifuddien Mosque; 2002.jpg",
    "lat": 4.8896,
    "lon": 114.9391,
@@ -38,7 +38,7 @@
   {
    "id": "Q1323932",
    "name": "Istana Nurul Iman",
-   "sl": 27,
+   "sl": 28,
    "file": "Istana-nurul-iman.jpg",
    "lat": 4.872,
    "lon": 114.9208,
@@ -55,7 +55,7 @@
   {
    "id": "Q1003282",
    "name": "Bukit Pagon",
-   "sl": 24,
+   "sl": 25,
    "file": "SunriseOverBukitPagonAC1.jpg",
    "lat": 4.3,
    "lon": 115.3333,
@@ -73,7 +73,7 @@
   {
    "id": "Q2298668",
    "name": "Hassanal Bolkiah National Stadium",
-   "sl": 21,
+   "sl": 22,
    "file": "Hassanal Bolkiah National Stadium 2017.jpg",
    "lat": 4.929,
    "lon": 114.9454,
@@ -90,7 +90,7 @@
   {
    "id": "Q2756903",
    "name": "Brunei Museum",
-   "sl": 20,
+   "sl": 21,
    "file": "BRUNEI NATIONAL MUSEUM, BRUNEI.jpg",
    "lat": 4.8853,
    "lon": 114.9687,
@@ -102,6 +102,22 @@
    "partOf": null,
    "also": [],
    "cat": "Brunei Museum"
+  },
+  {
+   "id": "Q20410627",
+   "name": "Jame 'Asr Hassanil Bolkiah Mosque",
+   "sl": 16,
+   "file": "BN-bsb-jame-asr-hassanil-m-2.jpg",
+   "lat": 4.8979,
+   "lon": 114.9218,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Jame' Asr Hassanil Bolkiah Mosque"
   },
   {
    "id": "Q9055985",
@@ -118,22 +134,6 @@
    "partOf": null,
    "also": [],
    "cat": "Ulu Temburong National Park"
-  },
-  {
-   "id": "Q20410627",
-   "name": "Jame 'Asr Hassanil Bolkiah Mosque",
-   "sl": 15,
-   "file": "BN-bsb-jame-asr-hassanil-m-2.jpg",
-   "lat": 4.8979,
-   "lon": 114.9218,
-   "kind": "built",
-   "types": [
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Jame' Asr Hassanil Bolkiah Mosque"
   },
   {
    "id": "Q3270751",
@@ -185,6 +185,22 @@
    "cat": ""
   },
   {
+   "id": "Q21787576",
+   "name": "Royal Regalia Museum",
+   "sl": 11,
+   "file": "Royal Regalie (1).JPG",
+   "lat": 4.8929,
+   "lon": 114.9416,
+   "kind": "built",
+   "types": [
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Royal Regalia Museum"
+  },
+  {
    "id": "Q28446976",
    "name": "Brunei Darussalam Maritime Museum",
    "sl": 10,
@@ -199,22 +215,6 @@
    "partOf": null,
    "also": [],
    "cat": "Brunei Darussalam Maritime Museum"
-  },
-  {
-   "id": "Q21787576",
-   "name": "Royal Regalia Museum",
-   "sl": 10,
-   "file": "Royal Regalie (1).JPG",
-   "lat": 4.8929,
-   "lon": 114.9416,
-   "kind": "built",
-   "types": [
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Royal Regalia Museum"
   },
   {
    "id": "Q48771285",

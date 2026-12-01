@@ -277,8 +277,8 @@
    "name": "Seljalandsfoss",
    "sl": 41,
    "file": "Seljalandsfoss - panoramio (7).jpg",
-   "lat": 63.6155,
-   "lon": -19.9883,
+   "lat": 63.6158,
+   "lon": -19.9928,
    "kind": "natural",
    "types": [
     "waterfall"
@@ -293,8 +293,8 @@
    "name": "Þingvallavatn",
    "sl": 41,
    "file": "2008-05-25 13 34 17 Iceland-Þingvellir.jpg",
-   "lat": 64.1875,
-   "lon": -21.135,
+   "lat": 64.1885,
+   "lon": -21.1573,
    "kind": "natural",
    "types": [
     "lake"
@@ -679,7 +679,7 @@
   {
    "id": "Q1133116",
    "name": "Skaftafell National Park",
-   "sl": 30,
+   "sl": 31,
    "file": "Skaftafell Aerial Panorama 2023.jpg",
    "lat": 64.0156,
    "lon": -16.9717,
@@ -691,6 +691,22 @@
    "partOf": null,
    "also": [],
    "cat": "Skaftafell National Park"
+  },
+  {
+   "id": "Q1145786",
+   "name": "Svartifoss",
+   "sl": 30,
+   "file": "SvartifossSummer.jpg",
+   "lat": 64.0277,
+   "lon": -16.9752,
+   "kind": "natural",
+   "types": [
+    "waterfall"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Svartifoss"
   },
   {
    "id": "Q388641",
@@ -743,22 +759,6 @@
    "cat": "Hengill"
   },
   {
-   "id": "Q1145786",
-   "name": "Svartifoss",
-   "sl": 29,
-   "file": "SvartifossSummer.jpg",
-   "lat": 64.0277,
-   "lon": -16.9752,
-   "kind": "natural",
-   "types": [
-    "waterfall"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Svartifoss"
-  },
-  {
    "id": "Q27015522",
    "name": "Fagradalsfjall",
    "sl": 28,
@@ -795,6 +795,22 @@
    "cat": "Herðubreið"
   },
   {
+   "id": "Q1344692",
+   "name": "Lagarfljót",
+   "sl": 27,
+   "file": "Iceland - panoramio (46).jpg",
+   "lat": 65.1833,
+   "lon": -14.6,
+   "kind": "natural",
+   "types": [
+    "glacial lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lagarfljót"
+  },
+  {
    "id": "Q1429734",
    "name": "Selfoss",
    "sl": 27,
@@ -809,6 +825,23 @@
    "partOf": null,
    "also": [],
    "cat": "Selfoss (waterfall)"
+  },
+  {
+   "id": "Q1430749",
+   "name": "Akureyri Airport",
+   "sl": 26,
+   "file": "AkureyriAirport.JPG",
+   "lat": 65.66,
+   "lon": -18.0727,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Akureyri Airport"
   },
   {
    "id": "Q1827108",
@@ -841,39 +874,6 @@
    "partOf": null,
    "also": [],
    "cat": "Dynjandi"
-  },
-  {
-   "id": "Q1344692",
-   "name": "Lagarfljót",
-   "sl": 26,
-   "file": "Iceland - panoramio (46).jpg",
-   "lat": 65.1833,
-   "lon": -14.6,
-   "kind": "natural",
-   "types": [
-    "glacial lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lagarfljót"
-  },
-  {
-   "id": "Q1430749",
-   "name": "Akureyri Airport",
-   "sl": 25,
-   "file": "AkureyriAirport.JPG",
-   "lat": 65.66,
-   "lon": -18.0727,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Akureyri Airport"
   },
   {
    "id": "Q555948",
@@ -1253,6 +1253,22 @@
    "cat": "Háifoss"
   },
   {
+   "id": "Q1783706",
+   "name": "Harpa",
+   "sl": 22,
+   "file": "*Das Opern- und Konzerthaus in Reykjavik. 04.jpg",
+   "lat": 64.1503,
+   "lon": -21.9325,
+   "kind": "built",
+   "types": [
+    "concert hall"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Harpa (concert hall)"
+  },
+  {
    "id": "Q1067075",
    "name": "Höfði",
    "sl": 22,
@@ -1315,22 +1331,6 @@
    "partOf": null,
    "also": [],
    "cat": "Sultartangalón"
-  },
-  {
-   "id": "Q748270",
-   "name": "Fimmvörðuháls",
-   "sl": 21,
-   "file": "Fimmvörðuháls (9).jpg",
-   "lat": 63.6314,
-   "lon": -19.4472,
-   "kind": "natural",
-   "types": [
-    "col"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Fimmvörðuháls"
   }
  ]
 }

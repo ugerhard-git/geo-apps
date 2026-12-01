@@ -75,7 +75,7 @@
   {
    "id": "Q3364456",
    "name": "Kaieteur National Park",
-   "sl": 15,
+   "sl": 16,
    "file": "Kaieteur Falls Guyana (2) 2007.jpg",
    "lat": 5.2167,
    "lon": -59.4167,
@@ -169,6 +169,22 @@
    "partOf": null,
    "also": [],
    "cat": "Eugene F. Correia International Airport"
+  },
+  {
+   "id": "Q4256302",
+   "name": "St. George's Cathedral",
+   "sl": 8,
+   "file": "20191121 Guyana 0048 Georgetown sRGB (49295795336).jpg",
+   "lat": 6.8127,
+   "lon": -58.1637,
+   "kind": "built",
+   "types": [
+    "Anglican or Episcopal cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Saint George Anglican Cathedral in Georgetown, Guyana"
   },
   {
    "id": "Q7603372",

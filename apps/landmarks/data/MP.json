@@ -2,25 +2,9 @@
  "country": "MP",
  "items": [
   {
-   "id": "Q510",
-   "name": "Mariana Trench",
-   "sl": 104,
-   "file": "Marianatrenchmap.png",
-   "lat": 11.35,
-   "lon": 142.2,
-   "kind": "natural",
-   "types": [
-    "oceanic trench"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mariana Trench"
-  },
-  {
    "id": "Q1257667",
    "name": "Saipan International Airport",
-   "sl": 21,
+   "sl": 22,
    "file": "Entrance to Saipan International Airport.JPG",
    "lat": 15.1189,
    "lon": 145.7294,

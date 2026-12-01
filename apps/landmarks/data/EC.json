@@ -23,8 +23,8 @@
    "name": "Cotopaxi volcano",
    "sl": 65,
    "file": "Vólcan Cotopaxi.jpg",
-   "lat": -0.6806,
-   "lon": -78.4378,
+   "lat": -0.6892,
+   "lon": -78.4289,
    "kind": "natural",
    "types": [
     "mountain",
@@ -74,7 +74,7 @@
   {
    "id": "Q14052",
    "name": "Sangay volcano",
-   "sl": 40,
+   "sl": 41,
    "file": "Volcan-Sangay-Ecuador.jpg",
    "lat": -2.0025,
    "lon": -78.3408,
@@ -94,7 +94,7 @@
   {
    "id": "Q754734",
    "name": "Cayambe",
-   "sl": 37,
+   "sl": 38,
    "file": "Volcan Cayambe.JPG",
    "lat": 0.0239,
    "lon": -77.9888,
@@ -194,6 +194,23 @@
    "cat": "Darwin's Arch"
   },
   {
+   "id": "Q734280",
+   "name": "Illinizas",
+   "sl": 30,
+   "file": "Illiniza Route-a 2012.jpg",
+   "lat": -0.6594,
+   "lon": -78.7136,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Illiniza"
+  },
+  {
    "id": "Q1641276",
    "name": "Quilotoa",
    "sl": 30,
@@ -208,23 +225,6 @@
    "partOf": null,
    "also": [],
    "cat": "Quilotoa"
-  },
-  {
-   "id": "Q734280",
-   "name": "Illinizas",
-   "sl": 29,
-   "file": "Illiniza Route-a 2012.jpg",
-   "lat": -0.6594,
-   "lon": -78.7136,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Illiniza"
   },
   {
    "id": "Q248770",
@@ -245,6 +245,24 @@
    "cat": "Reventador"
   },
   {
+   "id": "Q1422154",
+   "name": "José Joaquín de Olmedo International Airport",
+   "sl": 26,
+   "file": "Aeropuertojosejoaquindeolmedo.jpg",
+   "lat": -2.1575,
+   "lon": -79.8836,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "José Joaquín de Olmedo International Airport"
+  },
+  {
    "id": "Q1547557",
    "name": "Mariscal Sucre International Airport",
    "sl": 26,
@@ -263,43 +281,9 @@
    "cat": "New Mariscal Sucre International Airport"
   },
   {
-   "id": "Q2020768",
-   "name": "Estadio Olímpico Atahualpa",
-   "sl": 25,
-   "file": "MIRANDO A QUITO DESDE LAS ALTURAS (37628605982).jpg",
-   "lat": -0.1775,
-   "lon": -78.4766,
-   "kind": "built",
-   "types": [
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Estadio Olímpico Atahualpa"
-  },
-  {
-   "id": "Q1422154",
-   "name": "José Joaquín de Olmedo International Airport",
-   "sl": 25,
-   "file": "Aeropuertojosejoaquindeolmedo.jpg",
-   "lat": -2.1575,
-   "lon": -79.8836,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "José Joaquín de Olmedo International Airport"
-  },
-  {
    "id": "Q988603",
    "name": "El Altar volcano",
-   "sl": 24,
+   "sl": 25,
    "file": "Volcán El Altar - Riobamba Ecuador.jpg",
    "lat": -1.6642,
    "lon": -78.4111,
@@ -317,9 +301,25 @@
    "cat": "El Altar"
   },
   {
+   "id": "Q2020768",
+   "name": "Estadio Olímpico Atahualpa",
+   "sl": 25,
+   "file": "MIRANDO A QUITO DESDE LAS ALTURAS (37628605982).jpg",
+   "lat": -0.1775,
+   "lon": -78.4766,
+   "kind": "built",
+   "types": [
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Estadio Olímpico Atahualpa"
+  },
+  {
    "id": "Q1295864",
    "name": "El Cajas National Park",
-   "sl": 23,
+   "sl": 24,
    "file": "Ecuador cajas national park.jpg",
    "lat": -2.8461,
    "lon": -79.2203,
@@ -331,6 +331,25 @@
    "partOf": null,
    "also": [],
    "cat": "El Cajas"
+  },
+  {
+   "id": "Q112375",
+   "name": "Galápagos National Park",
+   "sl": 23,
+   "file": "Cerro Dragon 1.jpg",
+   "lat": -0.3333,
+   "lon": -90,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q117188122",
+    "name": "Galápagos Islands"
+   },
+   "also": [],
+   "cat": "Galápagos Islands"
   },
   {
    "id": "Q1424979",
@@ -350,6 +369,22 @@
    "cat": "Alcedo volcano"
   },
   {
+   "id": "Q869065",
+   "name": "Corazón volcano",
+   "sl": 22,
+   "file": "Volcán Corazón, Pichincha.jpg",
+   "lat": -0.5333,
+   "lon": -78.6667,
+   "kind": "natural",
+   "types": [
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Corazón (Volcano)"
+  },
+  {
    "id": "Q1851352",
    "name": "Cotopaxi National Park",
    "sl": 22,
@@ -366,12 +401,46 @@
    "cat": "Cotopaxi National Park"
   },
   {
-   "id": "Q869065",
-   "name": "Corazón volcano",
+   "id": "Q1659771",
+   "name": "Imbabura Volcano",
    "sl": 21,
-   "file": "Volcán Corazón, Pichincha.jpg",
-   "lat": -0.5333,
-   "lon": -78.6667,
+   "file": "Muelle del lago San Pablo.jpg",
+   "lat": 0.2581,
+   "lon": -78.1797,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Imbabura"
+  },
+  {
+   "id": "Q7376063",
+   "name": "Old Mariscal Sucre International Airport",
+   "sl": 21,
+   "file": "Quito Mariscal Sucre Airport.JPG",
+   "lat": -0.1411,
+   "lon": -78.4886,
+   "kind": "built",
+   "types": [
+    "former aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Old Mariscal Sucre International Airport"
+  },
+  {
+   "id": "Q753140",
+   "name": "volcano Atacazo",
+   "sl": 21,
+   "file": "Atacazo volcano.jpg",
+   "lat": -0.3572,
+   "lon": -78.6192,
    "kind": "natural",
    "types": [
     "stratovolcano"
@@ -379,26 +448,24 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Corazón (Volcano)"
+   "cat": "Atacazo"
   },
   {
-   "id": "Q112375",
-   "name": "Galápagos National Park",
-   "sl": 21,
-   "file": "Cerro Dragon 1.jpg",
-   "lat": -0.3333,
-   "lon": -90,
+   "id": "Q1036179",
+   "name": "Carihuairazo volcano",
+   "sl": 20,
+   "file": "Carihuairazo1996.jpg",
+   "lat": -1.4069,
+   "lon": -78.75,
    "kind": "natural",
    "types": [
-    "national park"
+    "mountain",
+    "stratovolcano"
    ],
-   "whs": true,
-   "partOf": {
-    "id": "Q117188122",
-    "name": "Galápagos Islands"
-   },
+   "whs": false,
+   "partOf": null,
    "also": [],
-   "cat": "Galápagos Islands"
+   "cat": "Carihuairazo"
   },
   {
    "id": "Q1055779",
@@ -417,73 +484,6 @@
    "cat": "Cerro Azul (Galápagos)"
   },
   {
-   "id": "Q1659771",
-   "name": "Imbabura Volcano",
-   "sl": 20,
-   "file": "Muelle del lago San Pablo.jpg",
-   "lat": 0.2581,
-   "lon": -78.1797,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Imbabura"
-  },
-  {
-   "id": "Q7376063",
-   "name": "Old Mariscal Sucre International Airport",
-   "sl": 20,
-   "file": "Quito Mariscal Sucre Airport.JPG",
-   "lat": -0.1411,
-   "lon": -78.4886,
-   "kind": "built",
-   "types": [
-    "former aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Old Mariscal Sucre International Airport"
-  },
-  {
-   "id": "Q753140",
-   "name": "volcano Atacazo",
-   "sl": 20,
-   "file": "Atacazo volcano.jpg",
-   "lat": -0.3572,
-   "lon": -78.6192,
-   "kind": "natural",
-   "types": [
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Atacazo"
-  },
-  {
-   "id": "Q1036179",
-   "name": "Carihuairazo volcano",
-   "sl": 19,
-   "file": "Carihuairazo1996.jpg",
-   "lat": -1.4069,
-   "lon": -78.75,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Carihuairazo"
-  },
-  {
    "id": "Q1806478",
    "name": "Ciudad Mitad del Mundo",
    "sl": 19,
@@ -499,6 +499,23 @@
    "partOf": null,
    "also": [],
    "cat": "Mitad del Mundo"
+  },
+  {
+   "id": "Q1136571",
+   "name": "Cotacachi",
+   "sl": 19,
+   "file": "Cotacachi Ecuador736.jpg",
+   "lat": 0.3608,
+   "lon": -78.3492,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cotacachi"
   },
   {
    "id": "Q1369436",
@@ -550,12 +567,12 @@
    "cat": "Pululagua"
   },
   {
-   "id": "Q1136571",
-   "name": "Cotacachi",
+   "id": "Q2648864",
+   "name": "Chiles volcano",
    "sl": 18,
-   "file": "Cotacachi Ecuador736.jpg",
-   "lat": 0.3608,
-   "lon": -78.3492,
+   "file": "Nevado Chiles 465.JPG",
+   "lat": 0.8211,
+   "lon": -77.935,
    "kind": "natural",
    "types": [
     "mountain",
@@ -563,8 +580,10 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Cotacachi"
+   "also": [
+    "CO"
+   ],
+   "cat": "Chiles volcano"
   },
   {
    "id": "Q1478056",
@@ -597,25 +616,6 @@
    "partOf": null,
    "also": [],
    "cat": "Sumaco Napo-Galeras National Park"
-  },
-  {
-   "id": "Q2648864",
-   "name": "Chiles volcano",
-   "sl": 17,
-   "file": "Nevado Chiles 465.JPG",
-   "lat": 0.8211,
-   "lon": -77.935,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "CO"
-   ],
-   "cat": "Chiles volcano"
   },
   {
    "id": "Q1143300",
@@ -667,6 +667,23 @@
    "cat": "Podocarpus National Park"
   },
   {
+   "id": "Q1759338",
+   "name": "Rumiñahui",
+   "sl": 17,
+   "file": "Rumiñahui volcano Limpiopungo Lagoon ec.jpg",
+   "lat": -0.5897,
+   "lon": -78.5089,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Rumiñahui"
+  },
+  {
    "id": "Q3498313",
    "name": "Cordillera del Cóndor",
    "sl": 16,
@@ -701,23 +718,6 @@
    "cat": "Mojanda"
   },
   {
-   "id": "Q1759338",
-   "name": "Rumiñahui",
-   "sl": 16,
-   "file": "Rumiñahui volcano Limpiopungo Lagoon ec.jpg",
-   "lat": -0.5897,
-   "lon": -78.5089,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Rumiñahui"
-  },
-  {
    "id": "Q1186422",
    "name": "Seymour Airport",
    "sl": 16,
@@ -733,6 +733,22 @@
    "partOf": null,
    "also": [],
    "cat": "Seymour Airport"
+  },
+  {
+   "id": "Q3125067",
+   "name": "Sumaco",
+   "sl": 16,
+   "file": "Sumaco.JPG",
+   "lat": -0.5404,
+   "lon": -77.6266,
+   "kind": "natural",
+   "types": [
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sumaco volcano"
   },
   {
    "id": "Q2672570",
@@ -836,22 +852,6 @@
    "cat": "Sierra Negra (Galapagos)"
   },
   {
-   "id": "Q3125067",
-   "name": "Sumaco",
-   "sl": 15,
-   "file": "Sumaco.JPG",
-   "lat": -0.5404,
-   "lon": -77.6266,
-   "kind": "natural",
-   "types": [
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sumaco volcano"
-  },
-  {
    "id": "Q4868435",
    "name": "Basilica of the National Vow",
    "sl": 14,
@@ -933,6 +933,23 @@
    "cat": "Quito Astronomical Observatory"
   },
   {
+   "id": "Q2875915",
+   "name": "San Cristóbal Airport",
+   "sl": 14,
+   "file": "Galapagos2007--37--08-23-07.JPG",
+   "lat": -0.9103,
+   "lon": -89.6175,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "San Cristóbal Airport"
+  },
+  {
    "id": "Q1369402",
    "name": "Estadio Modelo Alberto Spencer Herrera",
    "sl": 13,
@@ -968,21 +985,22 @@
    "cat": ""
   },
   {
-   "id": "Q2875915",
-   "name": "San Cristóbal Airport",
+   "id": "Q651585",
+   "name": "Mariscal Lamar International Airport",
    "sl": 13,
-   "file": "Galapagos2007--37--08-23-07.JPG",
-   "lat": -0.9103,
-   "lon": -89.6175,
+   "file": "Aeropuerto Mariscal Lamar de Cuenca.jpg",
+   "lat": -2.8894,
+   "lon": -78.9844,
    "kind": "built",
    "types": [
     "airport",
-    "commercial traffic aerodrome"
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "San Cristóbal Airport"
+   "cat": "Mariscal Lamar Airport"
   },
   {
    "id": "Q2374108",
@@ -1000,6 +1018,23 @@
    "partOf": null,
    "also": [],
    "cat": "Colonel Carlos Concha Torres Airport"
+  },
+  {
+   "id": "Q1658001",
+   "name": "Cotopaxi International Airport",
+   "sl": 12,
+   "file": "Aeropuerto Cotopaxi.JPG",
+   "lat": -0.9069,
+   "lon": -78.6158,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cotopaxi International Airport"
   },
   {
    "id": "Q917251",
@@ -1051,24 +1086,6 @@
    "cat": ""
   },
   {
-   "id": "Q651585",
-   "name": "Mariscal Lamar International Airport",
-   "sl": 12,
-   "file": "Aeropuerto Mariscal Lamar de Cuenca.jpg",
-   "lat": -2.8894,
-   "lon": -78.9844,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mariscal Lamar Airport"
-  },
-  {
    "id": "Q2648452",
    "name": "Pasochoa",
    "sl": 12,
@@ -1104,6 +1121,22 @@
    "cat": "Pontificia Universidad Católica del Ecuador"
   },
   {
+   "id": "Q2374459",
+   "name": "Teniente Coronel Luis a Mantilla International Airport",
+   "sl": 12,
+   "file": "Tulcan airport runway and city.jpg",
+   "lat": 0.8094,
+   "lon": -77.7081,
+   "kind": "built",
+   "types": [
+    "airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Luis A. Mantilla Airport"
+  },
+  {
    "id": "Q4742194",
    "name": "Antisana National Park",
    "sl": 11,
@@ -1135,23 +1168,6 @@
    "partOf": null,
    "also": [],
    "cat": "Church of Saint Francis, Quito"
-  },
-  {
-   "id": "Q1658001",
-   "name": "Cotopaxi International Airport",
-   "sl": 11,
-   "file": "Aeropuerto Cotopaxi.JPG",
-   "lat": -0.9069,
-   "lon": -78.6158,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cotopaxi International Airport"
   },
   {
    "id": "Q5192642",
@@ -1234,22 +1250,6 @@
    "partOf": null,
    "also": [],
    "cat": "Cascada San Rafael"
-  },
-  {
-   "id": "Q2374459",
-   "name": "Teniente Coronel Luis a Mantilla International Airport",
-   "sl": 11,
-   "file": "Tulcan airport runway and city.jpg",
-   "lat": 0.8094,
-   "lon": -77.7081,
-   "kind": "built",
-   "types": [
-    "airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Luis A. Mantilla Airport"
   },
   {
    "id": "Q2946762",

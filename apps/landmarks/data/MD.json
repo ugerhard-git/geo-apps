@@ -4,7 +4,7 @@
   {
    "id": "Q844951",
    "name": "Chișinău International Airport",
-   "sl": 43,
+   "sl": 44,
    "file": "Chisinau Airport KIV.jpg",
    "lat": 46.9278,
    "lon": 28.9308,
@@ -36,6 +36,23 @@
    "cat": "Bălți International Airport"
   },
   {
+   "id": "Q47940",
+   "name": "Bălănești Hill",
+   "sl": 33,
+   "file": "Dealul Bălănești 2.JPG",
+   "lat": 47.2177,
+   "lon": 28.0917,
+   "kind": "natural",
+   "types": [
+    "geotope",
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q239295",
    "name": "Zimbru Stadium",
    "sl": 33,
@@ -50,23 +67,6 @@
    "partOf": null,
    "also": [],
    "cat": "Zimbru Stadium"
-  },
-  {
-   "id": "Q47940",
-   "name": "Bălănești Hill",
-   "sl": 32,
-   "file": "Dealul Bălănești 2.JPG",
-   "lat": 47.2177,
-   "lon": 28.0917,
-   "kind": "natural",
-   "types": [
-    "geotope",
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q1509390",
@@ -136,7 +136,7 @@
   {
    "id": "Q13529390",
    "name": "Eiffel Bridge, Ungheni",
-   "sl": 19,
+   "sl": 20,
    "file": "09.05.2024 - Vizita comună în Republica Moldova a Președinților Grupurilor de prietenie din parlamentele statelor membre ale Uniunii Europene - DSC 1130.jpg",
    "lat": 47.1999,
    "lon": 27.7871,
@@ -237,7 +237,7 @@
   },
   {
    "id": "Q2493018",
-   "name": "Codri",
+   "name": "Codru",
    "sl": 15,
    "file": "Codrii dolna.jpg",
    "lat": 47.1,

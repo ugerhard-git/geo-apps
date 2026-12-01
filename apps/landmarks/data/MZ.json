@@ -24,6 +24,24 @@
    "cat": "Lake Malawi"
   },
   {
+   "id": "Q310719",
+   "name": "iSimangaliso Wetland Park",
+   "sl": 42,
+   "file": "Greater St. Lucia Wetland Park,South Africa.jpg",
+   "lat": -28,
+   "lon": 32.5,
+   "kind": "natural",
+   "types": [
+    "protected area"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [
+    "ZA"
+   ],
+   "cat": "ISimangaliso Wetland Park"
+  },
+  {
    "id": "Q604422",
    "name": "Great Limpopo Transfrontier Park",
    "sl": 33,
@@ -79,8 +97,8 @@
    "name": "Gorongosa National Park",
    "sl": 25,
    "file": "Gorongosa Park Gate.JPG",
-   "lat": -18.766,
-   "lon": 34.5,
+   "lat": -18.6903,
+   "lon": 34.3136,
    "kind": "natural",
    "types": [
     "national park"
@@ -141,25 +159,9 @@
    "cat": ""
   },
   {
-   "id": "Q1728307",
-   "name": "Cape Delgado",
-   "sl": 17,
-   "file": "Cape Delgado.jpg",
-   "lat": -10.6833,
-   "lon": 40.6333,
-   "kind": "natural",
-   "types": [
-    "cape"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cabo Delgado"
-  },
-  {
    "id": "Q381643",
    "name": "Beira Airport",
-   "sl": 16,
+   "sl": 17,
    "file": "Beira Airport DF-SD-01-01511.jpg",
    "lat": -19.7964,
    "lon": 34.9075,
@@ -176,9 +178,25 @@
    "cat": "Beira Airport"
   },
   {
+   "id": "Q1728307",
+   "name": "Cape Delgado",
+   "sl": 17,
+   "file": "Cape Delgado.jpg",
+   "lat": -10.6833,
+   "lon": 40.6333,
+   "kind": "natural",
+   "types": [
+    "cape"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cabo Delgado"
+  },
+  {
    "id": "Q130019294",
    "name": "Maputo National Park",
-   "sl": 16,
+   "sl": 17,
    "file": "Plains zebras (Equus quagga) Maputo.jpg",
    "lat": -26.5,
    "lon": 32.8,
@@ -362,6 +380,42 @@
    "cat": "Niassa Reserve"
   },
   {
+   "id": "Q1392430",
+   "name": "Pemba Airport",
+   "sl": 13,
+   "file": "Pemba-airport.jpg",
+   "lat": -12.9868,
+   "lon": 40.5225,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "cultural heritage"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Pemba Airport, Mozambique"
+  },
+  {
+   "id": "Q3015312",
+   "name": "Inhambane Airport",
+   "sl": 12,
+   "file": "Inhambane airport terminal.jpg",
+   "lat": -23.8764,
+   "lon": 35.4085,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Inhambane Airport"
+  },
+  {
    "id": "Q1516857",
    "name": "Mount Namuli",
    "sl": 12,
@@ -378,22 +432,21 @@
    "cat": "Mount Namuli"
   },
   {
-   "id": "Q1392430",
-   "name": "Pemba Airport",
+   "id": "Q1526745",
+   "name": "Quelimane Airport",
    "sl": 12,
-   "file": "Pemba-airport.jpg",
-   "lat": -12.9868,
-   "lon": 40.5225,
+   "file": "Quelimane Airport, Mozambique 01.jpg",
+   "lat": -17.85,
+   "lon": 36.8667,
    "kind": "built",
    "types": [
     "airport",
-    "commercial traffic aerodrome",
-    "cultural heritage"
+    "commercial traffic aerodrome"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Pemba Airport, Mozambique"
+   "cat": ""
   },
   {
    "id": "Q1546990",
@@ -448,22 +501,21 @@
    "cat": "Chingozi Airport"
   },
   {
-   "id": "Q3015312",
-   "name": "Inhambane Airport",
+   "id": "Q890555",
+   "name": "Inhaca Airport",
    "sl": 11,
-   "file": "Inhambane airport terminal.jpg",
-   "lat": -23.8764,
-   "lon": 35.4085,
+   "file": "The Crocodile River traverses South Africa ESA418736, Inhaca town & airport.png",
+   "lat": -25.9978,
+   "lon": 32.9292,
    "kind": "built",
    "types": [
     "airport",
-    "commercial traffic aerodrome",
-    "international airport"
+    "commercial traffic aerodrome"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Inhambane Airport"
+   "cat": ""
   },
   {
    "id": "Q12270259",
@@ -499,43 +551,9 @@
    "cat": "Massingir Dam"
   },
   {
-   "id": "Q1526745",
-   "name": "Quelimane Airport",
-   "sl": 11,
-   "file": "Quelimane Airport, Mozambique 01.jpg",
-   "lat": -17.85,
-   "lon": 36.8667,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q890555",
-   "name": "Inhaca Airport",
-   "sl": 10,
-   "file": "The Crocodile River traverses South Africa ESA418736, Inhaca town & airport.png",
-   "lat": -25.9978,
-   "lon": 32.9292,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q3566287",
    "name": "Mocímboa da Praia Airport",
-   "sl": 10,
+   "sl": 11,
    "file": "Aeródromo de Mocímboa da Praia, província de Cabo Delgado, Moçambique.jpg",
    "lat": -11.3617,
    "lon": 40.3547,
@@ -547,6 +565,22 @@
    "partOf": null,
    "also": [],
    "cat": "Mocímboa da Praia Airport"
+  },
+  {
+   "id": "Q5494243",
+   "name": "Port Maputo",
+   "sl": 10,
+   "file": "COLLECTIE TROPENMUSEUM De haven van Lourenco Marques aan de oostkust van Afrika TMnr 60036361.jpg",
+   "lat": -25.9603,
+   "lon": 32.546,
+   "kind": "both",
+   "types": [
+    "port"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Port of Maputo"
   },
   {
    "id": "Q6573056",
@@ -598,25 +632,9 @@
    "cat": "Chimanimani National Reserve"
   },
   {
-   "id": "Q5494243",
-   "name": "Port Maputo",
-   "sl": 9,
-   "file": "COLLECTIE TROPENMUSEUM De haven van Lourenco Marques aan de oostkust van Afrika TMnr 60036361.jpg",
-   "lat": -25.9603,
-   "lon": 32.546,
-   "kind": "both",
-   "types": [
-    "port"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Port of Maputo"
-  },
-  {
    "id": "Q5099431",
    "name": "Chimoio Airport",
-   "sl": 8,
+   "sl": 9,
    "file": "Chimoio Airport, Mozambique.jpg",
    "lat": -19.1486,
    "lon": 33.4286,

@@ -4,7 +4,7 @@
   {
    "id": "Q189849",
    "name": "Plitvice Lakes National Park",
-   "sl": 70,
+   "sl": 71,
    "file": "Plitvice Lakes National Park (2).jpg",
    "lat": 44.8804,
    "lon": 15.616,
@@ -90,6 +90,24 @@
    "cat": "Island of Vis"
   },
   {
+   "id": "Q128016",
+   "name": "Zagreb Airport",
+   "sl": 47,
+   "file": "Novi putnički terminal .jpg",
+   "lat": 45.7431,
+   "lon": 16.0689,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Zagreb Airport"
+  },
+  {
    "id": "Q723603",
    "name": "Stadion Maksimir",
    "sl": 46,
@@ -104,24 +122,6 @@
    "partOf": null,
    "also": [],
    "cat": "Maksimir Stadium"
-  },
-  {
-   "id": "Q128016",
-   "name": "Zagreb Airport",
-   "sl": 46,
-   "file": "Novi putnički terminal .jpg",
-   "lat": 45.7431,
-   "lon": 16.0689,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Zagreb Airport"
   },
   {
    "id": "Q828155",
@@ -158,26 +158,9 @@
    "cat": "Zagreb Cathedral"
   },
   {
-   "id": "Q841384",
-   "name": "Stadion Poljud",
-   "sl": 40,
-   "file": "Poljud Stadium with the Kozjak Mountains in the distance.jpg",
-   "lat": 43.5194,
-   "lon": 16.4317,
-   "kind": "built",
-   "types": [
-    "association football venue",
-    "cultural property"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gradski stadion u Poljudu"
-  },
-  {
    "id": "Q645105",
    "name": "Euphrasian Basilica",
-   "sl": 39,
+   "sl": 40,
    "file": "Poreč Basilica 3.jpg",
    "lat": 45.2286,
    "lon": 13.5936,
@@ -195,7 +178,7 @@
   {
    "id": "Q391973",
    "name": "Šibenik Cathedral",
-   "sl": 39,
+   "sl": 40,
    "file": "HR-Sibenik-Kathedrale-01.jpg",
    "lat": 43.7356,
    "lon": 15.8892,
@@ -210,9 +193,26 @@
    "cat": "Cathedral of St. James, Šibenik"
   },
   {
+   "id": "Q841384",
+   "name": "Stadion Poljud",
+   "sl": 40,
+   "file": "Poljud Stadium with the Kozjak Mountains in the distance.jpg",
+   "lat": 43.5194,
+   "lon": 16.4317,
+   "kind": "built",
+   "types": [
+    "association football venue",
+    "cultural property"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gradski stadion u Poljudu"
+  },
+  {
    "id": "Q1147000",
    "name": "Dubrovnik Ruđer Bošković Airport",
-   "sl": 37,
+   "sl": 38,
    "file": "Dubrovnik Airport pano.jpg",
    "lat": 42.5614,
    "lon": 18.2683,
@@ -225,6 +225,23 @@
    "partOf": null,
    "also": [],
    "cat": "Dubrovnik Airport"
+  },
+  {
+   "id": "Q1125392",
+   "name": "Saint Jerome Airport",
+   "sl": 38,
+   "file": "Croatia Split Airport Aerial Photograph 1.jpg",
+   "lat": 43.5389,
+   "lon": 16.2981,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Split Airport"
   },
   {
    "id": "Q474998",
@@ -244,26 +261,9 @@
    "cat": "Amphitheatre (Pula)"
   },
   {
-   "id": "Q1125392",
-   "name": "Saint Jerome Airport",
-   "sl": 37,
-   "file": "Croatia Split Airport Aerial Photograph 1.jpg",
-   "lat": 43.5389,
-   "lon": 16.2981,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Split Airport"
-  },
-  {
    "id": "Q1141414",
    "name": "Rijeka Airport",
-   "sl": 36,
+   "sl": 37,
    "file": "RJK 12092010 terminal.JPG",
    "lat": 45.2169,
    "lon": 14.5703,
@@ -280,7 +280,7 @@
   {
    "id": "Q155359",
    "name": "Zadar Airport",
-   "sl": 36,
+   "sl": 37,
    "file": "Zadar airport terminal croatia.JPG",
    "lat": 44.1083,
    "lon": 15.3467,
@@ -314,6 +314,23 @@
    "cat": "Venetian Works of Defence between the 16th and 17th Centuries: Stato da Terra – Western Stato da Mar"
   },
   {
+   "id": "Q389327",
+   "name": "Pula Airport",
+   "sl": 34,
+   "file": "Pula Airport aerial.jpg",
+   "lat": 44.8936,
+   "lon": 13.9222,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Pula airport"
+  },
+  {
    "id": "Q1258998",
    "name": "Salona",
    "sl": 34,
@@ -332,21 +349,20 @@
    "cat": "Salona"
   },
   {
-   "id": "Q389327",
-   "name": "Pula Airport",
+   "id": "Q732723",
+   "name": "Paklenica",
    "sl": 33,
-   "file": "Pula Airport aerial.jpg",
-   "lat": 44.8936,
-   "lon": 13.9222,
-   "kind": "built",
+   "file": "Paklenica.jpg",
+   "lat": 44.3667,
+   "lon": 15.4333,
+   "kind": "natural",
    "types": [
-    "airport",
-    "commercial traffic aerodrome"
+    "national park"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Pula airport"
+   "cat": "Paklenica"
   },
   {
    "id": "Q268151",
@@ -366,20 +382,40 @@
    "cat": "Croatian National Theater in Zagreb"
   },
   {
-   "id": "Q732723",
-   "name": "Paklenica",
+   "id": "Q591878",
+   "name": "Northern Velebit National Park",
    "sl": 31,
-   "file": "Paklenica.jpg",
-   "lat": 44.3667,
-   "lon": 15.4333,
+   "file": "Karstformationen Nationalpark-Nord-Velebit.JPG",
+   "lat": 44.6931,
+   "lon": 15.0069,
    "kind": "natural",
    "types": [
-    "national park"
+    "biosphere reserve",
+    "national park",
+    "Natura 2000 site",
+    "protected area"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Paklenica"
+   "cat": "Sjeverni Velebit National Park"
+  },
+  {
+   "id": "Q1423278",
+   "name": "Osijek Airport",
+   "sl": 31,
+   "file": "Aerodrom u Osijeku - Osijek Airport.jpg",
+   "lat": 45.4628,
+   "lon": 18.8103,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Osijek Airport"
   },
   {
    "id": "Q1268475",
@@ -415,23 +451,6 @@
    "cat": "Island of Ilovik"
   },
   {
-   "id": "Q1423278",
-   "name": "Osijek Airport",
-   "sl": 30,
-   "file": "Aerodrom u Osijeku - Osijek Airport.jpg",
-   "lat": 45.4628,
-   "lon": 18.8103,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Osijek Airport"
-  },
-  {
    "id": "Q426935",
    "name": "Church of St. Donatus",
    "sl": 29,
@@ -464,23 +483,22 @@
    "cat": "Gorski kotar"
   },
   {
-   "id": "Q591878",
-   "name": "Northern Velebit National Park",
+   "id": "Q1155248",
+   "name": "Pelješac Bridge",
    "sl": 29,
-   "file": "Karstformationen Nationalpark-Nord-Velebit.JPG",
-   "lat": 44.6931,
-   "lon": 15.0069,
-   "kind": "natural",
+   "file": "P067539-946135 Pelješac bridge.jpg",
+   "lat": 42.9328,
+   "lon": 17.5369,
+   "kind": "built",
    "types": [
-    "biosphere reserve",
-    "national park",
-    "Natura 2000 site",
-    "protected area"
+    "cable-stayed bridge",
+    "cross-sea bridge",
+    "road bridge"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Sjeverni Velebit National Park"
+   "cat": "Pelješac Bridge"
   },
   {
    "id": "Q1637186",
@@ -500,6 +518,22 @@
    "cat": "St. Mark's Church, Zagreb"
   },
   {
+   "id": "Q1431001",
+   "name": "Brač Airport",
+   "sl": 28,
+   "file": "Aerial image of the Brač Airport.jpg",
+   "lat": 43.2857,
+   "lon": 16.6797,
+   "kind": "built",
+   "types": [
+    "airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Brač Airport"
+  },
+  {
    "id": "Q1954595",
    "name": "Museum of Broken Relationships",
    "sl": 28,
@@ -514,24 +548,6 @@
    "partOf": null,
    "also": [],
    "cat": "Museum of Broken Relationships"
-  },
-  {
-   "id": "Q1155248",
-   "name": "Pelješac Bridge",
-   "sl": 28,
-   "file": "P067539-946135 Pelješac bridge.jpg",
-   "lat": 42.9328,
-   "lon": 17.5369,
-   "kind": "built",
-   "types": [
-    "cable-stayed bridge",
-    "cross-sea bridge",
-    "road bridge"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Pelješac Bridge"
   },
   {
    "id": "Q931733",
@@ -570,22 +586,6 @@
    "cat": "Arena Zagreb"
   },
   {
-   "id": "Q1431001",
-   "name": "Brač Airport",
-   "sl": 27,
-   "file": "Aerial image of the Brač Airport.jpg",
-   "lat": 43.2857,
-   "lon": 16.6797,
-   "kind": "built",
-   "types": [
-    "airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Brač Airport"
-  },
-  {
    "id": "Q975995",
    "name": "Posavina",
    "sl": 27,
@@ -622,20 +622,22 @@
    "cat": "Rector's palace"
   },
   {
-   "id": "Q377002",
-   "name": "Ban Jelačić Square",
-   "sl": 26,
-   "file": "Zagreb (29255640143).jpg",
-   "lat": 45.8131,
-   "lon": 15.9772,
-   "kind": "built",
+   "id": "Q631183",
+   "name": "Risnjak National Park",
+   "sl": 27,
+   "file": "Nacionalni park Risnjak (Berghutte unterhalb des Gipfels des Risnak).jpg",
+   "lat": 45.431,
+   "lon": 14.651,
+   "kind": "natural",
    "types": [
-    "square"
+    "national park",
+    "Natura 2000 site",
+    "protected area"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Jelačić Square (Zagreb)"
+   "cat": "Risnjak"
   },
   {
    "id": "Q584428",
@@ -658,22 +660,36 @@
    "cat": "Cathedral of Dubrovnik"
   },
   {
-   "id": "Q631183",
-   "name": "Risnjak National Park",
+   "id": "Q2712312",
+   "name": "Klis Fortress",
    "sl": 26,
-   "file": "Nacionalni park Risnjak (Berghutte unterhalb des Gipfels des Risnak).jpg",
-   "lat": 45.4283,
-   "lon": 14.745,
-   "kind": "natural",
+   "file": "Klis Fortress - a view from south-west.jpg",
+   "lat": 43.56,
+   "lon": 16.5239,
+   "kind": "built",
    "types": [
-    "national park",
-    "Natura 2000 site",
-    "protected area"
+    "fortress"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Risnjak"
+   "cat": "Klis Fortress"
+  },
+  {
+   "id": "Q377002",
+   "name": "Ban Jelačić Square",
+   "sl": 25,
+   "file": "Zagreb (29255640143).jpg",
+   "lat": 45.8131,
+   "lon": 15.9772,
+   "kind": "built",
+   "types": [
+    "square"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Jelačić Square (Zagreb)"
   },
   {
    "id": "Q2728139",
@@ -690,22 +706,6 @@
    "partOf": null,
    "also": [],
    "cat": "Stadion Gradski vrt"
-  },
-  {
-   "id": "Q2712312",
-   "name": "Klis Fortress",
-   "sl": 25,
-   "file": "Klis Fortress - a view from south-west.jpg",
-   "lat": 43.56,
-   "lon": 16.5239,
-   "kind": "built",
-   "types": [
-    "fortress"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Klis Fortress"
   },
   {
    "id": "Q842102",
@@ -1079,8 +1079,8 @@
    "name": "Lonjsko Polje Nature park",
    "sl": 20,
    "file": "Lonjsko Polje.JPG",
-   "lat": 45.3602,
-   "lon": 16.8173,
+   "lat": 45.42,
+   "lon": 16.64,
    "kind": "natural",
    "types": [
     "Natura 2000 site",
@@ -1304,8 +1304,8 @@
    "name": "Telašćica",
    "sl": 19,
    "file": "Aerial image of Telašćica Nature Park (view from the south).jpg",
-   "lat": 43.888,
-   "lon": 15.179,
+   "lat": 43.9,
+   "lon": 15.16,
    "kind": "natural",
    "types": [
     "nature park",

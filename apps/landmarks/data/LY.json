@@ -78,7 +78,7 @@
   {
    "id": "Q656821",
    "name": "Great Manmade River",
-   "sl": 43,
+   "sl": 44,
    "file": "MMR 13.jpg",
    "lat": 25.4556,
    "lon": 21.6008,
@@ -161,6 +161,24 @@
    "partOf": null,
    "also": [],
    "cat": "Benina International Airport"
+  },
+  {
+   "id": "Q45000",
+   "name": "Mitiga International Airport",
+   "sl": 23,
+   "file": "MiG23s (12573874093).jpg",
+   "lat": 32.897,
+   "lon": 13.2784,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mitiga International Airport"
   },
   {
    "id": "Q797535",
@@ -247,30 +265,12 @@
    "cat": "Martyrs' Square, Tripoli"
   },
   {
-   "id": "Q45000",
-   "name": "Mitiga International Airport",
-   "sl": 21,
-   "file": "MiG23s (12573874093).jpg",
-   "lat": 32.897,
-   "lon": 13.2784,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mitiga International Airport"
-  },
-  {
    "id": "Q45829",
    "name": "Ptolemais",
    "sl": 21,
    "file": "Ptolemais Byzantine Cistern.JPG",
-   "lat": 32.7069,
-   "lon": 20.9529,
+   "lat": 32.7088,
+   "lon": 20.9508,
    "kind": "built",
    "types": [
     "ancient city",
@@ -333,6 +333,23 @@
    "cat": "Gurgi Mosque"
   },
   {
+   "id": "Q30542",
+   "name": "Kufra Airport",
+   "sl": 19,
+   "file": "مطار الكفرة.jpg",
+   "lat": 24.1767,
+   "lon": 23.3133,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q1511121",
    "name": "Tripoli Stadium International",
    "sl": 19,
@@ -384,23 +401,6 @@
    "cat": "Barce"
   },
   {
-   "id": "Q30542",
-   "name": "Kufra Airport",
-   "sl": 18,
-   "file": "مطار الكفرة.jpg",
-   "lat": 24.1767,
-   "lon": 23.3133,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q41292",
    "name": "Misrata Airport",
    "sl": 18,
@@ -450,6 +450,22 @@
    "cat": "Fort Capuzzo"
   },
   {
+   "id": "Q17636705",
+   "name": "Caramanli mosque",
+   "sl": 15,
+   "file": "Ahmed Pasha Karamanli Mosque (5282695475).jpg",
+   "lat": 32.8953,
+   "lon": 13.1796,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ahmed Pasha Mosque"
+  },
+  {
    "id": "Q773980",
    "name": "Benghazi Cathedral",
    "sl": 14,
@@ -485,20 +501,24 @@
    "cat": "Bir Hakeim"
   },
   {
-   "id": "Q17636705",
-   "name": "Caramanli mosque",
+   "id": "Q2316992",
+   "name": "Limes Tripolitanus",
    "sl": 14,
-   "file": "Ahmed Pasha Karamanli Mosque (5282695475).jpg",
-   "lat": 32.8953,
-   "lon": 13.1796,
+   "file": "Limes Tripolitanus.png",
+   "lat": 30.1417,
+   "lon": 9.5083,
    "kind": "built",
    "types": [
-    "mosque"
+    "archaeological site",
+    "defense line",
+    "Roman limes"
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Ahmed Pasha Mosque"
+   "also": [
+    "TN"
+   ],
+   "cat": "Limes Tripolitanus"
   },
   {
    "id": "Q3326866",
@@ -531,6 +551,23 @@
    "partOf": null,
    "also": [],
    "cat": "28 March Stadium"
+  },
+  {
+   "id": "Q33130",
+   "name": "Ghardabiya Air Base",
+   "sl": 13,
+   "file": "Ghardabiya Airfield - Damaged Aircraft Shelters - Operation Odyssey Dawn.jpg",
+   "lat": 31.0633,
+   "lon": 16.595,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q3647391",
@@ -567,26 +604,6 @@
    "cat": ""
   },
   {
-   "id": "Q2316992",
-   "name": "Limes Tripolitanus",
-   "sl": 13,
-   "file": "Limes Tripolitanus.png",
-   "lat": 30.1417,
-   "lon": 9.5083,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "defense line",
-    "Roman limes"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "TN"
-   ],
-   "cat": "Limes Tripolitanus"
-  },
-  {
    "id": "Q328423",
    "name": "Omar Al-Mukhtar University",
    "sl": 13,
@@ -602,23 +619,6 @@
    "partOf": null,
    "also": [],
    "cat": "Omar Al-Mukhtar University"
-  },
-  {
-   "id": "Q33130",
-   "name": "Ghardabiya Air Base",
-   "sl": 12,
-   "file": "Ghardabiya Airfield - Damaged Aircraft Shelters - Operation Odyssey Dawn.jpg",
-   "lat": 31.0633,
-   "lon": 16.595,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q2232797",
@@ -657,7 +657,7 @@
    "id": "Q2498401",
    "name": "The National Libyan Museum",
    "sl": 12,
-   "file": "Red Castle Museum Tripoli, LIbya.jpg",
+   "file": "Tripoli - Eingang zum Nationalmuseum.jpg",
    "lat": 32.8958,
    "lon": 13.1803,
    "kind": "built",
@@ -737,6 +737,22 @@
    "cat": "Derna waterfalls"
   },
   {
+   "id": "Q58196",
+   "name": "Port of Benghazi",
+   "sl": 11,
+   "file": "Benghazi Italiana.JPG",
+   "lat": 32.1138,
+   "lon": 20.0478,
+   "kind": "both",
+   "types": [
+    "port"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Port of Benghazi"
+  },
+  {
    "id": "Q996209",
    "name": "Wadi el Kuf Bridge",
    "sl": 11,
@@ -808,22 +824,6 @@
    "cat": ""
   },
   {
-   "id": "Q58196",
-   "name": "Port of Benghazi",
-   "sl": 10,
-   "file": "Benghazi Italiana.JPG",
-   "lat": 32.1138,
-   "lon": 20.0478,
-   "kind": "both",
-   "types": [
-    "port"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Port of Benghazi"
-  },
-  {
    "id": "Q41307",
    "name": "Rebiana Sand Sea",
    "sl": 10,
@@ -889,6 +889,22 @@
    "cat": "Naga Mosque"
   },
   {
+   "id": "Q15216253",
+   "name": "El-Kouf National Park",
+   "sl": 9,
+   "file": "Ciconia ciconia2.jpg",
+   "lat": 32.7433,
+   "lon": 21.205,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q1404225",
    "name": "HMS Dainty",
    "sl": 9,
@@ -904,6 +920,22 @@
    "partOf": null,
    "also": [],
    "cat": "HMS Dainty (H53)"
+  },
+  {
+   "id": "Q652067",
+   "name": "Martuba Airbase",
+   "sl": 9,
+   "file": "Bf 109F SAAF KJ-? on ramp.jpg",
+   "lat": 32.542,
+   "lon": 22.745,
+   "kind": "built",
+   "types": [
+    "airbase"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q2008633",
@@ -1008,38 +1040,6 @@
    "partOf": null,
    "also": [],
    "cat": "Atiq Mosque in Awjila"
-  },
-  {
-   "id": "Q15216253",
-   "name": "El-Kouf National Park",
-   "sl": 8,
-   "file": "Ciconia ciconia2.jpg",
-   "lat": 32.7433,
-   "lon": 21.205,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q652067",
-   "name": "Martuba Airbase",
-   "sl": 8,
-   "file": "Bf 109F SAAF KJ-? on ramp.jpg",
-   "lat": 32.542,
-   "lon": 22.745,
-   "kind": "built",
-   "types": [
-    "airbase"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q4115649",

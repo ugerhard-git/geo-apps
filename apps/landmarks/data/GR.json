@@ -4,7 +4,7 @@
   {
    "id": "Q10288",
    "name": "Parthenon",
-   "sl": 137,
+   "sl": 139,
    "file": "The Parthenon in Athens.jpg",
    "lat": 37.9715,
    "lon": 23.7266,
@@ -25,7 +25,7 @@
   {
    "id": "Q80344",
    "name": "Mount Olympus",
-   "sl": 109,
+   "sl": 110,
    "file": "Mt Olympus aerial 2.jpg",
    "lat": 40.0833,
    "lon": 22.35,
@@ -44,7 +44,7 @@
   {
    "id": "Q5690",
    "name": "Sparta",
-   "sl": 108,
+   "sl": 109,
    "file": "Sparta.jpg",
    "lat": 37.0737,
    "lon": 22.4309,
@@ -139,7 +139,7 @@
   {
    "id": "Q38888",
    "name": "Olympia",
-   "sl": 89,
+   "sl": 90,
    "file": "Olympic Flame, the Start of the Olympic Torch Relay (51224124860).jpg",
    "lat": 37.6383,
    "lon": 21.63,
@@ -181,7 +181,6 @@
    "lon": 24.3272,
    "kind": "natural",
    "types": [
-    "men only space",
     "mountain"
    ],
    "whs": false,
@@ -281,7 +280,7 @@
   {
    "id": "Q182873",
    "name": "Corinth Canal",
-   "sl": 62,
+   "sl": 63,
    "file": "Canal of korinth greece.jpg",
    "lat": 37.927,
    "lon": 22.9946,
@@ -360,7 +359,7 @@
    "kind": "both",
    "types": [
     "archaeological site",
-    "narrows"
+    "defile"
    ],
    "whs": false,
    "partOf": null,
@@ -455,6 +454,23 @@
    "cat": "Tiryns"
   },
   {
+   "id": "Q19053",
+   "name": "Mystras",
+   "sl": 54,
+   "file": "Palace at Mystras by Joy of Museums.jpg",
+   "lat": 37.074,
+   "lon": 22.3673,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "fortified town"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Mystras"
+  },
+  {
    "id": "Q216993",
    "name": "Ios",
    "sl": 53,
@@ -472,21 +488,22 @@
    "cat": "Ios"
   },
   {
-   "id": "Q19053",
-   "name": "Mystras",
+   "id": "Q213679",
+   "name": "Pella",
    "sl": 53,
-   "file": "Palace at Mystras by Joy of Museums.jpg",
-   "lat": 37.074,
-   "lon": 22.3673,
+   "file": "Pella House atrium.jpg",
+   "lat": 40.76,
+   "lon": 22.5256,
    "kind": "built",
    "types": [
+    "ancient city",
     "archaeological site",
-    "fortified town"
+    "polis"
    ],
-   "whs": true,
+   "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Mystras"
+   "cat": "Ancient Pella"
   },
   {
    "id": "Q189663",
@@ -503,24 +520,6 @@
    "partOf": null,
    "also": [],
    "cat": "Athens Olympic Stadium"
-  },
-  {
-   "id": "Q213679",
-   "name": "Pella",
-   "sl": 51,
-   "file": "Pella House atrium.jpg",
-   "lat": 40.76,
-   "lon": 22.5256,
-   "kind": "built",
-   "types": [
-    "ancient city",
-    "archaeological site",
-    "polis"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ancient Pella"
   },
   {
    "id": "Q379652",
@@ -562,28 +561,9 @@
    "cat": "Erechtheum"
   },
   {
-   "id": "Q208811",
-   "name": "Panathenaic Stadium",
-   "sl": 47,
-   "file": "GR-athen-panathinaiko-stadion.jpg",
-   "lat": 37.9683,
-   "lon": 23.7411,
-   "kind": "built",
-   "types": [
-    "all-seater stadium",
-    "Ancient Greek stadium",
-    "monument",
-    "Multi-purpose stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Panathenaic Stadium"
-  },
-  {
    "id": "Q527809",
    "name": "Kalymnos",
-   "sl": 46,
+   "sl": 47,
    "file": "Kalymnos.JPG",
    "lat": 36.9959,
    "lon": 26.995,
@@ -596,6 +576,25 @@
    "partOf": null,
    "also": [],
    "cat": "Kalymnos"
+  },
+  {
+   "id": "Q208811",
+   "name": "Panathenaic Stadium",
+   "sl": 47,
+   "file": "GR-athen-panathinaiko-stadion.jpg",
+   "lat": 37.9683,
+   "lon": 23.7411,
+   "kind": "built",
+   "types": [
+    "all-seater stadium",
+    "Ancient Greek stadium",
+    "monument",
+    "multi-purpose stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Panathenaic Stadium"
   },
   {
    "id": "Q217414",
@@ -844,8 +843,8 @@
    "name": "Sicyon",
    "sl": 41,
    "file": "Sikyon ancient theatre.jpg",
-   "lat": 37.9805,
-   "lon": 22.7227,
+   "lat": 37.9841,
+   "lon": 22.7111,
    "kind": "built",
    "types": [
     "archaeological site",
@@ -874,6 +873,23 @@
    "cat": "Spetses"
   },
   {
+   "id": "Q216551",
+   "name": "Akri",
+   "sl": 39,
+   "file": "Emplacement in Aktio.jpg",
+   "lat": 38.953,
+   "lon": 20.768,
+   "kind": "natural",
+   "types": [
+    "cape",
+    "headland"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Battle of Actium"
+  },
+  {
    "id": "Q1422965",
    "name": "Lake Trichonida",
    "sl": 39,
@@ -889,23 +905,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Trichonida"
-  },
-  {
-   "id": "Q216551",
-   "name": "Akri",
-   "sl": 38,
-   "file": "Emplacement in Aktio.jpg",
-   "lat": 38.953,
-   "lon": 20.768,
-   "kind": "natural",
-   "types": [
-    "cape",
-    "headland"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Battle of Actium"
   },
   {
    "id": "Q849911",
@@ -979,8 +978,8 @@
    "name": "Phaistos",
    "sl": 38,
    "file": "Festos1(js).jpg",
-   "lat": 35.0512,
-   "lon": 24.8143,
+   "lat": 35.0513,
+   "lon": 24.8109,
    "kind": "built",
    "types": [
     "archaeological site",
@@ -1121,6 +1120,24 @@
    "cat": "Heraion of Samos"
   },
   {
+   "id": "Q1142384",
+   "name": "Heraklion International Airport \"Nikos Kazantzakis\"",
+   "sl": 37,
+   "file": "Airbus A320-212 Aegean at Heraklion.jpg",
+   "lat": 35.3397,
+   "lon": 25.1803,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Heraklion International Airport"
+  },
+  {
    "id": "Q919194",
    "name": "Kimolos",
    "sl": 37,
@@ -1153,6 +1170,23 @@
    "partOf": null,
    "also": [],
    "cat": "Plataea"
+  },
+  {
+   "id": "Q833555",
+   "name": "Rhodes International Airport \"Diagoras\"",
+   "sl": 37,
+   "file": "Airpoort rhodes 31.JPG",
+   "lat": 36.4053,
+   "lon": 28.0861,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Rhodes International Airport"
   },
   {
    "id": "Q846127",
@@ -1192,24 +1226,6 @@
    "cat": "Basilica of Saint Demetrios, Thessaloniki"
   },
   {
-   "id": "Q1142384",
-   "name": "Heraklion International Airport \"Nikos Kazantzakis\"",
-   "sl": 36,
-   "file": "Airbus A320-212 Aegean at Heraklion.jpg",
-   "lat": 35.3397,
-   "lon": 25.1803,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Heraklion International Airport"
-  },
-  {
    "id": "Q748108",
    "name": "Nemea",
    "sl": 36,
@@ -1225,23 +1241,6 @@
    "partOf": null,
    "also": [],
    "cat": "Archaeological sites of Nemea"
-  },
-  {
-   "id": "Q833555",
-   "name": "Rhodes International Airport \"Diagoras\"",
-   "sl": 36,
-   "file": "Airpoort rhodes 31.JPG",
-   "lat": 36.4053,
-   "lon": 28.0861,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Rhodes International Airport"
   },
   {
    "id": "Q46812956",
@@ -1278,6 +1277,24 @@
    "partOf": null,
    "also": [],
    "cat": "Tower of the Winds"
+  },
+  {
+   "id": "Q1144233",
+   "name": "Corfu International Airport",
+   "sl": 35,
+   "file": "Corfu Airport Terminal 02.jpg",
+   "lat": 39.6019,
+   "lon": 19.9122,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Corfu International Airport"
   },
   {
    "id": "Q1334825",
@@ -1343,24 +1360,6 @@
    "partOf": null,
    "also": [],
    "cat": "Ancient Agora of Athens"
-  },
-  {
-   "id": "Q1144233",
-   "name": "Corfu International Airport",
-   "sl": 34,
-   "file": "Corfu Airport Terminal 02.jpg",
-   "lat": 39.6019,
-   "lon": 19.9122,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Corfu International Airport"
   },
   {
    "id": "Q1328165",

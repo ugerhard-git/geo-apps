@@ -4,7 +4,7 @@
   {
    "id": "Q486324",
    "name": "Ferghana Valley",
-   "sl": 75,
+   "sl": 76,
    "file": "Ferganadall (Satellitebild).jpg",
    "lat": 40.9008,
    "lon": 71.7578,
@@ -50,7 +50,8 @@
    "whs": false,
    "partOf": null,
    "also": [
-    "KG"
+    "KG",
+    "SU"
    ],
    "cat": "Lenin Peak"
   },
@@ -95,7 +96,7 @@
   {
    "id": "Q3076575",
    "name": "Pamir National Park",
-   "sl": 39,
+   "sl": 40,
    "file": "Pamir Mountains, Tajikistan, 06-04-2008.jpg",
    "lat": 38.7412,
    "lon": 72.1198,
@@ -112,7 +113,7 @@
   {
    "id": "Q226748",
    "name": "Zorkul",
-   "sl": 39,
+   "sl": 40,
    "file": "Lake Zorkul.jpg",
    "lat": 37.4503,
    "lon": 73.7251,
@@ -130,7 +131,7 @@
   {
    "id": "Q422929",
    "name": "Sarazm",
-   "sl": 38,
+   "sl": 39,
    "file": "Sarazm,area12-W.jpg",
    "lat": 39.5167,
    "lon": 67.5667,
@@ -209,6 +210,22 @@
    "cat": "Dushanbe International Airport"
   },
   {
+   "id": "Q2478596",
+   "name": "Iskanderkul",
+   "sl": 26,
+   "file": "Iskander-kul, Tajikistan.JPG",
+   "lat": 39.0744,
+   "lon": 68.3683,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Iskanderkul"
+  },
+  {
    "id": "Q1891844",
    "name": "Rogun Dam",
    "sl": 26,
@@ -226,28 +243,12 @@
    "cat": "Rogun Dam"
   },
   {
-   "id": "Q2478596",
-   "name": "Iskanderkul",
+   "id": "Q1670220",
+   "name": "Pik Karla Marxa",
    "sl": 25,
-   "file": "Iskander-kul, Tajikistan.JPG",
-   "lat": 39.0744,
-   "lon": 68.3683,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Iskanderkul"
-  },
-  {
-   "id": "Q619132",
-   "name": "Pik Garmo",
-   "sl": 24,
-   "file": "Pamir Mountains, Tajikistan, 06-04-2008.jpg",
-   "lat": 38.8109,
-   "lon": 72.0716,
+   "file": "Peak Karl Marx 6723m.jpg",
+   "lat": 37.1625,
+   "lon": 72.4817,
    "kind": "natural",
    "types": [
     "mountain"
@@ -258,12 +259,12 @@
    "cat": ""
   },
   {
-   "id": "Q1670220",
-   "name": "Pik Karla Marxa",
+   "id": "Q619132",
+   "name": "Pik Garmo",
    "sl": 24,
-   "file": "Peak Karl Marx 6723m.jpg",
-   "lat": 37.1625,
-   "lon": 72.4817,
+   "file": "Pamir Mountains, Tajikistan, 06-04-2008.jpg",
+   "lat": 38.8109,
+   "lon": 72.0716,
    "kind": "natural",
    "types": [
     "mountain"
@@ -461,6 +462,22 @@
    "cat": "Silk Roads: Zarafshan-Karakum Corridor"
   },
   {
+   "id": "Q3377037",
+   "name": "Usoi Dam",
+   "sl": 18,
+   "file": "Usoi.jpg",
+   "lat": 38.281,
+   "lon": 72.6134,
+   "kind": "built",
+   "types": [
+    "dam"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Usoi Dam"
+  },
+  {
    "id": "Q2094758",
    "name": "Engels Peak",
    "sl": 17,
@@ -496,22 +513,6 @@
    "cat": "Great Fergana Canal"
   },
   {
-   "id": "Q3377037",
-   "name": "Usoi Dam",
-   "sl": 16,
-   "file": "Usoi.jpg",
-   "lat": 38.281,
-   "lon": 72.6134,
-   "kind": "built",
-   "types": [
-    "dam"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Usoi Dam"
-  },
-  {
    "id": "Q1962237",
    "name": "Historical Museum of Sughd",
    "sl": 15,
@@ -530,7 +531,7 @@
   {
    "id": "Q15205803",
    "name": "Bulunkul",
-   "sl": 13,
+   "sl": 14,
    "file": "Bulunkul lake - panoramio.jpg",
    "lat": 37.7231,
    "lon": 72.96,
@@ -542,6 +543,24 @@
    "partOf": null,
    "also": [],
    "cat": "Bulunkul"
+  },
+  {
+   "id": "Q2042820",
+   "name": "Ak-Baital Pass",
+   "sl": 13,
+   "file": "Ak Baital Pass 2.jpg",
+   "lat": 38.5609,
+   "lon": 73.5975,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "KG"
+   ],
+   "cat": "Ak-Baital Pass"
   },
   {
    "id": "Q2231909",
@@ -596,6 +615,22 @@
    "cat": "Nusay - Qalai Khumb Bridge"
   },
   {
+   "id": "Q6554804",
+   "name": "Takhti-Sangin",
+   "sl": 13,
+   "file": "Takht-i Sangin, plan of the Temple.jpg",
+   "lat": 37.0989,
+   "lon": 68.285,
+   "kind": "built",
+   "types": [
+    "archaeological site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Takht-i Sangin"
+  },
+  {
    "id": "Q1319974",
    "name": "Bokhtar International Airport",
    "sl": 12,
@@ -646,22 +681,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q6554804",
-   "name": "Takhti-Sangin",
-   "sl": 12,
-   "file": "Takht-i Sangin, plan of the Temple.jpg",
-   "lat": 37.0989,
-   "lon": 68.285,
-   "kind": "built",
-   "types": [
-    "archaeological site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Takht-i Sangin"
   },
   {
    "id": "Q1794368",
@@ -716,8 +735,8 @@
    "name": "Okno",
    "sl": 11,
    "file": "Okno (10).jpg",
-   "lat": 38.2808,
-   "lon": 69.2247,
+   "lat": 38.281,
+   "lon": 69.225,
    "kind": "built",
    "types": [
     "military base"
@@ -726,6 +745,23 @@
    "partOf": null,
    "also": [],
    "cat": "Okno"
+  },
+  {
+   "id": "Q12141021",
+   "name": "Dousti Square",
+   "sl": 10,
+   "file": "Tajik Parliament House.jpg",
+   "lat": 38.5739,
+   "lon": 68.7853,
+   "kind": "built",
+   "types": [
+    "square",
+    "street"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Dousti Square"
   },
   {
    "id": "Q5316867",
@@ -914,23 +950,6 @@
    "cat": ""
   },
   {
-   "id": "Q12141021",
-   "name": "Dousti Square",
-   "sl": 8,
-   "file": "Tajik Parliament House.jpg",
-   "lat": 38.5739,
-   "lon": 68.7853,
-   "kind": "built",
-   "types": [
-    "square",
-    "street"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Dousti Square"
-  },
-  {
    "id": "Q13201728",
    "name": "Golovnaya Dam",
    "sl": 8,
@@ -946,6 +965,22 @@
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q76625117",
+   "name": "Imam Abu Hanifa Grand Mosque",
+   "sl": 8,
+   "file": "Mosque Grand Masjid Imam Abuкhаnifa Dushanbe 04.jpg",
+   "lat": 38.5957,
+   "lon": 68.7631,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Imam Abu Hanifa Grand Mosque Dushanbe"
   },
   {
    "id": "Q4208702",

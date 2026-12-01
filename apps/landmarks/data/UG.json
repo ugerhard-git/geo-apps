@@ -4,7 +4,7 @@
   {
    "id": "Q5505",
    "name": "Lake Victoria",
-   "sl": 162,
+   "sl": 163,
    "file": "Getting out to fish at dusk.jpg",
    "lat": -1,
    "lon": 33,
@@ -24,7 +24,7 @@
   {
    "id": "Q125888",
    "name": "Lake Albert",
-   "sl": 88,
+   "sl": 89,
    "file": "Lac Albert 2.jpg",
    "lat": 1.6833,
    "lon": 30.9167,
@@ -93,7 +93,7 @@
   {
    "id": "Q500397",
    "name": "Bwindi Impenetrable National Park",
-   "sl": 47,
+   "sl": 48,
    "file": "Bwindi.JPG",
    "lat": -1.05,
    "lon": 29.7167,
@@ -109,7 +109,7 @@
   {
    "id": "Q838928",
    "name": "Rwenzori Mountains National Park",
-   "sl": 46,
+   "sl": 47,
    "file": "Ruwenpflanzen.jpg",
    "lat": 0.4,
    "lon": 29.95,
@@ -145,7 +145,7 @@
   {
    "id": "Q586065",
    "name": "Entebbe International Airport",
-   "sl": 42,
+   "sl": 43,
    "file": "Fly540 ATR42 at Entebbe.jpg",
    "lat": 0.0447,
    "lon": 32.4431,
@@ -163,7 +163,7 @@
   {
    "id": "Q495475",
    "name": "Murchison Falls",
-   "sl": 35,
+   "sl": 36,
    "file": "Murchison Falls 573x430.jpg",
    "lat": 2.2783,
    "lon": 31.6856,
@@ -179,7 +179,7 @@
   {
    "id": "Q530084",
    "name": "Queen Elizabeth National Park",
-   "sl": 33,
+   "sl": 34,
    "file": "Crater lake in Queen Elizabeth National Park.jpg",
    "lat": -0.1372,
    "lon": 30.0411,
@@ -195,7 +195,7 @@
   {
    "id": "Q1893242",
    "name": "Murchison Falls National Park",
-   "sl": 30,
+   "sl": 31,
    "file": "Murchison Falls.jpg",
    "lat": 2.2458,
    "lon": 31.9069,
@@ -231,7 +231,7 @@
   {
    "id": "Q1509547",
    "name": "Lake George",
-   "sl": 25,
+   "sl": 26,
    "file": "Wfm lake edward lake george.jpg",
    "lat": 0,
    "lon": 30.2,
@@ -247,7 +247,7 @@
   {
    "id": "Q636655",
    "name": "Mgahinga Gorilla National Park",
-   "sl": 25,
+   "sl": 26,
    "file": "Mountain Gorilla in Mgahinga Gorilla National Park 1.jpg",
    "lat": -1.3667,
    "lon": 29.6333,
@@ -263,7 +263,7 @@
   {
    "id": "Q4118193",
    "name": "Mandela National Stadium",
-   "sl": 24,
+   "sl": 25,
    "file": "Mandela National Stadium, Uganda.JPG",
    "lat": 0.3472,
    "lon": 32.6589,
@@ -279,10 +279,26 @@
    "cat": "Mandela National Stadium"
   },
   {
+   "id": "Q1740874",
+   "name": "Kidepo Valley National Park",
+   "sl": 24,
+   "file": "Kidepo Riverbed.jpg",
+   "lat": 3.93,
+   "lon": 33.8069,
+   "kind": "natural",
+   "types": [
+    "national park of Uganda"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kidepo Valley National Park"
+  },
+  {
    "id": "Q591283",
    "name": "Lake Mburo National Park",
-   "sl": 23,
-   "file": "Búfalo cafre (Syncerus caffer), parque nacional del Lago Mburo, Uganda, 2024-02-01, DD 58.jpg",
+   "sl": 24,
+   "file": "Lake Mburo National Park.png",
    "lat": -0.6,
    "lon": 30.95,
    "kind": "natural",
@@ -295,20 +311,22 @@
    "cat": "Lake Mburo National Park"
   },
   {
-   "id": "Q1740874",
-   "name": "Kidepo Valley National Park",
-   "sl": 22,
-   "file": "Kidepo Riverbed.jpg",
-   "lat": 3.93,
-   "lon": 33.8069,
+   "id": "Q1273335",
+   "name": "Mount Elgon National Park",
+   "sl": 21,
+   "file": "Mount Elgon Forest.jpg",
+   "lat": 1.1333,
+   "lon": 34.5833,
    "kind": "natural",
    "types": [
-    "national park of Uganda"
+    "national park"
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Kidepo Valley National Park"
+   "also": [
+    "KE"
+   ],
+   "cat": "Mount Elgon National Park"
   },
   {
    "id": "Q1010056",
@@ -325,24 +343,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Bunyonyi"
-  },
-  {
-   "id": "Q1273335",
-   "name": "Mount Elgon National Park",
-   "sl": 20,
-   "file": "Mount Elgon Forest.jpg",
-   "lat": 1.1333,
-   "lon": 34.5833,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "KE"
-   ],
-   "cat": "Mount Elgon National Park"
   },
   {
    "id": "Q4022677",
@@ -413,6 +413,54 @@
    "cat": "Mount Speke"
   },
   {
+   "id": "Q487912",
+   "name": "Ripon Falls",
+   "sl": 17,
+   "file": "Ripon Falls01.jpg",
+   "lat": 0.4339,
+   "lon": 33.1935,
+   "kind": "natural",
+   "types": [
+    "waterfall"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ripon Falls"
+  },
+  {
+   "id": "Q1429741",
+   "name": "Semuliki National Park",
+   "sl": 17,
+   "file": "Flat lash plains of semiliki national park.jpg",
+   "lat": 0.8334,
+   "lon": 30.0434,
+   "kind": "natural",
+   "types": [
+    "national park of Uganda"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Semuliki National Park"
+  },
+  {
+   "id": "Q487953",
+   "name": "Lake Kwania",
+   "sl": 16,
+   "file": "Kwania lake.jpg",
+   "lat": 1.7167,
+   "lon": 32.7,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Kwania"
+  },
+  {
    "id": "Q6477049",
    "name": "Lake Mutanda",
    "sl": 16,
@@ -445,38 +493,6 @@
    "cat": "Mount Baker (Rwenzori)"
   },
   {
-   "id": "Q487912",
-   "name": "Ripon Falls",
-   "sl": 16,
-   "file": "Ripon Falls01.jpg",
-   "lat": 0.4339,
-   "lon": 33.1935,
-   "kind": "natural",
-   "types": [
-    "waterfall"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ripon Falls"
-  },
-  {
-   "id": "Q1429741",
-   "name": "Semuliki National Park",
-   "sl": 16,
-   "file": "Flat lash plains of semiliki national park.jpg",
-   "lat": 0.8334,
-   "lon": 30.0434,
-   "kind": "natural",
-   "types": [
-    "national park of Uganda"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Semuliki National Park"
-  },
-  {
    "id": "Q2547740",
    "name": "Lake Wamala",
    "sl": 15,
@@ -491,6 +507,22 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Wamala"
+  },
+  {
+   "id": "Q6474983",
+   "name": "Lake Bisina",
+   "sl": 14,
+   "file": "Lake Bisina.jpg",
+   "lat": 1.6078,
+   "lon": 33.9619,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q5617915",
@@ -527,6 +559,23 @@
    "cat": "Lake Nabugabo"
   },
   {
+   "id": "Q6960652",
+   "name": "Nakivubo Stadium",
+   "sl": 13,
+   "file": "Night aerial view of Hamz Stadium in Nakivubo Kampala 03.jpg",
+   "lat": 0.3116,
+   "lon": 32.5735,
+   "kind": "built",
+   "types": [
+    "association football pitch",
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q488982",
    "name": "Nalubaale Hydroelectric Power Station",
    "sl": 13,
@@ -544,23 +593,6 @@
    "cat": "Owen Falls Dam"
   },
   {
-   "id": "Q6960652",
-   "name": "Nakivubo Stadium",
-   "sl": 12,
-   "file": "Night aerial view of Hamz Stadium in Nakivubo Kampala 03.jpg",
-   "lat": 0.3116,
-   "lon": 32.5735,
-   "kind": "built",
-   "types": [
-    "association football pitch",
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q4867416",
    "name": "Basilica of the Uganda Martyrs",
    "sl": 11,
@@ -575,6 +607,22 @@
    "partOf": null,
    "also": [],
    "cat": "Basilica of the Uganda Martyrs"
+  },
+  {
+   "id": "Q6477213",
+   "name": "Lake Opeta",
+   "sl": 11,
+   "file": "Kyoga Lake Complex OSM.jpg",
+   "lat": 1.7,
+   "lon": 34.2333,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q7877613",
@@ -641,6 +689,22 @@
    "cat": "Bujagali Falls"
   },
   {
+   "id": "Q3887953",
+   "name": "Moroto Airport",
+   "sl": 9,
+   "file": "Refuelling 1.jpg",
+   "lat": 2.5,
+   "lon": 34.6,
+   "kind": "built",
+   "types": [
+    "airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Moroto Airport"
+  },
+  {
    "id": "Q3321899",
    "name": "Mount Kadam",
    "sl": 9,
@@ -691,6 +755,25 @@
    "cat": "Buvuma Island"
   },
   {
+   "id": "Q123717333",
+   "name": "Hoima City Stadium",
+   "sl": 8,
+   "file": "Hoima City Stadium 01.jpg",
+   "lat": 1.4169,
+   "lon": 31.3831,
+   "kind": "built",
+   "types": [
+    "association football venue",
+    "sports venue",
+    "stadium",
+    "venue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Hoima City Stadium"
+  },
+  {
    "id": "Q35733372",
    "name": "Lake Mburo",
    "sl": 8,
@@ -721,6 +804,22 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Mulehe"
+  },
+  {
+   "id": "Q6922300",
+   "name": "Mount Morungole",
+   "sl": 8,
+   "file": "Kidepo Valley National Park 18.jpg",
+   "lat": 3.8167,
+   "lon": 34.0333,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q20746335",

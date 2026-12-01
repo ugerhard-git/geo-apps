@@ -57,27 +57,9 @@
    "cat": "Hungarian Parliament Building"
   },
   {
-   "id": "Q61757",
-   "name": "Hortobágy National Park",
-   "sl": 54,
-   "file": "Hortobagy-ziehbrunnen.jpg",
-   "lat": 47.5946,
-   "lon": 21.1568,
-   "kind": "natural",
-   "types": [
-    "biosphere reserve",
-    "national parkin Hungary",
-    "Natura 2000 site"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Hortobágy National Park"
-  },
-  {
    "id": "Q500945",
    "name": "Budapest Ferenc Liszt International Airport",
-   "sl": 52,
+   "sl": 54,
    "file": "Aeropark légi felvételen.jpg",
    "lat": 47.4394,
    "lon": 19.2619,
@@ -93,9 +75,27 @@
    "cat": "Budapest Liszt Ferenc International Airport"
   },
   {
+   "id": "Q61757",
+   "name": "Hortobágy National Park",
+   "sl": 54,
+   "file": "Hortobagy-ziehbrunnen.jpg",
+   "lat": 47.5946,
+   "lon": 21.1568,
+   "kind": "natural",
+   "types": [
+    "biosphere reserve",
+    "national park in Hungary",
+    "Natura 2000 site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Hortobágy National Park"
+  },
+  {
    "id": "Q46313",
    "name": "Buda Castle",
-   "sl": 47,
+   "sl": 48,
    "file": "20190502 Zamek w Budapeszcie 0647 1862 DxO.jpg",
    "lat": 47.4961,
    "lon": 19.0397,
@@ -220,7 +220,9 @@
     "id": "Q64559620",
     "name": "Tokaj Wine Region Historic Cultural Landscape"
    },
-   "also": [],
+   "also": [
+    "SK"
+   ],
    "cat": "Tokaj Wine Region"
   },
   {
@@ -413,6 +415,23 @@
    "cat": "Puszta"
   },
   {
+   "id": "Q914141",
+   "name": "Hungarian National Museum",
+   "sl": 34,
+   "file": "Magyar Nemzeti Múzeum.jpg",
+   "lat": 47.4911,
+   "lon": 19.0628,
+   "kind": "built",
+   "types": [
+    "museum building",
+    "national museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Hungarian National Museum"
+  },
+  {
    "id": "Q915195",
    "name": "Liberty Bridge",
    "sl": 34,
@@ -431,39 +450,23 @@
    "cat": "Liberty Bridge, Budapest"
   },
   {
-   "id": "Q1063819",
-   "name": "National Széchényi Library",
-   "sl": 34,
-   "file": "Országos Széchényi Könyvtár.jpg",
-   "lat": 47.4952,
-   "lon": 19.0393,
-   "kind": "built",
+   "id": "Q516668",
+   "name": "Aggtelek National Park",
+   "sl": 32,
+   "file": "Civertanlegifotoaggtelek4.jpg",
+   "lat": 48.4667,
+   "lon": 20.4833,
+   "kind": "natural",
    "types": [
-    "budget management department",
-    "library building",
-    "national library"
+    "national park in Hungary"
    ],
-   "whs": false,
-   "partOf": null,
+   "whs": true,
+   "partOf": {
+    "id": "Q608090",
+    "name": "Caves of Aggtelek Karst and Slovak Karst"
+   },
    "also": [],
-   "cat": "National Széchényi Library"
-  },
-  {
-   "id": "Q914141",
-   "name": "Hungarian National Museum",
-   "sl": 33,
-   "file": "Magyar Nemzeti Múzeum.jpg",
-   "lat": 47.4911,
-   "lon": 19.0628,
-   "kind": "built",
-   "types": [
-    "museum building",
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Hungarian National Museum"
+   "cat": "Aggtelek National Park"
   },
   {
    "id": "Q855526",
@@ -515,25 +518,6 @@
    "cat": "Tisza-tó"
   },
   {
-   "id": "Q516668",
-   "name": "Aggtelek National Park",
-   "sl": 31,
-   "file": "Civertanlegifotoaggtelek4.jpg",
-   "lat": 48.4667,
-   "lon": 20.4833,
-   "kind": "natural",
-   "types": [
-    "national parkin Hungary"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q608090",
-    "name": "Caves of Aggtelek Karst and Slovak Karst"
-   },
-   "also": [],
-   "cat": "Aggtelek National Park"
-  },
-  {
    "id": "Q372376",
    "name": "House of Terror Museum",
    "sl": 31,
@@ -548,6 +532,22 @@
    "partOf": null,
    "also": [],
    "cat": "House of Terror Museum"
+  },
+  {
+   "id": "Q927806",
+   "name": "Sándor Palace",
+   "sl": 31,
+   "file": "Sándor-palota napsütésben.jpg",
+   "lat": 47.4978,
+   "lon": 19.0382,
+   "kind": "built",
+   "types": [
+    "presidential palace"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sándor palace"
   },
   {
    "id": "Q577122",
@@ -566,20 +566,21 @@
    "cat": "Gellért Hill"
   },
   {
-   "id": "Q927806",
-   "name": "Sándor Palace",
-   "sl": 30,
-   "file": "Sándor-palota napsütésben.jpg",
-   "lat": 47.4978,
-   "lon": 19.0382,
+   "id": "Q903138",
+   "name": "Debrecen International Airport",
+   "sl": 29,
+   "file": "Debrecen-apt.jpg",
+   "lat": 47.4889,
+   "lon": 21.6153,
    "kind": "built",
    "types": [
-    "presidential palace"
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Sándor palace"
+   "cat": "Debrecen International Airport"
   },
   {
    "id": "Q699098",
@@ -686,32 +687,15 @@
    "cat": "City Park (Budapest)"
   },
   {
-   "id": "Q903138",
-   "name": "Debrecen International Airport",
-   "sl": 28,
-   "file": "Debrecen-apt.jpg",
-   "lat": 47.4889,
-   "lon": 21.6153,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Debrecen International Airport"
-  },
-  {
    "id": "Q897334",
    "name": "Danube-Drava National Park",
-   "sl": 27,
+   "sl": 28,
    "file": "Gemenci erdő őzek.JPG",
    "lat": 46.0864,
    "lon": 18.2264,
    "kind": "natural",
    "types": [
-    "national parkin Hungary"
+    "national park in Hungary"
    ],
    "whs": false,
    "partOf": null,
@@ -796,7 +780,7 @@
    "kind": "natural",
    "types": [
     "biosphere reserve",
-    "national parkin Hungary"
+    "national park in Hungary"
    ],
    "whs": false,
    "partOf": null,
@@ -864,7 +848,7 @@
    "lon": 20.53,
    "kind": "natural",
    "types": [
-    "national parkin Hungary"
+    "national park in Hungary"
    ],
    "whs": false,
    "partOf": null,
@@ -942,7 +926,7 @@
    "id": "Q1088467",
    "name": "Museum of Applied Arts",
    "sl": 25,
-   "file": "Museum of Applied Arts. Main facade from south. BudapestDSCN3639.jpg",
+   "file": "Az Iparművészeti Múzeum megnyitása.png",
    "lat": 47.4861,
    "lon": 19.0683,
    "kind": "built",
@@ -980,7 +964,7 @@
    "lon": 16.4211,
    "kind": "natural",
    "types": [
-    "national parkin Hungary"
+    "national park in Hungary"
    ],
    "whs": false,
    "partOf": null,
@@ -1012,7 +996,7 @@
    "lon": 16.739,
    "kind": "natural",
    "types": [
-    "national parkin Hungary"
+    "national park in Hungary"
    ],
    "whs": true,
    "partOf": {
@@ -1173,6 +1157,22 @@
    "cat": "Rákóczi Bridge"
   },
   {
+   "id": "Q1076530",
+   "name": "Sió",
+   "sl": 23,
+   "file": "Sió sluice gate.JPG",
+   "lat": 46.3392,
+   "lon": 18.8922,
+   "kind": "built",
+   "types": [
+    "canal"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sió"
+  },
+  {
    "id": "Q922178",
    "name": "Budapest Zoo & Botanical Garden",
    "sl": 22,
@@ -1215,7 +1215,7 @@
    "lon": 18.95,
    "kind": "natural",
    "types": [
-    "national parkin Hungary"
+    "national park in Hungary"
    ],
    "whs": false,
    "partOf": null,
@@ -1256,22 +1256,6 @@
    "cat": "Oktogon"
   },
   {
-   "id": "Q1076530",
-   "name": "Sió",
-   "sl": 22,
-   "file": "Sió sluice gate.JPG",
-   "lat": 46.3392,
-   "lon": 18.8922,
-   "kind": "built",
-   "types": [
-    "canal"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sió"
-  },
-  {
    "id": "Q850815",
    "name": "Buda Hills",
    "sl": 21,
@@ -1287,6 +1271,24 @@
    "partOf": null,
    "also": [],
    "cat": "Buda Hills"
+  },
+  {
+   "id": "Q927535",
+   "name": "Early Christian Necropolis of Pécs",
+   "sl": 21,
+   "file": "Pécs - Early Christian Mausoleum 02.JPG",
+   "lat": 46.0744,
+   "lon": 18.2278,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "necropolis",
+    "World Heritage Site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Early Christian Necropolis of Pécs"
   },
   {
    "id": "Q854317",

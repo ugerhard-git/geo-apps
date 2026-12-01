@@ -4,7 +4,7 @@
   {
    "id": "Q43512",
    "name": "K2",
-   "sl": 112,
+   "sl": 111,
    "file": "Chogori.jpg",
    "lat": 35.8811,
    "lon": 76.5133,
@@ -107,10 +107,10 @@
   {
    "id": "Q156093",
    "name": "Taxila",
-   "sl": 73,
+   "sl": 75,
    "file": "Double-Headed Eagle Stupa at Sirkap 08.jpg",
-   "lat": 33.7457,
-   "lon": 72.8152,
+   "lat": 33.7458,
+   "lon": 72.7875,
    "kind": "built",
    "types": [
     "archaeological site"
@@ -119,6 +119,25 @@
    "partOf": null,
    "also": [],
    "cat": "Taxila"
+  },
+  {
+   "id": "Q191333",
+   "name": "Khyber Pass",
+   "sl": 73,
+   "file": "KhyberPassPakistan.jpg",
+   "lat": 34.11,
+   "lon": 71.1117,
+   "kind": "natural",
+   "types": [
+    "mountain pass",
+    "rail mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "AF"
+   ],
+   "cat": "Khyber Pass"
   },
   {
    "id": "Q187138",
@@ -207,6 +226,22 @@
    "cat": "Noshaq"
   },
   {
+   "id": "Q500983",
+   "name": "Faisal Mosque",
+   "sl": 55,
+   "file": "Ali Mujtaba WLM2015 FAISAL MOSQUE m 10.jpg",
+   "lat": 33.7297,
+   "lon": 73.0372,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Faisal Mosque"
+  },
+  {
    "id": "Q242148",
    "name": "Mehrgarh",
    "sl": 55,
@@ -223,25 +258,9 @@
    "cat": "Mehrgarh"
   },
   {
-   "id": "Q500983",
-   "name": "Faisal Mosque",
-   "sl": 54,
-   "file": "Ali Mujtaba WLM2015 FAISAL MOSQUE m 10.jpg",
-   "lat": 33.7297,
-   "lon": 73.0372,
-   "kind": "built",
-   "types": [
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Faisal Mosque"
-  },
-  {
    "id": "Q499527",
    "name": "Shalamar Gardens",
-   "sl": 50,
+   "sl": 52,
    "file": "Hayat Baksh (Bestower of life) terrace - Shalimar Gardens.jpg",
    "lat": 31.5858,
    "lon": 74.3819,
@@ -261,7 +280,7 @@
   {
    "id": "Q613624",
    "name": "Sivalik Hills",
-   "sl": 49,
+   "sl": 51,
    "file": "Indo-Gangetic Plain.jpg",
    "lat": 27.7667,
    "lon": 82.4,
@@ -281,7 +300,7 @@
   {
    "id": "Q613720",
    "name": "Lahore Fort",
-   "sl": 47,
+   "sl": 50,
    "file": "Lahore Fort view from Baradari.jpg",
    "lat": 31.5903,
    "lon": 74.3097,
@@ -300,7 +319,7 @@
   {
    "id": "Q155188",
    "name": "Rohtas Fort",
-   "sl": 47,
+   "sl": 48,
    "file": "Rohtas Fort (Jhelum, Pakistan) - World Heritage Site.jpeg",
    "lat": 32.9653,
    "lon": 73.5764,
@@ -316,7 +335,7 @@
   {
    "id": "Q117623",
    "name": "Takht-i-Bahi",
-   "sl": 45,
+   "sl": 47,
    "file": "Takht-e-bahi.jpg",
    "lat": 34.3208,
    "lon": 71.9458,
@@ -348,6 +367,22 @@
    "partOf": null,
    "also": [],
    "cat": "Jinnah International Airport"
+  },
+  {
+   "id": "Q854295",
+   "name": "Masherbrum",
+   "sl": 41,
+   "file": "Masherbrum.jpg",
+   "lat": 35.6425,
+   "lon": 76.3108,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Masherbrum"
   },
   {
    "id": "Q1366583",
@@ -383,22 +418,6 @@
    "partOf": null,
    "also": [],
    "cat": "Rakaposhi"
-  },
-  {
-   "id": "Q854295",
-   "name": "Masherbrum",
-   "sl": 39,
-   "file": "Masherbrum.jpg",
-   "lat": 35.6425,
-   "lon": 76.3108,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Masherbrum"
   },
   {
    "id": "Q834454",
@@ -437,6 +456,22 @@
    "cat": "Allama Iqbal International Airport"
   },
   {
+   "id": "Q891257",
+   "name": "Bolan Pass",
+   "sl": 36,
+   "file": "Mad max fury Balochistan.jpg",
+   "lat": 29.4533,
+   "lon": 67.4942,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bolan Pass"
+  },
+  {
    "id": "Q1137636",
    "name": "Gasherbrum III",
    "sl": 36,
@@ -473,7 +508,7 @@
   {
    "id": "Q155043",
    "name": "Makli Necropolis",
-   "sl": 34,
+   "sl": 36,
    "file": "View of Makli by Usman Ghani (cropped).jpg",
    "lat": 24.7611,
    "lon": 67.9,
@@ -492,7 +527,7 @@
   {
    "id": "Q2352054",
    "name": "Wazir Khan Mosque",
-   "sl": 34,
+   "sl": 36,
    "file": "Wazir khan mosque entry.jpg",
    "lat": 31.5831,
    "lon": 74.3233,
@@ -504,6 +539,57 @@
    "partOf": null,
    "also": [],
    "cat": "Wazir Khan Mosque"
+  },
+  {
+   "id": "Q1137017",
+   "name": "Khunjerab Pass",
+   "sl": 35,
+   "file": "Khunjerab Pass Karakorum.jpg",
+   "lat": 36.85,
+   "lon": 75.4283,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CN"
+   ],
+   "cat": "Khunjerab Pass"
+  },
+  {
+   "id": "Q816717",
+   "name": "Benazir Bhutto International Airport",
+   "sl": 33,
+   "file": "Islamabad-Airport-40156.JPG",
+   "lat": 33.6164,
+   "lon": 73.0992,
+   "kind": "built",
+   "types": [
+    "former aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Benazir Bhutto International Airport"
+  },
+  {
+   "id": "Q782496",
+   "name": "Distaghil Sar",
+   "sl": 33,
+   "file": "Distaghil ISS.JPG",
+   "lat": 36.3258,
+   "lon": 75.1883,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Distaghil Sar"
   },
   {
    "id": "Q1511531",
@@ -558,39 +644,6 @@
    "cat": "Baltoro Glacier"
   },
   {
-   "id": "Q816717",
-   "name": "Benazir Bhutto International Airport",
-   "sl": 32,
-   "file": "Islamabad-Airport-40156.JPG",
-   "lat": 33.6164,
-   "lon": 73.0992,
-   "kind": "built",
-   "types": [
-    "former aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Benazir Bhutto International Airport"
-  },
-  {
-   "id": "Q782496",
-   "name": "Distaghil Sar",
-   "sl": 32,
-   "file": "Distaghil ISS.JPG",
-   "lat": 36.3258,
-   "lon": 75.1883,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Distaghil Sar"
-  },
-  {
    "id": "Q996962",
    "name": "Minar-e-Pakistan",
    "sl": 32,
@@ -609,7 +662,7 @@
   {
    "id": "Q1061065",
    "name": "Chogolisa",
-   "sl": 30,
+   "sl": 31,
    "file": "Chogolisa from K2.JPG",
    "lat": 35.6106,
    "lon": 76.5744,
@@ -625,7 +678,7 @@
   {
    "id": "Q2641970",
    "name": "Deosai National Park",
-   "sl": 30,
+   "sl": 31,
    "file": "The Land of Giants, Deosai.jpg",
    "lat": 35.0189,
    "lon": 75.4144,
@@ -637,6 +690,72 @@
    "partOf": null,
    "also": [],
    "cat": "Deosai National Park"
+  },
+  {
+   "id": "Q502198",
+   "name": "Wagah",
+   "sl": 31,
+   "file": "International border at Wagah - evening flag lowering ceremony.jpg",
+   "lat": 31.6046,
+   "lon": 74.5724,
+   "kind": "built",
+   "types": [
+    "border checkpoint"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wagah Border"
+  },
+  {
+   "id": "Q811064",
+   "name": "Batura Sar",
+   "sl": 30,
+   "file": "Batura valley Passu.jpg",
+   "lat": 36.51,
+   "lon": 74.5225,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Batura Sar"
+  },
+  {
+   "id": "Q1480438",
+   "name": "Khunyang Chhish",
+   "sl": 30,
+   "file": "Se9 C2A (2).jpg",
+   "lat": 36.2053,
+   "lon": 75.2078,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kunyang Chhish"
+  },
+  {
+   "id": "Q2571455",
+   "name": "Mazar-e-Quaid",
+   "sl": 30,
+   "file": "PK Karachi asv2020-02 img52 Mazar-e-Quaid.jpg",
+   "lat": 24.8753,
+   "lon": 67.0408,
+   "kind": "built",
+   "types": [
+    "mausoleum",
+    "memorial",
+    "monument"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mazar-e-Quaid"
   },
   {
    "id": "Q1501059",
@@ -655,70 +774,23 @@
    "cat": "Muztagh Tower"
   },
   {
-   "id": "Q502198",
-   "name": "Wagah",
-   "sl": 30,
-   "file": "International border at Wagah - evening flag lowering ceremony.jpg",
-   "lat": 31.6046,
-   "lon": 74.5724,
+   "id": "Q1190316",
+   "name": "Islamabad International Airport",
+   "sl": 28,
+   "file": "New Islamabad International Airport front view.jpg",
+   "lat": 33.5536,
+   "lon": 72.8347,
    "kind": "built",
    "types": [
-    "border checkpoint"
+    "airport",
+    "commercial traffic aerodrome",
+    "greenfield airport",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Wagah Border"
-  },
-  {
-   "id": "Q811064",
-   "name": "Batura Sar",
-   "sl": 29,
-   "file": "Batura valley Passu.jpg",
-   "lat": 36.51,
-   "lon": 74.5225,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Batura Sar"
-  },
-  {
-   "id": "Q1480438",
-   "name": "Khunyang Chhish",
-   "sl": 29,
-   "file": "Se9 C2A (2).jpg",
-   "lat": 36.2053,
-   "lon": 75.2078,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kunyang Chhish"
-  },
-  {
-   "id": "Q2571455",
-   "name": "Mazar-e-Quaid",
-   "sl": 29,
-   "file": "PK Karachi asv2020-02 img52 Mazar-e-Quaid.jpg",
-   "lat": 24.8753,
-   "lon": 67.0408,
-   "kind": "built",
-   "types": [
-    "mausoleum",
-    "memorial",
-    "monument"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mazar-e-Quaid"
+   "cat": "Islamabad International Airport"
   },
   {
    "id": "Q862591",
@@ -735,6 +807,23 @@
    "partOf": null,
    "also": [],
    "cat": "Thal Desert"
+  },
+  {
+   "id": "Q1678536",
+   "name": "Tomb of Jahangir",
+   "sl": 28,
+   "file": "Tomb of Emperor Jahangir.jpg",
+   "lat": 31.6225,
+   "lon": 74.3031,
+   "kind": "built",
+   "types": [
+    "mausoleum",
+    "tomb"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tomb of Jahangir"
   },
   {
    "id": "Q615861",
@@ -788,6 +877,39 @@
    "cat": "Kanjut Sar"
   },
   {
+   "id": "Q3695640",
+   "name": "Pakistan Monument",
+   "sl": 27,
+   "file": "Blue Hour at Pakistan Monument.jpg",
+   "lat": 33.6933,
+   "lon": 73.0683,
+   "kind": "built",
+   "types": [
+    "monument"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Pakistan Monument Islamabad"
+  },
+  {
+   "id": "Q2131024",
+   "name": "Ranikot Fort",
+   "sl": 27,
+   "file": "Ranikot6.JPG",
+   "lat": 25.8831,
+   "lon": 67.9322,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "fort"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ranikot Fort"
+  },
+  {
    "id": "Q728639",
    "name": "Saltoro Kangri",
    "sl": 27,
@@ -822,73 +944,68 @@
    "cat": "Baintha Brakk"
   },
   {
-   "id": "Q1190316",
-   "name": "Islamabad International Airport",
+   "id": "Q2474542",
+   "name": "Derawar Fort",
    "sl": 26,
-   "file": "New Islamabad International Airport front view.jpg",
-   "lat": 33.5536,
-   "lon": 72.8347,
+   "file": "Derawar Fort side view.jpg",
+   "lat": 28.7673,
+   "lon": 71.3339,
    "kind": "built",
    "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "greenfield airport",
-    "international airport"
+    "fortress"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Islamabad International Airport"
+   "cat": "Derawar Fort"
   },
   {
-   "id": "Q3695640",
-   "name": "Pakistan Monument",
+   "id": "Q1640876",
+   "name": "Lahore Museum",
    "sl": 26,
-   "file": "Blue Hour at Pakistan Monument.jpg",
-   "lat": 33.6933,
-   "lon": 73.0683,
+   "file": "Lahore Museum, Lahore.jpg",
+   "lat": 31.5682,
+   "lon": 74.3082,
    "kind": "built",
    "types": [
-    "monument"
+    "museum"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Pakistan Monument Islamabad"
+   "cat": "Lahore Museum"
   },
   {
-   "id": "Q2131024",
-   "name": "Ranikot Fort",
+   "id": "Q4022334",
+   "name": "Shah Jahan Mosque",
    "sl": 26,
-   "file": "Ranikot6.JPG",
-   "lat": 25.8831,
-   "lon": 67.9322,
+   "file": "PK Thatta asv2020-02 img01 Shah Jahan Mosque.jpg",
+   "lat": 24.7472,
+   "lon": 67.9281,
    "kind": "built",
    "types": [
-    "archaeological site",
-    "fort"
+    "mosque"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Ranikot Fort"
+   "cat": "Shah Jahan Mosque, Thatta"
   },
   {
-   "id": "Q1678536",
-   "name": "Tomb of Jahangir",
-   "sl": 26,
-   "file": "Tomb of Emperor Jahangir.jpg",
-   "lat": 31.6225,
-   "lon": 74.3031,
+   "id": "Q1490881",
+   "name": "Gaddafi Stadium",
+   "sl": 25,
+   "file": "Gaddafi Stadium at Night.jpg",
+   "lat": 31.5133,
+   "lon": 74.3333,
    "kind": "built",
    "types": [
-    "mausoleum",
-    "tomb"
+    "stadium"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Tomb of Jahangir"
+   "cat": "Gaddafi Stadium"
   },
   {
    "id": "Q1421873",
@@ -905,6 +1022,23 @@
    "partOf": null,
    "also": [],
    "cat": "Istor-o-Nal"
+  },
+  {
+   "id": "Q1967486",
+   "name": "National Museum of Pakistan",
+   "sl": 25,
+   "file": "PK Karachi asv2020-02 img32 National Museum.jpg",
+   "lat": 24.8526,
+   "lon": 67.0179,
+   "kind": "built",
+   "types": [
+    "art museum",
+    "national museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "National Museum of Pakistan"
   },
   {
    "id": "Q2458240",
@@ -940,38 +1074,6 @@
    "cat": "Zalzala Jazeera"
   },
   {
-   "id": "Q2474542",
-   "name": "Derawar Fort",
-   "sl": 24,
-   "file": "Derawar Fort side view.jpg",
-   "lat": 28.7673,
-   "lon": 71.3339,
-   "kind": "built",
-   "types": [
-    "fortress"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Derawar Fort"
-  },
-  {
-   "id": "Q1490881",
-   "name": "Gaddafi Stadium",
-   "sl": 24,
-   "file": "Gaddafi Stadium at Night.jpg",
-   "lat": 31.5133,
-   "lon": 74.3333,
-   "kind": "built",
-   "types": [
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gaddafi Stadium"
-  },
-  {
    "id": "Q2722882",
    "name": "Hinglaj Mata",
    "sl": 24,
@@ -992,8 +1094,8 @@
    "name": "Kirthar Mountains",
    "sl": 24,
    "file": "Kirthar park.jpg",
-   "lat": 25.8729,
-   "lon": 67.623,
+   "lat": 27,
+   "lon": 67.1556,
    "kind": "natural",
    "types": [
     "mountain range",
@@ -1005,36 +1107,21 @@
    "cat": "Kirthar Mountains"
   },
   {
-   "id": "Q1640876",
-   "name": "Lahore Museum",
+   "id": "Q1286541",
+   "name": "Mangla Dam",
    "sl": 24,
-   "file": "Lahore Museum, Lahore.jpg",
-   "lat": 31.5682,
-   "lon": 74.3082,
+   "file": "MANGLAH DAM.jpg",
+   "lat": 33.1287,
+   "lon": 73.6452,
    "kind": "built",
    "types": [
-    "museum"
+    "dam",
+    "hydroelectric power station"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Lahore Museum"
-  },
-  {
-   "id": "Q4022334",
-   "name": "Shah Jahan Mosque",
-   "sl": 24,
-   "file": "PK Thatta asv2020-02 img01 Shah Jahan Mosque.jpg",
-   "lat": 24.7472,
-   "lon": 67.9281,
-   "kind": "built",
-   "types": [
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Shah Jahan Mosque, Thatta"
+   "cat": "Mangla Dam"
   },
   {
    "id": "Q7818612",
@@ -1053,40 +1140,6 @@
    "partOf": null,
    "also": [],
    "cat": "Tomb of Bibi Jawindi"
-  },
-  {
-   "id": "Q1286541",
-   "name": "Mangla Dam",
-   "sl": 23,
-   "file": "MANGLAH DAM.jpg",
-   "lat": 33.1287,
-   "lon": 73.6452,
-   "kind": "built",
-   "types": [
-    "dam",
-    "hydroelectric power station"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mangla Dam"
-  },
-  {
-   "id": "Q1967486",
-   "name": "National Museum of Pakistan",
-   "sl": 23,
-   "file": "PK Karachi asv2020-02 img32 National Museum.jpg",
-   "lat": 24.8526,
-   "lon": 67.0179,
-   "kind": "built",
-   "types": [
-    "art museum",
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National Museum of Pakistan"
   },
   {
    "id": "Q805801",
@@ -1242,6 +1295,23 @@
    "cat": "Trivor"
   },
   {
+   "id": "Q780770",
+   "name": "Attabad Lake",
+   "sl": 21,
+   "file": "Landslide Lake in Northwest Pakistan.jpg",
+   "lat": 36.3368,
+   "lon": 74.8675,
+   "kind": "natural",
+   "types": [
+    "lake",
+    "landslide-dammed lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Attabad Lake"
+  },
+  {
    "id": "Q944184",
    "name": "Haramosh Peak",
    "sl": 21,
@@ -1289,73 +1359,6 @@
    "partOf": null,
    "also": [],
    "cat": "Passu Sar"
-  },
-  {
-   "id": "Q780770",
-   "name": "Attabad Lake",
-   "sl": 20,
-   "file": "Landslide Lake in Northwest Pakistan.jpg",
-   "lat": 36.3368,
-   "lon": 74.8675,
-   "kind": "natural",
-   "types": [
-    "lake",
-    "landslide-dammed lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Attabad Lake"
-  },
-  {
-   "id": "Q31580",
-   "name": "Faisalabad International Airport",
-   "sl": 20,
-   "file": "Faisalabad Intl Airport.jpg",
-   "lat": 31.365,
-   "lon": 72.9947,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Faisalabad International Airport"
-  },
-  {
-   "id": "Q1803926",
-   "name": "Malubiting",
-   "sl": 20,
-   "file": "Rush lake small.jpg",
-   "lat": 36.0389,
-   "lon": 74.9008,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Malubiting"
-  },
-  {
-   "id": "Q685488",
-   "name": "Momhil Sar",
-   "sl": 20,
-   "file": "Momhil trivor ISS.png",
-   "lat": 36.3178,
-   "lon": 75.0375,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Momhil Sar"
   }
  ]
 }

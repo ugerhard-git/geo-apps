@@ -39,6 +39,38 @@
    "cat": "Grand Palace, Bangkok"
   },
   {
+   "id": "Q1025100",
+   "name": "Ayutthaya Historical Park",
+   "sl": 45,
+   "file": "Ayuthistparkmap.png",
+   "lat": 14.3516,
+   "lon": 100.5575,
+   "kind": "natural",
+   "types": [
+    "historical park of Thailand"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Ayutthaya Historical Park"
+  },
+  {
+   "id": "Q724970",
+   "name": "Wat Arun",
+   "sl": 45,
+   "file": "Wat Arun from Chao Phraya River.jpg",
+   "lat": 13.7437,
+   "lon": 100.4889,
+   "kind": "built",
+   "types": [
+    "wat"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wat Arun"
+  },
+  {
    "id": "Q1045876",
    "name": "Wat Phra Kaew",
    "sl": 45,
@@ -55,25 +87,9 @@
    "cat": "Wat Phra Kaew"
   },
   {
-   "id": "Q1025100",
-   "name": "Ayutthaya Historical Park",
-   "sl": 43,
-   "file": "Ayuthistparkmap.png",
-   "lat": 14.3516,
-   "lon": 100.5575,
-   "kind": "natural",
-   "types": [
-    "historical park of Thailand"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Ayutthaya Historical Park"
-  },
-  {
    "id": "Q386420",
    "name": "Khao Yai National Park",
-   "sl": 43,
+   "sl": 44,
    "file": "KHAOYAI.JPG",
    "lat": 14.35,
    "lon": 101.44,
@@ -92,25 +108,9 @@
    "cat": "Khao Yai National Park"
   },
   {
-   "id": "Q724970",
-   "name": "Wat Arun",
-   "sl": 43,
-   "file": "Wat Arun from Chao Phraya River.jpg",
-   "lat": 13.7437,
-   "lon": 100.4889,
-   "kind": "built",
-   "types": [
-    "wat"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Wat Arun"
-  },
-  {
    "id": "Q584125",
    "name": "Ban Chiang",
-   "sl": 42,
+   "sl": 43,
    "file": "Wat Pho Si Nai - UNESCO World Heritage Site plaque.JPG",
    "lat": 17.5486,
    "lon": 103.3583,
@@ -122,6 +122,24 @@
    "partOf": null,
    "also": [],
    "cat": "Ban Chiang Archaeological Site"
+  },
+  {
+   "id": "Q1046755",
+   "name": "Don Mueang International Airport",
+   "sl": 39,
+   "file": "DMK - Don Mueang Airport - as seen from a flight (2026) - IMG 02.jpg",
+   "lat": 13.9125,
+   "lon": 100.6067,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Don Mueang International Airport"
   },
   {
    "id": "Q240694",
@@ -142,22 +160,20 @@
    "cat": "Phuket International Airport"
   },
   {
-   "id": "Q1046755",
-   "name": "Don Mueang International Airport",
-   "sl": 38,
-   "file": "DMK - Don Mueang Airport - as seen from a flight (2026) - IMG 02.jpg",
-   "lat": 13.9125,
-   "lon": 100.6067,
-   "kind": "built",
+   "id": "Q1140075",
+   "name": "Doi Inthanon",
+   "sl": 37,
+   "file": "InthanonChedi1.jpg",
+   "lat": 18.5922,
+   "lon": 98.4867,
+   "kind": "natural",
    "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
+    "mountain"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Don Mueang International Airport"
+   "cat": "Doi Inthanon"
   },
   {
    "id": "Q423654",
@@ -193,22 +209,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kaeng Krachan National Park"
-  },
-  {
-   "id": "Q1140075",
-   "name": "Doi Inthanon",
-   "sl": 35,
-   "file": "InthanonChedi1.jpg",
-   "lat": 18.5922,
-   "lon": 98.4867,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Doi Inthanon"
   },
   {
    "id": "Q1065082",
@@ -319,9 +319,25 @@
    "cat": "Ko Samui Airport"
   },
   {
+   "id": "Q1059910",
+   "name": "Wat Pho",
+   "sl": 28,
+   "file": "Altar at Wat Pho.jpg",
+   "lat": 13.7464,
+   "lon": 100.4936,
+   "kind": "built",
+   "types": [
+    "wat"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wat Pho"
+  },
+  {
    "id": "Q806452",
    "name": "Burapha Withi Expressway",
-   "sl": 28,
+   "sl": 27,
    "file": "Bangna-Bangpakong Road.jpg",
    "lat": 13.6594,
    "lon": 100.665,
@@ -338,20 +354,20 @@
    "cat": "Burapha Withi Expressway"
   },
   {
-   "id": "Q1059910",
-   "name": "Wat Pho",
-   "sl": 28,
-   "file": "Altar at Wat Pho.jpg",
-   "lat": 13.7464,
-   "lon": 100.4936,
-   "kind": "built",
+   "id": "Q1760520",
+   "name": "Khao Sok",
+   "sl": 27,
+   "file": "Karst formations on Cheow Lan Lake, Thailand.jpg",
+   "lat": 8.9367,
+   "lon": 98.5303,
+   "kind": "natural",
    "types": [
-    "wat"
+    "national park of Thailand"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Wat Pho"
+   "cat": "Khao Sok National Park"
   },
   {
    "id": "Q1640197",
@@ -385,6 +401,38 @@
    "partOf": null,
    "also": [],
    "cat": "Krabi Airport"
+  },
+  {
+   "id": "Q2165719",
+   "name": "Wat Benchamabophit",
+   "sl": 27,
+   "file": "Wat Benchamabophit face.jpg",
+   "lat": 13.7661,
+   "lon": 100.5142,
+   "kind": "built",
+   "types": [
+    "wat"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wat Benchamabophit"
+  },
+  {
+   "id": "Q496543",
+   "name": "Wat Rong Khun",
+   "sl": 27,
+   "file": "Chiang Rai - Wat Rong Khun วัดร่องขุ่น (2026) - img 11.jpg",
+   "lat": 19.8242,
+   "lon": 99.7633,
+   "kind": "built",
+   "types": [
+    "wat"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wat Rong Khun, Chiang Rai"
   },
   {
    "id": "Q912583",
@@ -458,20 +506,36 @@
    "cat": "U-Tapao International Airport"
   },
   {
-   "id": "Q2165719",
-   "name": "Wat Benchamabophit",
-   "sl": 26,
-   "file": "Wat Benchamabophit face.jpg",
-   "lat": 13.7661,
-   "lon": 100.5142,
+   "id": "Q1255815",
+   "name": "Bangkok National Museum",
+   "sl": 25,
+   "file": "Bangkok National Museum.jpg",
+   "lat": 13.7578,
+   "lon": 100.4923,
    "kind": "built",
    "types": [
-    "wat"
+    "museum"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Wat Benchamabophit"
+   "cat": "Bangkok National Museum"
+  },
+  {
+   "id": "Q990128",
+   "name": "Erawan National Park",
+   "sl": 25,
+   "file": "Erawan National Park (49797936858).jpg",
+   "lat": 14.3833,
+   "lon": 99.1167,
+   "kind": "natural",
+   "types": [
+    "national park of Thailand"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Erawan National Park"
   },
   {
    "id": "Q1760508",
@@ -490,22 +554,6 @@
    "cat": "Khao Sam Roi Yot National Park"
   },
   {
-   "id": "Q1760520",
-   "name": "Khao Sok",
-   "sl": 25,
-   "file": "Karst formations on Cheow Lan Lake, Thailand.jpg",
-   "lat": 8.9367,
-   "lon": 98.5303,
-   "kind": "natural",
-   "types": [
-    "national park of Thailand"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Khao Sok National Park"
-  },
-  {
    "id": "Q630024",
    "name": "Patong",
    "sl": 25,
@@ -522,52 +570,20 @@
    "cat": "Patong Beach"
   },
   {
-   "id": "Q496543",
-   "name": "Wat Rong Khun",
-   "sl": 25,
-   "file": "Chiang Rai - Wat Rong Khun วัดร่องขุ่น (2026) - img 11.jpg",
-   "lat": 19.8242,
-   "lon": 99.7633,
+   "id": "Q2083114",
+   "name": "Great Buddha of Thailand",
+   "sl": 24,
+   "file": "Ang Thong - Wiset Chai Chan (2024) Great Buddha of Thailand, Wat Muang - img 01.jpg",
+   "lat": 14.5932,
+   "lon": 100.3778,
    "kind": "built",
    "types": [
-    "wat"
+    "daibutsu"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Wat Rong Khun, Chiang Rai"
-  },
-  {
-   "id": "Q1255815",
-   "name": "Bangkok National Museum",
-   "sl": 24,
-   "file": "Bangkok National Museum.jpg",
-   "lat": 13.7578,
-   "lon": 100.4923,
-   "kind": "built",
-   "types": [
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bangkok National Museum"
-  },
-  {
-   "id": "Q990128",
-   "name": "Erawan National Park",
-   "sl": 24,
-   "file": "Erawan National Park (49797936858).jpg",
-   "lat": 14.3833,
-   "lon": 99.1167,
-   "kind": "natural",
-   "types": [
-    "national park of Thailand"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Erawan National Park"
+   "cat": "Phra Buddha Maha Nawamin Sakayamuni Sri Wisetchaichan"
   },
   {
    "id": "Q969597",
@@ -588,22 +604,6 @@
    "cat": "Chiang Rai International Airport"
   },
   {
-   "id": "Q2083114",
-   "name": "Great Buddha of Thailand",
-   "sl": 23,
-   "file": "Ang Thong - Wiset Chai Chan (2024) Great Buddha of Thailand, Wat Muang - img 01.jpg",
-   "lat": 14.5932,
-   "lon": 100.3778,
-   "kind": "built",
-   "types": [
-    "daibutsu"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Phra Buddha Maha Nawamin Sakayamuni Sri Wisetchaichan"
-  },
-  {
    "id": "Q770306",
    "name": "Surat Thani Airport",
    "sl": 23,
@@ -619,6 +619,38 @@
    "partOf": null,
    "also": [],
    "cat": "Surat Thani International Airport"
+  },
+  {
+   "id": "Q1517698",
+   "name": "Wat Phrathat Doi Suthep",
+   "sl": 22,
+   "file": "Phra That Doi Suthep 01.jpg",
+   "lat": 18.8052,
+   "lon": 98.9216,
+   "kind": "built",
+   "types": [
+    "wat"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wat Phra That Doi Suthep"
+  },
+  {
+   "id": "Q1518029",
+   "name": "Yaowarat Road",
+   "sl": 22,
+   "file": "2016 Bangkok, Dystrykt Samphanthawong, Ulica Yaowarat (05).jpg",
+   "lat": 13.7388,
+   "lon": 100.5122,
+   "kind": "built",
+   "types": [
+    "street"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Thanon Yaowarat"
   },
   {
    "id": "Q1395364",
@@ -675,36 +707,42 @@
    "cat": "Udon Thani International Airport"
   },
   {
-   "id": "Q1517698",
-   "name": "Wat Phrathat Doi Suthep",
+   "id": "Q781931",
+   "name": "Wat Phra Sri Sanphet",
    "sl": 21,
-   "file": "Phra That Doi Suthep 01.jpg",
-   "lat": 18.8052,
-   "lon": 98.9216,
+   "file": "Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (31538948627).jpg",
+   "lat": 14.3558,
+   "lon": 100.5583,
    "kind": "built",
    "types": [
+    "ruins",
     "wat"
    ],
-   "whs": false,
-   "partOf": null,
+   "whs": true,
+   "partOf": {
+    "id": "Q1025100",
+    "name": "Ayutthaya Historical Park"
+   },
    "also": [],
-   "cat": "Wat Phra That Doi Suthep"
+   "cat": "Wat Phra Si Sanphet"
   },
   {
-   "id": "Q1518029",
-   "name": "Yaowarat Road",
-   "sl": 21,
-   "file": "2016 Bangkok, Dystrykt Samphanthawong, Ulica Yaowarat (05).jpg",
-   "lat": 13.7388,
-   "lon": 100.5122,
-   "kind": "built",
+   "id": "Q1817242",
+   "name": "Ao Phang Nga National Park",
+   "sl": 20,
+   "file": "Isla Tapu, Phuket, Tailandia, 2013-08-20, DD 36.JPG",
+   "lat": 8.2619,
+   "lon": 98.4985,
+   "kind": "natural",
    "types": [
-    "street"
+    "bay",
+    "marine protected area",
+    "national park of Thailand"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Thanon Yaowarat"
+   "cat": "Ao Phang Nga National Park"
   },
   {
    "id": "Q1186076",
@@ -758,6 +796,23 @@
    "cat": "Kamphaeng Phet historical park"
   },
   {
+   "id": "Q2084809",
+   "name": "Phanom Rung historical park",
+   "sl": 20,
+   "file": "Place PhnomrungPrasat.jpg",
+   "lat": 14.5319,
+   "lon": 102.9403,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "historical park of Thailand"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Phanom Rung Historical Park"
+  },
+  {
    "id": "Q1092231",
    "name": "Rama VIII Bridge",
    "sl": 20,
@@ -791,44 +846,6 @@
    "cat": "Si Thep Historical Park"
   },
   {
-   "id": "Q781931",
-   "name": "Wat Phra Sri Sanphet",
-   "sl": 20,
-   "file": "Ayutthaya Wat Phra Si Sanphet (Site of Royal Palace) (31538948627).jpg",
-   "lat": 14.3558,
-   "lon": 100.5583,
-   "kind": "built",
-   "types": [
-    "ruins",
-    "wat"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q1025100",
-    "name": "Ayutthaya Historical Park"
-   },
-   "also": [],
-   "cat": "Wat Phra Si Sanphet"
-  },
-  {
-   "id": "Q1817242",
-   "name": "Ao Phang Nga National Park",
-   "sl": 19,
-   "file": "Isla Tapu, Phuket, Tailandia, 2013-08-20, DD 36.JPG",
-   "lat": 8.2619,
-   "lon": 98.4985,
-   "kind": "natural",
-   "types": [
-    "bay",
-    "marine protected area",
-    "national park of Thailand"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ao Phang Nga National Park"
-  },
-  {
    "id": "Q1235886",
    "name": "Erawan Shrine",
    "sl": 19,
@@ -846,6 +863,23 @@
    "cat": "Erawan Shrine"
   },
   {
+   "id": "Q1431510",
+   "name": "Hua Hin Airport",
+   "sl": 19,
+   "file": "HHQ front sign.jpg",
+   "lat": 12.6303,
+   "lon": 99.9533,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Hua Hin Airport"
+  },
+  {
    "id": "Q1255783",
    "name": "Mu Ko Ang Thong National Park",
    "sl": 19,
@@ -860,23 +894,6 @@
    "partOf": null,
    "also": [],
    "cat": "Ang Thong National Park"
-  },
-  {
-   "id": "Q2084809",
-   "name": "Phanom Rung historical park",
-   "sl": 19,
-   "file": "Place PhnomrungPrasat.jpg",
-   "lat": 14.5319,
-   "lon": 102.9403,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "historical park of Thailand"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Phanom Rung Historical Park"
   },
   {
    "id": "Q233452",
@@ -897,6 +914,24 @@
     "LA"
    ],
    "cat": "Second Thai–Lao Friendship Bridge"
+  },
+  {
+   "id": "Q1256860",
+   "name": "Three Pagodas Pass",
+   "sl": 19,
+   "file": "Three Pagodas Pass Myanmar border sign.jpg",
+   "lat": 15.3017,
+   "lon": 98.4019,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "MM"
+   ],
+   "cat": "Three Pagodas Pass"
   },
   {
    "id": "Q1454288",
@@ -945,23 +980,6 @@
    "partOf": null,
    "also": [],
    "cat": "Dusit Palace"
-  },
-  {
-   "id": "Q1431510",
-   "name": "Hua Hin Airport",
-   "sl": 18,
-   "file": "HHQ front sign.jpg",
-   "lat": 12.6303,
-   "lon": 99.9533,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Hua Hin Airport"
   },
   {
    "id": "Q1431704",
@@ -1013,6 +1031,22 @@
    "partOf": null,
    "also": [],
    "cat": "Nan Airport"
+  },
+  {
+   "id": "Q12065790",
+   "name": "Phu Phra Bat Historical Park",
+   "sl": 18,
+   "file": "Rock formation in Phu Phra Bat.jpg",
+   "lat": 17.7333,
+   "lon": 102.3583,
+   "kind": "natural",
+   "types": [
+    "historical park of Thailand"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Phu Phra Bat"
   },
   {
    "id": "Q1813523",
@@ -1084,6 +1118,23 @@
    "cat": "Vimanmek Mansion"
   },
   {
+   "id": "Q2063779",
+   "name": "Wat Chaiwatthanaram",
+   "sl": 18,
+   "file": "Wat Chaiwatthanaram by drone.jpg",
+   "lat": 14.3431,
+   "lon": 100.5419,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "wat"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wat Chaiwatthanaram"
+  },
+  {
    "id": "Q660585",
    "name": "Wat Mahathat",
    "sl": 18,
@@ -1148,6 +1199,22 @@
    "cat": "Doi Suthep"
   },
   {
+   "id": "Q865097",
+   "name": "Historic Town of Sukhothai and Associated Historic Towns",
+   "sl": 17,
+   "file": "Sukhothai historical park1.jpg",
+   "lat": 17.0211,
+   "lon": 99.7036,
+   "kind": "natural",
+   "types": [
+    "protected area"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Historic Town of Sukhothai and Associated Historic Towns"
+  },
+  {
    "id": "Q2427500",
    "name": "Lumpinee Boxing Stadium",
    "sl": 17,
@@ -1162,6 +1229,22 @@
    "partOf": null,
    "also": [],
    "cat": "Lumpinee Boxing Stadium"
+  },
+  {
+   "id": "Q2057014",
+   "name": "Patpong Road",
+   "sl": 17,
+   "file": "Bangkok-Bang Rak - Patpong during midday พัฒน์พงศ์ ตอนกลางวัน (2026 Jul) - IMG 02.jpg",
+   "lat": 13.7283,
+   "lon": 100.5333,
+   "kind": "built",
+   "types": [
+    "street"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Patpong"
   },
   {
    "id": "Q1432358",
@@ -1198,20 +1281,21 @@
    "cat": "Phitsanulok Airport"
   },
   {
-   "id": "Q12065790",
-   "name": "Phu Phra Bat Historical Park",
+   "id": "Q1548655",
+   "name": "Phuket Giant Buddha",
    "sl": 17,
-   "file": "Rock formation in Phu Phra Bat.jpg",
-   "lat": 17.7333,
-   "lon": 102.3583,
-   "kind": "natural",
+   "file": "Phuket Thailand Big-Buddha-of-Phuket-05.jpg",
+   "lat": 7.8277,
+   "lon": 98.3129,
+   "kind": "built",
    "types": [
-    "historical park of Thailand"
+    "Buddharupa",
+    "colossal statue"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Phu Phra Bat"
+   "cat": "Big Buddha (Phuket)"
   },
   {
    "id": "Q767544",
@@ -1230,20 +1314,20 @@
    "cat": "Sanam Luang"
   },
   {
-   "id": "Q2057014",
-   "name": "Thanon Patpong",
+   "id": "Q2408962",
+   "name": "Thammasat Stadium",
    "sl": 17,
-   "file": "Bangkok-Bang Rak - Patpong during midday พัฒน์พงศ์ ตอนกลางวัน (2026 Jul) - IMG 02.jpg",
-   "lat": 13.7283,
-   "lon": 100.5333,
+   "file": "Thammasat Stadium.jpg",
+   "lat": 14.0678,
+   "lon": 100.5986,
    "kind": "built",
    "types": [
-    "street"
+    "stadium"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Patpong"
+   "cat": "Thammasat Stadium"
   },
   {
    "id": "Q1433097",
@@ -1264,107 +1348,20 @@
    "cat": "Trat Airport"
   },
   {
-   "id": "Q2063779",
-   "name": "Wat Chaiwatthanaram",
+   "id": "Q1657130",
+   "name": "Wat Phra Sing",
    "sl": 17,
-   "file": "Wat Chaiwatthanaram by drone.jpg",
-   "lat": 14.3431,
-   "lon": 100.5419,
+   "file": "Chiang Mai - Wat Phra Singh - 0004.jpg",
+   "lat": 18.7888,
+   "lon": 98.9812,
    "kind": "built",
    "types": [
-    "archaeological site",
-    "wat"
+    "Buddhist temple"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Wat Chaiwatthanaram"
-  },
-  {
-   "id": "Q2166761",
-   "name": "Wat Suthat",
-   "sl": 17,
-   "file": "2016 Bangkok, Dystrykt Phra Nakhon, Wat Suthat (34).jpg",
-   "lat": 13.7511,
-   "lon": 100.5011,
-   "kind": "built",
-   "types": [
-    "wat"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Wat Suthat"
-  },
-  {
-   "id": "Q2495658",
-   "name": "Assumption Cathedral",
-   "sl": 16,
-   "file": "Assumption Cathedral Bangkok 2023-10 อาสนวิหารอัสสัมชัญ.jpg",
-   "lat": 13.7231,
-   "lon": 100.5152,
-   "kind": "built",
-   "types": [
-    "cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Assumption Cathedral, Bangkok"
-  },
-  {
-   "id": "Q855090",
-   "name": "Bhumibol Bridge",
-   "sl": 16,
-   "file": "Bhumibol 2020.jpg",
-   "lat": 13.6607,
-   "lon": 100.5394,
-   "kind": "built",
-   "types": [
-    "road bridge"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bhumibol Bridge"
-  },
-  {
-   "id": "Q61053357",
-   "name": "Chitralada Royal Villa",
-   "sl": 16,
-   "file": "Palace-1.jpg",
-   "lat": 13.7693,
-   "lon": 100.5207,
-   "kind": "built",
-   "types": [
-    "garden",
-    "Phra Tamnak"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Chitralada Royal Villa"
-  },
-  {
-   "id": "Q581198",
-   "name": "Fourth Thai–Lao Friendship Bridge",
-   "sl": 16,
-   "file": "第4友好橋.jpg",
-   "lat": 20.2833,
-   "lon": 100.4167,
-   "kind": "built",
-   "types": [
-    "girder bridge",
-    "international bridge",
-    "prestressed concrete bridge",
-    "road bridge"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "LA"
-   ],
-   "cat": "Fourth Thai–Lao Friendship Bridge"
+   "cat": "Wat Phra Sing, Chiang Mai"
   }
  ]
 }

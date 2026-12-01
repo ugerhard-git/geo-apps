@@ -2,6 +2,23 @@
  "country": "GL",
  "items": [
   {
+   "id": "Q128097",
+   "name": "Cape Farewell",
+   "sl": 41,
+   "file": "Cape farewell greenland landsat.jpg",
+   "lat": 59.7731,
+   "lon": -43.9225,
+   "kind": "natural",
+   "types": [
+    "cape",
+    "headland"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cape Farewell Archipelago"
+  },
+  {
    "id": "Q737190",
    "name": "Nares Strait",
    "sl": 41,
@@ -19,23 +36,6 @@
     "CA"
    ],
    "cat": "Nares Strait"
-  },
-  {
-   "id": "Q128097",
-   "name": "Cape Farewell",
-   "sl": 40,
-   "file": "Cape farewell greenland landsat.jpg",
-   "lat": 59.7731,
-   "lon": -43.9225,
-   "kind": "natural",
-   "types": [
-    "cape",
-    "headland"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cape Farewell Archipelago"
   },
   {
    "id": "Q825709",
@@ -56,7 +56,7 @@
   {
    "id": "Q1542432",
    "name": "Greenland ice sheet",
-   "sl": 38,
+   "sl": 39,
    "file": "Greenland ice sheet USGS.jpg",
    "lat": 76.7,
    "lon": -41.2,
@@ -72,7 +72,7 @@
   {
    "id": "Q828071",
    "name": "Ilulissat Icefjord",
-   "sl": 37,
+   "sl": 38,
    "file": "Greenland Ilulissat1.jpg",
    "lat": 69.15,
    "lon": -49.55,
@@ -83,7 +83,9 @@
    ],
    "whs": true,
    "partOf": null,
-   "also": [],
+   "also": [
+    "DK"
+   ],
    "cat": "Ilulissat"
   },
   {
@@ -210,7 +212,7 @@
    "sl": 24,
    "file": "Greenland Ilulissat-20.jpg",
    "lat": 69.1667,
-   "lon": -49.8333,
+   "lon": -49.9167,
    "kind": "natural",
    "types": [
     "glacier"
@@ -257,6 +259,23 @@
    "cat": ""
   },
   {
+   "id": "Q1817250",
+   "name": "Qilakitsoq",
+   "sl": 23,
+   "file": "Qilakitsoq I-1.jpg",
+   "lat": 70.6086,
+   "lon": -52.1819,
+   "kind": "built",
+   "types": [
+    "abandoned hamlet",
+    "archaeological site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Qilakitsoq"
+  },
+  {
    "id": "Q798672",
    "name": "Brattahlíð",
    "sl": 22,
@@ -289,23 +308,6 @@
    "cat": "Nuuk Stadium"
   },
   {
-   "id": "Q1817250",
-   "name": "Qilakitsoq",
-   "sl": 22,
-   "file": "Qilakitsoq I-1.jpg",
-   "lat": 70.6086,
-   "lon": -52.1819,
-   "kind": "built",
-   "types": [
-    "abandoned hamlet",
-    "archaeological site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Qilakitsoq"
-  },
-  {
    "id": "Q2983335",
    "name": "Aasiaat Airport",
    "sl": 21,
@@ -321,6 +323,23 @@
    "partOf": null,
    "also": [],
    "cat": "Aasiaat Airport"
+  },
+  {
+   "id": "Q1431807",
+   "name": "Kulusuk Airport",
+   "sl": 21,
+   "file": "Kulusuk-airport-terminal.jpg",
+   "lat": 65.5736,
+   "lon": -37.1236,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kulusuk Airport"
   },
   {
    "id": "Q3049018",
@@ -340,6 +359,39 @@
    "cat": "Nerlerit Inaat Airport"
   },
   {
+   "id": "Q1355805",
+   "name": "Nuuk Cathedral",
+   "sl": 21,
+   "file": "Annaassisitta-Oqaluffia-old-nuuk.jpg",
+   "lat": 64.1797,
+   "lon": -51.7442,
+   "kind": "built",
+   "types": [
+    "Lutheran cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nuuk Cathedral"
+  },
+  {
+   "id": "Q3117388",
+   "name": "Greenland National Museum",
+   "sl": 20,
+   "file": "Greenland National Museum.jpg",
+   "lat": 64.1772,
+   "lon": -51.7462,
+   "kind": "built",
+   "types": [
+    "national archives",
+    "national museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Greenland National Museum"
+  },
+  {
    "id": "Q2486782",
    "name": "Hvalsey",
    "sl": 20,
@@ -357,39 +409,6 @@
    "cat": "Hvalsey"
   },
   {
-   "id": "Q1431807",
-   "name": "Kulusuk Airport",
-   "sl": 20,
-   "file": "Kulusuk-airport-terminal.jpg",
-   "lat": 65.5736,
-   "lon": -37.1236,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kulusuk Airport"
-  },
-  {
-   "id": "Q1355805",
-   "name": "Nuuk Cathedral",
-   "sl": 20,
-   "file": "Annaassisitta-Oqaluffia-old-nuuk.jpg",
-   "lat": 64.1797,
-   "lon": -51.7442,
-   "kind": "built",
-   "types": [
-    "Lutheran cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Nuuk Cathedral"
-  },
-  {
    "id": "Q2748862",
    "name": "Qaanaaq Airport",
    "sl": 20,
@@ -405,23 +424,6 @@
    "partOf": null,
    "also": [],
    "cat": "Qaanaaq Airport"
-  },
-  {
-   "id": "Q3117388",
-   "name": "Greenland National Museum",
-   "sl": 19,
-   "file": "Greenland National Museum.jpg",
-   "lat": 64.1772,
-   "lon": -51.7462,
-   "kind": "built",
-   "types": [
-    "national archives",
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Greenland National Museum"
   },
   {
    "id": "Q3085806",

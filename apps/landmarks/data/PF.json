@@ -6,8 +6,8 @@
    "name": "Leeward Islands",
    "sl": 33,
    "file": "Bora-Bora.png",
-   "lat": -17.5333,
-   "lon": -149.833,
+   "lat": -16.672,
+   "lon": -151.4791,
    "kind": "natural",
    "types": [
     "administrative subdivision of French Polynesia",
@@ -259,6 +259,23 @@
    "cat": "Anuanurunga"
   },
   {
+   "id": "Q550989",
+   "name": "Bora Bora Airport",
+   "sl": 21,
+   "file": "Flughafen Bora Bora.jpg",
+   "lat": -16.4436,
+   "lon": -151.7525,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bora Bora Airport"
+  },
+  {
    "id": "Q1629997",
    "name": "Katiu",
    "sl": 21,
@@ -308,23 +325,6 @@
    "partOf": null,
    "also": [],
    "cat": "Amanu"
-  },
-  {
-   "id": "Q550989",
-   "name": "Bora Bora Airport",
-   "sl": 20,
-   "file": "Flughafen Bora Bora.jpg",
-   "lat": -16.4436,
-   "lon": -151.7525,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bora Bora Airport"
   },
   {
    "id": "Q1284345",
@@ -400,7 +400,7 @@
    "id": "Q1430785",
    "name": "Anaa Airport",
    "sl": 16,
-   "file": "Anaa-atoll-ISS007-E-14624.png",
+   "file": "NASA FIRMS 2026-11-13 Tukuhora.png",
    "lat": -17.3489,
    "lon": -145.5122,
    "kind": "built",
@@ -433,7 +433,7 @@
   {
    "id": "Q1431508",
    "name": "Huahine – Fare Airport",
-   "sl": 14,
+   "sl": 15,
    "file": "Flughafen Huahine.jpg",
    "lat": -16.6872,
    "lon": -151.0217,

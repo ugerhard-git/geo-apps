@@ -4,7 +4,7 @@
   {
    "id": "Q48435",
    "name": "Basilica and Expiatory Church of the Holy Family",
-   "sl": 109,
+   "sl": 110,
    "file": "SF maig 2026.jpg",
    "lat": 41.4037,
    "lon": 2.1743,
@@ -104,7 +104,7 @@
    "lon": -3.6883,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "stadium"
    ],
    "whs": false,
@@ -140,7 +140,7 @@
    "lon": -8.5439,
    "kind": "both",
    "types": [
-    "historic grouping",
+    "Historic Ensemble",
     "monument",
     "trail system"
    ],
@@ -207,7 +207,7 @@
   {
    "id": "Q205136",
    "name": "Cathedral of Santiago de Compostela",
-   "sl": 65,
+   "sl": 66,
    "file": "Santiago cathedral 2021.jpg",
    "lat": 42.8806,
    "lon": -8.5444,
@@ -259,7 +259,7 @@
   {
    "id": "Q33200",
    "name": "Mosque-Cathedral of Cordoba",
-   "sl": 61,
+   "sl": 62,
    "file": "Mezquita de Córdoba desde el aire (Córdoba, España).jpg",
    "lat": 37.8789,
    "lon": -4.7793,
@@ -358,7 +358,7 @@
    "id": "Q744420",
    "name": "Burgos Cathedral",
    "sl": 55,
-   "file": "Escaleras a la Catedral -- 2023 -- Burgos, Castilla y León, España.jpg",
+   "file": "FP Burgos Cathedral 2026 - West Façade.jpg",
    "lat": 42.3408,
    "lon": -3.7045,
    "kind": "built",
@@ -375,7 +375,7 @@
    "id": "Q212867",
    "name": "Park Güell",
    "sl": 55,
-   "file": "Güell BCN edited.jpg",
+   "file": "ParcGuell.JPG",
    "lat": 41.4136,
    "lon": 2.1528,
    "kind": "built",
@@ -423,6 +423,25 @@
    "partOf": null,
    "also": [],
    "cat": "Melilla la Vieja"
+  },
+  {
+   "id": "Q463141",
+   "name": "Doñana National Park",
+   "sl": 53,
+   "file": "Vista de las marismas del Parque Doñana.jpg",
+   "lat": 37.02,
+   "lon": -6.44,
+   "kind": "natural",
+   "types": [
+    "biosphere reserve",
+    "European Diploma of Protected Areas",
+    "national park",
+    "protected area"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Doñana National and Natural Park"
   },
   {
    "id": "Q245151",
@@ -499,25 +518,6 @@
    "cat": "Casa Milà"
   },
   {
-   "id": "Q463141",
-   "name": "Doñana National Park",
-   "sl": 52,
-   "file": "Vista de las marismas del Parque Doñana.jpg",
-   "lat": 37.02,
-   "lon": -6.44,
-   "kind": "natural",
-   "types": [
-    "biosphere reserve",
-    "European Diploma of Protected Areas",
-    "national park",
-    "protected area"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Doñana National and Natural Park"
-  },
-  {
    "id": "Q209528",
    "name": "Mulhacén",
    "sl": 52,
@@ -561,7 +561,7 @@
    "lon": -3.5994,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -675,7 +675,7 @@
    "lon": -3.5853,
    "kind": "built",
    "types": [
-    "Historic Garden (Spain)",
+    "Historic Garden",
     "palace"
    ],
    "whs": true,
@@ -698,7 +698,7 @@
     "suspension bridge",
     "transporter bridge"
    ],
-   "whs": false,
+   "whs": true,
    "partOf": null,
    "also": [],
    "cat": "Transporter bridge of Biscay"
@@ -873,7 +873,7 @@
    "id": "Q1123180",
    "name": "Toledo Cathedral",
    "sl": 44,
-   "file": "Cathedral of Toledo (7079311505).jpg",
+   "file": "FP Toledo Cathedral 2025 - West façade.jpg",
    "lat": 39.8571,
    "lon": -4.0239,
    "kind": "built",
@@ -970,7 +970,7 @@
   },
   {
    "id": "Q588009",
-   "name": "Llotja de la Seda",
+   "name": "Lonja de la Seda",
    "sl": 42,
    "file": "Consulado del Mar y Lonja de la Seda en Valencia.jpg",
    "lat": 39.4744,
@@ -1122,6 +1122,24 @@
    "cat": "Málaga Airport"
   },
   {
+   "id": "Q623407",
+   "name": "Numantia",
+   "sl": 40,
+   "file": "Nunmancia 1.JPG",
+   "lat": 41.8094,
+   "lon": -2.4444,
+   "kind": "built",
+   "types": [
+    "celtiberian town",
+    "Celtic archaeological site",
+    "hillfort"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Numancia"
+  },
+  {
    "id": "Q850202",
    "name": "Punta de Tarifa",
    "sl": 40,
@@ -1197,7 +1215,7 @@
    "id": "Q126844",
    "name": "Estadio Benito Villamarín",
    "sl": 39,
-   "file": "Stade Manuel Ruiz de Lopera Séville.JPG",
+   "file": "Estadio Benito Villamarín 2018001.jpg",
    "lat": 37.3564,
    "lon": -5.9816,
    "kind": "built",
@@ -1208,6 +1226,25 @@
    "partOf": null,
    "also": [],
    "cat": "Estadio Benito Villamarín"
+  },
+  {
+   "id": "Q1130612",
+   "name": "Gran Canaria Airport",
+   "sl": 39,
+   "file": "Gran Canaria Airport aerial.jpg",
+   "lat": 27.9319,
+   "lon": -15.3867,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "government organization",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gran Canaria Airport"
   },
   {
    "id": "Q850593",
@@ -1246,24 +1283,6 @@
    "cat": "Medina Azahara"
   },
   {
-   "id": "Q623407",
-   "name": "Numantia",
-   "sl": 39,
-   "file": "Nunmancia 1.JPG",
-   "lat": 41.8094,
-   "lon": -2.4444,
-   "kind": "built",
-   "types": [
-    "celtiberian town",
-    "Celtic archaeological site",
-    "hillfort"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Numancia"
-  },
-  {
    "id": "Q191697",
    "name": "Peñón de Alhucemas",
    "sl": 39,
@@ -1281,6 +1300,24 @@
    "cat": "Peñón de Alhucemas"
   },
   {
+   "id": "Q821984",
+   "name": "Tenerife South Airport",
+   "sl": 39,
+   "file": "Airport Tenerife Sur 05.jpg",
+   "lat": 28.0444,
+   "lon": -16.5725,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tenerife South Airport"
+  },
+  {
    "id": "Q1142410",
    "name": "Girona-Costa Brava Airport",
    "sl": 38,
@@ -1295,25 +1332,6 @@
    "partOf": null,
    "also": [],
    "cat": "Girona-Costa Brava Airport"
-  },
-  {
-   "id": "Q1130612",
-   "name": "Gran Canaria Airport",
-   "sl": 38,
-   "file": "Gran Canaria Airport aerial.jpg",
-   "lat": 27.9319,
-   "lon": -15.3867,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "government organization",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gran Canaria Airport"
   },
   {
    "id": "Q175874",
@@ -1404,24 +1422,6 @@
    "partOf": null,
    "also": [],
    "cat": "Monestir de Montserrat"
-  },
-  {
-   "id": "Q821984",
-   "name": "Tenerife South Airport",
-   "sl": 38,
-   "file": "Airport Tenerife Sur 05.jpg",
-   "lat": 28.0444,
-   "lon": -16.5725,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tenerife South Airport"
   }
  ]
 }

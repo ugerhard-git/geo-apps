@@ -28,7 +28,7 @@
   {
    "id": "Q272521",
    "name": "Ténéré desert",
-   "sl": 44,
+   "sl": 45,
    "file": "Fachi-Bilma-Dünen.jpg",
    "lat": 22.7167,
    "lon": 16.5,
@@ -60,7 +60,7 @@
   {
    "id": "Q905933",
    "name": "Diori Hamani International Airport",
-   "sl": 31,
+   "sl": 34,
    "file": "Niameyairport 2005 crop.JPG",
    "lat": 13.4817,
    "lon": 2.1703,
@@ -133,7 +133,7 @@
   {
    "id": "Q1444681",
    "name": "Mano Dayak International Airport",
-   "sl": 19,
+   "sl": 20,
    "file": "Niger, Agadez, Airport 1.jpg",
    "lat": 16.9622,
    "lon": 7.9903,
@@ -150,7 +150,7 @@
   {
    "id": "Q1728284",
    "name": "Kaouar",
-   "sl": 15,
+   "sl": 16,
    "file": "Kaouartal-bei-Bilma.jpg",
    "lat": 13.2833,
    "lon": 4.0833,
@@ -162,6 +162,23 @@
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q3495944",
+   "name": "Zinder Airport",
+   "sl": 16,
+   "file": "Aéroport International de Zinder-2020-2.jpg",
+   "lat": 13.779,
+   "lon": 8.9837,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Zinder Airport"
   },
   {
    "id": "Q1501532",
@@ -178,23 +195,6 @@
    "partOf": null,
    "also": [],
    "cat": "Stade Général Seyni Kountché"
-  },
-  {
-   "id": "Q3495944",
-   "name": "Zinder Airport",
-   "sl": 15,
-   "file": "Aéroport International de Zinder-2020-2.jpg",
-   "lat": 13.779,
-   "lon": 8.9837,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Zinder Airport"
   },
   {
    "id": "Q636174",
@@ -217,6 +217,23 @@
    "cat": "Goulbi de Maradi"
   },
   {
+   "id": "Q1657906",
+   "name": "Diffa Airport",
+   "sl": 13,
+   "file": "Helicopters deployed on Diffa Airport.jpg",
+   "lat": 13.3729,
+   "lon": 12.6267,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Diffa Airport"
+  },
+  {
    "id": "Q1989844",
    "name": "Boubou Hama National Museum",
    "sl": 12,
@@ -232,23 +249,6 @@
    "partOf": null,
    "also": [],
    "cat": "National Museum of Niger"
-  },
-  {
-   "id": "Q1657906",
-   "name": "Diffa Airport",
-   "sl": 12,
-   "file": "Helicopters deployed on Diffa Airport.jpg",
-   "lat": 13.3729,
-   "lon": 12.6267,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Diffa Airport"
   },
   {
    "id": "Q166322",
@@ -285,7 +285,7 @@
   {
    "id": "Q849269",
    "name": "Gobero",
-   "sl": 9,
+   "sl": 10,
    "file": "Gobero.jpg",
    "lat": 16.915,
    "lon": 9.4961,
@@ -297,6 +297,23 @@
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q571634",
+   "name": "Madama",
+   "sl": 9,
+   "file": "Af Ner 115 Fort de Madama.jpg",
+   "lat": 21.9494,
+   "lon": 13.6515,
+   "kind": "built",
+   "types": [
+    "fort",
+    "outpost"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Fort de Madama"
   },
   {
    "id": "Q2090735",
@@ -337,7 +354,7 @@
    "sl": 8,
    "file": "Niger Dirkou Airport drone base.jpg",
    "lat": 18.969,
-   "lon": 12.8689,
+   "lon": 12.8688,
    "kind": "built",
    "types": [
     "airport"
@@ -348,29 +365,12 @@
    "cat": ""
   },
   {
-   "id": "Q571634",
-   "name": "Madama",
-   "sl": 8,
-   "file": "Af Ner 115 Fort de Madama.jpg",
-   "lat": 21.9494,
-   "lon": 13.6515,
-   "kind": "built",
-   "types": [
-    "fort",
-    "outpost"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Fort de Madama"
-  },
-  {
    "id": "Q66155370",
    "name": "W National Park of Niger",
    "sl": 8,
    "file": "Bends in the River Niger which give W National Park its distinctive name.jpg",
-   "lat": 12.0407,
-   "lon": 3.0342,
+   "lat": 12.35,
+   "lon": 2.35,
    "kind": "natural",
    "types": [
     "national park"

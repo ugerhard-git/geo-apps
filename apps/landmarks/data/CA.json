@@ -213,7 +213,7 @@
   {
    "id": "Q272463",
    "name": "Lake Athabasca",
-   "sl": 57,
+   "sl": 58,
    "file": "Lake Athabasca, Canada.jpg",
    "lat": 59.2667,
    "lon": -109.45,
@@ -334,7 +334,7 @@
   {
    "id": "Q503429",
    "name": "Jasper National Park",
-   "sl": 51,
+   "sl": 52,
    "file": "Athabasca Glacier from the valley floor, Jasper National Park, Alberta, Canada.jpg",
    "lat": 52.8,
    "lon": -117.9,
@@ -352,7 +352,7 @@
   {
    "id": "Q68467",
    "name": "Lake Champlain",
-   "sl": 47,
+   "sl": 49,
    "file": "Lake Champlain by Sentinel-2.jpg",
    "lat": 44.53,
    "lon": -73.33,
@@ -452,6 +452,26 @@
    "cat": "Dinosaur Provincial Park"
   },
   {
+   "id": "Q738582",
+   "name": "Kluane National Park and Reserve",
+   "sl": 44,
+   "file": "DSC 3227-Pano-1.jpg",
+   "lat": 60.4536,
+   "lon": -137.8292,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "national park of Canada"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q604604",
+    "name": "Kluane / Wrangell – St. Elias / Glacier Bay / Tatshenshini-Alsek"
+   },
+   "also": [],
+   "cat": "Kluane National Park"
+  },
+  {
    "id": "Q770496",
    "name": "Mount Saint Elias",
    "sl": 44,
@@ -488,26 +508,6 @@
    "cat": "Lake St. Clair (Michigan-Ontario)"
   },
   {
-   "id": "Q738582",
-   "name": "Kluane National Park and Reserve",
-   "sl": 42,
-   "file": "DSC 3227-Pano-1.jpg",
-   "lat": 60.4536,
-   "lon": -137.8292,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "national park of Canada"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q604604",
-    "name": "Kluane / Wrangell – St. Elias / Glacier Bay / Tatshenshini-Alsek"
-   },
-   "also": [],
-   "cat": "Kluane National Park"
-  },
-  {
    "id": "Q645901",
    "name": "Lake Manitoba",
    "sl": 42,
@@ -522,6 +522,22 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Manitoba"
+  },
+  {
+   "id": "Q122184",
+   "name": "Lake Nipigon",
+   "sl": 41,
+   "file": "Lake Nipigon 431 751enh pan 2048 (27010849382).jpg",
+   "lat": 49.8333,
+   "lon": -88.5,
+   "kind": "natural",
+   "types": [
+    "rift lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Nipigon"
   },
   {
    "id": "Q737190",
@@ -543,20 +559,22 @@
    "cat": "Nares Strait"
   },
   {
-   "id": "Q122184",
-   "name": "Lake Nipigon",
+   "id": "Q845876",
+   "name": "Lake of the Woods",
    "sl": 40,
-   "file": "Lake Nipigon 431 751enh pan 2048 (27010849382).jpg",
-   "lat": 49.8333,
-   "lon": -88.5,
+   "file": "Lake of the Woods by Sentinel-2.jpg",
+   "lat": 49.0903,
+   "lon": -95.2394,
    "kind": "natural",
    "types": [
-    "rift lake"
+    "lake"
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Lake Nipigon"
+   "also": [
+    "US"
+   ],
+   "cat": "Lake of the Woods"
   },
   {
    "id": "Q406972",
@@ -607,24 +625,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kootenay National Park"
-  },
-  {
-   "id": "Q845876",
-   "name": "Lake of the Woods",
-   "sl": 39,
-   "file": "Lake of the Woods by Sentinel-2.jpg",
-   "lat": 49.0903,
-   "lon": -95.2389,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "US"
-   ],
-   "cat": "Lake of the Woods"
   },
   {
    "id": "Q651323",
@@ -847,7 +847,7 @@
    "types": [
     "association football venue",
     "baseball venue",
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "music venue"
    ],
    "whs": false,
@@ -1008,6 +1008,23 @@
    "cat": "National Gallery of Canada"
   },
   {
+   "id": "Q1134446",
+   "name": "Reindeer Lake",
+   "sl": 33,
+   "file": "Canada.A2002236.1810.721.250m NASA.jpg",
+   "lat": 57.25,
+   "lon": -102.2503,
+   "kind": "natural",
+   "types": [
+    "glacial lake",
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Reindeer"
+  },
+  {
    "id": "Q1126258",
    "name": "Stanley Park",
    "sl": 33,
@@ -1062,23 +1079,6 @@
    "cat": "Lake Agassiz"
   },
   {
-   "id": "Q1134446",
-   "name": "Reindeer Lake",
-   "sl": 32,
-   "file": "Canada.A2002236.1810.721.250m NASA.jpg",
-   "lat": 57.25,
-   "lon": -102.2503,
-   "kind": "natural",
-   "types": [
-    "glacial lake",
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Reindeer"
-  },
-  {
    "id": "Q41507",
    "name": "Green Mountains",
    "sl": 31,
@@ -1106,13 +1106,12 @@
    "lon": -116.2281,
    "kind": "natural",
    "types": [
-    "glacial lake",
-    "lagoon"
+    "glacial lake"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Lake Louise"
+   "cat": "Lake Louise (Alberta)"
   },
   {
    "id": "Q794552",
@@ -1186,6 +1185,24 @@
    "cat": "Canadian Tire Centre"
   },
   {
+   "id": "Q269588",
+   "name": "Edmonton International Airport",
+   "sl": 30,
+   "file": "Airport expansion.jpg",
+   "lat": 53.31,
+   "lon": -113.5794,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Edmonton International Airport"
+  },
+  {
    "id": "Q1052475",
    "name": "First Canadian Place",
    "sl": 30,
@@ -1255,22 +1272,21 @@
    "cat": "Art Gallery of Ontario"
   },
   {
-   "id": "Q269588",
-   "name": "Edmonton International Airport",
+   "id": "Q200590",
+   "name": "Ivvavik National Park",
    "sl": 29,
-   "file": "Airport expansion.jpg",
-   "lat": 53.31,
-   "lon": -113.5794,
-   "kind": "built",
+   "file": "Sheep Slot Rapids, Firth River, Ivvavik National Park, YT.jpg",
+   "lat": 69.5197,
+   "lon": -139.525,
+   "kind": "natural",
    "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
+    "national park",
+    "national park of Canada"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Edmonton International Airport"
+   "cat": "Ivvavik National Park"
   },
   {
    "id": "Q1319833",
@@ -1307,6 +1323,22 @@
    "cat": "Welland Canal"
   },
   {
+   "id": "Q807788",
+   "name": "Barbeau Peak",
+   "sl": 28,
+   "file": "Mount Barbeau.jpg",
+   "lat": 81.9147,
+   "lon": -75.0092,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Barbeau Peak"
+  },
+  {
    "id": "Q1024939",
    "name": "Cabot Strait",
    "sl": 28,
@@ -1324,73 +1356,40 @@
    "cat": "Cabot Strait"
   },
   {
-   "id": "Q366985",
-   "name": "Lake Simcoe",
+   "id": "Q862285",
+   "name": "Gwaii Haanas National Park Reserve and Haida Heritage Site",
    "sl": 28,
-   "file": "Sibbald Point Provincial Park - a view to Lake Simcoe (2).jpg",
-   "lat": 44.4367,
-   "lon": -79.3392,
+   "file": "Windy Bay forest.jpg",
+   "lat": 52.3892,
+   "lon": -131.471,
    "kind": "natural",
    "types": [
-    "lake"
+    "heritage site",
+    "national park",
+    "national park of Canada"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Lake Simcoe"
+   "cat": "Gwaii Haanas National Park Reserve"
   },
   {
-   "id": "Q1166029",
-   "name": "Lomonosov Ridge",
+   "id": "Q1345785",
+   "name": "Halifax Stanfield International Airport",
    "sl": 28,
-   "file": "Arctic Ocean bathymetric features.png",
-   "lat": 75,
-   "lon": 175,
-   "kind": "natural",
+   "file": "Halifax Airport.jpg",
+   "lat": 44.8797,
+   "lon": -63.5103,
+   "kind": "built",
    "types": [
-    "mountain range",
-    "undersea ridge"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "DK",
-    "RU"
-   ],
-   "cat": ""
-  },
-  {
-   "id": "Q756106",
-   "name": "Manicouagan Reservoir",
-   "sl": 28,
-   "file": "Manicouagan Panorama.jpg",
-   "lat": 51.1272,
-   "lon": -68.7472,
-   "kind": "both",
-   "types": [
-    "reservoir",
-    "volcanic crater lake"
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Manicouagan Reservoir"
-  },
-  {
-   "id": "Q1362681",
-   "name": "Peyto Lake",
-   "sl": 28,
-   "file": "Panorama of Peyto Lake, Banff National Park, Alberta, Canada.jpg",
-   "lat": 51.725,
-   "lon": -116.5222,
-   "kind": "natural",
-   "types": [
-    "glacial lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Peyto Lake"
+   "cat": "Halifax International Airport"
   }
  ]
 }

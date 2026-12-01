@@ -4,7 +4,7 @@
   {
    "id": "Q125888",
    "name": "Lake Albert",
-   "sl": 88,
+   "sl": 89,
    "file": "Lac Albert 2.jpg",
    "lat": 1.6833,
    "lon": 30.9167,
@@ -23,7 +23,7 @@
    "id": "Q125912",
    "name": "Lake Kivu",
    "sl": 82,
-   "file": "LakeKivu satellite.jpg",
+   "file": "Rwanda Scenic View.jpg",
    "lat": -1.8531,
    "lon": 29.1353,
    "kind": "natural",
@@ -41,7 +41,7 @@
   {
    "id": "Q223589",
    "name": "Virunga National Park",
-   "sl": 78,
+   "sl": 79,
    "file": "Virunga 01.jpg",
    "lat": -0.5,
    "lon": 29.5,
@@ -109,7 +109,7 @@
   {
    "id": "Q308893",
    "name": "Garamba National Park",
-   "sl": 59,
+   "sl": 60,
    "file": "Elephants in garamba national park.jpg",
    "lat": 4,
    "lon": 29.25,
@@ -121,6 +121,23 @@
    "partOf": null,
    "also": [],
    "cat": "Garamba National Park"
+  },
+  {
+   "id": "Q214696",
+   "name": "Mount Nyiragongo",
+   "sl": 58,
+   "file": "Lava Lake Nyiragongo 2.jpg",
+   "lat": -1.5167,
+   "lon": 29.25,
+   "kind": "natural",
+   "types": [
+    "stratovolcano",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nyiragongo"
   },
   {
    "id": "Q328488",
@@ -138,23 +155,6 @@
    "partOf": null,
    "also": [],
    "cat": "Salonga National Park"
-  },
-  {
-   "id": "Q214696",
-   "name": "Mount Nyiragongo",
-   "sl": 57,
-   "file": "Lava Lake Nyiragongo 2.jpg",
-   "lat": -1.5167,
-   "lon": 29.25,
-   "kind": "natural",
-   "types": [
-    "stratovolcano",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Nyiragongo"
   },
   {
    "id": "Q457324",
@@ -192,14 +192,13 @@
   {
    "id": "Q695846",
    "name": "Nyamuragira",
-   "sl": 44,
+   "sl": 45,
    "file": "Nyamulagira volcano (20439939664).jpg",
    "lat": -1.4083,
    "lon": 29.2,
    "kind": "natural",
    "types": [
-    "shield volcano",
-    "volcano"
+    "shield volcano"
    ],
    "whs": false,
    "partOf": null,
@@ -278,7 +277,7 @@
   {
    "id": "Q645492",
    "name": "N'Djili International Airport",
-   "sl": 30,
+   "sl": 33,
    "file": "KIH01.jpg",
    "lat": -4.3872,
    "lon": 15.4422,
@@ -292,6 +291,22 @@
    "partOf": null,
    "also": [],
    "cat": "N'djili Airport"
+  },
+  {
+   "id": "Q19524",
+   "name": "Inga Dams",
+   "sl": 29,
+   "file": "Inga04.jpg",
+   "lat": -5.5166,
+   "lon": 13.6209,
+   "kind": "built",
+   "types": [
+    "hydroelectric complex"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Inga Dams"
   },
   {
    "id": "Q511779",
@@ -316,7 +331,7 @@
   {
    "id": "Q738866",
    "name": "Lubumbashi International Airport",
-   "sl": 26,
+   "sl": 27,
    "file": "Lubumbashi International Airport.png",
    "lat": -11.5913,
    "lon": 27.531,
@@ -329,6 +344,23 @@
    "partOf": null,
    "also": [],
    "cat": "Lubumbashi International Airport"
+  },
+  {
+   "id": "Q2564541",
+   "name": "Goma International Airport",
+   "sl": 25,
+   "file": "Aérogare et Parking de l'Aéroport de Goma.jpg",
+   "lat": -1.6706,
+   "lon": 29.2383,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Goma Airport"
   },
   {
    "id": "Q1051621",
@@ -345,23 +377,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Upemba"
-  },
-  {
-   "id": "Q2564541",
-   "name": "Goma International Airport",
-   "sl": 23,
-   "file": "Aérogare et Parking de l'Aéroport de Goma.jpg",
-   "lat": -1.6706,
-   "lon": 29.2383,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Goma Airport"
   },
   {
    "id": "Q804039",
@@ -534,6 +549,22 @@
    "cat": "Lake Kisale"
   },
   {
+   "id": "Q263406",
+   "name": "Upemba National Park",
+   "sl": 18,
+   "file": "Lake Upemba STS057-104-62.jpg",
+   "lat": -9.0167,
+   "lon": 26.5833,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q477594",
    "name": "Lofoi Falls",
    "sl": 17,
@@ -550,28 +581,12 @@
    "cat": "Lofoi Falls"
   },
   {
-   "id": "Q263406",
-   "name": "Upemba National Park",
-   "sl": 17,
-   "file": "Lake Upemba STS057-104-62.jpg",
-   "lat": -9.0167,
-   "lon": 26.5833,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q3206848",
    "name": "Bunia Airport",
    "sl": 16,
    "file": "Bunia Airport, 2008 (cropped).jpg",
-   "lat": 1.5658,
-   "lon": 30.2208,
+   "lat": 1.5667,
+   "lon": 30.2167,
    "kind": "built",
    "types": [
     "airport",

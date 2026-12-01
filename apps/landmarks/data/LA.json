@@ -2,9 +2,29 @@
  "country": "LA",
  "items": [
   {
+   "id": "Q23513",
+   "name": "Phong Nha – Ke Bang National Park",
+   "sl": 126,
+   "file": "Phongnhatourism.jpg",
+   "lat": 17.5333,
+   "lon": 106.15,
+   "kind": "natural",
+   "types": [
+    "biosphere reserve",
+    "national park",
+    "national park of Vietnam"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [
+    "VN"
+   ],
+   "cat": "Phong Nha-Ke Bang National Park"
+  },
+  {
    "id": "Q870258",
    "name": "Plain of Jars",
-   "sl": 47,
+   "sl": 48,
    "file": "20171115 Plain of Jars Laos 2540 DxO.jpg",
    "lat": 19.4311,
    "lon": 103.1525,
@@ -23,7 +43,7 @@
   {
    "id": "Q579860",
    "name": "Vat Phou",
-   "sl": 45,
+   "sl": 47,
    "file": "Main path lined with stone pillars to the ruined Khmer Hindu temple of Wat Phou, Champasak, Laos.jpg",
    "lat": 14.8489,
    "lon": 105.8157,
@@ -59,7 +79,7 @@
   {
    "id": "Q38161",
    "name": "Khone Phapheng Falls",
-   "sl": 39,
+   "sl": 40,
    "file": "Khone Phapheng Falls - 1.jpg",
    "lat": 13.9597,
    "lon": 105.9867,
@@ -143,6 +163,22 @@
    "cat": "Bolaven Plateau"
   },
   {
+   "id": "Q2584261",
+   "name": "Kuang Si Falls",
+   "sl": 26,
+   "file": "Kuang Si Falls and a turquoise water pool in Luang Prabang province Laos.jpg",
+   "lat": 19.7492,
+   "lon": 101.9917,
+   "kind": "natural",
+   "types": [
+    "waterfall"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kuang Si Falls"
+  },
+  {
    "id": "Q1432294",
    "name": "Pakse International Airport",
    "sl": 26,
@@ -158,22 +194,6 @@
    "partOf": null,
    "also": [],
    "cat": "Pakse International Airport"
-  },
-  {
-   "id": "Q2584261",
-   "name": "Kuang Si Falls",
-   "sl": 25,
-   "file": "Kuang Si Falls and a turquoise water pool in Luang Prabang province Laos.jpg",
-   "lat": 19.7492,
-   "lon": 101.9917,
-   "kind": "natural",
-   "types": [
-    "waterfall"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kuang Si Falls"
   },
   {
    "id": "Q1442518",
@@ -194,7 +214,7 @@
   {
    "id": "Q655853",
    "name": "Buddha Park",
-   "sl": 22,
+   "sl": 23,
    "file": "Buddha Park.jpg",
    "lat": 17.9123,
    "lon": 102.7651,
@@ -210,7 +230,7 @@
   {
    "id": "Q2671118",
    "name": "Wat Xieng Thong",
-   "sl": 20,
+   "sl": 21,
    "file": "Temple Wat Xieng Thong - Luang Prabang - Laos.jpg",
    "lat": 19.8975,
    "lon": 102.1431,
@@ -290,7 +310,7 @@
    "lon": 102.6079,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "sports venue"
    ],
    "whs": false,
@@ -368,6 +388,39 @@
    "cat": "Lao National Museum"
   },
   {
+   "id": "Q3361219",
+   "name": "Royal Palace, Luang Prabang",
+   "sl": 14,
+   "file": "Haw Kham palace (August 2009).jpg",
+   "lat": 19.8921,
+   "lon": 102.1356,
+   "kind": "built",
+   "types": [
+    "royal palace"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Haw Kham"
+  },
+  {
+   "id": "Q27922296",
+   "name": "Tam Pa Ling Cave",
+   "sl": 14,
+   "file": "Tam Pa Ling cave south entrance.jpg",
+   "lat": 20.2086,
+   "lon": 103.4097,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "cave"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tam Pa Ling Cave"
+  },
+  {
    "id": "Q1441659",
    "name": "Wat Si Muang",
    "sl": 14,
@@ -398,39 +451,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q3361219",
-   "name": "Royal Palace, Luang Prabang",
-   "sl": 13,
-   "file": "Haw Kham palace (August 2009).jpg",
-   "lat": 19.8921,
-   "lon": 102.1356,
-   "kind": "built",
-   "types": [
-    "royal palace"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Haw Kham"
-  },
-  {
-   "id": "Q27922296",
-   "name": "Tam Pa Ling Cave",
-   "sl": 13,
-   "file": "Tam Pa Ling cave south entrance.jpg",
-   "lat": 20.2086,
-   "lon": 103.4097,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "cave"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tam Pa Ling Cave"
   },
   {
    "id": "Q4204392",
@@ -479,9 +499,7 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [
-    "VN"
-   ],
+   "also": [],
    "cat": "Pak Ou Caves"
   },
   {
@@ -566,6 +584,22 @@
    "cat": "Wat Ong Teu, Vientiane"
   },
   {
+   "id": "Q7972957",
+   "name": "Wat Sen",
+   "sl": 10,
+   "file": "Luang Prabang-Wat Sene-02-Buddha-gje.jpg",
+   "lat": 19.8956,
+   "lon": 102.142,
+   "kind": "built",
+   "types": [
+    "Buddhist temple"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wat Sene"
+  },
+  {
    "id": "Q125120548",
    "name": "Bokeo International Airport",
    "sl": 9,
@@ -616,6 +650,22 @@
    "cat": "Mount Phou Si"
   },
   {
+   "id": "Q2091650",
+   "name": "Viengxay caves",
+   "sl": 9,
+   "file": "Grotte de spectacle.JPG",
+   "lat": 20.4,
+   "lon": 104.23,
+   "kind": "both",
+   "types": [
+    "show cave"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q17606819",
    "name": "Vientiane Jamia Mosque",
    "sl": 9,
@@ -630,22 +680,6 @@
    "partOf": null,
    "also": [],
    "cat": "Vientiane Jamia Mosque"
-  },
-  {
-   "id": "Q7972957",
-   "name": "Wat Sen",
-   "sl": 9,
-   "file": "Luang Prabang-Wat Sene-02-Buddha-gje.jpg",
-   "lat": 19.8956,
-   "lon": 102.142,
-   "kind": "built",
-   "types": [
-    "Buddhist temple"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Wat Sene"
   },
   {
    "id": "Q6695002",
@@ -713,20 +747,20 @@
    "cat": "Kong Lor Caves"
   },
   {
-   "id": "Q2091650",
-   "name": "Viengxay caves",
+   "id": "Q4466863",
+   "name": "That Dam",
    "sl": 8,
-   "file": "Grotte de spectacle.JPG",
-   "lat": 20.4,
-   "lon": 104.23,
-   "kind": "both",
+   "file": "Vientiane - That Dam - 0001.jpg",
+   "lat": 17.966,
+   "lon": 102.611,
+   "kind": "built",
    "types": [
-    "show cave"
+    "stupa"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": ""
+   "cat": "That Dam"
   }
  ]
 }

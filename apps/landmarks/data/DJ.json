@@ -58,7 +58,7 @@
   {
    "id": "Q620706",
    "name": "Djibouti-Ambouli International Airport",
-   "sl": 30,
+   "sl": 32,
    "file": "Djibouti airport.jpg",
    "lat": 11.5473,
    "lon": 43.1593,
@@ -126,7 +126,7 @@
   {
    "id": "Q7231129",
    "name": "Port of Djibouti",
-   "sl": 14,
+   "sl": 15,
    "file": "Djibouti Port.JPG",
    "lat": 11.6053,
    "lon": 43.1392,
@@ -188,6 +188,22 @@
    "cat": "Chinese People's Liberation Army Support Base in Djibouti"
   },
   {
+   "id": "Q10856947",
+   "name": "Hamoudi Mosque",
+   "sl": 12,
+   "file": "Hamoudi Mosque (210510633).jpeg",
+   "lat": 11.5911,
+   "lon": 43.1458,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Hamoudi Mosque"
+  },
+  {
    "id": "Q3285402",
    "name": "Manda-Inakir",
    "sl": 12,
@@ -205,6 +221,22 @@
     "ET"
    ],
    "cat": ""
+  },
+  {
+   "id": "Q3064296",
+   "name": "Stade du Ville",
+   "sl": 12,
+   "file": "El Hadj Hassan Gouled Aptidon Stadium.jpg",
+   "lat": 11.5741,
+   "lon": 43.1319,
+   "kind": "built",
+   "types": [
+    "association football venue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "El Hadj Hassan Gouled Aptidon Stadium"
   },
   {
    "id": "Q105477513",
@@ -239,22 +271,6 @@
    "cat": "Camp Lemonnier"
   },
   {
-   "id": "Q10856947",
-   "name": "Hamoudi Mosque",
-   "sl": 11,
-   "file": "Djibouti mosque.JPG",
-   "lat": 11.5924,
-   "lon": 43.1461,
-   "kind": "built",
-   "types": [
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Hamoudi Mosque"
-  },
-  {
    "id": "Q26258414",
    "name": "Salman Mosque",
    "sl": 10,
@@ -269,22 +285,6 @@
    "partOf": null,
    "also": [],
    "cat": "Salman Mosque"
-  },
-  {
-   "id": "Q3064296",
-   "name": "Stade du Ville",
-   "sl": 10,
-   "file": "El Hadj Hassan Gouled Aptidon Stadium.jpg",
-   "lat": 11.5741,
-   "lon": 43.1319,
-   "kind": "built",
-   "types": [
-    "association football venue"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q11824610",

@@ -27,8 +27,7 @@
    "lon": -56.159,
    "kind": "built",
    "types": [
-    "association football venue",
-    "stadium"
+    "association football venue"
    ],
    "whs": false,
    "partOf": null,
@@ -74,7 +73,7 @@
    "id": "Q741103",
    "name": "Pocitos Stadium",
    "sl": 31,
-   "file": "EsquinaEstadio Pocitos.JPG",
+   "file": "Estadio pocitos partido futbol 1921.jpg",
    "lat": -34.9051,
    "lon": -56.1562,
    "kind": "built",
@@ -472,6 +471,22 @@
    "cat": "Estadio Belvedere"
   },
   {
+   "id": "Q1056077",
+   "name": "Cerro de las Ánimas",
+   "sl": 13,
+   "file": "CerroDeLasAnimas.JPG",
+   "lat": -34.752,
+   "lon": -55.3196,
+   "kind": "natural",
+   "types": [
+    "hill"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q1431059",
    "name": "Cerro Largo International Airport",
    "sl": 13,
@@ -570,7 +585,7 @@
   },
   {
    "id": "Q2298630",
-   "name": "Telecommunications Tower",
+   "name": "Torre de las Comunicaciones",
    "sl": 13,
    "file": "Buildings in Montevideo,Uruguay.jpg",
    "lat": -34.8919,
@@ -585,12 +600,12 @@
    "cat": "Torre de las Comunicaciones"
   },
   {
-   "id": "Q1056077",
-   "name": "Cerro de las Ánimas",
+   "id": "Q1055907",
+   "name": "Cerro Pan de Azúcar",
    "sl": 12,
-   "file": "CerroDeLasAnimas.JPG",
-   "lat": -34.752,
-   "lon": -55.3196,
+   "file": "Cerro Pan de Azúcar (Maldonado).jpg",
+   "lat": -34.8092,
+   "lon": -55.2586,
    "kind": "natural",
    "types": [
     "hill"
@@ -598,7 +613,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": ""
+   "cat": "Cerro Pan de Azúcar"
   },
   {
    "id": "Q32255",
@@ -668,7 +683,7 @@
    "id": "Q1851746",
    "name": "Plaza de Cagancha",
    "sl": 12,
-   "file": "Estatua Plaza Cagancha Montevideo.jpg",
+   "file": "At Montevideo 2023 346.jpg",
    "lat": -34.9057,
    "lon": -56.1915,
    "kind": "built",
@@ -731,22 +746,6 @@
    "cat": "Catedral de Salto"
   },
   {
-   "id": "Q1055907",
-   "name": "Cerro Pan de Azúcar",
-   "sl": 11,
-   "file": "Cerro Pan de Azúcar 01.jpg",
-   "lat": -34.8092,
-   "lon": -55.2586,
-   "kind": "natural",
-   "types": [
-    "hill"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cerro Pan de Azúcar"
-  },
-  {
    "id": "Q1369079",
    "name": "Estadio Atilio Paiva Olivera",
    "sl": 11,
@@ -766,7 +765,7 @@
    "id": "Q1369351",
    "name": "Estadio Luis Tróccoli",
    "sl": 11,
-   "file": "Inauguración Tróccoli - 22 DE AGOSTO DE 1964 - Cerro 5 River Arg 2.jpg",
+   "file": "Iluminacion del mural del estadio Luis Troccoli en el Cerro dsc1425.jpg",
    "lat": -34.8675,
    "lon": -56.2519,
    "kind": "built",
@@ -847,14 +846,13 @@
    "id": "Q1726492",
    "name": "Obelisk of Montevideo",
    "sl": 11,
-   "file": "Obelisco a los constituyentes.jpg",
+   "file": "\" Obelisco a los Constituyentes de 1830 \".jpg",
    "lat": -34.8974,
    "lon": -56.1644,
    "kind": "built",
    "types": [
     "cultural property",
-    "obelisk",
-    "sculpture"
+    "obelisk"
    ],
    "whs": false,
    "partOf": null,
@@ -897,20 +895,19 @@
   },
   {
    "id": "Q5758511",
-   "name": "Cathedral of Canelones",
+   "name": "Cathedral of Our Lady of Guadalupe",
    "sl": 10,
    "file": "Catedral \"Nuestra Señora de Guadalupe\" en Julio de 2021.jpg",
    "lat": -34.5249,
    "lon": -56.2821,
    "kind": "built",
    "types": [
-    "cathedral",
-    "religious building"
+    "cathedral"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Roman Catholic Diocese of Canelones"
+   "cat": "Catedral de Canelones"
   },
   {
    "id": "Q3291440",
@@ -950,7 +947,7 @@
    "id": "Q1055949",
    "name": "Cerro San Antonio",
    "sl": 10,
-   "file": "Cerro San Antonio.jpg",
+   "file": "Puerto de Piriápolis - panoramio (19).jpg",
    "lat": -34.8783,
    "lon": -55.2739,
    "kind": "both",
@@ -965,7 +962,7 @@
   },
   {
    "id": "Q1369153",
-   "name": "Estadio José Pedro Damiani",
+   "name": "José Pedro Damiani Stadium",
    "sl": 10,
    "file": "Las acacias peñarol.jpg",
    "lat": -34.8417,
@@ -1020,10 +1017,10 @@
    "lon": -53.3781,
    "kind": "built",
    "types": [
+    "cultural property",
     "international bridge",
     "railway bridge",
-    "road bridge",
-    "road-rail bridge"
+    "road bridge"
    ],
    "whs": false,
    "partOf": null,
@@ -1083,6 +1080,24 @@
    "cat": "Roman Catholic Diocese of San José de Mayo"
   },
   {
+   "id": "Q190492",
+   "name": "Central Cemetery",
+   "sl": 9,
+   "file": "Rotonda, Cementerio Central 01.jpg",
+   "lat": -34.9125,
+   "lon": -56.1872,
+   "kind": "built",
+   "types": [
+    "built structure",
+    "cemetery",
+    "cultural property"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cementerio Central, Montevideo"
+  },
+  {
    "id": "Q1632358",
    "name": "Constitution Square",
    "sl": 9,
@@ -1123,6 +1138,7 @@
    "lon": -56.16,
    "kind": "built",
    "types": [
+    "cultural property",
     "lighthouse"
    ],
    "whs": false,
@@ -1215,7 +1231,7 @@
    "id": "Q1055691",
    "name": "Cerro Artigas",
    "sl": 8,
-   "file": "Cerro de Artigas, Minas, Lavalleja.JPG",
+   "file": "Monumento a Artigas (Cerro Ventura) Minas,Lavalleja.JPG",
    "lat": -34.3751,
    "lon": -55.2164,
    "kind": "natural",
@@ -1226,6 +1242,22 @@
    "partOf": null,
    "also": [],
    "cat": "Cerro Artigas, Lavalleja"
+  },
+  {
+   "id": "Q1056135",
+   "name": "Cerro del Toro",
+   "sl": 8,
+   "file": "Cerro del Toro 02.jpg",
+   "lat": -34.8635,
+   "lon": -55.2525,
+   "kind": "natural",
+   "types": [
+    "hill"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cerro del Toro, Piriápolis"
   },
   {
    "id": "Q5472521",
@@ -1281,7 +1313,7 @@
    "id": "Q5124182",
    "name": "Gateway of the Citadel",
    "sl": 8,
-   "file": "Puerta ciudadela.JPG",
+   "file": "At Montevideo 2023 480.jpg",
    "lat": -34.9065,
    "lon": -56.2008,
    "kind": "built",
@@ -1293,38 +1325,6 @@
    "partOf": null,
    "also": [],
    "cat": "Ciudadela de Montevideo"
-  },
-  {
-   "id": "Q1322203",
-   "name": "Hipodromo Nacional de Maroñas",
-   "sl": 8,
-   "file": "Hipodromo Nacional.jpg",
-   "lat": -34.8395,
-   "lon": -56.1423,
-   "kind": "built",
-   "types": [
-    "horse racing venue"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Hipódromo Nacional de Maroñas"
-  },
-  {
-   "id": "Q5969233",
-   "name": "Laguna de Rocha",
-   "sl": 8,
-   "file": "Laguna de Rocha, Rocha, Uruguay, snap.jpg",
-   "lat": -34.6232,
-   "lon": -54.2895,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Laguna de Rocha, Uruguay"
   }
  ]
 }

@@ -202,7 +202,7 @@
   {
    "id": "Q204658",
    "name": "Aletsch Glacier",
-   "sl": 53,
+   "sl": 54,
    "file": "Glacier d'Aletsch - 2021.jpg",
    "lat": 46.4422,
    "lon": 8.0772,
@@ -237,7 +237,7 @@
   {
    "id": "Q3403",
    "name": "Dufourspitze",
-   "sl": 50,
+   "sl": 51,
    "file": "MonteRosaWestseite gesehenVomGornergrat.JPG",
    "lat": 45.9369,
    "lon": 7.8668,
@@ -252,6 +252,22 @@
    "partOf": null,
    "also": [],
    "cat": "Dufourspitze"
+  },
+  {
+   "id": "Q25233",
+   "name": "Gotthard Pass",
+   "sl": 51,
+   "file": "Gotthardhospiz 2011.JPG",
+   "lat": 46.5592,
+   "lon": 8.5617,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gotthard pass"
   },
   {
    "id": "Q22883",
@@ -386,6 +402,41 @@
    "cat": "Wankdorf Stadium"
   },
   {
+   "id": "Q155699",
+   "name": "Abbey of Saint Gall",
+   "sl": 45,
+   "file": "StGallen asv2022-10 Fürstabtei img1.jpg",
+   "lat": 47.4231,
+   "lon": 9.3772,
+   "kind": "built",
+   "types": [
+    "benedictine abbey"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Fürstabtei St. Gallen"
+  },
+  {
+   "id": "Q623424",
+   "name": "Great St Bernard Pass",
+   "sl": 45,
+   "file": "GreatStBernardPassAugust232023 03.jpg",
+   "lat": 45.8691,
+   "lon": 7.1704,
+   "kind": "natural",
+   "types": [
+    "border crossing",
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "IT"
+   ],
+   "cat": "Great St Bernard Pass"
+  },
+  {
    "id": "Q14429",
    "name": "Lake Biel",
    "sl": 45,
@@ -417,22 +468,6 @@
    "partOf": null,
    "also": [],
    "cat": "Pilatus"
-  },
-  {
-   "id": "Q155699",
-   "name": "Abbey of Saint Gall",
-   "sl": 44,
-   "file": "StGallen asv2022-10 Fürstabtei img1.jpg",
-   "lat": 47.4231,
-   "lon": 9.3772,
-   "kind": "built",
-   "types": [
-    "benedictine abbey"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Fürstabtei St. Gallen"
   },
   {
    "id": "Q15117",
@@ -554,6 +589,22 @@
    "cat": "Piz Bernina"
   },
   {
+   "id": "Q619845",
+   "name": "Bern Airport",
+   "sl": 41,
+   "file": "Bern Airport Overview.jpg",
+   "lat": 46.9122,
+   "lon": 7.4994,
+   "kind": "built",
+   "types": [
+    "airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bern-Belp Airport"
+  },
+  {
    "id": "Q14448",
    "name": "Lake Murten",
    "sl": 41,
@@ -571,20 +622,21 @@
    "cat": "Lake Murten"
   },
   {
-   "id": "Q619845",
-   "name": "Bern Airport",
-   "sl": 40,
-   "file": "Bern Airport Overview.jpg",
-   "lat": 46.9122,
-   "lon": 7.4994,
-   "kind": "built",
+   "id": "Q83397",
+   "name": "Swiss National Park",
+   "sl": 41,
+   "file": "Swiss National Park 045.JPG",
+   "lat": 46.7,
+   "lon": 10.095,
+   "kind": "natural",
    "types": [
-    "airport"
+    "national park",
+    "protected area"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Bern-Belp Airport"
+   "cat": "Swiss National Park"
   },
   {
    "id": "Q327221",
@@ -620,6 +672,22 @@
    "cat": "Lake Zug"
   },
   {
+   "id": "Q471166",
+   "name": "Simplon Pass",
+   "sl": 40,
+   "file": "Sempione.jpg",
+   "lat": 46.2502,
+   "lon": 8.0317,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Simplonpass"
+  },
+  {
    "id": "Q215295",
    "name": "Stade de Genève",
    "sl": 40,
@@ -634,23 +702,6 @@
    "partOf": null,
    "also": [],
    "cat": "Stade de Genève"
-  },
-  {
-   "id": "Q83397",
-   "name": "Swiss National Park",
-   "sl": 40,
-   "file": "Swiss National Park 045.JPG",
-   "lat": 46.7,
-   "lon": 10.095,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "protected area"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Swiss National Park"
   },
   {
    "id": "Q15122",
@@ -704,6 +755,22 @@
    "cat": "Jet d'eau de Genève"
   },
   {
+   "id": "Q594846",
+   "name": "Palace of Nations",
+   "sl": 37,
+   "file": "Genève, Palais des Nations.tif",
+   "lat": 46.2266,
+   "lon": 6.1405,
+   "kind": "built",
+   "types": [
+    "building of public administration"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Palace of Nations"
+  },
+  {
    "id": "Q183395",
    "name": "Reichenbach Falls",
    "sl": 37,
@@ -720,6 +787,22 @@
    "cat": "Reichenbach Falls"
   },
   {
+   "id": "Q757067",
+   "name": "Saint John Abbey",
+   "sl": 37,
+   "file": "Benediktinerkloster St. Johann.JPG",
+   "lat": 46.6292,
+   "lon": 10.4478,
+   "kind": "built",
+   "types": [
+    "benedictine nunnery"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Monastery of Saint John in Müstair"
+  },
+  {
    "id": "Q15293",
    "name": "Aletschhorn",
    "sl": 36,
@@ -734,6 +817,24 @@
    "partOf": null,
    "also": [],
    "cat": "Aletschhorn"
+  },
+  {
+   "id": "Q665000",
+   "name": "Grauspitz",
+   "sl": 36,
+   "file": "Grauspitzen.JPG",
+   "lat": 47.0527,
+   "lon": 9.5813,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "LI"
+   ],
+   "cat": "Grauspitz"
   },
   {
    "id": "Q1274",
@@ -772,54 +873,21 @@
    "cat": "Musée Olympique, Lausanne"
   },
   {
-   "id": "Q594846",
-   "name": "Palace of Nations",
-   "sl": 36,
-   "file": "La delegación ecuatoriana se reúne previo a la presentación del EPU (7244555176).jpg",
-   "lat": 46.2266,
-   "lon": 6.1405,
-   "kind": "built",
-   "types": [
-    "building of public administration"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Palace of Nations"
-  },
-  {
-   "id": "Q757067",
-   "name": "Saint John Abbey",
-   "sl": 36,
-   "file": "Benediktinerkloster St. Johann.JPG",
-   "lat": 46.6292,
-   "lon": 10.4478,
-   "kind": "built",
-   "types": [
-    "benedictine nunnery"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Monastery of Saint John in Müstair"
-  },
-  {
-   "id": "Q665000",
-   "name": "Grauspitz",
+   "id": "Q204774",
+   "name": "Bernina Pass",
    "sl": 35,
-   "file": "Grauspitzen.JPG",
-   "lat": 47.0527,
-   "lon": 9.5813,
+   "file": "CH bernina pass1.jpg",
+   "lat": 46.4108,
+   "lon": 10.0275,
    "kind": "natural",
    "types": [
-    "mountain"
+    "mountain pass",
+    "rail mountain pass"
    ],
    "whs": false,
    "partOf": null,
-   "also": [
-    "LI"
-   ],
-   "cat": "Grauspitz"
+   "also": [],
+   "cat": "Berninapass"
   },
   {
    "id": "Q14444",
@@ -839,6 +907,22 @@
    "cat": "Walensee"
   },
   {
+   "id": "Q664978",
+   "name": "Maloja Pass",
+   "sl": 34,
+   "file": "Maloja01.jpg",
+   "lat": 46.4,
+   "lon": 9.6958,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Malojapass"
+  },
+  {
    "id": "Q659044",
    "name": "Rhone Glacier",
    "sl": 34,
@@ -854,6 +938,22 @@
    "partOf": null,
    "also": [],
    "cat": "Rhône Glacier"
+  },
+  {
+   "id": "Q629324",
+   "name": "San Bernardino Pass",
+   "sl": 34,
+   "file": "20260905 100237 HDR.jpg",
+   "lat": 46.4971,
+   "lon": 9.1711,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "San Bernardino Pass"
   },
   {
    "id": "Q16540",
@@ -872,6 +972,25 @@
     "IT"
    ],
    "cat": "Breithorn"
+  },
+  {
+   "id": "Q25225",
+   "name": "Chapel Bridge",
+   "sl": 33,
+   "file": "Luzern asv2022-10 Kapellbrücke img3.jpg",
+   "lat": 47.0516,
+   "lon": 8.3075,
+   "kind": "built",
+   "types": [
+    "architectural landmark",
+    "covered bridge",
+    "footbridge",
+    "wooden bridge"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kapellbrücke"
   },
   {
    "id": "Q661389",
@@ -962,7 +1081,7 @@
    "id": "Q15289",
    "name": "Bietschhorn",
    "sl": 32,
-   "file": "Bietschhorn.jpg",
+   "file": "Aerial image of Bietschhorn (view from the south).jpg",
    "lat": 46.3916,
    "lon": 7.8508,
    "kind": "natural",
@@ -978,23 +1097,21 @@
    "cat": "Bietschhorn"
   },
   {
-   "id": "Q25225",
-   "name": "Chapel Bridge",
+   "id": "Q666628",
+   "name": "Furka Pass",
    "sl": 32,
-   "file": "Luzern asv2022-10 Kapellbrücke img3.jpg",
-   "lat": 47.0516,
-   "lon": 8.3075,
-   "kind": "built",
+   "file": "VS-64-07.jpg",
+   "lat": 46.5728,
+   "lon": 8.4167,
+   "kind": "natural",
    "types": [
-    "architectural landmark",
-    "covered bridge",
-    "footbridge",
-    "wooden bridge"
+    "mountain pass",
+    "rail mountain pass"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Kapellbrücke"
+   "cat": "Furkapass"
   },
   {
    "id": "Q15126",
@@ -1079,6 +1196,22 @@
    "cat": "Säntis"
   },
   {
+   "id": "Q605243",
+   "name": "Splügen Pass",
+   "sl": 31,
+   "file": "Splügenpass Nordseite.jpg",
+   "lat": 46.5055,
+   "lon": 9.3304,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Splügen Pass"
+  },
+  {
    "id": "Q30529",
    "name": "Weissmies",
    "sl": 31,
@@ -1109,6 +1242,40 @@
    "partOf": null,
    "also": [],
    "cat": "Dent Blanche"
+  },
+  {
+   "id": "Q312118",
+   "name": "Glarus thrust",
+   "sl": 30,
+   "file": "Picswiss GL-12-03.jpg",
+   "lat": 46.9167,
+   "lon": 9.25,
+   "kind": "natural",
+   "types": [
+    "alpine group",
+    "landform",
+    "thrust fault"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Glarner Hauptüberschiebung"
+  },
+  {
+   "id": "Q666668",
+   "name": "Grimsel Pass",
+   "sl": 30,
+   "file": "VS-65-06.jpg",
+   "lat": 46.5617,
+   "lon": 8.3453,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Grimselpass"
   },
   {
    "id": "Q684948",
@@ -1198,173 +1365,6 @@
     "IT"
    ],
    "cat": "Mont Dolent"
-  },
-  {
-   "id": "Q30455",
-   "name": "Rimpfischhorn",
-   "sl": 30,
-   "file": "Wallis Rimpfischhorn mg-k.jpg",
-   "lat": 46.0231,
-   "lon": 7.8839,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Rimpfischhorn"
-  },
-  {
-   "id": "Q30459",
-   "name": "Dent d'Hérens",
-   "sl": 29,
-   "file": "Aerial image of Dent d'Hérens (view from the northeast).jpg",
-   "lat": 45.9701,
-   "lon": 7.6051,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "IT"
-   ],
-   "cat": "Dent d'Hérens"
-  },
-  {
-   "id": "Q312118",
-   "name": "Glarus thrust",
-   "sl": 29,
-   "file": "Picswiss GL-12-03.jpg",
-   "lat": 46.9167,
-   "lon": 9.25,
-   "kind": "natural",
-   "types": [
-    "alpine group",
-    "landform",
-    "thrust fault"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Glarner Hauptüberschiebung"
-  },
-  {
-   "id": "Q30495",
-   "name": "Gross Fiescherhorn",
-   "sl": 29,
-   "file": ".00 0473 Fischerhörner (4049, 4.025 Meter) und Gletscher Ischmeer (Schweiz).jpg",
-   "lat": 46.5514,
-   "lon": 8.0611,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Grosses Fiescherhorn"
-  },
-  {
-   "id": "Q14515",
-   "name": "Lake Silvaplana",
-   "sl": 29,
-   "file": "Silvaplanersee1.jpg",
-   "lat": 46.45,
-   "lon": 9.7944,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Silvaplana"
-  },
-  {
-   "id": "Q15135",
-   "name": "Rheinwaldhorn",
-   "sl": 29,
-   "file": "Rheinwaldhorn0001.jpg",
-   "lat": 46.4936,
-   "lon": 9.04,
-   "kind": "natural",
-   "types": [
-    "main peak",
-    "mountain",
-    "three-thousander"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Rheinwaldhorn"
-  },
-  {
-   "id": "Q15291",
-   "name": "Rigi",
-   "sl": 29,
-   "file": "7020 - Meggen - Rainbow over Rigi.JPG",
-   "lat": 47.0568,
-   "lon": 8.4861,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Rigi"
-  },
-  {
-   "id": "Q676004",
-   "name": "Wankdorf Stadium",
-   "sl": 29,
-   "file": "Jack Metzger – Stadion Wankdorf 1959 (Com M08-0275-0002).jpg",
-   "lat": 46.9628,
-   "lon": 7.465,
-   "kind": "built",
-   "types": [
-    "association football venue",
-    "defunct sports venue"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Wankdorf Stadium (1925)"
-  },
-  {
-   "id": "Q30525",
-   "name": "Allalinhorn",
-   "sl": 28,
-   "file": "Allalinhorn0001.jpg",
-   "lat": 46.0461,
-   "lon": 7.8948,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Allalinhorn"
-  },
-  {
-   "id": "Q15130",
-   "name": "Alphubel",
-   "sl": 28,
-   "file": "Aerial image of Alphubel (view from the west).jpg",
-   "lat": 46.0629,
-   "lon": 7.8639,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Alphubel"
   }
  ]
 }

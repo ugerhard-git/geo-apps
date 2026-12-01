@@ -21,7 +21,7 @@
   {
    "id": "Q1062676",
    "name": "Las Américas International Airport",
-   "sl": 27,
+   "sl": 28,
    "file": "MDSD-TerminalA.JPG",
    "lat": 18.4297,
    "lon": -69.6689,
@@ -35,6 +35,24 @@
    "partOf": null,
    "also": [],
    "cat": "Las Américas International Airport"
+  },
+  {
+   "id": "Q1352042",
+   "name": "Punta Cana International Airport",
+   "sl": 28,
+   "file": "PuntaCanaInternationalAirport.JPG",
+   "lat": 18.5667,
+   "lon": -68.3519,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Punta Cana International Airport"
   },
   {
    "id": "Q783742",
@@ -51,24 +69,6 @@
    "partOf": null,
    "also": [],
    "cat": "Pico Duarte Nacional park"
-  },
-  {
-   "id": "Q1352042",
-   "name": "Punta Cana International Airport",
-   "sl": 27,
-   "file": "PuntaCanaInternationalAirport.JPG",
-   "lat": 18.5667,
-   "lon": -68.3519,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Punta Cana International Airport"
   },
   {
    "id": "Q2722327",
@@ -122,9 +122,26 @@
    "cat": "Gregorio Luperón International Airport"
   },
   {
+   "id": "Q737856",
+   "name": "La Romana International Airport",
+   "sl": 21,
+   "file": "La Romana Aeropuerto RD.jpg",
+   "lat": 18.4511,
+   "lon": -68.9117,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "La Romana International Airport"
+  },
+  {
    "id": "Q1431111",
    "name": "Cibao International Airport",
-   "sl": 19,
+   "sl": 20,
    "file": "B777 Continental Cibao.jpg",
    "lat": 19.4061,
    "lon": -70.6047,
@@ -140,26 +157,9 @@
    "cat": "Cibao International Airport"
   },
   {
-   "id": "Q737856",
-   "name": "La Romana International Airport",
-   "sl": 19,
-   "file": "La Romana Aeropuerto RD.jpg",
-   "lat": 18.4511,
-   "lon": -68.9117,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "La Romana International Airport"
-  },
-  {
    "id": "Q668772",
    "name": "Alcázar de Colón",
-   "sl": 18,
+   "sl": 19,
    "file": "Santo Domingo - Alcazar de Colon 02.JPG",
    "lat": 18.4775,
    "lon": -69.8827,
@@ -199,7 +199,7 @@
   {
    "id": "Q2983646",
    "name": "Columbus Lighthouse",
-   "sl": 16,
+   "sl": 17,
    "file": "Dominican Republic, Santo Domingo, Columbus Lighthouse.jpg",
    "lat": 18.4786,
    "lon": -69.8682,
@@ -215,7 +215,7 @@
   {
    "id": "Q3305377",
    "name": "Palacio Nacional",
-   "sl": 16,
+   "sl": 17,
    "file": "Santo Domingo National Palace.jpg",
    "lat": 18.4742,
    "lon": -69.8978,
@@ -247,6 +247,23 @@
    "cat": "Presidente Juan Bosch International Airport"
   },
   {
+   "id": "Q673433",
+   "name": "Arroyo Barril Airport",
+   "sl": 14,
+   "file": "Samaná Province, Dominican Republic - panoramio (11).jpg",
+   "lat": 19.1986,
+   "lon": -69.4297,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Arroyo Barril International Airport"
+  },
+  {
    "id": "Q770641",
    "name": "Estadio Olímpico Félix Sánchez",
    "sl": 14,
@@ -255,7 +272,7 @@
    "lon": -69.9187,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -278,23 +295,6 @@
    "partOf": null,
    "also": [],
    "cat": "Los Haitises National Park"
-  },
-  {
-   "id": "Q673433",
-   "name": "Arroyo Barril Airport",
-   "sl": 13,
-   "file": "Samaná Province, Dominican Republic - panoramio (11).jpg",
-   "lat": 19.1986,
-   "lon": -69.4297,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Arroyo Barril International Airport"
   },
   {
    "id": "Q1030428",
@@ -352,7 +352,7 @@
    "sl": 9,
    "file": "KingAirCBR.jpg",
    "lat": 17.9289,
-   "lon": -71.6444,
+   "lon": -71.6447,
    "kind": "built",
    "types": [
     "airport"
@@ -377,6 +377,23 @@
    "partOf": null,
    "also": [],
    "cat": "Casa de Campo (La Romana)"
+  },
+  {
+   "id": "Q2284502",
+   "name": "Moto Sierra de Neiba",
+   "sl": 9,
+   "file": "07-05-11LagoEnriquilloDR.jpg",
+   "lat": 18.6358,
+   "lon": -71.5219,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "mountain range"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q585251",
@@ -426,23 +443,6 @@
    "partOf": null,
    "also": [],
    "cat": "Monte Cristi National Park"
-  },
-  {
-   "id": "Q2284502",
-   "name": "Moto Sierra de Neiba",
-   "sl": 8,
-   "file": "07-05-11LagoEnriquilloDR.jpg",
-   "lat": 18.6358,
-   "lon": -71.5219,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "mountain range"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q1981524",

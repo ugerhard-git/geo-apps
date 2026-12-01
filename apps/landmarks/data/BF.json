@@ -26,6 +26,23 @@
    "cat": "W National Park"
   },
   {
+   "id": "Q773547",
+   "name": "Ouagadougou Airport",
+   "sl": 35,
+   "file": "Plane in Ouagadougou.jpg",
+   "lat": 12.3531,
+   "lon": -1.5122,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ouagadougou Airport"
+  },
+  {
    "id": "Q173837",
    "name": "Arli National Park",
    "sl": 33,
@@ -44,23 +61,6 @@
    },
    "also": [],
    "cat": "Arli National Park"
-  },
-  {
-   "id": "Q773547",
-   "name": "Ouagadougou Airport",
-   "sl": 33,
-   "file": "Plane in Ouagadougou.jpg",
-   "lat": 12.3531,
-   "lon": -1.5122,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ouagadougou Airport"
   },
   {
    "id": "Q116675",
@@ -100,6 +100,24 @@
    "cat": "W-Arly-Pendjari Complex"
   },
   {
+   "id": "Q598661",
+   "name": "Bobo Dioulasso Airport",
+   "sl": 23,
+   "file": "Bobo Dioulasso Airport.jpg",
+   "lat": 11.16,
+   "lon": -4.3308,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Aéroport de Bobo-Dioulasso"
+  },
+  {
    "id": "Q1269931",
    "name": "Ruins of Loropéni",
    "sl": 23,
@@ -114,24 +132,6 @@
    "partOf": null,
    "also": [],
    "cat": "Loropéni"
-  },
-  {
-   "id": "Q598661",
-   "name": "Bobo Dioulasso Airport",
-   "sl": 22,
-   "file": "Bobo Dioulasso Airport.jpg",
-   "lat": 11.16,
-   "lon": -4.3308,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Aéroport de Bobo-Dioulasso"
   },
   {
    "id": "Q1253262",

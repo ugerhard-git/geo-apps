@@ -4,7 +4,7 @@
   {
    "id": "Q318851",
    "name": "Stade Louis II",
-   "sl": 42,
+   "sl": 43,
    "file": "Monaco Stade Louis-II 1.jpg",
    "lat": 43.7278,
    "lon": 7.4156,
@@ -36,7 +36,7 @@
   },
   {
    "id": "Q1164788",
-   "name": "Prince's Palace",
+   "name": "Prince's Palace of Monaco",
    "sl": 32,
    "file": "Palais Princier de Monaco.jpg",
    "lat": 43.7314,
@@ -69,7 +69,7 @@
   {
    "id": "Q667450",
    "name": "Cathedral of Our Lady Immaculate",
-   "sl": 26,
+   "sl": 27,
    "file": "Monaco BW 2011-06-07 16-07-20.jpg",
    "lat": 43.7302,
    "lon": 7.4227,
@@ -161,8 +161,8 @@
    "name": "Hôtel de Paris Monte-Carlo",
    "sl": 16,
    "file": "Hôtel de Paris Monte-Carlo 001.jpg",
-   "lat": 43.739,
-   "lon": 7.4275,
+   "lat": 43.7391,
+   "lon": 7.4274,
    "kind": "built",
    "types": [
     "hotel"
@@ -208,7 +208,7 @@
   {
    "id": "Q7230673",
    "name": "Port Hercules",
-   "sl": 13,
+   "sl": 14,
    "file": "Monaco city and harbour.jpeg",
    "lat": 43.7352,
    "lon": 7.4267,
@@ -302,25 +302,9 @@
    "cat": "Monaco Top Cars Collection"
   },
   {
-   "id": "Q623013",
-   "name": "Saint-Charles Church",
-   "sl": 9,
-   "file": "Eglise st charles Monaco.jpg",
-   "lat": 43.7426,
-   "lon": 7.4273,
-   "kind": "built",
-   "types": [
-    "church building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Saint Charles, Monaco"
-  },
-  {
    "id": "Q1537757",
    "name": "Ligurian Sea Cetacean Sanctuary",
-   "sl": 8,
+   "sl": 9,
    "file": "Stenella striata.JPG",
    "lat": 43,
    "lon": 9,
@@ -336,6 +320,22 @@
     "IT"
    ],
    "cat": "Pelagos Sanctuary for Mediterranean Marine Mammals"
+  },
+  {
+   "id": "Q623013",
+   "name": "Saint-Charles Church",
+   "sl": 9,
+   "file": "Eglise st charles Monaco.jpg",
+   "lat": 43.7426,
+   "lon": 7.4273,
+   "kind": "built",
+   "types": [
+    "church building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Saint Charles, Monaco"
   },
   {
    "id": "Q3330282",

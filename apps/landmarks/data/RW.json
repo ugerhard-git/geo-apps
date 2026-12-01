@@ -5,7 +5,7 @@
    "id": "Q125912",
    "name": "Lake Kivu",
    "sl": 82,
-   "file": "LakeKivu satellite.jpg",
+   "file": "Rwanda Scenic View.jpg",
    "lat": -1.8531,
    "lon": 29.1353,
    "kind": "natural",
@@ -42,7 +42,7 @@
   {
    "id": "Q1322696",
    "name": "Kigali International Airport",
-   "sl": 34,
+   "sl": 36,
    "file": "KigaliAirport.jpg",
    "lat": -1.9684,
    "lon": 30.1384,
@@ -60,7 +60,7 @@
   {
    "id": "Q1356828",
    "name": "Nyungwe Forest",
-   "sl": 34,
+   "sl": 36,
    "file": "Sunrisenyungwe.jpg",
    "lat": -2.5282,
    "lon": 29.2758,
@@ -78,7 +78,7 @@
   {
    "id": "Q932736",
    "name": "Volcanoes National Park",
-   "sl": 31,
+   "sl": 32,
    "file": "Parc National Des Volcans - Flickr - Dave Proffer (4).jpg",
    "lat": -1.4675,
    "lon": 29.4925,
@@ -114,25 +114,9 @@
    "cat": "Mount Sabyinyo"
   },
   {
-   "id": "Q543030",
-   "name": "Mount Muhabura",
-   "sl": 26,
-   "file": "MUHABURA VOLCANO (cropped).jpg",
-   "lat": -1.3833,
-   "lon": 29.6667,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Muhabura"
-  },
-  {
    "id": "Q116715",
    "name": "Akagera National Park",
-   "sl": 25,
+   "sl": 26,
    "file": "Akagera natinal park.jpg",
    "lat": -1.6333,
    "lon": 30.7833,
@@ -150,7 +134,7 @@
   {
    "id": "Q1808777",
    "name": "Lake Rweru",
-   "sl": 24,
+   "sl": 26,
    "file": "Lakes of Burundi.jpg",
    "lat": -2.3778,
    "lon": 30.3236,
@@ -164,6 +148,22 @@
     "BI"
    ],
    "cat": "Lake Rweru"
+  },
+  {
+   "id": "Q543030",
+   "name": "Mount Muhabura",
+   "sl": 26,
+   "file": "MUHABURA VOLCANO (cropped).jpg",
+   "lat": -1.3833,
+   "lon": 29.6667,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Muhabura"
   },
   {
    "id": "Q938343",
@@ -180,6 +180,25 @@
    "partOf": null,
    "also": [],
    "cat": "Hôtel des Mille Collines"
+  },
+  {
+   "id": "Q5964053",
+   "name": "Murambi Genocide Memorial",
+   "sl": 19,
+   "file": "Rwandan Genocide Murambi skulls.jpg",
+   "lat": -2.4544,
+   "lon": 29.5684,
+   "kind": "built",
+   "types": [
+    "memorial"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q56293252",
+    "name": "Memorial sites of the Genocide: Nyamata, Murambi, Gisozi and Bisesero"
+   },
+   "also": [],
+   "cat": "Murambi Genocide Memorial"
   },
   {
    "id": "Q959903",
@@ -220,36 +239,14 @@
    "cat": "Mount Gahinga"
   },
   {
-   "id": "Q5964053",
-   "name": "Murambi Genocide Memorial",
-   "sl": 18,
-   "file": "Rwandan Genocide Murambi skulls.jpg",
-   "lat": -2.4544,
-   "lon": 29.5684,
-   "kind": "built",
-   "types": [
-    "memorial",
-    "Memorial of the Genocide against the Tutsi in Rwanda"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q56293252",
-    "name": "Memorial sites of the Genocide: Nyamata, Murambi, Gisozi and Bisesero"
-   },
-   "also": [],
-   "cat": "Murambi Genocide Memorial"
-  },
-  {
    "id": "Q24964550",
    "name": "Nyamata Genocide Memorial",
    "sl": 18,
    "file": "Nyamata Genocide Memorial Church - Flickr - Dave Proffer (11).jpg",
    "lat": -2.1491,
    "lon": 30.0937,
-   "kind": "built",
-   "types": [
-    "Memorial of the Genocide against the Tutsi in Rwanda"
-   ],
+   "kind": "",
+   "types": [],
    "whs": true,
    "partOf": {
     "id": "Q56293252",
@@ -284,7 +281,6 @@
    "lon": 30.0607,
    "kind": "built",
    "types": [
-    "Memorial of the Genocide against the Tutsi in Rwanda",
     "museum"
    ],
    "whs": true,
@@ -304,7 +300,7 @@
    "lon": 30.1142,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -315,7 +311,7 @@
    "id": "Q3214830",
    "name": "Lake Cyohoha South",
    "sl": 16,
-   "file": "Lakes of Burundi.jpg",
+   "file": "Lac Cohoha (redressé et recadré).jpg",
    "lat": -2.4303,
    "lon": 30.1036,
    "kind": "natural",
@@ -338,8 +334,6 @@
    "lon": 29.3413,
    "kind": "built",
    "types": [
-    "memorial",
-    "Memorial of the Genocide against the Tutsi in Rwanda",
     "museum"
    ],
    "whs": true,
@@ -349,6 +343,38 @@
    },
    "also": [],
    "cat": "Bisesero Genocide Memorial"
+  },
+  {
+   "id": "Q12360463",
+   "name": "Lake Burera",
+   "sl": 14,
+   "file": "View of burera lake.jpg",
+   "lat": -1.4339,
+   "lon": 29.7753,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Burera"
+  },
+  {
+   "id": "Q1657890",
+   "name": "Lake Ihema",
+   "sl": 14,
+   "file": "Lake Ihema.jpg",
+   "lat": -1.8833,
+   "lon": 30.7667,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Ihema"
   },
   {
    "id": "Q3275540",
@@ -367,6 +393,23 @@
    "cat": "Gisenyi Airport"
   },
   {
+   "id": "Q1465883",
+   "name": "Gishwati Forest",
+   "sl": 13,
+   "file": "Gishwati Forest 2001.jpg",
+   "lat": -1.7908,
+   "lon": 29.4542,
+   "kind": "natural",
+   "types": [
+    "forest",
+    "protected area"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gishwati Forest"
+  },
+  {
    "id": "Q65050783",
    "name": "Kigali Arena",
    "sl": 13,
@@ -381,55 +424,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kigali Arena"
-  },
-  {
-   "id": "Q12360463",
-   "name": "Lake Burera",
-   "sl": 13,
-   "file": "Lac Burera.jpg",
-   "lat": -1.4339,
-   "lon": 29.7753,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Burera"
-  },
-  {
-   "id": "Q1657890",
-   "name": "Lake Ihema",
-   "sl": 13,
-   "file": "Lake Ihema.jpg",
-   "lat": -1.8833,
-   "lon": 30.7667,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Ihema"
-  },
-  {
-   "id": "Q1465883",
-   "name": "Gishwati Forest",
-   "sl": 12,
-   "file": "Gishwati Forest 2001.jpg",
-   "lat": -1.7908,
-   "lon": 29.4542,
-   "kind": "natural",
-   "types": [
-    "forest",
-    "protected area"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gishwati Forest"
   },
   {
    "id": "Q25043410",
@@ -513,6 +507,39 @@
    "cat": "Stade Huye"
   },
   {
+   "id": "Q15045700",
+   "name": "Lake Mugesera",
+   "sl": 10,
+   "file": "ISS006-E-24705 - View of Rwanda (cropped).jpg",
+   "lat": -2.108,
+   "lon": 30.315,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Mugesera"
+  },
+  {
+   "id": "Q3215074",
+   "name": "Lake Muhazi",
+   "sl": 10,
+   "file": "Muhazi Lake.jpg",
+   "lat": -1.85,
+   "lon": 30.4,
+   "kind": "both",
+   "types": [
+    "lake",
+    "reservoir"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Muhazi"
+  },
+  {
    "id": "Q15045797",
    "name": "Lake Ruhondo",
    "sl": 10,
@@ -544,22 +571,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kandt House Museum"
-  },
-  {
-   "id": "Q15045700",
-   "name": "Lake Mugesera",
-   "sl": 9,
-   "file": "ISS006-E-24705 - View of Rwanda (cropped).jpg",
-   "lat": -2.108,
-   "lon": 30.315,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Mugesera"
   },
   {
    "id": "Q3215184",
@@ -625,39 +636,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Mihindi"
-  },
-  {
-   "id": "Q3215074",
-   "name": "Lake Muhazi",
-   "sl": 8,
-   "file": "Muhazi Lake.jpg",
-   "lat": -1.85,
-   "lon": 30.4,
-   "kind": "both",
-   "types": [
-    "lake",
-    "reservoir"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Muhazi"
-  },
-  {
-   "id": "Q24807517",
-   "name": "Ntarama Genocide Memorial",
-   "sl": 8,
-   "file": "Exterior of Ntarama Genocide Memorial Site - Rwanda - 01.jpg",
-   "lat": -2.1126,
-   "lon": 30.0501,
-   "kind": "built",
-   "types": [
-    "Memorial of the Genocide against the Tutsi in Rwanda"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ntarama Memorial Site"
   },
   {
    "id": "Q7378553",

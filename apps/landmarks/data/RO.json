@@ -77,7 +77,7 @@
    "lon": 26.1525,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "national stadium"
    ],
    "whs": false,
@@ -107,13 +107,13 @@
   {
    "id": "Q733069",
    "name": "Horezu monastery",
-   "sl": 42,
+   "sl": 43,
    "file": "Horezu church.jpg",
    "lat": 45.1686,
    "lon": 24.0069,
    "kind": "built",
    "types": [
-    "monastery"
+    "eastern orthodox monastery"
    ],
    "whs": true,
    "partOf": null,
@@ -123,7 +123,7 @@
   {
    "id": "Q828412",
    "name": "wooden churches of Maramureș",
-   "sl": 41,
+   "sl": 42,
    "file": "Sârbi Josani.jpg",
    "lat": 47.8194,
    "lon": 24.0558,
@@ -137,7 +137,7 @@
   {
    "id": "Q387687",
    "name": "churches of Moldavia",
-   "sl": 39,
+   "sl": 40,
    "file": "Voronet church.jpg",
    "lat": 47.733,
    "lon": 25.933,
@@ -147,6 +147,22 @@
    "partOf": null,
    "also": [],
    "cat": "Churches of Moldavia World Heritage Site"
+  },
+  {
+   "id": "Q126576",
+   "name": "Corvin Castle",
+   "sl": 36,
+   "file": "Castelul Corvinilor HD.jpg",
+   "lat": 45.7491,
+   "lon": 22.8883,
+   "kind": "built",
+   "types": [
+    "castle"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Castle of Hunedoara"
   },
   {
    "id": "Q917702",
@@ -184,22 +200,6 @@
     "RS"
    ],
    "cat": "Trajan's Bridge"
-  },
-  {
-   "id": "Q126576",
-   "name": "Corvin Castle",
-   "sl": 35,
-   "file": "Castelul Corvinilor HD.jpg",
-   "lat": 45.7491,
-   "lon": 22.8883,
-   "kind": "built",
-   "types": [
-    "castle"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Castle of Hunedoara"
   },
   {
    "id": "Q203004",
@@ -294,6 +294,23 @@
    "cat": "Vidin-Calafat Bridge"
   },
   {
+   "id": "Q729327",
+   "name": "Dacian Fortresses of the Orăștie Mountains",
+   "sl": 32,
+   "file": "Sarmizegetusa temples.jpg",
+   "lat": 45.6231,
+   "lon": 23.3119,
+   "kind": "",
+   "types": [
+    "architectural ensemble",
+    "fortification system"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Dacian fortresses of the Orăștie Mountains"
+  },
+  {
    "id": "Q1428093",
    "name": "National Cathedral",
    "sl": 32,
@@ -333,23 +350,6 @@
    "cat": "Sarmizegetusa Regia"
   },
   {
-   "id": "Q729327",
-   "name": "Dacian Fortresses of the Orăștie Mountains",
-   "sl": 31,
-   "file": "Sarmizegetusa temples.jpg",
-   "lat": 45.6231,
-   "lon": 23.3119,
-   "kind": "",
-   "types": [
-    "architectural ensemble",
-    "fortification system"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Dacian fortresses of the Orăștie Mountains"
-  },
-  {
    "id": "Q755457",
    "name": "Romanian Athenaeum",
    "sl": 30,
@@ -364,6 +364,24 @@
    "partOf": null,
    "also": [],
    "cat": "Romanian Athenaeum"
+  },
+  {
+   "id": "Q1417736",
+   "name": "Traian Vuia International Airport",
+   "sl": 30,
+   "file": "Timisoara International Airport.jpg",
+   "lat": 45.81,
+   "lon": 21.3381,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport",
+    "state-owned enterprise"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Timișoara International Airport"
   },
   {
    "id": "Q910124",
@@ -401,24 +419,6 @@
    "cat": "Cluj-Napoca International Airport"
   },
   {
-   "id": "Q1417736",
-   "name": "Traian Vuia International Airport",
-   "sl": 29,
-   "file": "Timisoara International Airport.jpg",
-   "lat": 45.81,
-   "lon": 21.3381,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport",
-    "state-owned enterprise"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Timișoara International Airport"
-  },
-  {
    "id": "Q384463",
    "name": "Voroneț Monastery",
    "sl": 27,
@@ -427,8 +427,7 @@
    "lon": 25.8642,
    "kind": "built",
    "types": [
-    "Eastern Orthodox church building",
-    "monastery"
+    "eastern orthodox monastery"
    ],
    "whs": true,
    "partOf": {
@@ -609,7 +608,7 @@
    "id": "Q794973",
    "name": "Bâlea Lak",
    "sl": 22,
-   "file": "Baleasee.jpg",
+   "file": "ROM Cartisoara Balea Lac 17.jpg",
    "lat": 45.602,
    "lon": 24.617,
    "kind": "natural",
@@ -740,7 +739,7 @@
    "id": "Q248589",
    "name": "St. Michael's Cathedral",
    "sl": 21,
-   "file": "Alba Iulia Cathedral St. Michael.jpg",
+   "file": "ROM Alba Iulia, Cetatea Alba Carolina, Catedrala Sfântul Mihail 0001.jpg",
    "lat": 46.0676,
    "lon": 23.57,
    "kind": "built",
@@ -800,6 +799,25 @@
    "partOf": null,
    "also": [],
    "cat": "Curtea de Argeș Monastery"
+  },
+  {
+   "id": "Q13529390",
+   "name": "Eiffel Bridge, Ungheni",
+   "sl": 20,
+   "file": "09.05.2024 - Vizita comună în Republica Moldova a Președinților Grupurilor de prietenie din parlamentele statelor membre ale Uniunii Europene - DSC 1130.jpg",
+   "lat": 47.1999,
+   "lon": 27.7871,
+   "kind": "built",
+   "types": [
+    "international bridge",
+    "railway bridge"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "MD"
+   ],
+   "cat": "Eiffel Bridge, Ungheni"
   },
   {
    "id": "Q632261",
@@ -915,7 +933,7 @@
    "lon": 25.7112,
    "kind": "built",
    "types": [
-    "monastery"
+    "eastern orthodox monastery"
    ],
    "whs": true,
    "partOf": {
@@ -960,25 +978,6 @@
    "partOf": null,
    "also": [],
    "cat": "Călimani National Park"
-  },
-  {
-   "id": "Q13529390",
-   "name": "Eiffel Bridge, Ungheni",
-   "sl": 19,
-   "file": "09.05.2024 - Vizita comună în Republica Moldova a Președinților Grupurilor de prietenie din parlamentele statelor membre ale Uniunii Europene - DSC 1130.jpg",
-   "lat": 47.1999,
-   "lon": 27.7871,
-   "kind": "built",
-   "types": [
-    "international bridge",
-    "railway bridge"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "MD"
-   ],
-   "cat": "Eiffel Bridge, Ungheni"
   },
   {
    "id": "Q924912",
@@ -1038,7 +1037,7 @@
    "lon": 25.5711,
    "kind": "built",
    "types": [
-    "monastery"
+    "eastern orthodox monastery"
    ],
    "whs": true,
    "partOf": {
@@ -1113,6 +1112,22 @@
    "partOf": null,
    "also": [],
    "cat": "Bucegi Natural Park"
+  },
+  {
+   "id": "Q5010221",
+   "name": "CEC Palace",
+   "sl": 18,
+   "file": "Palacio CEC, Bucarest, Rumanía, 2016-05-29, DD 65.jpg",
+   "lat": 44.432,
+   "lon": 26.0965,
+   "kind": "built",
+   "types": [
+    "built structure"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "CEC Palace, Bucharest"
   },
   {
    "id": "Q74413",
@@ -1278,22 +1293,6 @@
    "partOf": null,
    "also": [],
    "cat": "Calea Victoriei, Bucharest"
-  },
-  {
-   "id": "Q5010221",
-   "name": "CEC Palace",
-   "sl": 17,
-   "file": "Palacio CEC, Bucarest, Rumanía, 2016-05-29, DD 65.jpg",
-   "lat": 44.432,
-   "lon": 26.0965,
-   "kind": "built",
-   "types": [
-    "built structure"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "CEC Palace, Bucharest"
   },
   {
    "id": "Q929095",

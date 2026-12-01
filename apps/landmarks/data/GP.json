@@ -23,7 +23,7 @@
   {
    "id": "Q1156872",
    "name": "Pointe-à-Pitre International Airport",
-   "sl": 24,
+   "sl": 25,
    "file": "Guadeloupe (9).JPG",
    "lat": 16.2642,
    "lon": -61.5258,
@@ -36,7 +36,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Pointe-à-Pitre International Airport"
+   "cat": "Guadeloupe - Maryse Condé Airport"
   },
   {
    "id": "Q1028479",
@@ -93,8 +93,8 @@
    "name": "Point of Castles",
    "sl": 10,
    "file": "Pointedeschateaux.jpg",
-   "lat": 16.2449,
-   "lon": -61.1753,
+   "lat": 16.2453,
+   "lon": -61.1772,
    "kind": "natural",
    "types": [
     "cape",

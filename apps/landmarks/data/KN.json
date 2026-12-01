@@ -35,6 +35,23 @@
    "cat": ""
   },
   {
+   "id": "Q1933813",
+   "name": "Robert L. Bradshaw International Airport",
+   "sl": 23,
+   "file": "St. Kitts Airport Terminal from side.jpg",
+   "lat": 17.3114,
+   "lon": -62.7186,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Robert L. Bradshaw International Airport"
+  },
+  {
    "id": "Q1982346",
    "name": "Nevis Peak",
    "sl": 22,
@@ -49,23 +66,6 @@
    "partOf": null,
    "also": [],
    "cat": "Nevis Peak"
-  },
-  {
-   "id": "Q1933813",
-   "name": "Robert L. Bradshaw International Airport",
-   "sl": 22,
-   "file": "St. Kitts Airport Terminal from side.jpg",
-   "lat": 17.3114,
-   "lon": -62.7186,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Robert L. Bradshaw International Airport"
   },
   {
    "id": "Q1640640",

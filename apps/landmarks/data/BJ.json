@@ -85,8 +85,8 @@
   {
    "id": "Q856939",
    "name": "Cadjehoun Airport",
-   "sl": 30,
-   "file": "Benin Golf Air McDonnell Douglas DC-9-32 Mutzair.jpg",
+   "sl": 32,
+   "file": "Façade principale de l'aéroport international de Cotonou.jpg",
    "lat": 6.3558,
    "lon": 2.385,
    "kind": "built",
@@ -269,7 +269,7 @@
   },
   {
    "id": "Q94238736",
-   "name": "Central mosque of Porto-Novo",
+   "name": "Great Mosque of Porto-Novo",
    "sl": 9,
    "file": "Grande Mosquee de Porto-Novo.jpg",
    "lat": 6.4703,
@@ -328,7 +328,7 @@
     "museum",
     "palace"
    ],
-   "whs": true,
+   "whs": false,
    "partOf": null,
    "also": [],
    "cat": "Musée Honmè"
