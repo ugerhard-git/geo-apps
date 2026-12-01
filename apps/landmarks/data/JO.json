@@ -26,8 +26,8 @@
    "name": "Petra",
    "sl": 117,
    "file": "The Treasury, Petra, Jordan5.jpg",
-   "lat": 30.3286,
-   "lon": 35.4419,
+   "lat": 30.3289,
+   "lon": 35.4403,
    "kind": "built",
    "types": [
     "ancient city",
@@ -42,7 +42,7 @@
   {
    "id": "Q40729",
    "name": "Wadi Rum",
-   "sl": 60,
+   "sl": 61,
    "file": "Wadi Rum in December.jpg",
    "lat": 29.5765,
    "lon": 35.4199,
@@ -59,7 +59,7 @@
   {
    "id": "Q499517",
    "name": "Qasr Amra",
-   "sl": 46,
+   "sl": 47,
    "file": "Qasr Amra.jpg",
    "lat": 31.8018,
    "lon": 36.5873,
@@ -89,6 +89,22 @@
    "cat": "Mount Nebo"
   },
   {
+   "id": "Q12193567",
+   "name": "Al Maghtas",
+   "sl": 42,
+   "file": "Bethany (5).JPG",
+   "lat": 31.8372,
+   "lon": 35.5503,
+   "kind": "built",
+   "types": [
+    "archaeological site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Baptism place"
+  },
+  {
    "id": "Q721494",
    "name": "Queen Alia International Airport",
    "sl": 42,
@@ -107,25 +123,9 @@
    "cat": "Queen Alia International Airport"
   },
   {
-   "id": "Q12193567",
-   "name": "Al Maghtas",
-   "sl": 41,
-   "file": "Bethany (5).JPG",
-   "lat": 31.8372,
-   "lon": 35.5503,
-   "kind": "built",
-   "types": [
-    "archaeological site"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Baptism place"
-  },
-  {
    "id": "Q822842",
    "name": "Umm ar-Rasas",
-   "sl": 40,
+   "sl": 41,
    "file": "Umm Rasas House ruins.JPG",
    "lat": 31.4997,
    "lon": 35.9197,
@@ -157,6 +157,24 @@
    "cat": "Arabah"
   },
   {
+   "id": "Q2463859",
+   "name": "Jordan Valley",
+   "sl": 37,
+   "file": "Satellite image of Israel in January 2003.jpg",
+   "lat": 32.3172,
+   "lon": 35.57,
+   "kind": "natural",
+   "types": [
+    "valley"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "IL"
+   ],
+   "cat": "Jordan Valley (Middle East)"
+  },
+  {
    "id": "Q724954",
    "name": "Mesha Stele",
    "sl": 37,
@@ -174,22 +192,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mesha Stele"
-  },
-  {
-   "id": "Q2463859",
-   "name": "Jordan Valley",
-   "sl": 36,
-   "file": "Satellite image of Israel in January 2003.jpg",
-   "lat": 32.3172,
-   "lon": 35.57,
-   "kind": "natural",
-   "types": [
-    "valley"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Jordan Valley (Middle East)"
   },
   {
    "id": "Q1589883",
@@ -213,7 +215,7 @@
   {
    "id": "Q1259626",
    "name": "Al Khazneh",
-   "sl": 29,
+   "sl": 30,
    "file": "Al Khazneh Petra edit 2.jpg",
    "lat": 30.3221,
    "lon": 35.4515,
@@ -347,12 +349,28 @@
    "cat": "Dana Biosphere Reserve"
   },
   {
+   "id": "Q1261902",
+   "name": "Jabal Umm ad Dami",
+   "sl": 25,
+   "file": "Djebel Umm ad Dami.jpg",
+   "lat": 29.3083,
+   "lon": 35.4292,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q1549278",
    "name": "Machaerus",
    "sl": 25,
    "file": "Machaerus Panorama.jpg",
-   "lat": 31.5669,
-   "lon": 35.6336,
+   "lat": 31.5675,
+   "lon": 35.6242,
    "kind": "built",
    "types": [
     "archaeological site"
@@ -379,20 +397,20 @@
    "cat": "Qasr Kharana"
   },
   {
-   "id": "Q1261902",
-   "name": "Jabal Umm ad Dami",
-   "sl": 24,
-   "file": "Djebel Umm ad Dami.jpg",
-   "lat": 29.3083,
-   "lon": 35.4292,
-   "kind": "natural",
+   "id": "Q1615584",
+   "name": "Heshbon",
+   "sl": 23,
+   "file": "Tell Hesban (Column).jpg",
+   "lat": 31.7867,
+   "lon": 35.801,
+   "kind": "built",
    "types": [
-    "mountain"
+    "ancient city"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": ""
+   "cat": "Heshbon"
   },
   {
    "id": "Q1430839",
@@ -433,20 +451,22 @@
    "cat": "Allenby Bridge"
   },
   {
-   "id": "Q1615584",
-   "name": "Heshbon",
-   "sl": 22,
-   "file": "Tell Hesban (Column).jpg",
-   "lat": 31.7867,
-   "lon": 35.801,
-   "kind": "built",
+   "id": "Q3157009",
+   "name": "Amman Citadel",
+   "sl": 21,
+   "file": "Amman Citadel.jpg",
+   "lat": 31.9547,
+   "lon": 35.9343,
+   "kind": "both",
    "types": [
-    "ancient city"
+    "archaeological site",
+    "hill",
+    "tell"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Heshbon"
+   "cat": "Amman Citadel"
   },
   {
    "id": "Q15944872",
@@ -479,24 +499,6 @@
    "partOf": null,
    "also": [],
    "cat": "Palace of Mshatta"
-  },
-  {
-   "id": "Q3157009",
-   "name": "Amman Citadel",
-   "sl": 20,
-   "file": "Amman Citadel.jpg",
-   "lat": 31.9547,
-   "lon": 35.9343,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "hill",
-    "tell"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Amman Citadel"
   },
   {
    "id": "Q844694",
@@ -537,7 +539,7 @@
    "id": "Q3269933",
    "name": "King Abdullah Stadium",
    "sl": 19,
-   "file": "King Abdullah II Stadium, Amman, Jordan.jpg",
+   "file": "King Abdullah II Stadium, Amman, Jordan (cropped).jpg",
    "lat": 31.9275,
    "lon": 35.9531,
    "kind": "built",
@@ -565,6 +567,26 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Hor"
+  },
+  {
+   "id": "Q2118373",
+   "name": "Siq",
+   "sl": 19,
+   "file": "Petra First Glimpse.jpg",
+   "lat": 30.323,
+   "lon": 35.4565,
+   "kind": "both",
+   "types": [
+    "canyon",
+    "entrance"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q5788",
+    "name": "Petra"
+   },
+   "also": [],
+   "cat": "Al-Siq (Petra)"
   },
   {
    "id": "Q4165296",
@@ -633,26 +655,6 @@
    "partOf": null,
    "also": [],
    "cat": "Roman theater in Amman"
-  },
-  {
-   "id": "Q2118373",
-   "name": "Siq",
-   "sl": 18,
-   "file": "Petra First Glimpse.jpg",
-   "lat": 30.323,
-   "lon": 35.4565,
-   "kind": "both",
-   "types": [
-    "canyon",
-    "entrance"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q5788",
-    "name": "Petra"
-   },
-   "also": [],
-   "cat": "Al-Siq (Petra)"
   },
   {
    "id": "Q56322109",
@@ -815,12 +817,28 @@
    "lon": 35.8603,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
    "cat": "Al-Hassan Stadium"
+  },
+  {
+   "id": "Q797529",
+   "name": "Bab edh-Dhra",
+   "sl": 13,
+   "file": "Bab edh-Dhra 02.jpg",
+   "lat": 31.2539,
+   "lon": 35.5342,
+   "kind": "built",
+   "types": [
+    "archaeological site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bab edh-Dhra"
   },
   {
    "id": "Q541800",
@@ -974,6 +992,22 @@
    "cat": "Al-Wehda Dam"
   },
   {
+   "id": "Q584088",
+   "name": "Aqaba Archaeological Museum",
+   "sl": 12,
+   "file": "Aqaba Archeological Museum02.jpg",
+   "lat": 29.5217,
+   "lon": 35.0014,
+   "kind": "built",
+   "types": [
+    "national museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Aqaba Archaeological Museum"
+  },
+  {
    "id": "Q4782454",
    "name": "Aqaba Fortress",
    "sl": 12,
@@ -1006,28 +1040,12 @@
    "cat": "Arch of Hadrian (Jerash)"
   },
   {
-   "id": "Q797529",
-   "name": "Bab edh-Dhra",
-   "sl": 12,
-   "file": "Bab edh-Dhra 02.jpg",
-   "lat": 31.2539,
-   "lon": 35.5342,
-   "kind": "built",
-   "types": [
-    "archaeological site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bab edh-Dhra"
-  },
-  {
    "id": "Q56072866",
    "name": "Gerasa",
    "sl": 12,
    "file": "General View of Jerash.jpg",
-   "lat": 32.2725,
-   "lon": 35.8942,
+   "lat": 32.2765,
+   "lon": 35.8921,
    "kind": "built",
    "types": [
     "ancient city",
@@ -1123,22 +1141,6 @@
    "partOf": null,
    "also": [],
    "cat": "Amman Odeon"
-  },
-  {
-   "id": "Q584088",
-   "name": "Aqaba Archaeological Museum",
-   "sl": 11,
-   "file": "Aqaba Archeological Museum02.jpg",
-   "lat": 29.5217,
-   "lon": 35.0014,
-   "kind": "built",
-   "types": [
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Aqaba Archaeological Museum"
   },
   {
    "id": "Q2617848",
@@ -1276,6 +1278,24 @@
    "cat": "Qasr Tuba"
   },
   {
+   "id": "Q7415721",
+   "name": "Sanctuary of Agios Lot",
+   "sl": 11,
+   "file": "Lot's cave 1.jpg",
+   "lat": 31.0468,
+   "lon": 35.5027,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "cave",
+    "monastery"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sanctuary of Lot"
+  },
+  {
    "id": "Q4165387",
    "name": "Shaumari Wildlife Reserve",
    "sl": 11,
@@ -1342,23 +1362,6 @@
    "partOf": null,
    "also": [],
    "cat": "Early church of Aqaba"
-  },
-  {
-   "id": "Q797417",
-   "name": "Ba'ja",
-   "sl": 10,
-   "file": "Ba'ja 09.jpg",
-   "lat": 30.4136,
-   "lon": 35.4614,
-   "kind": "built",
-   "types": [
-    "ancient city",
-    "archaeological site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ba'ja"
   }
  ]
 }

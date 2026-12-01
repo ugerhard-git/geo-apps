@@ -4,12 +4,13 @@
   {
    "id": "Q214827",
    "name": "Copán",
-   "sl": 56,
+   "sl": 57,
    "file": "Copán Stela B.jpg",
    "lat": 14.838,
    "lon": -89.1424,
    "kind": "built",
    "types": [
+    "ancient city",
     "archaeological site"
    ],
    "whs": true,
@@ -54,7 +55,7 @@
   {
    "id": "Q1024890",
    "name": "Cabo Gracias a Dios",
-   "sl": 24,
+   "sl": 25,
    "file": "Cape Gracias a Dios.jpg",
    "lat": 15.0065,
    "lon": -83.1301,
@@ -85,6 +86,24 @@
    "cat": ""
   },
   {
+   "id": "Q2308399",
+   "name": "Ramón Villeda Morales International Airport",
+   "sl": 23,
+   "file": "Honduras-0051 - San Pedro Sula Airport (2213586595).jpg",
+   "lat": 15.4534,
+   "lon": -87.9238,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ramón Villeda Morales International Airport"
+  },
+  {
    "id": "Q930733",
    "name": "Toncontín International Airport",
    "sl": 23,
@@ -101,24 +120,6 @@
    "partOf": null,
    "also": [],
    "cat": "Toncontín International Airport"
-  },
-  {
-   "id": "Q2308399",
-   "name": "Ramón Villeda Morales International Airport",
-   "sl": 22,
-   "file": "Honduras-0051 - San Pedro Sula Airport (2213586595).jpg",
-   "lat": 15.4534,
-   "lon": -87.9238,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ramón Villeda Morales International Airport"
   },
   {
    "id": "Q555952",
@@ -334,6 +335,22 @@
    "cat": ""
   },
   {
+   "id": "Q5758583",
+   "name": "St. Michael the Archangel Cathedral, Tegucigalpa",
+   "sl": 9,
+   "file": "Barrio La Hoya, Tegucigalpa, Honduras - panoramio.jpg",
+   "lat": 14.1055,
+   "lon": -87.2041,
+   "kind": "built",
+   "types": [
+    "cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tegucigalpa Cathedral"
+  },
+  {
    "id": "Q11824691",
    "name": "Puerto Lempira Airport",
    "sl": 8,
@@ -349,22 +366,6 @@
    "partOf": null,
    "also": [],
    "cat": "Puerto Lempira Airport"
-  },
-  {
-   "id": "Q5758583",
-   "name": "St. Michael the Archangel Cathedral, Tegucigalpa",
-   "sl": 8,
-   "file": "Barrio La Hoya, Tegucigalpa, Honduras - panoramio.jpg",
-   "lat": 14.1055,
-   "lon": -87.2041,
-   "kind": "built",
-   "types": [
-    "cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tegucigalpa Cathedral"
   }
  ]
 }

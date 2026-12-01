@@ -92,7 +92,7 @@
   {
    "id": "Q2714342",
    "name": "Cerro de Punta",
-   "sl": 16,
+   "sl": 17,
    "file": "Cerro Punta Puerto Rico.JPG",
    "lat": 18.1725,
    "lon": -66.5919,
@@ -271,6 +271,22 @@
    "cat": "José Aponte de la Torre Airport"
   },
   {
+   "id": "Q2889550",
+   "name": "José Miguel Agrelot Coliseum",
+   "sl": 12,
+   "file": "Coliseum of PR.JPG",
+   "lat": 18.4277,
+   "lon": -66.0614,
+   "kind": "built",
+   "types": [
+    "arena"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "José Miguel Agrelot Coliseum"
+  },
+  {
    "id": "Q1321656",
    "name": "Antonio Rivera Rodríguez Airport",
    "sl": 11,
@@ -304,22 +320,6 @@
    "partOf": null,
    "also": [],
    "cat": "Benjamín Rivera Noriega Airport"
-  },
-  {
-   "id": "Q2889550",
-   "name": "José Miguel Agrelot Coliseum",
-   "sl": 11,
-   "file": "Coliseum of PR.JPG",
-   "lat": 18.4277,
-   "lon": -66.0614,
-   "kind": "built",
-   "types": [
-    "arena"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "José Miguel Agrelot Coliseum"
   },
   {
    "id": "Q652578",

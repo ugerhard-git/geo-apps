@@ -26,10 +26,10 @@
   {
    "id": "Q3375",
    "name": "Zugspitze",
-   "sl": 75,
+   "sl": 76,
    "file": "Zugspitzmassiv-von-Almkopf-2024.jpg",
-   "lat": 47.4212,
-   "lon": 10.9863,
+   "lat": 47.4211,
+   "lon": 10.9854,
    "kind": "natural",
    "types": [
     "highest point",
@@ -45,7 +45,7 @@
   {
    "id": "Q32999",
    "name": "Wien-Schwechat Airport",
-   "sl": 68,
+   "sl": 69,
    "file": "2011-06-14 10-23-53 Austria Niederösterreich Fischamend Markt.jpg",
    "lat": 48.1103,
    "lon": 16.5697,
@@ -61,7 +61,7 @@
   {
    "id": "Q131330",
    "name": "Schönbrunn Palace",
-   "sl": 64,
+   "sl": 66,
    "file": "Wien - Schloss Schönbrunn.JPG",
    "lat": 48.1848,
    "lon": 16.3123,
@@ -117,7 +117,7 @@
   {
    "id": "Q211818",
    "name": "Belvedere",
-   "sl": 61,
+   "sl": 62,
    "file": "Wien - Schloss Belvedere, oberes (2).JPG",
    "lat": 48.1934,
    "lon": 16.3805,
@@ -145,6 +145,25 @@
    "partOf": null,
    "also": [],
    "cat": "St. Stephen's Cathedral, Vienna"
+  },
+  {
+   "id": "Q212946",
+   "name": "Brenner Pass",
+   "sl": 57,
+   "file": "Brennerpass from north.JPG",
+   "lat": 47.0071,
+   "lon": 11.5065,
+   "kind": "natural",
+   "types": [
+    "border crossing",
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "IT"
+   ],
+   "cat": "Brennerpass"
   },
   {
    "id": "Q192201",
@@ -345,8 +364,8 @@
    "name": "Austrian National Library",
    "sl": 43,
    "file": "State Hall of the Austrian National Library NightFall404 1.jpg",
-   "lat": 48.2061,
-   "lon": 16.3663,
+   "lat": 48.2054,
+   "lon": 16.3653,
    "kind": "built",
    "types": [
     "cultural institution",
@@ -463,6 +482,22 @@
    "cat": "Red Bull Arena (Wals-Siezenheim)"
   },
   {
+   "id": "Q251538",
+   "name": "Salzburg Airport",
+   "sl": 41,
+   "file": "Salzburg Airport from the air.jpg",
+   "lat": 47.7944,
+   "lon": 13.0033,
+   "kind": "built",
+   "types": [
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Salzburg Airport"
+  },
+  {
    "id": "Q679292",
    "name": "Hohensalzburg Fortress",
    "sl": 40,
@@ -481,12 +516,12 @@
    "cat": "Festung Hohensalzburg"
   },
   {
-   "id": "Q251538",
-   "name": "Salzburg Airport",
+   "id": "Q694434",
+   "name": "Innsbruck Airport",
    "sl": 40,
-   "file": "Salzburg Airport from the air.jpg",
-   "lat": 47.7944,
-   "lon": 13.0033,
+   "file": "12-06-05-innsbruck-by-ralfr-164.jpg",
+   "lat": 47.2603,
+   "lon": 11.3439,
    "kind": "built",
    "types": [
     "international airport"
@@ -494,7 +529,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Salzburg Airport"
+   "cat": "Innsbruck Airport"
   },
   {
    "id": "Q203797",
@@ -515,22 +550,6 @@
    },
    "also": [],
    "cat": "Schloss Eggenberg, Graz"
-  },
-  {
-   "id": "Q694434",
-   "name": "Innsbruck Airport",
-   "sl": 39,
-   "file": "12-06-05-innsbruck-by-ralfr-164.jpg",
-   "lat": 47.2603,
-   "lon": 11.3439,
-   "kind": "built",
-   "types": [
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Innsbruck Airport"
   },
   {
    "id": "Q546146",
@@ -582,6 +601,22 @@
    "partOf": null,
    "also": [],
    "cat": "Academy of Fine Arts Vienna"
+  },
+  {
+   "id": "Q178162",
+   "name": "Graz Airport",
+   "sl": 38,
+   "file": "Aerial image of the Graz airport.jpg",
+   "lat": 46.9931,
+   "lon": 15.4392,
+   "kind": "built",
+   "types": [
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Graz Airport"
   },
   {
    "id": "Q198007",
@@ -650,20 +685,22 @@
    "cat": "Attersee"
   },
   {
-   "id": "Q178162",
-   "name": "Graz Airport",
+   "id": "Q7411906",
+   "name": "Bavarian Alps",
    "sl": 37,
-   "file": "Aerial image of the Graz airport.jpg",
-   "lat": 46.9931,
-   "lon": 15.4392,
-   "kind": "built",
+   "file": "Germany hike.jpg",
+   "lat": 47.64,
+   "lon": 11.77,
+   "kind": "natural",
    "types": [
-    "international airport"
+    "alpine section"
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Graz Airport"
+   "also": [
+    "DE"
+   ],
+   "cat": "Bavarian Alps"
   },
   {
    "id": "Q639731",
@@ -764,24 +801,6 @@
    "cat": "Wiener Stadthalle"
   },
   {
-   "id": "Q7411906",
-   "name": "Bavarian Alps",
-   "sl": 36,
-   "file": "Germany hike.jpg",
-   "lat": 47.64,
-   "lon": 11.77,
-   "kind": "natural",
-   "types": [
-    "alpine section"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "DE"
-   ],
-   "cat": "Bavarian Alps"
-  },
-  {
    "id": "Q493126",
    "name": "Hundertwasserhaus",
    "sl": 36,
@@ -852,6 +871,22 @@
    "cat": "Eisriesenwelt"
   },
   {
+   "id": "Q694404",
+   "name": "Klagenfurt Airport",
+   "sl": 34,
+   "file": "Aerial image of the Klagenfurt airport.jpg",
+   "lat": 46.6428,
+   "lon": 14.3372,
+   "kind": "built",
+   "types": [
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Klagenfurt Airport"
+  },
+  {
    "id": "Q220241",
    "name": "Millstätter See",
    "sl": 34,
@@ -898,6 +933,24 @@
    "partOf": null,
    "also": [],
    "cat": "Traunsee"
+  },
+  {
+   "id": "Q264223",
+   "name": "Wetterstein",
+   "sl": 34,
+   "file": "Luftbild Alpen 04 (RaBoe).jpg",
+   "lat": 47.41,
+   "lon": 11.13,
+   "kind": "natural",
+   "types": [
+    "alpine supergroup"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "DE"
+   ],
+   "cat": "Wetterstein"
   },
   {
    "id": "Q615711",
@@ -983,6 +1036,24 @@
    "cat": "Großvenediger"
   },
   {
+   "id": "Q255743",
+   "name": "Hochwanner",
+   "sl": 33,
+   "file": "Hochwanner von S HQ.jpg",
+   "lat": 47.3959,
+   "lon": 11.0555,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "DE"
+   ],
+   "cat": "Hochwanner"
+  },
+  {
    "id": "Q662652",
    "name": "Imperial Crypt",
    "sl": 33,
@@ -998,22 +1069,6 @@
    "partOf": null,
    "also": [],
    "cat": "Imperial Crypt"
-  },
-  {
-   "id": "Q694404",
-   "name": "Klagenfurt Airport",
-   "sl": 33,
-   "file": "Aerial image of the Klagenfurt airport.jpg",
-   "lat": 46.6428,
-   "lon": 14.3372,
-   "kind": "built",
-   "types": [
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Klagenfurt Airport"
   },
   {
    "id": "Q698451",
@@ -1034,23 +1089,6 @@
    "cat": "Pustertal"
   },
   {
-   "id": "Q871525",
-   "name": "Vindobona",
-   "sl": 33,
-   "file": "Wien.Hofburg10.jpg",
-   "lat": 48.2108,
-   "lon": 16.3703,
-   "kind": "built",
-   "types": [
-    "ancient city",
-    "archaeological site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Vindobona"
-  },
-  {
    "id": "Q254476",
    "name": "Votive Church",
    "sl": 33,
@@ -1069,22 +1107,23 @@
    "cat": "Votive Church, Vienna"
   },
   {
-   "id": "Q264223",
-   "name": "Wetterstein",
-   "sl": 33,
-   "file": "Luftbild Alpen 04 (RaBoe).jpg",
-   "lat": 47.41,
-   "lon": 11.13,
+   "id": "Q655747",
+   "name": "Allgäu Alps",
+   "sl": 32,
+   "file": "Allgaeuer Alpen.jpg",
+   "lat": 47.4,
+   "lon": 10.25,
    "kind": "natural",
    "types": [
-    "alpine supergroup"
+    "alpine subsection",
+    "mountain range"
    ],
    "whs": false,
    "partOf": null,
    "also": [
     "DE"
    ],
-   "cat": "Wetterstein"
+   "cat": "Allgäuer Alpen"
   },
   {
    "id": "Q262545",
@@ -1119,24 +1158,6 @@
    "cat": "Burg Hochosterwitz"
   },
   {
-   "id": "Q255743",
-   "name": "Hochwanner",
-   "sl": 32,
-   "file": "Hochwanner von S HQ.jpg",
-   "lat": 47.3958,
-   "lon": 11.0542,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "DE"
-   ],
-   "cat": "Hochwanner"
-  },
-  {
    "id": "Q699474",
    "name": "Liechtenstein Castle",
    "sl": 32,
@@ -1152,6 +1173,22 @@
    "partOf": null,
    "also": [],
    "cat": "Burg Liechtenstein"
+  },
+  {
+   "id": "Q700852",
+   "name": "Linz Airport",
+   "sl": 32,
+   "file": "Aerial image of the Linz airport.jpg",
+   "lat": 48.2353,
+   "lon": 14.1881,
+   "kind": "built",
+   "types": [
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Linz Airport"
   },
   {
    "id": "Q609634",
@@ -1227,25 +1264,6 @@
    "cat": "Vienna Basin"
   },
   {
-   "id": "Q655747",
-   "name": "Allgäu Alps",
-   "sl": 31,
-   "file": "Allgaeuer Alpen.jpg",
-   "lat": 47.4,
-   "lon": 10.25,
-   "kind": "natural",
-   "types": [
-    "alpine subsection",
-    "mountain range"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "DE"
-   ],
-   "cat": "Allgäuer Alpen"
-  },
-  {
    "id": "Q303139",
    "name": "Belvedere",
    "sl": 31,
@@ -1280,6 +1298,24 @@
    "cat": "Carnic Alps"
   },
   {
+   "id": "Q671207",
+   "name": "Karwendel",
+   "sl": 31,
+   "file": "Karwendel.JPG",
+   "lat": 47.4114,
+   "lon": 11.4375,
+   "kind": "natural",
+   "types": [
+    "alpine subsection"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "DE"
+   ],
+   "cat": "Karwendel"
+  },
+  {
    "id": "Q592910",
    "name": "Kitzbühel Alps",
    "sl": 31,
@@ -1295,22 +1331,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kitzbüheler Alpen"
-  },
-  {
-   "id": "Q700852",
-   "name": "Linz Airport",
-   "sl": 31,
-   "file": "Aerial image of the Linz airport.jpg",
-   "lat": 48.2353,
-   "lon": 14.1881,
-   "kind": "built",
-   "types": [
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Linz Airport"
   },
   {
    "id": "Q688546",
@@ -1361,27 +1381,6 @@
     "IT"
    ],
    "cat": "Zillertaler Alpen"
-  },
-  {
-   "id": "Q704453",
-   "name": "Bohemian Massif",
-   "sl": 30,
-   "file": "Słonecznik Karkonosze.jpg",
-   "lat": 50.1333,
-   "lon": 14.9833,
-   "kind": "natural",
-   "types": [
-    "highland",
-    "physiographic province",
-    "Truncated upland"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "CZ",
-    "PL"
-   ],
-   "cat": "Bohemian Massif"
   }
  ]
 }

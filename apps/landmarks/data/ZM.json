@@ -44,7 +44,7 @@
   {
    "id": "Q673169",
    "name": "Lake Bangweulu",
-   "sl": 44,
+   "sl": 46,
    "file": "Bangweulu NASA satellite photo.PNG",
    "lat": -11.0833,
    "lon": 29.75,
@@ -60,7 +60,7 @@
   {
    "id": "Q1047206",
    "name": "Lake Kariba",
-   "sl": 43,
+   "sl": 44,
    "file": "Kariba, Zimbabwe 04.JPG",
    "lat": -16.9,
    "lon": 28,
@@ -97,7 +97,7 @@
   {
    "id": "Q332302",
    "name": "Kenneth Kaunda International Airport",
-   "sl": 31,
+   "sl": 33,
    "file": "Lusaka International Airport, Zambia - entrance, 2015.jpg",
    "lat": -15.3306,
    "lon": 28.4525,
@@ -115,7 +115,7 @@
   {
    "id": "Q798283",
    "name": "Kalambo Falls",
-   "sl": 27,
+   "sl": 28,
    "file": "Kalambo Falls.jpg",
    "lat": -8.5964,
    "lon": 31.2396,
@@ -234,6 +234,22 @@
    "cat": "Victoria Falls Bridge"
   },
   {
+   "id": "Q1471784",
+   "name": "Liuwa Plain National Park",
+   "sl": 18,
+   "file": "Lady Liuwa, Liuwa Plain National Park, November 2012.jpg",
+   "lat": -14.6667,
+   "lon": 22.5,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Liuwa Plain National Park"
+  },
+  {
    "id": "Q1431890",
    "name": "Harry Mwaanga Nkumbula International Airport",
    "sl": 17,
@@ -270,12 +286,12 @@
    "cat": ""
   },
   {
-   "id": "Q1471784",
-   "name": "Liuwa Plain National Park",
+   "id": "Q1734819",
+   "name": "Kasanka National Park",
    "sl": 17,
-   "file": "Lady Liuwa, Liuwa Plain National Park, November 2012.jpg",
-   "lat": -14.6667,
-   "lon": 22.5,
+   "file": "Kasanka.jpg",
+   "lat": -12.565,
+   "lon": 30.1779,
    "kind": "natural",
    "types": [
     "national park"
@@ -283,7 +299,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Liuwa Plain National Park"
+   "cat": "Kasanka National Park"
   },
   {
    "id": "Q503518",
@@ -302,22 +318,6 @@
    "cat": "Lower Zambezi National Park"
   },
   {
-   "id": "Q1734819",
-   "name": "Kasanka National Park",
-   "sl": 16,
-   "file": "Kasanka.jpg",
-   "lat": -12.565,
-   "lon": 30.1779,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kasanka National Park"
-  },
-  {
    "id": "Q1417669",
    "name": "Nsumbu National Park",
    "sl": 16,
@@ -332,6 +332,22 @@
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q16632749",
+   "name": "National Heroes Stadium",
+   "sl": 15,
+   "file": "Inauguration of Edgar Lungu.jpg",
+   "lat": -15.3695,
+   "lon": 28.2726,
+   "kind": "built",
+   "types": [
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "National Heroes Stadium"
   },
   {
    "id": "Q806561",
@@ -365,22 +381,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lochinvar National Park"
-  },
-  {
-   "id": "Q16632749",
-   "name": "National Heroes Stadium",
-   "sl": 14,
-   "file": "Inauguration of Edgar Lungu.jpg",
-   "lat": -15.3695,
-   "lon": 28.2726,
-   "kind": "built",
-   "types": [
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National Heroes Stadium"
   },
   {
    "id": "Q18386637",
@@ -450,7 +450,7 @@
   {
    "id": "Q201307",
    "name": "Independence Stadium",
-   "sl": 10,
+   "sl": 11,
    "file": "Zambiafan.jpg",
    "lat": -15.3711,
    "lon": 28.2696,
@@ -537,8 +537,8 @@
    "name": "Kabwelume Falls",
    "sl": 9,
    "file": "Kabwelume falls in the dry season.JPG",
-   "lat": -9.525,
-   "lon": 29.3667,
+   "lat": -9.5247,
+   "lon": 29.3502,
    "kind": "natural",
    "types": [
     "waterfall"
@@ -563,6 +563,40 @@
    "whs": false,
    "partOf": null,
    "also": [],
+   "cat": ""
+  },
+  {
+   "id": "Q2943618",
+   "name": "Livingstone Museum",
+   "sl": 9,
+   "file": "Livingstone Museum, Livingstone, Zambia - 200310.jpg",
+   "lat": -17.8481,
+   "lon": 25.8553,
+   "kind": "built",
+   "types": [
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Livingstone Museum, Zambia"
+  },
+  {
+   "id": "Q18351462",
+   "name": "Mafinga Central",
+   "sl": 9,
+   "file": "Mafinga Central.jpg",
+   "lat": -9.9527,
+   "lon": 33.3524,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "MW"
+   ],
    "cat": ""
   },
   {
@@ -649,21 +683,21 @@
    "cat": "Chirundu Bridge"
   },
   {
-   "id": "Q18351462",
-   "name": "Mafinga Central",
+   "id": "Q104861396",
+   "name": "Simon Mwansa Kapwepwe International Airport",
    "sl": 8,
-   "file": "Mafinga Central.jpg",
-   "lat": -9.9527,
-   "lon": 33.3524,
-   "kind": "natural",
+   "file": "2013-04-08 10-04-21 Zambia Copperbelt - Malabo.JPG",
+   "lat": -12.9617,
+   "lon": 28.5167,
+   "kind": "built",
    "types": [
-    "mountain"
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
-   "also": [
-    "MW"
-   ],
+   "also": [],
    "cat": ""
   }
  ]

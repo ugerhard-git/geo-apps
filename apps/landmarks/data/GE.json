@@ -15,7 +15,8 @@
    "whs": false,
    "partOf": null,
    "also": [
-    "RU"
+    "RU",
+    "SU"
    ],
    "cat": "Shkhara"
   },
@@ -53,7 +54,7 @@
   },
   {
    "id": "Q946194",
-   "name": "Lake Ritsa",
+   "name": "Ritsa",
    "sl": 47,
    "file": "Lake rica.jpg",
    "lat": 43.4811,
@@ -172,6 +173,24 @@
    "cat": "Jvari monastery"
   },
   {
+   "id": "Q1156904",
+   "name": "Kutaisi International Airport",
+   "sl": 37,
+   "file": "Airport Kutaisi, 2024 (04).jpg",
+   "lat": 42.1764,
+   "lon": 42.4825,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "David the Builder Kutaisi International Airport"
+  },
+  {
    "id": "Q36996",
    "name": "Holy Trinity Cathedral of Tbilisi",
    "sl": 36,
@@ -188,27 +207,9 @@
    "cat": "Sameba Cathedral, Tbilisi"
   },
   {
-   "id": "Q1156904",
-   "name": "Kutaisi International Airport",
-   "sl": 36,
-   "file": "Airport Kutaisi, 2024 (04).jpg",
-   "lat": 42.1764,
-   "lon": 42.4825,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "David the Builder Kutaisi International Airport"
-  },
-  {
    "id": "Q120352",
    "name": "Paravani Lake",
-   "sl": 35,
+   "sl": 36,
    "file": "ParavaniLake-1- C.jpg",
    "lat": 41.4444,
    "lon": 43.8122,
@@ -305,6 +306,22 @@
    "cat": "Tbilisi Opera House"
   },
   {
+   "id": "Q1545224",
+   "name": "Borjomi-Kharagauli National Park",
+   "sl": 31,
+   "file": "Borjomi mountains.jpg",
+   "lat": 41.8617,
+   "lon": 43.1315,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Borjomi Kharagauli National Park"
+  },
+  {
    "id": "Q1511206",
    "name": "Gergeti Trinity Church",
    "sl": 31,
@@ -336,22 +353,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kartlis Deda"
-  },
-  {
-   "id": "Q1545224",
-   "name": "Borjomi-Kharagauli National Park",
-   "sl": 30,
-   "file": "Borjomi mountains.jpg",
-   "lat": 41.8617,
-   "lon": 43.1315,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Borjomi Kharagauli National Park"
   },
   {
    "id": "Q36998",
@@ -456,6 +457,23 @@
    "cat": "Kolkheti National Park"
   },
   {
+   "id": "Q2917500",
+   "name": "Poti Sea Port",
+   "sl": 28,
+   "file": "POTI.JPG",
+   "lat": 42.1589,
+   "lon": 41.6583,
+   "kind": "both",
+   "types": [
+    "juridical person",
+    "port"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Port of Poti"
+  },
+  {
    "id": "Q944813",
    "name": "Gonio",
    "sl": 27,
@@ -536,23 +554,6 @@
    "partOf": null,
    "also": [],
    "cat": "Pankisi Gorge"
-  },
-  {
-   "id": "Q2917500",
-   "name": "Poti Sea Port",
-   "sl": 27,
-   "file": "POTI.JPG",
-   "lat": 42.1589,
-   "lon": 41.6583,
-   "kind": "both",
-   "types": [
-    "juridical person",
-    "port"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Port of Poti"
   },
   {
    "id": "Q2600596",
@@ -663,8 +664,8 @@
    "name": "Alaverdi Monastery",
    "sl": 24,
    "file": "Alaverdi Monastery, Kakheti, Georgia.jpg",
-   "lat": 42.0325,
-   "lon": 45.3771,
+   "lat": 42.0333,
+   "lon": 45.3667,
    "kind": "built",
    "types": [
     "eastern orthodox monastery"
@@ -890,6 +891,22 @@
    "cat": "New Athos Cave"
   },
   {
+   "id": "Q2388278",
+   "name": "Tetnuldi",
+   "sl": 23,
+   "file": "Tetnuldi (14511481627).jpg",
+   "lat": 43.0314,
+   "lon": 42.9931,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tetnuldi"
+  },
+  {
    "id": "Q3645592",
    "name": "Algeti National Park",
    "sl": 22,
@@ -957,22 +974,6 @@
    "cat": "Red Bridge (Georgia-Azerbaijan)"
   },
   {
-   "id": "Q2388278",
-   "name": "Tetnuldi",
-   "sl": 22,
-   "file": "Tetnuldi (14511481627).jpg",
-   "lat": 43.0314,
-   "lon": 42.9931,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tetnuldi"
-  },
-  {
    "id": "Q894643",
    "name": "Batumi Botanical Garden",
    "sl": 21,
@@ -1020,22 +1021,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kashveti Church"
-  },
-  {
-   "id": "Q2344182",
-   "name": "Katskhi Pillar",
-   "sl": 21,
-   "file": "Katskhi column. (Photo A. Muhranoff)-1.jpg",
-   "lat": 42.2876,
-   "lon": 43.2157,
-   "kind": "natural",
-   "types": [
-    "monolith"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Katskhi pillar"
   },
   {
    "id": "Q2478899",
@@ -1338,6 +1323,23 @@
    },
    "also": [],
    "cat": "Mtirala National Park"
+  },
+  {
+   "id": "Q247588",
+   "name": "Bolnisi Sioni",
+   "sl": 18,
+   "file": "Bolnisi Sioni Cathedral.jpg",
+   "lat": 41.3889,
+   "lon": 44.5125,
+   "kind": "built",
+   "types": [
+    "basilica",
+    "cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bolnisi Sioni"
   }
  ]
 }

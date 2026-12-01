@@ -59,7 +59,7 @@
    "file": "Lac Rose in Senegal.jpg",
    "lat": 14.8389,
    "lon": -17.2344,
-   "kind": "both",
+   "kind": "natural",
    "types": [
     "quarry",
     "salt lake"
@@ -107,7 +107,7 @@
   {
    "id": "Q597308",
    "name": "Blaise Diagne International Airport",
-   "sl": 25,
+   "sl": 27,
    "file": "Blaise Diagne1.jpg",
    "lat": 14.6708,
    "lon": -17.0689,

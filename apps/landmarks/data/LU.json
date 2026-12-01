@@ -930,6 +930,24 @@
    "cat": "Dudelange transmitter"
   },
   {
+   "id": "Q1201800",
+   "name": "German-Luxembourg Nature Park",
+   "sl": 9,
+   "file": "In der Teufelsschlucht 1.jpg",
+   "lat": 49.9834,
+   "lon": 6.1482,
+   "kind": "natural",
+   "types": [
+    "nature park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "DE"
+   ],
+   "cat": "Deutsch-Luxemburgischer Naturpark"
+  },
+  {
    "id": "Q1012473",
    "name": "Hollenfels Castle",
    "sl": 9,
@@ -970,7 +988,7 @@
    "lon": 6.1589,
    "kind": "built",
    "types": [
-    "military museum",
+    "military history museum",
     "national museum"
    ],
    "whs": false,
@@ -1161,24 +1179,6 @@
    "partOf": null,
    "also": [],
    "cat": "Barrage d'Esch-sur-Sûre"
-  },
-  {
-   "id": "Q1201800",
-   "name": "German-Luxembourg Nature Park",
-   "sl": 8,
-   "file": "In der Teufelsschlucht 1.jpg",
-   "lat": 49.9667,
-   "lon": 6.2167,
-   "kind": "natural",
-   "types": [
-    "nature park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "DE"
-   ],
-   "cat": "Deutsch-Luxemburgischer Naturpark"
   },
   {
    "id": "Q3247189",

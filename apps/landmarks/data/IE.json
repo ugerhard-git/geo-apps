@@ -18,6 +18,23 @@
    "cat": "Dublin Airport"
   },
   {
+   "id": "Q503368",
+   "name": "Carrauntoohil",
+   "sl": 48,
+   "file": "Carrauntoohil 2016.JPG",
+   "lat": 51.9989,
+   "lon": -9.7428,
+   "kind": "natural",
+   "types": [
+    "climbing area",
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Carrauntoohil"
+  },
+  {
    "id": "Q239477",
    "name": "Cliffs of Moher",
    "sl": 48,
@@ -52,23 +69,6 @@
    },
    "also": [],
    "cat": "Newgrange"
-  },
-  {
-   "id": "Q503368",
-   "name": "Carrauntoohil",
-   "sl": 47,
-   "file": "Carrauntoohil 2016.JPG",
-   "lat": 51.9989,
-   "lon": -9.7428,
-   "kind": "natural",
-   "types": [
-    "climbing area",
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Carrauntoohil"
   },
   {
    "id": "Q244402",
@@ -426,6 +426,38 @@
    "cat": "Croagh Patrick"
   },
   {
+   "id": "Q608133",
+   "name": "Lough Ree",
+   "sl": 28,
+   "file": "LoughRee5750.jpg",
+   "lat": 53.5,
+   "lon": -7.9667,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lough Ree"
+  },
+  {
+   "id": "Q1432605",
+   "name": "Saint Stephen's Green",
+   "sl": 28,
+   "file": "Dublin Stephen's Green-44 edit.jpg",
+   "lat": 53.3381,
+   "lon": -6.2592,
+   "kind": "built",
+   "types": [
+    "urban park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "St. Stephen's Green"
+  },
+  {
    "id": "Q140033",
    "name": "Glenveagh National Park",
    "sl": 27,
@@ -440,22 +472,6 @@
    "partOf": null,
    "also": [],
    "cat": "Glenveagh"
-  },
-  {
-   "id": "Q608133",
-   "name": "Lough Ree",
-   "sl": 27,
-   "file": "LoughRee5750.jpg",
-   "lat": 53.5,
-   "lon": -7.9667,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lough Ree"
   },
   {
    "id": "Q1672840",
@@ -474,22 +490,6 @@
    "partOf": null,
    "also": [],
    "cat": "National Museum of Ireland"
-  },
-  {
-   "id": "Q1432605",
-   "name": "Saint Stephen's Green",
-   "sl": 27,
-   "file": "Dublin Stephen's Green-44 edit.jpg",
-   "lat": 53.3381,
-   "lon": -6.2592,
-   "kind": "built",
-   "types": [
-    "urban park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "St. Stephen's Green"
   },
   {
    "id": "Q391976",
@@ -525,6 +525,23 @@
    "partOf": null,
    "also": [],
    "cat": "Kilmainham Gaol"
+  },
+  {
+   "id": "Q1431699",
+   "name": "Kerry Airport",
+   "sl": 25,
+   "file": "Kerry Airport (KIR).jpg",
+   "lat": 52.1808,
+   "lon": -9.5239,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kerry Airport"
   },
   {
    "id": "Q514648",
@@ -576,23 +593,6 @@
    "partOf": null,
    "also": [],
    "cat": "Samuel Beckett Bridge"
-  },
-  {
-   "id": "Q1431699",
-   "name": "Kerry Airport",
-   "sl": 24,
-   "file": "Kerry Airport (KIR).jpg",
-   "lat": 52.1808,
-   "lon": -9.5239,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kerry Airport"
   },
   {
    "id": "Q1366974",
@@ -848,6 +848,22 @@
    "cat": "Slieve League"
   },
   {
+   "id": "Q3895694",
+   "name": "Burren National Park",
+   "sl": 21,
+   "file": "The Burren National Park Mullaghmore.JPG",
+   "lat": 53.01,
+   "lon": -9,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Burren National Park"
+  },
+  {
    "id": "Q848921",
    "name": "Ireland West Airport Knock",
    "sl": 21,
@@ -875,7 +891,8 @@
    "kind": "built",
    "types": [
     "magic item",
-    "menhir"
+    "menhir",
+    "mythological concrete object"
    ],
    "whs": false,
    "partOf": null,
@@ -897,22 +914,6 @@
    "partOf": null,
    "also": [],
    "cat": "Bunratty Castle"
-  },
-  {
-   "id": "Q3895694",
-   "name": "Burren National Park",
-   "sl": 20,
-   "file": "The Burren National Park Mullaghmore.JPG",
-   "lat": 53.01,
-   "lon": -9,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Burren National Park"
   },
   {
    "id": "Q1158113",
@@ -1006,8 +1007,8 @@
    "kind": "built",
    "types": [
     "castle",
-    "museum",
-    "schloss country house museum"
+    "castle museum",
+    "museum"
    ],
    "whs": false,
    "partOf": null,
@@ -1039,7 +1040,7 @@
    "lon": -6.3737,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -1265,6 +1266,23 @@
    "cat": "St Finbarre's Cathedral"
   },
   {
+   "id": "Q1758189",
+   "name": "Slane Castle",
+   "sl": 18,
+   "file": "Castillo de Slane 05.jpg",
+   "lat": 53.7094,
+   "lon": -6.5612,
+   "kind": "built",
+   "types": [
+    "castle",
+    "music venue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Slane Castle"
+  },
+  {
    "id": "Q2300561",
    "name": "The Custom House",
    "sl": 18,
@@ -1328,23 +1346,6 @@
    "partOf": null,
    "also": [],
    "cat": "Cahir Castle"
-  },
-  {
-   "id": "Q1161027",
-   "name": "Donegal Airport",
-   "sl": 17,
-   "file": "Donegal Carrickfin Airport - Terminal entrance - geograph.org.uk - 1174804.jpg",
-   "lat": 55.0442,
-   "lon": -8.341,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Donegal Airport"
   }
  ]
 }

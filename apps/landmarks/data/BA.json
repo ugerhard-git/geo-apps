@@ -126,6 +126,23 @@
    "cat": "Asim Ferhatović Hase Stadium"
   },
   {
+   "id": "Q1255835",
+   "name": "Gazi Husrev-beg Mosque",
+   "sl": 32,
+   "file": "Gazi Husrev-beg's Mosque IMG 9523 sarajevo.jpg",
+   "lat": 43.8592,
+   "lon": 18.429,
+   "kind": "built",
+   "types": [
+    "külliye",
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gazi Husrev-beg's Mosque"
+  },
+  {
    "id": "Q2418337",
    "name": "Kozara National Park",
    "sl": 32,
@@ -174,26 +191,9 @@
    "cat": "Avaz Twist Tower"
   },
   {
-   "id": "Q1255835",
-   "name": "Gazi Husrev-beg Mosque",
-   "sl": 31,
-   "file": "Gazi Husrev-beg's Mosque IMG 9523 sarajevo.jpg",
-   "lat": 43.8592,
-   "lon": 18.429,
-   "kind": "built",
-   "types": [
-    "külliye",
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gazi Husrev-beg's Mosque"
-  },
-  {
    "id": "Q1430945",
    "name": "Banja Luka International Airport",
-   "sl": 30,
+   "sl": 31,
    "file": "Blairport.jpg",
    "lat": 44.9414,
    "lon": 17.2975,
@@ -209,25 +209,9 @@
    "cat": "Banja Luka International Airport"
   },
   {
-   "id": "Q1267134",
-   "name": "Ferhat Pasha Mosque",
-   "sl": 30,
-   "file": "Ferhat Pasha Mosque, Banja Luka 2016-2.jpg",
-   "lat": 44.7674,
-   "lon": 17.1873,
-   "kind": "built",
-   "types": [
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ferhat Pasha Mosque (Banja Luka)"
-  },
-  {
    "id": "Q1277685",
    "name": "Latin Bridge",
-   "sl": 30,
+   "sl": 31,
    "file": "Latin Bridge 02 (22757259615).jpg",
    "lat": 43.8577,
    "lon": 18.429,
@@ -246,8 +230,8 @@
   {
    "id": "Q1432098",
    "name": "Mostar International Airport",
-   "sl": 30,
-   "file": "Mostar Airport Control tower.jpg",
+   "sl": 31,
+   "file": "Control tower of Mostar International Airport, Bosnia and Herzegovina (20269-bs.jpg",
    "lat": 43.2828,
    "lon": 17.8458,
    "kind": "built",
@@ -260,6 +244,40 @@
    "partOf": null,
    "also": [],
    "cat": "Mostar International Airport"
+  },
+  {
+   "id": "Q1267134",
+   "name": "Ferhat Pasha Mosque",
+   "sl": 30,
+   "file": "Ferhat Pasha Mosque, Banja Luka 2016-2.jpg",
+   "lat": 44.7674,
+   "lon": 17.1873,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ferhat Pasha Mosque (Banja Luka)"
+  },
+  {
+   "id": "Q1433133",
+   "name": "Tuzla International Airport",
+   "sl": 30,
+   "file": "Tuzla International Airport.jpg",
+   "lat": 44.4586,
+   "lon": 18.7247,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tuzla International Airport"
   },
   {
    "id": "Q1267112",
@@ -276,24 +294,6 @@
    "partOf": null,
    "also": [],
    "cat": "Sarajevo Cathedral"
-  },
-  {
-   "id": "Q1433133",
-   "name": "Tuzla International Airport",
-   "sl": 29,
-   "file": "Tuzla International Airport.jpg",
-   "lat": 44.4586,
-   "lon": 18.7247,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tuzla International Airport"
   },
   {
    "id": "Q3179381",
@@ -534,7 +534,7 @@
    "file": "Sarajevská radnice Vijećnica.jpg",
    "lat": 43.8591,
    "lon": 18.4332,
-   "kind": "built",
+   "kind": "both",
    "types": [
     "city hall",
     "library",
@@ -1245,6 +1245,23 @@
    "cat": "Vran mountain"
   },
   {
+   "id": "Q4840605",
+   "name": "Badanj Cave",
+   "sl": 15,
+   "file": "Pecina Badanj 01.jpg",
+   "lat": 43.1006,
+   "lon": 17.8958,
+   "kind": "both",
+   "types": [
+    "cave",
+    "cave with prehistoric art"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Badanj Cave"
+  },
+  {
    "id": "Q3499173",
    "name": "Čabulja",
    "sl": 15,
@@ -1325,22 +1342,6 @@
    "partOf": null,
    "also": [],
    "cat": "Rama lake (Bosnia and Herzegovina)"
-  },
-  {
-   "id": "Q1291556",
-   "name": "Šator",
-   "sl": 15,
-   "file": "Sator mountain.jpg",
-   "lat": 44.1573,
-   "lon": 16.5897,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Šator"
   }
  ]
 }

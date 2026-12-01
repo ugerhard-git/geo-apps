@@ -18,6 +18,22 @@
    "cat": "Abuko Nature Reserve"
   },
   {
+   "id": "Q455108",
+   "name": "Independence Stadium",
+   "sl": 15,
+   "file": "Gambia v guinea.JPG",
+   "lat": 13.4686,
+   "lon": -16.6775,
+   "kind": "built",
+   "types": [
+    "association football venue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Independence Stadium (Gambia)"
+  },
+  {
    "id": "Q1740765",
    "name": "Kiang West National Park",
    "sl": 15,
@@ -32,22 +48,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kiang West National Park"
-  },
-  {
-   "id": "Q455108",
-   "name": "Independence Stadium",
-   "sl": 14,
-   "file": "Gambia v guinea.JPG",
-   "lat": 13.4686,
-   "lon": -16.6775,
-   "kind": "built",
-   "types": [
-    "association football venue"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Independence Stadium (Gambia)"
   },
   {
    "id": "Q492185",

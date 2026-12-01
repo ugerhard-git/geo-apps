@@ -56,7 +56,7 @@
   {
    "id": "Q318181",
    "name": "Gobustan State Historical and Cultural Reserve",
-   "sl": 50,
+   "sl": 51,
    "file": "Qobustan giriş qayası 2026 (1).jpg",
    "lat": 40.1056,
    "lon": 49.3889,
@@ -72,7 +72,7 @@
   {
    "id": "Q338889",
    "name": "Palace of the Shirvanshahs",
-   "sl": 49,
+   "sl": 50,
    "file": "Azerbaigian-baku3.jpg",
    "lat": 40.3661,
    "lon": 49.8333,
@@ -92,7 +92,7 @@
    "id": "Q4076080",
    "name": "Baku railway station",
    "sl": 48,
-   "file": "Бакинский железнодорожный вокзал Ноябрь 2024.jpg",
+   "file": "Ilham Aliyev attended opening of newly renovated Baku Railway Station.jpg",
    "lat": 40.3802,
    "lon": 49.8504,
    "kind": "built",
@@ -152,7 +152,7 @@
    "lon": 49.9198,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -160,10 +160,26 @@
    "cat": "Baku Olympic Stadium"
   },
   {
+   "id": "Q48623",
+   "name": "Azerbaijan State Academic Opera and Ballet Theater",
+   "sl": 40,
+   "file": "Azerbaijan State Academic Opera and Ballet Theatre main façade, 2015.jpg",
+   "lat": 40.3747,
+   "lon": 49.8454,
+   "kind": "built",
+   "types": [
+    "opera house"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Azerbaijan State Academic Opera and Ballet Theater"
+  },
+  {
    "id": "Q1407274",
    "name": "Baku TV Tower",
    "sl": 40,
-   "file": "Baku Botanical Garden 60 (cropped).jpg",
+   "file": "AzTV.jpg",
    "lat": 40.3514,
    "lon": 49.8233,
    "kind": "built",
@@ -192,22 +208,6 @@
    "cat": "National Museum of History of Azerbaijan"
   },
   {
-   "id": "Q48623",
-   "name": "Azerbaijan State Academic Opera and Ballet Theater",
-   "sl": 39,
-   "file": "Azerbaijan State Academic Opera and Ballet Theatre main façade, 2015.jpg",
-   "lat": 40.3747,
-   "lon": 49.8454,
-   "kind": "built",
-   "types": [
-    "opera house"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Azerbaijan State Academic Opera and Ballet Theater"
-  },
-  {
    "id": "Q618714",
    "name": "Baku Crystal Hall",
    "sl": 39,
@@ -226,7 +226,7 @@
   {
    "id": "Q1138958",
    "name": "Tofiq Bahramov Stadium",
-   "sl": 37,
+   "sl": 38,
    "file": "Qarabagh - Young Boys, 27.08.2015 (1).JPG",
    "lat": 40.3973,
    "lon": 49.8524,
@@ -259,7 +259,7 @@
    "id": "Q1740560",
    "name": "Palace of Shaki Khans",
    "sl": 36,
-   "file": "Shaki KhanPalace 004 3718.jpg",
+   "file": "Palace of Shaki Khans (Şəki xan sarayı).jpg",
    "lat": 41.2044,
    "lon": 47.1976,
    "kind": "built",
@@ -291,6 +291,23 @@
    "cat": "Baku Zoo"
   },
   {
+   "id": "Q965862",
+   "name": "Murovdagh",
+   "sl": 35,
+   "file": "Murov mountain in Azerbaijan-Caucasus3.jpg",
+   "lat": 40.27,
+   "lon": 46.32,
+   "kind": "natural",
+   "types": [
+    "mountain chain",
+    "mountain range"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Murovdagh"
+  },
+  {
    "id": "Q43928",
    "name": "Heydar Aliyev Cultural Center",
    "sl": 34,
@@ -307,26 +324,9 @@
    "cat": "Heydar Aliyev Cultural Center"
   },
   {
-   "id": "Q965862",
-   "name": "Murovdagh",
-   "sl": 34,
-   "file": "Murov mountain in Azerbaijan-Caucasus3.jpg",
-   "lat": 40.27,
-   "lon": 46.32,
-   "kind": "natural",
-   "types": [
-    "mountain chain",
-    "mountain range"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Murovdagh"
-  },
-  {
    "id": "Q754560",
    "name": "Ateshgah of Baku",
-   "sl": 32,
+   "sl": 33,
    "file": "Jahlinmarceta baku temple.jpg",
    "lat": 40.4156,
    "lon": 50.0086,
@@ -340,6 +340,22 @@
    "partOf": null,
    "also": [],
    "cat": "Ateshgah of Baku"
+  },
+  {
+   "id": "Q1136822",
+   "name": "Azerbaijan Carpet Museum",
+   "sl": 31,
+   "file": "Azərbaycan xalça muzeyi.jpg",
+   "lat": 40.3598,
+   "lon": 49.8355,
+   "kind": "built",
+   "types": [
+    "art museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Museum of Azerbaijan Carpet and Applied Art"
   },
   {
    "id": "Q2002193",
@@ -356,22 +372,6 @@
    "partOf": null,
    "also": [],
    "cat": "Azykh cave"
-  },
-  {
-   "id": "Q1136822",
-   "name": "Azerbaijan Carpet Museum",
-   "sl": 30,
-   "file": "Azərbaycan xalça muzeyi.jpg",
-   "lat": 40.3598,
-   "lon": 49.8355,
-   "kind": "built",
-   "types": [
-    "art museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Museum of Azerbaijan Carpet and Applied Art"
   },
   {
    "id": "Q1859076",
@@ -408,6 +408,38 @@
    "cat": "Fuzuli International Airport"
   },
   {
+   "id": "Q2001493",
+   "name": "Ghazanchetsots Cathedral",
+   "sl": 29,
+   "file": "Qazançı Cathedral, August 2024.jpg",
+   "lat": 39.7589,
+   "lon": 46.7474,
+   "kind": "built",
+   "types": [
+    "cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ghazanchetsots Cathedral"
+  },
+  {
+   "id": "Q593274",
+   "name": "Göygöl National Park",
+   "sl": 29,
+   "file": "Geygol.jpg",
+   "lat": 40.4058,
+   "lon": 46.3225,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Göygöl National Park"
+  },
+  {
    "id": "Q2383378",
    "name": "Hirkan National Park",
    "sl": 29,
@@ -442,41 +474,9 @@
    "cat": "Azerbaijan Railway Museum"
   },
   {
-   "id": "Q2001493",
-   "name": "Ghazanchetsots Cathedral",
-   "sl": 28,
-   "file": "Qazançı Cathedral, August 2024.jpg",
-   "lat": 39.7589,
-   "lon": 46.7474,
-   "kind": "built",
-   "types": [
-    "cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ghazanchetsots Cathedral"
-  },
-  {
-   "id": "Q593274",
-   "name": "Göygöl National Park",
-   "sl": 28,
-   "file": "Geygol.jpg",
-   "lat": 40.4058,
-   "lon": 46.3225,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Göygöl National Park"
-  },
-  {
    "id": "Q947593",
    "name": "Gandzasar monastery",
-   "sl": 27,
+   "sl": 28,
    "file": "Gandzasar Monastery1.jpg",
    "lat": 40.0568,
    "lon": 46.5312,
@@ -494,7 +494,7 @@
   {
    "id": "Q2360985",
    "name": "Porak",
-   "sl": 27,
+   "sl": 28,
    "file": "PorakVolcano.jpg",
    "lat": 40.02,
    "lon": 45.78,
@@ -525,6 +525,72 @@
    "partOf": null,
    "also": [],
    "cat": "Taza Pir Mosque"
+  },
+  {
+   "id": "Q856262",
+   "name": "Bibi-Heybat Mosque",
+   "sl": 26,
+   "file": "Bibi-Heybat Mosque, Baku, Azerbaijan (Мечеть Биби-Эйбат, 2026).jpg",
+   "lat": 40.3086,
+   "lon": 49.8203,
+   "kind": "built",
+   "types": [
+    "destroyed building or structure",
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bibi-Eybat mosque"
+  },
+  {
+   "id": "Q2471263",
+   "name": "Lake Göygöl",
+   "sl": 26,
+   "file": "Lake Göygöl.jpg",
+   "lat": 40.4097,
+   "lon": 46.3267,
+   "kind": "natural",
+   "types": [
+    "lake",
+    "landslide-dammed lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Göygöl"
+  },
+  {
+   "id": "Q2752255",
+   "name": "Lake Sarysu",
+   "sl": 26,
+   "file": "Buffles qui échappent a la chaleur.jpg",
+   "lat": 40.0333,
+   "lon": 48.1765,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
+   "id": "Q4032454",
+   "name": "Neftçi Arena",
+   "sl": 26,
+   "file": "İlham Əliyev Bakıda “8 KM” stadionunun açılışında iştirak etmişdir (1).jpg",
+   "lat": 40.4002,
+   "lon": 49.944,
+   "kind": "built",
+   "types": [
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bakcell Arena"
   },
   {
    "id": "Q4524236",
@@ -559,22 +625,6 @@
    "cat": "Absheron National Park"
   },
   {
-   "id": "Q4032454",
-   "name": "Bakcell Arena",
-   "sl": 25,
-   "file": "İlham Əliyev Bakıda “8 KM” stadionunun açılışında iştirak etmişdir (1).jpg",
-   "lat": 40.4002,
-   "lon": 49.944,
-   "kind": "built",
-   "types": [
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bakcell Arena"
-  },
-  {
    "id": "Q1678321",
    "name": "Baku Museum of Modern Art",
    "sl": 25,
@@ -589,39 +639,6 @@
    "partOf": null,
    "also": [],
    "cat": "Baku Museum of Modern Art"
-  },
-  {
-   "id": "Q856262",
-   "name": "Bibi-Heybat Mosque",
-   "sl": 25,
-   "file": "Северная сторона мечети.jpg",
-   "lat": 40.3086,
-   "lon": 49.8203,
-   "kind": "built",
-   "types": [
-    "destroyed building or structure",
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bibi-Eybat mosque"
-  },
-  {
-   "id": "Q2752255",
-   "name": "Lake Sarysu",
-   "sl": 25,
-   "file": "Buffles qui échappent a la chaleur.jpg",
-   "lat": 40.0333,
-   "lon": 48.1765,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q2468740",
@@ -640,6 +657,22 @@
    "cat": "Zangezur National Park"
   },
   {
+   "id": "Q4056818",
+   "name": "Aghgol National Park",
+   "sl": 24,
+   "file": "Ağgöl Milli Parkının loqosu.jpg",
+   "lat": 40.0092,
+   "lon": 47.65,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ağgöl National Park"
+  },
+  {
    "id": "Q2471315",
    "name": "Armenian Cemetery in Julfa",
    "sl": 24,
@@ -654,6 +687,22 @@
    "partOf": null,
    "also": [],
    "cat": "Armenian Cemetery in Culfa, Azerbaijan (city)"
+  },
+  {
+   "id": "Q4160569",
+   "name": "Juma Mosque in Baku",
+   "sl": 24,
+   "file": "Baku JumaMosque 004 7609.jpg",
+   "lat": 40.3656,
+   "lon": 49.8358,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Juma Mosque (Baku)"
   },
   {
    "id": "Q2993838",
@@ -672,23 +721,6 @@
     "IR"
    ],
    "cat": "Khudafarin Bridges"
-  },
-  {
-   "id": "Q2471263",
-   "name": "Lake Göygöl",
-   "sl": 24,
-   "file": "Lake Göygöl.jpg",
-   "lat": 40.4097,
-   "lon": 46.3267,
-   "kind": "natural",
-   "types": [
-    "lake",
-    "landslide-dammed lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Göygöl"
   },
   {
    "id": "Q1728783",
@@ -725,22 +757,6 @@
    "cat": "Yukhari Govhar Agha Mosque"
   },
   {
-   "id": "Q4056818",
-   "name": "Aghgol National Park",
-   "sl": 23,
-   "file": "Ağgöl Milli Parkının loqosu.jpg",
-   "lat": 40.0092,
-   "lon": 47.65,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ağgöl National Park"
-  },
-  {
    "id": "Q507050",
    "name": "Amaras Monastery",
    "sl": 23,
@@ -755,6 +771,24 @@
    "partOf": null,
    "also": [],
    "cat": "Amaras"
+  },
+  {
+   "id": "Q3741772",
+   "name": "Karabakh Plateau",
+   "sl": 23,
+   "file": "Вид на крепость Качахакаберд из селения Колатак,2.JPG",
+   "lat": 39.584,
+   "lon": 46.1761,
+   "kind": "natural",
+   "types": [
+    "highland"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "AM"
+   ],
+   "cat": "Karabakh Plateau"
   },
   {
    "id": "Q2664885",
@@ -841,12 +875,12 @@
    "cat": "Dadivank Monastery"
   },
   {
-   "id": "Q4160569",
-   "name": "Juma Mosque in Baku",
+   "id": "Q2069929",
+   "name": "Friday Mosque of Shamakhi",
    "sl": 22,
-   "file": "Baku JumaMosque 004 7609.jpg",
-   "lat": 40.3656,
-   "lon": 49.8358,
+   "file": "Qoşa minarəli məscid. Şamaxı şəhəri.JPG",
+   "lat": 40.6268,
+   "lon": 48.6439,
    "kind": "built",
    "types": [
     "mosque"
@@ -854,25 +888,25 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Juma Mosque (Baku)"
+   "cat": "Friday Mosque of Şamaxı"
   },
   {
-   "id": "Q3741772",
-   "name": "Karabakh Plateau",
+   "id": "Q1438571",
+   "name": "Lake Sev",
    "sl": 22,
-   "file": "Вид на крепость Качахакаберд из селения Колатак,2.JPG",
-   "lat": 39.584,
-   "lon": 46.1761,
+   "file": "Lake Sev 02 (cropped).jpg",
+   "lat": 39.5981,
+   "lon": 46.2317,
    "kind": "natural",
    "types": [
-    "highland"
+    "lake"
    ],
    "whs": false,
    "partOf": null,
    "also": [
     "AM"
    ],
-   "cat": "Karabakh Plateau"
+   "cat": "Sev Lake"
   },
   {
    "id": "Q2505221",
@@ -890,6 +924,24 @@
    "partOf": null,
    "also": [],
    "cat": "Mingachevir Dam"
+  },
+  {
+   "id": "Q1816972",
+   "name": "Momine Khatun Mausoleum",
+   "sl": 22,
+   "file": "Momine Hatoon Mausoleum.jpg",
+   "lat": 39.205,
+   "lon": 45.4062,
+   "kind": "built",
+   "types": [
+    "historic site",
+    "mausoleum",
+    "tomb"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Momine Khatun Mausoleum"
   },
   {
    "id": "Q2511710",
@@ -943,20 +995,21 @@
    "cat": "Azerbaijan State Academic Drama Theatre"
   },
   {
-   "id": "Q2069929",
-   "name": "Friday Mosque of Shamakhi",
+   "id": "Q2665945",
+   "name": "Baku Boulevard",
    "sl": 21,
-   "file": "Qoşa minarəli məscid. Şamaxı şəhəri.JPG",
-   "lat": 40.6268,
-   "lon": 48.6439,
+   "file": "Vista de Baku, Azerbaiyán, 2016-09-26, DD 120-124 PAN.jpg",
+   "lat": 40.36,
+   "lon": 49.8371,
    "kind": "built",
    "types": [
-    "mosque"
+    "boulevard",
+    "park"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Friday Mosque of Şamaxı"
+   "cat": "Baku Boulevard"
   },
   {
    "id": "Q2526720",
@@ -975,24 +1028,6 @@
    "cat": "Stepanakert Airport"
   },
   {
-   "id": "Q1438571",
-   "name": "Lake Sev",
-   "sl": 21,
-   "file": "Lake Sev 02 (cropped).jpg",
-   "lat": 39.5981,
-   "lon": 46.2317,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "AM"
-   ],
-   "cat": "Sev Lake"
-  },
-  {
    "id": "Q15246895",
    "name": "Mardinli Mosque",
    "sl": 21,
@@ -1007,24 +1042,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mardinli Mosque"
-  },
-  {
-   "id": "Q1816972",
-   "name": "Momine Khatun Mausoleum",
-   "sl": 21,
-   "file": "Momine Hatoon Mausoleum.jpg",
-   "lat": 39.205,
-   "lon": 45.4062,
-   "kind": "built",
-   "types": [
-    "historic site",
-    "mausoleum",
-    "tomb"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Momine Khatun Mausoleum"
   },
   {
    "id": "Q260554",
@@ -1057,23 +1074,6 @@
    "partOf": null,
    "also": [],
    "cat": "Giyasli Mosque"
-  },
-  {
-   "id": "Q2665945",
-   "name": "Baku Boulevard",
-   "sl": 20,
-   "file": "Vista de Baku, Azerbaiyán, 2016-09-26, DD 120-124 PAN.jpg",
-   "lat": 40.36,
-   "lon": 49.8371,
-   "kind": "built",
-   "types": [
-    "boulevard",
-    "park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Baku Boulevard"
   },
   {
    "id": "Q5521343",
@@ -1122,6 +1122,22 @@
    "partOf": null,
    "also": [],
    "cat": "Shahdag National Park"
+  },
+  {
+   "id": "Q4449657",
+   "name": "Tağlar Cave",
+   "sl": 20,
+   "file": "Çaxmaqdaşı və dəvəgözündən əmək alətləri.JPG",
+   "lat": 39.6049,
+   "lon": 46.9649,
+   "kind": "natural",
+   "types": [
+    "cave"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tağlar cave"
   },
   {
    "id": "Q720134",
@@ -1194,7 +1210,7 @@
    "id": "Q1521003",
    "name": "Palatial mosque in Baku",
    "sl": 19,
-   "file": "Şah məscidi interyer.jpg",
+   "file": "Şah məscidi 2016.jpg",
    "lat": 40.3661,
    "lon": 49.833,
    "kind": "built",
@@ -1221,22 +1237,6 @@
    "partOf": null,
    "also": [],
    "cat": "Sarsang reservoir"
-  },
-  {
-   "id": "Q4449657",
-   "name": "Tağlar Cave",
-   "sl": 19,
-   "file": "Çaxmaqdaşı və dəvəgözündən əmək alətləri.JPG",
-   "lat": 39.6049,
-   "lon": 46.9649,
-   "kind": "natural",
-   "types": [
-    "cave"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tağlar cave"
   },
   {
    "id": "Q390733",
@@ -1273,12 +1273,28 @@
    "cat": "Bakmil (Baku Metro)"
   },
   {
+   "id": "Q4075930",
+   "name": "Baku Funicular",
+   "sl": 18,
+   "file": "Baku Funicular.jpg",
+   "lat": 40.3585,
+   "lon": 49.8285,
+   "kind": "built",
+   "types": [
+    "funicular"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Baku Funicular"
+  },
+  {
    "id": "Q2503596",
    "name": "Besh Barmag Mountain",
    "sl": 18,
    "file": "Beşbarmaq dağı 2024-cü ildə.jpg",
-   "lat": 40.9575,
-   "lon": 49.2325,
+   "lat": 40.9583,
+   "lon": 49.2322,
    "kind": "natural",
    "types": [
     "mountain"
@@ -1319,23 +1335,6 @@
    "partOf": null,
    "also": [],
    "cat": "Gabala City Stadium"
-  },
-  {
-   "id": "Q1030420",
-   "name": "Gabala International Airport",
-   "sl": 18,
-   "file": "Qabala airport.jpg",
-   "lat": 40.8267,
-   "lon": 47.7125,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   }
  ]
 }

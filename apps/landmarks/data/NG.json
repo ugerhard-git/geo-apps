@@ -4,7 +4,7 @@
   {
    "id": "Q1043631",
    "name": "Murtala Muhammed International Airport",
-   "sl": 37,
+   "sl": 40,
    "file": "MMIA Intl Terminal 2019.jpg",
    "lat": 6.5772,
    "lon": 3.3211,
@@ -55,6 +55,24 @@
    "cat": "Abuja National Mosque"
   },
   {
+   "id": "Q525030",
+   "name": "Nnamdi Azikiwe International Airport",
+   "sl": 31,
+   "file": "20101001 1355 D-ALEY.jpg",
+   "lat": 9.0068,
+   "lon": 7.2632,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nnamdi Azikiwe International Airport"
+  },
+  {
    "id": "Q976055",
    "name": "Chappal Waddi",
    "sl": 30,
@@ -71,24 +89,6 @@
     "CM"
    ],
    "cat": "Chappal Waddi"
-  },
-  {
-   "id": "Q525030",
-   "name": "Nnamdi Azikiwe International Airport",
-   "sl": 28,
-   "file": "20101001 1355 D-ALEY.jpg",
-   "lat": 9.0068,
-   "lon": 7.2632,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Nnamdi Azikiwe International Airport"
   },
   {
    "id": "Q229624",
@@ -157,6 +157,42 @@
    "cat": "Abuja Stadium"
   },
   {
+   "id": "Q1432453",
+   "name": "Port Harcourt International Airport",
+   "sl": 22,
+   "file": "Port Harcourt international airport.jpg",
+   "lat": 5.0153,
+   "lon": 6.9494,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Port Harcourt International Airport"
+  },
+  {
+   "id": "Q1431654",
+   "name": "Mallam Aminu Kano International Airport",
+   "sl": 21,
+   "file": "Aminu Kano International Airport Kano.jpg",
+   "lat": 12.0475,
+   "lon": 8.5244,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mallam Aminu Kano International Airport"
+  },
+  {
    "id": "Q1473112",
    "name": "Yankari National Park",
    "sl": 21,
@@ -175,27 +211,9 @@
    "cat": "Yankari Game Reserve"
   },
   {
-   "id": "Q1432453",
-   "name": "Port Harcourt International Airport",
-   "sl": 20,
-   "file": "Port Harcourt international airport.jpg",
-   "lat": 5.0153,
-   "lon": 6.9494,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Port Harcourt International Airport"
-  },
-  {
    "id": "Q1473988",
    "name": "Kainji National Park",
-   "sl": 19,
+   "sl": 20,
    "file": "Kainji Lake National Park located at Niger and Kwara state Nigeri.jpg",
    "lat": 10.3684,
    "lon": 4.5547,
@@ -207,24 +225,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kainji National Park"
-  },
-  {
-   "id": "Q1431654",
-   "name": "Mallam Aminu Kano International Airport",
-   "sl": 19,
-   "file": "Aminu Kano International Airport Kano.jpg",
-   "lat": 12.0475,
-   "lon": 8.5244,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mallam Aminu Kano International Airport"
   },
   {
    "id": "Q15043618",
@@ -263,7 +263,7 @@
   {
    "id": "Q5672567",
    "name": "Kaduna Airport",
-   "sl": 16,
+   "sl": 17,
    "file": "Nigerian Air Force Dassault-Dornier Alpha Jet Iwelumo-2.jpg",
    "lat": 10.6958,
    "lon": 7.32,
@@ -292,6 +292,42 @@
    "partOf": null,
    "also": [],
    "cat": "Lagos Lagoon"
+  },
+  {
+   "id": "Q1030578",
+   "name": "Margaret Ekpo International Airport",
+   "sl": 16,
+   "file": "Boeing 737-2F9 5N-AND Nigeria Aws Calabar 08.11.81.jpg",
+   "lat": 4.9758,
+   "lon": 8.3469,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Margaret Ekpo International Airport"
+  },
+  {
+   "id": "Q3497354",
+   "name": "Akanu Ibiam International Airport",
+   "sl": 15,
+   "file": "Enugu Airport.JPG",
+   "lat": 6.4742,
+   "lon": 7.5619,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Akanu Ibiam International Airport"
   },
   {
    "id": "Q3015318",
@@ -324,24 +360,6 @@
    "partOf": null,
    "also": [],
    "cat": "Great Mosque of Kano"
-  },
-  {
-   "id": "Q1030578",
-   "name": "Margaret Ekpo International Airport",
-   "sl": 15,
-   "file": "Boeing 737-2F9 5N-AND Nigeria Aws Calabar 08.11.81.jpg",
-   "lat": 4.9758,
-   "lon": 8.3469,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Margaret Ekpo International Airport"
   },
   {
    "id": "Q1311732",
@@ -464,22 +482,21 @@
    "cat": ""
   },
   {
-   "id": "Q3497354",
-   "name": "Akanu Ibiam International Airport",
+   "id": "Q2902763",
+   "name": "Asaba International Airport",
    "sl": 13,
-   "file": "Enugu Airport.JPG",
-   "lat": 6.4742,
-   "lon": 7.5619,
+   "file": "Asaba International Airport, Asaba, Delta state.jpg",
+   "lat": 6.2031,
+   "lon": 6.6589,
    "kind": "built",
    "types": [
-    "airport",
     "commercial traffic aerodrome",
     "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Akanu Ibiam International Airport"
+   "cat": "Asaba International Airport"
   },
   {
    "id": "Q1107090",
@@ -488,6 +505,22 @@
    "file": "Sambisa forest.png",
    "lat": 11.5,
    "lon": 13,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
+   "id": "Q1107175",
+   "name": "Kamuku National Park",
+   "sl": 13,
+   "file": "Kamuku National Park kaduna State Nigeria.jpg",
+   "lat": 10.75,
+   "lon": 6.5,
    "kind": "natural",
    "types": [
     "national park"
@@ -532,23 +565,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q2902763",
-   "name": "Asaba International Airport",
-   "sl": 12,
-   "file": "Asaba International Airport, Asaba, Delta state.jpg",
-   "lat": 6.2031,
-   "lon": 6.6589,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Asaba International Airport"
   },
   {
    "id": "Q28232350",
@@ -645,22 +661,6 @@
    "types": [
     "dam",
     "hydroelectric power station"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q1107175",
-   "name": "Kamuku National Park",
-   "sl": 12,
-   "file": "Kamuku National Park kaduna State Nigeria.jpg",
-   "lat": 10.75,
-   "lon": 6.5,
-   "kind": "natural",
-   "types": [
-    "national park"
    ],
    "whs": false,
    "partOf": null,
@@ -818,6 +818,22 @@
    "cat": ""
   },
   {
+   "id": "Q673930",
+   "name": "Enyimba International Stadium",
+   "sl": 10,
+   "file": "Enyimba International Stadium.jpg",
+   "lat": 5.1019,
+   "lon": 7.3758,
+   "kind": "built",
+   "types": [
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q19580042",
    "name": "Erin-Ijesha Waterfalls",
    "sl": 10,
@@ -854,7 +870,7 @@
    "id": "Q22673984",
    "name": "Gurara Waterfalls",
    "sl": 10,
-   "file": "GURARA WATERFALLS.jpg",
+   "file": "Gurara waterfall, Niger State.jpg",
    "lat": 9.3143,
    "lon": 7.0211,
    "kind": "natural",
@@ -1082,6 +1098,22 @@
    "partOf": null,
    "also": [],
    "cat": "Lekan Salami Stadium"
+  },
+  {
+   "id": "Q7033006",
+   "name": "Nigerian Presidential Complex",
+   "sl": 9,
+   "file": "Aso Rock view.jpg",
+   "lat": 9.0571,
+   "lon": 7.5248,
+   "kind": "built",
+   "types": [
+    "building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q25044062",
@@ -1316,38 +1348,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q6858955",
-   "name": "Millennium Tower",
-   "sl": 8,
-   "file": "Newlea.jpg",
-   "lat": 9.0558,
-   "lon": 7.4928,
-   "kind": "built",
-   "types": [
-    "built structure"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q85851461",
-   "name": "Mount Patti",
-   "sl": 8,
-   "file": "Lugard Rest House on Mount Patti.jpg",
-   "lat": 7.8167,
-   "lon": 6.75,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Patti"
   }
  ]
 }

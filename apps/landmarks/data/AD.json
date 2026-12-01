@@ -2,6 +2,22 @@
  "country": "AD",
  "items": [
   {
+   "id": "Q62467",
+   "name": "Coma Pedrosa",
+   "sl": 42,
+   "file": "Comapedrosa01.jpg",
+   "lat": 42.5918,
+   "lon": 1.4437,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Coma Pedrosa"
+  },
+  {
    "id": "Q332800",
    "name": "Madriu-Perafita-Claror Valley",
    "sl": 42,
@@ -16,22 +32,6 @@
    "partOf": null,
    "also": [],
    "cat": "Madriu-Perafita-Claror Valley"
-  },
-  {
-   "id": "Q62467",
-   "name": "Coma Pedrosa",
-   "sl": 41,
-   "file": "Comapedrosa01.jpg",
-   "lat": 42.5918,
-   "lon": 1.4437,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Coma Pedrosa"
   },
   {
    "id": "Q546027",
@@ -84,7 +84,7 @@
   {
    "id": "Q948850",
    "name": "Pic de Médécourbe",
-   "sl": 18,
+   "sl": 19,
    "file": "Col de Bareytes et crete de Médécourbe.JPG",
    "lat": 42.6037,
    "lon": 1.442,
@@ -138,6 +138,38 @@
    "cat": "Pic del Port Vell"
   },
   {
+   "id": "Q738592",
+   "name": "Port d'Envalira",
+   "sl": 17,
+   "file": "Puerto de Envalira.jpg",
+   "lat": 42.5404,
+   "lon": 1.7199,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Port d'Envalira"
+  },
+  {
+   "id": "Q3780675",
+   "name": "església de Santa Coloma d'Andorra",
+   "sl": 15,
+   "file": "Santa Coloma (Santa Coloma d'Andorra).jpg",
+   "lat": 42.4942,
+   "lon": 1.4976,
+   "kind": "built",
+   "types": [
+    "Catholic church building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Església de Santa Coloma d'Andorra"
+  },
+  {
    "id": "Q3215332",
    "name": "Lake Engolasters",
    "sl": 15,
@@ -168,22 +200,6 @@
    "partOf": null,
    "also": [],
    "cat": "Sant Esteve, Andorra"
-  },
-  {
-   "id": "Q3780675",
-   "name": "església de Santa Coloma d'Andorra",
-   "sl": 14,
-   "file": "Santa Coloma (Santa Coloma d'Andorra).jpg",
-   "lat": 42.4942,
-   "lon": 1.4976,
-   "kind": "built",
-   "types": [
-    "Catholic church building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Església de Santa Coloma d'Andorra"
   },
   {
    "id": "Q1024946",
@@ -271,6 +287,22 @@
    "cat": "Pic dels Aspres"
   },
   {
+   "id": "Q3781320",
+   "name": "Església de Sant Joan de Caselles",
+   "sl": 12,
+   "file": "Saint John church in Caselles (8).jpg",
+   "lat": 42.5708,
+   "lon": 1.6078,
+   "kind": "built",
+   "types": [
+    "chapel"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sant Joan de Caselles"
+  },
+  {
    "id": "Q11941543",
    "name": "Pic de la Portelleta",
    "sl": 12,
@@ -319,22 +351,6 @@
    "partOf": null,
    "also": [],
    "cat": "Massís del Casamanya"
-  },
-  {
-   "id": "Q3781320",
-   "name": "Església de Sant Joan de Caselles",
-   "sl": 11,
-   "file": "Saint John church in Caselles (8).jpg",
-   "lat": 42.5708,
-   "lon": 1.6078,
-   "kind": "built",
-   "types": [
-    "chapel"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sant Joan de Caselles"
   },
   {
    "id": "Q7209730",
@@ -635,6 +651,22 @@
    "cat": "Pic de Tristagne"
   },
   {
+   "id": "Q21329723",
+   "name": "Coll de la Gallina",
+   "sl": 8,
+   "file": "Altimetría Collado de la Gallina.jpg",
+   "lat": 42.4594,
+   "lon": 1.45,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Collado de la Gallina"
+  },
+  {
    "id": "Q5397748",
    "name": "Església de la Santa Creu de Canillo",
    "sl": 8,
@@ -746,6 +778,25 @@
    "partOf": null,
    "also": [],
    "cat": "Valls del Comapedrosa"
+  },
+  {
+   "id": "Q11941529",
+   "name": "Pic de la Colilla",
+   "sl": 8,
+   "file": "Pic de la Colilla P1030397.JPG",
+   "lat": 42.4655,
+   "lon": 1.6205,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "summit"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "ES"
+   ],
+   "cat": "Pic de la Colilla"
   },
   {
    "id": "Q7231065",

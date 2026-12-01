@@ -4,7 +4,7 @@
   {
    "id": "Q721497",
    "name": "Roberts International Airport",
-   "sl": 26,
+   "sl": 29,
    "file": "Roberts International Airport.JPG",
    "lat": 6.2339,
    "lon": -10.3622,
@@ -127,7 +127,7 @@
    "lon": -10.8041,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,

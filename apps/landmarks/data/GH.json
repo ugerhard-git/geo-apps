@@ -6,8 +6,8 @@
    "name": "Lake Volta",
    "sl": 58,
    "file": "Volta lake.jpg",
-   "lat": 7.4,
-   "lon": 0.2,
+   "lat": 7.4006,
+   "lon": 0.1947,
    "kind": "both",
    "types": [
     "reservoir"
@@ -20,7 +20,7 @@
   {
    "id": "Q177689",
    "name": "Accra International Airport",
-   "sl": 39,
+   "sl": 40,
    "file": "Kotoka International Airport, Accra, Ghana.JPG",
    "lat": 5.6047,
    "lon": -0.1674,
@@ -125,7 +125,7 @@
   {
    "id": "Q1585600",
    "name": "Mole National Park",
-   "sl": 29,
+   "sl": 30,
    "file": "Mole National Park Mo 24.08.JPG",
    "lat": 9.3684,
    "lon": -2.0935,
@@ -141,7 +141,7 @@
   {
    "id": "Q568693",
    "name": "Kakum National Park",
-   "sl": 28,
+   "sl": 29,
    "file": "Canopy walkway in Kakum National Park 4.jpg",
    "lat": 5.3536,
    "lon": -1.3833,
@@ -247,7 +247,7 @@
   {
    "id": "Q1967472",
    "name": "National Museum of Ghana",
-   "sl": 20,
+   "sl": 21,
    "file": "Museum Ground floor from 1st floor.jpg",
    "lat": 5.5568,
    "lon": -0.2061,
@@ -260,6 +260,22 @@
    "partOf": null,
    "also": [],
    "cat": "National Museum of Ghana"
+  },
+  {
+   "id": "Q4921908",
+   "name": "Black Star Square",
+   "sl": 19,
+   "file": "Independence Square, Ghana.JPG",
+   "lat": 5.5476,
+   "lon": -0.1926,
+   "kind": "built",
+   "types": [
+    "square"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Independence Square (Ghana)"
   },
   {
    "id": "Q778743",
@@ -279,22 +295,6 @@
    "cat": "Forts and Castles, Volta, Greater Accra, Central and Western Regions"
   },
   {
-   "id": "Q4921908",
-   "name": "Black Star Square",
-   "sl": 18,
-   "file": "Independence Square, Ghana.JPG",
-   "lat": 5.5476,
-   "lon": -0.1926,
-   "kind": "built",
-   "types": [
-    "square"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Independence Square (Ghana)"
-  },
-  {
    "id": "Q928853",
    "name": "Aliu Mahama Sports Stadium",
    "sl": 17,
@@ -309,6 +309,22 @@
    "partOf": null,
    "also": [],
    "cat": "Tamale Stadium"
+  },
+  {
+   "id": "Q1002702",
+   "name": "Bui National Park",
+   "sl": 17,
+   "file": "Mountain beside Bui Lake.jpg",
+   "lat": 8.2998,
+   "lon": -2.3627,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bui National Park"
   },
   {
    "id": "Q1261417",
@@ -327,20 +343,22 @@
    "cat": "Cape Three Points"
   },
   {
-   "id": "Q1002702",
-   "name": "Bui National Park",
-   "sl": 16,
-   "file": "Mountain beside Bui Lake.jpg",
-   "lat": 8.2998,
-   "lon": -2.3627,
-   "kind": "natural",
+   "id": "Q2195432",
+   "name": "Tamale International Airport",
+   "sl": 17,
+   "file": "Tamale Airport Terminal.jpg",
+   "lat": 9.5569,
+   "lon": -0.8631,
+   "kind": "built",
    "types": [
-    "national park"
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Bui National Park"
+   "cat": "Tamale Airport"
   },
   {
    "id": "Q980134",
@@ -359,24 +377,6 @@
    "cat": "Tagbo Falls"
   },
   {
-   "id": "Q2195432",
-   "name": "Tamale International Airport",
-   "sl": 16,
-   "file": "Tamale Airport Terminal.jpg",
-   "lat": 9.5569,
-   "lon": -0.8631,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tamale Airport"
-  },
-  {
    "id": "Q15560122",
    "name": "Wli waterfalls",
    "sl": 16,
@@ -391,6 +391,23 @@
    "partOf": null,
    "also": [],
    "cat": "Wli waterfalls"
+  },
+  {
+   "id": "Q855195",
+   "name": "Bia National Park",
+   "sl": 15,
+   "file": "Bia National Park.jpg",
+   "lat": 6.0833,
+   "lon": -3.1,
+   "kind": "natural",
+   "types": [
+    "biosphere reserve",
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bia National Park"
   },
   {
    "id": "Q1438675",
@@ -412,6 +429,38 @@
    "cat": "Fort Prinsensten"
   },
   {
+   "id": "Q13848097",
+   "name": "Kwame Nkrumah Mausoleum",
+   "sl": 15,
+   "file": "Kwame nkrumah grave accra ghana.jpg",
+   "lat": 5.5444,
+   "lon": -0.2028,
+   "kind": "built",
+   "types": [
+    "mausoleum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kwame Nkrumah Memorial Park and Mausoleum"
+  },
+  {
+   "id": "Q1638856",
+   "name": "Kyabobo National Park",
+   "sl": 15,
+   "file": "Small Waterfall at Kyabobo National Park.jpg",
+   "lat": 8.4167,
+   "lon": 0.6167,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kyabobo National Park"
+  },
+  {
    "id": "Q2576085",
    "name": "Takoradi Airport",
    "sl": 15,
@@ -428,23 +477,6 @@
    "partOf": null,
    "also": [],
    "cat": "Takoradi Airport"
-  },
-  {
-   "id": "Q855195",
-   "name": "Bia National Park",
-   "sl": 14,
-   "file": "Bia National Park.jpg",
-   "lat": 6.0833,
-   "lon": -3.1,
-   "kind": "natural",
-   "types": [
-    "biosphere reserve",
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bia National Park"
   },
   {
    "id": "Q16845075",
@@ -499,36 +531,22 @@
    "cat": "Kintampo Waterfalls"
   },
   {
-   "id": "Q13848097",
-   "name": "Kwame Nkrumah Mausoleum",
+   "id": "Q1153024",
+   "name": "Wa Airport",
    "sl": 14,
-   "file": "Kwame nkrumah grave accra ghana.jpg",
-   "lat": 5.5444,
-   "lon": -0.2028,
+   "file": "DGLW-Terminal.jpg",
+   "lat": 10.0825,
+   "lon": -2.5075,
    "kind": "built",
    "types": [
-    "mausoleum"
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Kwame Nkrumah Memorial Park and Mausoleum"
-  },
-  {
-   "id": "Q1638856",
-   "name": "Kyabobo National Park",
-   "sl": 14,
-   "file": "Small Waterfall at Kyabobo National Park.jpg",
-   "lat": 8.4167,
-   "lon": 0.6167,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kyabobo National Park"
+   "cat": "Wa Airport"
   },
   {
    "id": "Q4986338",
@@ -585,24 +603,6 @@
    },
    "also": [],
    "cat": "Fort San Antonio (Ghana)"
-  },
-  {
-   "id": "Q1153024",
-   "name": "Wa Airport",
-   "sl": 13,
-   "file": "DGLW-Terminal.jpg",
-   "lat": 10.0825,
-   "lon": -2.5075,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Wa Airport"
   },
   {
    "id": "Q478471",
@@ -711,6 +711,22 @@
    "cat": "Flagstaff House (Accra)"
   },
   {
+   "id": "Q1282665",
+   "name": "Volta Regional Museum",
+   "sl": 11,
+   "file": "Volta Region Museum outer view.jpg",
+   "lat": 6.6086,
+   "lon": 0.4689,
+   "kind": "built",
+   "types": [
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Volta Regional Museum"
+  },
+  {
    "id": "Q98410976",
    "name": "Black Star Gate",
    "sl": 10,
@@ -801,6 +817,22 @@
    "cat": "Fort Apam"
   },
   {
+   "id": "Q6978924",
+   "name": "National Theatre of Ghana",
+   "sl": 10,
+   "file": "National Theatre of Ghana 20060826.jpg",
+   "lat": 5.5537,
+   "lon": -0.2006,
+   "kind": "built",
+   "types": [
+    "theatre building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "National Theatre of Ghana"
+  },
+  {
    "id": "Q2424003",
    "name": "Ussher Fort",
    "sl": 10,
@@ -819,22 +851,6 @@
    },
    "also": [],
    "cat": "Fort Crevecoeur, Accra"
-  },
-  {
-   "id": "Q1282665",
-   "name": "Volta Regional Museum",
-   "sl": 10,
-   "file": "Volta Region Museum outer view.jpg",
-   "lat": 6.6086,
-   "lon": 0.4689,
-   "kind": "built",
-   "types": [
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Volta Regional Museum"
   },
   {
    "id": "Q4673779",
@@ -998,20 +1014,20 @@
    "cat": "Manhyia Palace"
   },
   {
-   "id": "Q6978924",
-   "name": "National Theatre of Ghana",
+   "id": "Q98293324",
+   "name": "Nakore Mosque",
    "sl": 9,
-   "file": "National Theatre of Ghana 20060826.jpg",
-   "lat": 5.5537,
-   "lon": -0.2006,
+   "file": "Nakore Mosque, Upper West Region, Ghana 3.JPG",
+   "lat": 10.0603,
+   "lon": -2.5101,
    "kind": "built",
    "types": [
-    "theatre building"
+    "mosque"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "National Theatre of Ghana"
+   "cat": "Nakore Mosque"
   },
   {
    "id": "Q7983927",
@@ -1031,6 +1047,25 @@
    "cat": "Wesley Girls' High School"
   },
   {
+   "id": "Q4672815",
+   "name": "Accra Academy",
+   "sl": 8,
+   "file": "Accra Academy Administration Block.jpg",
+   "lat": 5.5715,
+   "lon": -0.2439,
+   "kind": "built",
+   "types": [
+    "boarding school",
+    "boys' school",
+    "higher education institution",
+    "high school"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Accra Academy"
+  },
+  {
    "id": "Q106954094",
    "name": "Akaa Falls",
    "sl": 8,
@@ -1045,6 +1080,22 @@
    "partOf": null,
    "also": [],
    "cat": "Akaa Falls"
+  },
+  {
+   "id": "Q42432905",
+   "name": "Dondoli Mosque",
+   "sl": 8,
+   "file": "Dondoli Old Central Mosque in ruins.jpg",
+   "lat": 10.069,
+   "lon": -2.4958,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Dondoli Old Central Mosque"
   },
   {
    "id": "Q896065",
@@ -1103,20 +1154,20 @@
    "cat": "Fort William (Lighthouse)"
   },
   {
-   "id": "Q98293324",
-   "name": "Nakore Mosque",
+   "id": "Q17110216",
+   "name": "Paga Crocodile Pond",
    "sl": 8,
-   "file": "Nakore Mosque, Upper West Region, Ghana 3.JPG",
-   "lat": 10.0603,
-   "lon": -2.5101,
-   "kind": "built",
+   "file": "Friendly Paga Crocodile I.jpg",
+   "lat": 10.9851,
+   "lon": -1.1093,
+   "kind": "natural",
    "types": [
-    "mosque"
+    "protected area"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Nakore Mosque"
+   "cat": "Paga Crocodile Pond"
   }
  ]
 }

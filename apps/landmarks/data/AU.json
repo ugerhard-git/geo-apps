@@ -107,7 +107,7 @@
   {
    "id": "Q54495",
    "name": "Sydney Harbour Bridge",
-   "sl": 68,
+   "sl": 69,
    "file": "Sydney harbour bridge new south wales.jpg",
    "lat": -33.8522,
    "lon": 151.2107,
@@ -173,7 +173,7 @@
    "kind": "built",
    "types": [
     "art museum",
-    "Government body of Australia",
+    "Australian Government body",
     "history museum",
     "national library"
    ],
@@ -243,7 +243,7 @@
    "lon": 151.0633,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -329,7 +329,7 @@
    "file": "Royal exhibition building tulips straight.jpg",
    "lat": -37.8047,
    "lon": 144.9714,
-   "kind": "",
+   "kind": "built",
    "types": [
     "exhibition park",
     "historical cultural heritage site"
@@ -363,7 +363,7 @@
   {
    "id": "Q45935",
    "name": "Perth Airport",
-   "sl": 42,
+   "sl": 43,
    "file": "Singapore Airlines Boeing 777-200ER at Perth Airport Smith-1.jpg",
    "lat": -31.94,
    "lon": 115.965,
@@ -554,27 +554,9 @@
    "cat": "Ningaloo Reef"
   },
   {
-   "id": "Q1135808",
-   "name": "Wet Tropics of Queensland",
-   "sl": 36,
-   "file": "Daintree National Park.jpg",
-   "lat": -17.2,
-   "lon": 145.8,
-   "kind": "",
-   "types": [
-    "natural cultural heritage site",
-    "natural landscape",
-    "World Heritage Site"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Wet Tropics of Queensland"
-  },
-  {
    "id": "Q14302",
    "name": "Adelaide Airport",
-   "sl": 35,
+   "sl": 36,
    "file": "AdelaideAirportSkyline.jpg",
    "lat": -34.945,
    "lon": 138.5306,
@@ -592,7 +574,7 @@
   {
    "id": "Q1135796",
    "name": "Naracoorte Caves National Park",
-   "sl": 35,
+   "sl": 36,
    "file": "Naracoorte Caves National Park 1.jpg",
    "lat": -37.0361,
    "lon": 140.7967,
@@ -609,6 +591,24 @@
    },
    "also": [],
    "cat": "Naracoorte Caves National Park"
+  },
+  {
+   "id": "Q1135808",
+   "name": "Wet Tropics of Queensland",
+   "sl": 36,
+   "file": "Daintree National Park.jpg",
+   "lat": -17.2,
+   "lon": 145.8,
+   "kind": "",
+   "types": [
+    "natural cultural heritage site",
+    "natural landscape",
+    "World Heritage Site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Wet Tropics of Queensland"
   },
   {
    "id": "Q2114101",
@@ -636,7 +636,7 @@
    "lon": 144.9475,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -660,6 +660,22 @@
    "cat": "Kata Tjuta"
   },
   {
+   "id": "Q930096",
+   "name": "Siding Spring Observatory",
+   "sl": 33,
+   "file": "Anglo-Australian Telescope dome.JPG",
+   "lat": -31.272,
+   "lon": 149.0616,
+   "kind": "built",
+   "types": [
+    "astronomical observatory"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Siding Spring Observatory"
+  },
+  {
    "id": "Q163855",
    "name": "Lake Torrens",
    "sl": 32,
@@ -674,22 +690,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Torrens"
-  },
-  {
-   "id": "Q930096",
-   "name": "Siding Spring Observatory",
-   "sl": 32,
-   "file": "Anglo-Australian Telescope dome.JPG",
-   "lat": -31.272,
-   "lon": 149.0616,
-   "kind": "built",
-   "types": [
-    "astronomical observatory"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Siding Spring Observatory"
   },
   {
    "id": "Q827268",
@@ -748,26 +748,9 @@
    "cat": "Riversleigh"
   },
   {
-   "id": "Q643328",
-   "name": "Lang Park",
-   "sl": 30,
-   "file": "Suncorp Stadium 22 April 2012.jpg",
-   "lat": -27.4647,
-   "lon": 153.0094,
-   "kind": "built",
-   "types": [
-    "Multi-purpose stadium",
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lang Park (sports venue)"
-  },
-  {
    "id": "Q15498",
    "name": "Hobart Airport",
-   "sl": 29,
+   "sl": 30,
    "file": "Hobart Airportview.jpg",
    "lat": -42.8361,
    "lon": 147.5103,
@@ -781,6 +764,41 @@
    "partOf": null,
    "also": [],
    "cat": "Hobart Airport"
+  },
+  {
+   "id": "Q643328",
+   "name": "Lang Park",
+   "sl": 30,
+   "file": "Suncorp Stadium 22 April 2012.jpg",
+   "lat": -27.4647,
+   "lon": 153.0094,
+   "kind": "built",
+   "types": [
+    "multi-purpose stadium",
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lang Park (sports venue)"
+  },
+  {
+   "id": "Q474632",
+   "name": "Cairns Airport",
+   "sl": 29,
+   "file": "Cairns Airport.JPG",
+   "lat": -16.8858,
+   "lon": 145.7553,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cairns Airport"
   },
   {
    "id": "Q584201",
@@ -809,7 +827,7 @@
    "kind": "built",
    "types": [
     "art museum",
-    "Government body of Australia",
+    "Australian Government body",
     "national museum",
     "nonprofit organization"
    ],
@@ -819,12 +837,12 @@
    "cat": "National Gallery of Australia"
   },
   {
-   "id": "Q474632",
-   "name": "Cairns Airport",
+   "id": "Q17609",
+   "name": "Darwin International Airport",
    "sl": 28,
-   "file": "Cairns Airport.JPG",
-   "lat": -16.8858,
-   "lon": 145.7553,
+   "file": "Aircraft Waiting to Cross Runway 1129 at Darwin Airport in March 2012.jpg",
+   "lat": -12.4147,
+   "lon": 130.8767,
    "kind": "built",
    "types": [
     "airport",
@@ -834,7 +852,24 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Cairns Airport"
+   "cat": "Darwin International Airport"
+  },
+  {
+   "id": "Q1175431",
+   "name": "Gold Coast Airport",
+   "sl": 28,
+   "file": "GC Apron.jpg",
+   "lat": -28.165,
+   "lon": 153.5011,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gold Coast Airport"
   },
   {
    "id": "Q934627",
@@ -910,47 +945,12 @@
    "lon": 149.1028,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
    "cat": "Canberra Stadium"
-  },
-  {
-   "id": "Q17609",
-   "name": "Darwin International Airport",
-   "sl": 27,
-   "file": "Aircraft Waiting to Cross Runway 1129 at Darwin Airport in March 2012.jpg",
-   "lat": -12.4147,
-   "lon": 130.8767,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Darwin International Airport"
-  },
-  {
-   "id": "Q1175431",
-   "name": "Gold Coast Airport",
-   "sl": 27,
-   "file": "GC Apron.jpg",
-   "lat": -28.165,
-   "lon": 153.5011,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gold Coast Airport"
   },
   {
    "id": "Q1642390",
@@ -1010,7 +1010,7 @@
    "lon": 138.5961,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -1127,7 +1127,7 @@
    "kind": "built",
    "types": [
     "defunct sports venue",
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "stadium"
    ],
    "whs": false,

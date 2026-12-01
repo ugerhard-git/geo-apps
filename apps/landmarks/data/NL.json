@@ -28,15 +28,33 @@
    "lon": 4.8853,
    "kind": "built",
    "types": [
-    "art museum",
     "data set",
     "history museum",
-    "national museum"
+    "national museum",
+    "production company"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
    "cat": "Rijksmuseum Amsterdam"
+  },
+  {
+   "id": "Q224124",
+   "name": "Van Gogh Museum",
+   "sl": 61,
+   "file": "Van Gogh Museum.jpg",
+   "lat": 52.3583,
+   "lon": 4.8811,
+   "kind": "built",
+   "types": [
+    "art museum",
+    "cultural institution",
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Van Gogh Museum"
   },
   {
    "id": "Q185405",
@@ -54,24 +72,6 @@
    "partOf": null,
    "also": [],
    "cat": "Amstel"
-  },
-  {
-   "id": "Q224124",
-   "name": "Van Gogh Museum",
-   "sl": 60,
-   "file": "Van Gogh Museum.jpg",
-   "lat": 52.3583,
-   "lon": 4.8811,
-   "kind": "built",
-   "types": [
-    "art museum",
-    "cultural institution",
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Van Gogh Museum"
   },
   {
    "id": "Q4121",
@@ -209,6 +209,24 @@
    "cat": "Peace Palace"
   },
   {
+   "id": "Q1348234",
+   "name": "Eindhoven Airport",
+   "sl": 43,
+   "file": "Vertekhal Eindhoven airport.jpg",
+   "lat": 51.4506,
+   "lon": 5.3742,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Eindhoven Airport"
+  },
+  {
    "id": "Q240960",
    "name": "Afsluitdijk",
    "sl": 42,
@@ -223,24 +241,6 @@
    "partOf": null,
    "also": [],
    "cat": "Afsluitdijk"
-  },
-  {
-   "id": "Q1348234",
-   "name": "Eindhoven Airport",
-   "sl": 42,
-   "file": "Vertekhal Eindhoven airport.jpg",
-   "lat": 51.4506,
-   "lon": 5.3742,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Eindhoven Airport"
   },
   {
    "id": "Q733234",
@@ -298,6 +298,24 @@
    "cat": "Stelling van Amsterdam"
   },
   {
+   "id": "Q924335",
+   "name": "Stedelijk Museum Amsterdam",
+   "sl": 39,
+   "file": "De nieuwe vleugel van het Stedelijk Museum Amsterdam.jpg",
+   "lat": 52.3578,
+   "lon": 4.8797,
+   "kind": "built",
+   "types": [
+    "art museum",
+    "building",
+    "paraje"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Stedelijk Museum Amsterdam"
+  },
+  {
    "id": "Q165366",
    "name": "Anne Frank House",
    "sl": 38,
@@ -306,7 +324,7 @@
    "lon": 4.884,
    "kind": "built",
    "types": [
-    "historic house museum",
+    "museum",
     "war memorial"
    ],
    "whs": false,
@@ -348,28 +366,10 @@
    "cat": "Philips Stadion"
   },
   {
-   "id": "Q924335",
-   "name": "Stedelijk Museum Amsterdam",
-   "sl": 38,
-   "file": "De nieuwe vleugel van het Stedelijk Museum Amsterdam.jpg",
-   "lat": 52.3578,
-   "lon": 4.8797,
-   "kind": "built",
-   "types": [
-    "art museum",
-    "building",
-    "place"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Stedelijk Museum Amsterdam"
-  },
-  {
    "id": "Q503319",
    "name": "Olympic Stadium",
    "sl": 37,
-   "file": "Olstadion.jpg",
+   "file": "OS-Amsterdam.JPG",
    "lat": 52.3434,
    "lon": 4.8542,
    "kind": "built",
@@ -458,7 +458,7 @@
   {
    "id": "Q656807",
    "name": "Rotterdam The Hague Airport",
-   "sl": 34,
+   "sl": 35,
    "file": "2010-05-16-rotterdam-by-RalfR-02.jpg",
    "lat": 51.95,
    "lon": 4.4333,
@@ -542,8 +542,8 @@
    "name": "Kröller-Müller Museum",
    "sl": 32,
    "file": "Entrance Kröller-Müller Museum.JPG",
-   "lat": 52.0956,
-   "lon": 5.8174,
+   "lat": 52.0958,
+   "lon": 5.8169,
    "kind": "built",
    "types": [
     "art museum",
@@ -592,6 +592,25 @@
    "cat": "Museum Boijmans Van Beuningen"
   },
   {
+   "id": "Q1153251",
+   "name": "Veluwe",
+   "sl": 32,
+   "file": "Veluwe 5.88540E 52.13388N.jpg",
+   "lat": 52.1469,
+   "lon": 5.8776,
+   "kind": "natural",
+   "types": [
+    "area",
+    "Natura 2000 site",
+    "nature area",
+    "protected area"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Veluwe"
+  },
+  {
    "id": "Q291590",
    "name": "AFAS Stadion",
    "sl": 31,
@@ -608,28 +627,9 @@
    "cat": "AFAS Stadion"
   },
   {
-   "id": "Q323420",
-   "name": "Westerbork Transit Camp",
-   "sl": 31,
-   "file": "Westerbork-monument2.jpg",
-   "lat": 52.9167,
-   "lon": 6.6069,
-   "kind": "built",
-   "types": [
-    "Ilag",
-    "Nazi concentration camp",
-    "transit camp",
-    "war memorial"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kamp Westerbork"
-  },
-  {
    "id": "Q769099",
    "name": "Groningen Airport Eelde",
-   "sl": 30,
+   "sl": 31,
    "file": "Groningen Airport Eelde overview.jpg",
    "lat": 53.1206,
    "lon": 6.5781,
@@ -642,6 +642,42 @@
    "partOf": null,
    "also": [],
    "cat": "Groningen Airport Eelde"
+  },
+  {
+   "id": "Q323420",
+   "name": "Westerbork Transit Camp",
+   "sl": 31,
+   "file": "Westerbork-monument2.jpg",
+   "lat": 52.9217,
+   "lon": 6.5701,
+   "kind": "built",
+   "types": [
+    "internment camp",
+    "Nazi concentration camp",
+    "transit camp",
+    "war memorial"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kamp Westerbork"
+  },
+  {
+   "id": "Q698063",
+   "name": "Maastricht Aachen Airport",
+   "sl": 30,
+   "file": "Passagiersterminal.jpg",
+   "lat": 50.9126,
+   "lon": 5.7695,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Maastricht Aachen Airport"
   },
   {
    "id": "Q713124",
@@ -661,25 +697,6 @@
    "partOf": null,
    "also": [],
    "cat": "Artis"
-  },
-  {
-   "id": "Q1153251",
-   "name": "Veluwe",
-   "sl": 30,
-   "file": "Veluwe 5.88540E 52.13388N.jpg",
-   "lat": 52.1469,
-   "lon": 5.8776,
-   "kind": "natural",
-   "types": [
-    "area",
-    "Natura 2000 site",
-    "nature area",
-    "protected area"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Veluwe"
   },
   {
    "id": "Q863935",
@@ -718,6 +735,22 @@
    "cat": "Dollard"
   },
   {
+   "id": "Q601223",
+   "name": "Eise Eisinga Planetarium",
+   "sl": 29,
+   "file": "Franeker, Planetarium.jpg",
+   "lat": 53.1874,
+   "lon": 5.5438,
+   "kind": "built",
+   "types": [
+    "museum"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Eise Eisinga Planetarium, Franeker"
+  },
+  {
    "id": "Q1623374",
    "name": "Hoge Veluwe National Park",
    "sl": 29,
@@ -734,6 +767,23 @@
    "partOf": null,
    "also": [],
    "cat": "De Hoge Veluwe"
+  },
+  {
+   "id": "Q1121835",
+   "name": "Ir.D.F. Woudagemaal",
+   "sl": 29,
+   "file": "Woudagemaal 1.jpg",
+   "lat": 52.8458,
+   "lon": 5.6789,
+   "kind": "built",
+   "types": [
+    "museum",
+    "steamdriven pumping station"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Ir. D.F. Wouda-gemaal"
   },
   {
    "id": "Q1137714",
@@ -754,23 +804,6 @@
    "cat": "Saba Airport"
   },
   {
-   "id": "Q698063",
-   "name": "Maastricht Aachen Airport",
-   "sl": 29,
-   "file": "Passagiersterminal.jpg",
-   "lat": 50.9126,
-   "lon": 5.7695,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Maastricht Aachen Airport"
-  },
-  {
    "id": "Q936545",
    "name": "St. Martin's Cathedral, Utrecht",
    "sl": 29,
@@ -787,37 +820,20 @@
    "cat": "Utrecht Dom church"
   },
   {
-   "id": "Q601223",
-   "name": "Eise Eisinga Planetarium",
-   "sl": 28,
-   "file": "Franeker, Planetarium.jpg",
-   "lat": 53.1874,
-   "lon": 5.5438,
+   "id": "Q1131589",
+   "name": "Wereldmuseum Amsterdam",
+   "sl": 29,
+   "file": "Wereldmuseum Amsterdam (2025).jpg",
+   "lat": 52.3625,
+   "lon": 4.9211,
    "kind": "built",
    "types": [
     "museum"
    ],
-   "whs": true,
+   "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Eise Eisinga Planetarium, Franeker"
-  },
-  {
-   "id": "Q1121835",
-   "name": "Ir.D.F. Woudagemaal",
-   "sl": 28,
-   "file": "Woudagemaal 1.jpg",
-   "lat": 52.8458,
-   "lon": 5.6789,
-   "kind": "built",
-   "types": [
-    "museum",
-    "steamdriven pumping station"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Ir. D.F. Wouda-gemaal"
+   "cat": "Wereldmuseum Amsterdam"
   },
   {
    "id": "Q277316",
@@ -856,6 +872,23 @@
    "cat": "Rotterdam Ahoy"
   },
   {
+   "id": "Q2328849",
+   "name": "Van Nelle Factory",
+   "sl": 28,
+   "file": "Rotterdam van nelle fabriek.jpg",
+   "lat": 51.9228,
+   "lon": 4.4336,
+   "kind": "built",
+   "types": [
+    "factory",
+    "office building"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Van Nelle Factory, Rotterdam"
+  },
+  {
    "id": "Q391162",
    "name": "Walibi Holland",
    "sl": 28,
@@ -870,22 +903,6 @@
    "partOf": null,
    "also": [],
    "cat": "Walibi Holland"
-  },
-  {
-   "id": "Q1131589",
-   "name": "Wereldmuseum Amsterdam",
-   "sl": 28,
-   "file": "Wereldmuseum Amsterdam (2025).jpg",
-   "lat": 52.3625,
-   "lon": 4.9211,
-   "kind": "built",
-   "types": [
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Wereldmuseum Amsterdam"
   },
   {
    "id": "Q1130722",
@@ -939,23 +956,6 @@
    "cat": "Oude Maas"
   },
   {
-   "id": "Q2328849",
-   "name": "Van Nelle Factory",
-   "sl": 27,
-   "file": "Rotterdam van nelle fabriek.jpg",
-   "lat": 51.9228,
-   "lon": 4.4336,
-   "kind": "built",
-   "types": [
-    "factory",
-    "office building"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Van Nelle Factory, Rotterdam"
-  },
-  {
    "id": "Q1374804",
    "name": "Euroborg",
    "sl": 26,
@@ -1003,6 +1003,24 @@
    "partOf": null,
    "also": [],
    "cat": "Euromast"
+  },
+  {
+   "id": "Q1430982",
+   "name": "Flamingo International Airport",
+   "sl": 25,
+   "file": "Flamingo Airport.jpg",
+   "lat": 12.1311,
+   "lon": -68.2686,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bonaire International Airport"
   },
   {
    "id": "Q1072284",
@@ -1076,6 +1094,22 @@
    "cat": "Eastern Scheldt"
   },
   {
+   "id": "Q12012965",
+   "name": "Windmills at Kinderdijk",
+   "sl": 25,
+   "file": "KinderdijkMolens02.jpg",
+   "lat": 51.8886,
+   "lon": 4.6347,
+   "kind": "",
+   "types": [
+    "group of windmills"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Kinderdijk windmills"
+  },
+  {
    "id": "Q318125",
    "name": "Abe Lenstra Stadion",
    "sl": 24,
@@ -1090,24 +1124,6 @@
    "partOf": null,
    "also": [],
    "cat": "Abe Lenstra Stadion"
-  },
-  {
-   "id": "Q1430982",
-   "name": "Flamingo International Airport",
-   "sl": 24,
-   "file": "Flamingo Airport.jpg",
-   "lat": 12.1311,
-   "lon": -68.2686,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bonaire International Airport"
   },
   {
    "id": "Q957787",
@@ -1125,6 +1141,25 @@
    "partOf": null,
    "also": [],
    "cat": "Hollandsch Diep"
+  },
+  {
+   "id": "Q51411",
+   "name": "Homomonument",
+   "sl": 24,
+   "file": "Homomonument-overview2.jpg",
+   "lat": 52.3744,
+   "lon": 4.8847,
+   "kind": "built",
+   "types": [
+    "cautionary memorial",
+    "LGBT historic place",
+    "LGBT memorial",
+    "war memorial"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Homomonument in Amsterdam"
   },
   {
    "id": "Q1422000",
@@ -1193,22 +1228,6 @@
    "cat": "WerkTalent Stadion"
   },
   {
-   "id": "Q12012965",
-   "name": "Windmills at Kinderdijk",
-   "sl": 24,
-   "file": "KinderdijkMolens02.jpg",
-   "lat": 51.8886,
-   "lon": 4.6347,
-   "kind": "",
-   "types": [
-    "group of windmills"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Kinderdijk windmills"
-  },
-  {
    "id": "Q153713",
    "name": "Herzogenbusch concentration camp",
    "sl": 23,
@@ -1223,25 +1242,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kamp Vught"
-  },
-  {
-   "id": "Q51411",
-   "name": "Homomonument",
-   "sl": 23,
-   "file": "Homomonument-overview2.jpg",
-   "lat": 52.3744,
-   "lon": 4.8847,
-   "kind": "built",
-   "types": [
-    "cautionary memorial",
-    "LGBT historic place",
-    "LGBT memorial",
-    "war memorial"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Homomonument in Amsterdam"
   },
   {
    "id": "Q639321",

@@ -21,7 +21,7 @@
   {
    "id": "Q5505",
    "name": "Lake Victoria",
-   "sl": 162,
+   "sl": 163,
    "file": "Getting out to fish at dusk.jpg",
    "lat": -1,
    "lon": 33,
@@ -63,7 +63,7 @@
   {
    "id": "Q11812902",
    "name": "Serengeti National Park",
-   "sl": 76,
+   "sl": 77,
    "file": "Serengeti-Landscape-2012.JPG",
    "lat": -2.4,
    "lon": 34.6,
@@ -112,7 +112,7 @@
   {
    "id": "Q2268839",
    "name": "Selous Game Reserve",
-   "sl": 55,
+   "sl": 56,
    "file": "SelousSandRivers.jpg",
    "lat": -9,
    "lon": 37.4,
@@ -128,7 +128,7 @@
   {
    "id": "Q756790",
    "name": "Kilimanjaro National Park",
-   "sl": 47,
+   "sl": 48,
    "file": "Entrance to Kilimanjaro National Park.JPG",
    "lat": -3.0667,
    "lon": 37.3667,
@@ -159,7 +159,7 @@
   },
   {
    "id": "Q1143935",
-   "name": "Rukwa Lake",
+   "name": "Lake Rukwa",
    "sl": 45,
    "file": "Lake Rukwa.png",
    "lat": -8,
@@ -176,7 +176,7 @@
   {
    "id": "Q309098",
    "name": "Mount Meru",
-   "sl": 44,
+   "sl": 45,
    "file": "Meru.jpg",
    "lat": -3.2468,
    "lon": 36.7603,
@@ -210,7 +210,7 @@
   {
    "id": "Q856665",
    "name": "Gombe National Park",
-   "sl": 39,
+   "sl": 41,
    "file": "Gombe Stream NP Mutter und Kind.jpg",
    "lat": -4.6667,
    "lon": 29.6333,
@@ -226,7 +226,7 @@
   {
    "id": "Q1411192",
    "name": "Julius Nyerere International Airport",
-   "sl": 38,
+   "sl": 39,
    "file": "D80-2007-03-26 25.JPG",
    "lat": -6.8781,
    "lon": 39.2028,
@@ -279,6 +279,22 @@
    "cat": "Kondoa Rock Art Sites"
   },
   {
+   "id": "Q716801",
+   "name": "Arusha National Park",
+   "sl": 33,
+   "file": "Giraffes Arusha Tanzania.jpg",
+   "lat": -3.25,
+   "lon": 36.8333,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Arusha National Park"
+  },
+  {
    "id": "Q577148",
    "name": "Lake Manyara",
    "sl": 33,
@@ -295,25 +311,9 @@
    "cat": "Lake Manyara"
   },
   {
-   "id": "Q716801",
-   "name": "Arusha National Park",
-   "sl": 31,
-   "file": "Giraffes Arusha Tanzania.jpg",
-   "lat": -3.25,
-   "lon": 36.8333,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Arusha National Park"
-  },
-  {
    "id": "Q1124728",
    "name": "Mikumi National Park",
-   "sl": 31,
+   "sl": 32,
    "file": "Mikumi lanscape alt.jpg",
    "lat": -7.35,
    "lon": 37.15,
@@ -329,7 +329,7 @@
   {
    "id": "Q1365099",
    "name": "Kilimanjaro International Airport",
-   "sl": 30,
+   "sl": 31,
    "file": "Kilimanjaro Airport.jpg",
    "lat": -3.4294,
    "lon": 37.0744,
@@ -377,6 +377,24 @@
    "cat": "Lake Eyasi"
   },
   {
+   "id": "Q798283",
+   "name": "Kalambo Falls",
+   "sl": 28,
+   "file": "Kalambo Falls.jpg",
+   "lat": -8.5964,
+   "lon": 31.2396,
+   "kind": "natural",
+   "types": [
+    "waterfall"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "ZM"
+   ],
+   "cat": "Chutes de Kalambo"
+  },
+  {
    "id": "Q1432744",
    "name": "Tarangire National Park",
    "sl": 28,
@@ -393,27 +411,9 @@
    "cat": "Tarangire National Park"
   },
   {
-   "id": "Q798283",
-   "name": "Kalambo Falls",
-   "sl": 27,
-   "file": "Kalambo Falls.jpg",
-   "lat": -8.5964,
-   "lon": 31.2396,
-   "kind": "natural",
-   "types": [
-    "waterfall"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "ZM"
-   ],
-   "cat": "Chutes de Kalambo"
-  },
-  {
    "id": "Q607533",
    "name": "Lake Manyara National Park",
-   "sl": 25,
+   "sl": 27,
    "file": "Lake Manyara Wildlife.jpg",
    "lat": -3.5,
    "lon": 35.8333,
@@ -429,7 +429,7 @@
   {
    "id": "Q656363",
    "name": "Ruaha National Park",
-   "sl": 25,
+   "sl": 26,
    "file": "Giraffe, Ruaha National Park (10) (28121529844).jpg",
    "lat": -7.5311,
    "lon": 34.6369,
@@ -443,9 +443,25 @@
    "cat": "Ruaha National Park"
   },
   {
+   "id": "Q1422525",
+   "name": "Katavi National Park",
+   "sl": 25,
+   "file": "Katavi sunset.jpg",
+   "lat": -6.9167,
+   "lon": 31.3333,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Katavi National Park"
+  },
+  {
    "id": "Q1393401",
    "name": "Abeid Amani Karume International Airport",
-   "sl": 23,
+   "sl": 24,
    "file": "Abeid Amani Karume International Airport.jpg",
    "lat": -6.2222,
    "lon": 39.225,
@@ -461,12 +477,28 @@
    "cat": "Abeid Amani Karume International Airport"
   },
   {
-   "id": "Q1422525",
-   "name": "Katavi National Park",
-   "sl": 23,
-   "file": "Katavi sunset.jpg",
-   "lat": -6.9167,
-   "lon": 31.3333,
+   "id": "Q850225",
+   "name": "Benjamin Mkapa National Stadium",
+   "sl": 22,
+   "file": "Tanzania National Main Stadium.jpg",
+   "lat": -6.8535,
+   "lon": 39.2738,
+   "kind": "built",
+   "types": [
+    "association football venue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tanzania National Main Stadium"
+  },
+  {
+   "id": "Q1478367",
+   "name": "Mahale Mountains National Park",
+   "sl": 21,
+   "file": "Mahale.jpg",
+   "lat": -6.2667,
+   "lon": 29.9333,
    "kind": "natural",
    "types": [
     "national park"
@@ -474,7 +506,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Katavi National Park"
+   "cat": "Mahale Mountains National Park"
   },
   {
    "id": "Q1430871",
@@ -495,25 +527,9 @@
    "cat": "Arusha Airport"
   },
   {
-   "id": "Q1478367",
-   "name": "Mahale Mountains National Park",
-   "sl": 20,
-   "file": "Mahale.jpg",
-   "lat": -6.2667,
-   "lon": 29.9333,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mahale Mountains National Park"
-  },
-  {
    "id": "Q1743959",
    "name": "Kitulo National Park",
-   "sl": 19,
+   "sl": 20,
    "file": "Kitulo National Park.jpg",
    "lat": -9.0167,
    "lon": 33.85,
@@ -529,7 +545,7 @@
   {
    "id": "Q1782797",
    "name": "Rubondo Island National Park",
-   "sl": 19,
+   "sl": 20,
    "file": "TANAPA Land Rover Defender.jpg",
    "lat": -2.3,
    "lon": 31.8333,
@@ -541,6 +557,72 @@
    "partOf": null,
    "also": [],
    "cat": "Rubondo Island National Park"
+  },
+  {
+   "id": "Q2032704",
+   "name": "Saadani National Park",
+   "sl": 20,
+   "file": "Saadani National Park road.jpg",
+   "lat": -6,
+   "lon": 38.75,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "KE"
+   ],
+   "cat": "Saadani National Park"
+  },
+  {
+   "id": "Q1294175",
+   "name": "Udzungwa Mountains National Park",
+   "sl": 20,
+   "file": "Udzungwa mountains-1.jpg",
+   "lat": -7.8,
+   "lon": 36.6833,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Udzungwa Mountains National Park"
+  },
+  {
+   "id": "Q2671889",
+   "name": "Mkomazi National Park",
+   "sl": 19,
+   "file": "Mkomazi National Park-3.jpg",
+   "lat": -4.2994,
+   "lon": 38.3894,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mkomazi National Park"
+  },
+  {
+   "id": "Q546537",
+   "name": "Mount Rungwe",
+   "sl": 19,
+   "file": "SüdTanHochland.jpg",
+   "lat": -9.135,
+   "lon": 33.6681,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Rungwe"
   },
   {
    "id": "Q959903",
@@ -561,40 +643,6 @@
    "cat": "Rusumo Falls"
   },
   {
-   "id": "Q2032704",
-   "name": "Saadani National Park",
-   "sl": 19,
-   "file": "Saadani National Park road.jpg",
-   "lat": -6,
-   "lon": 38.75,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "KE"
-   ],
-   "cat": "Saadani National Park"
-  },
-  {
-   "id": "Q1294175",
-   "name": "Udzungwa Mountains National Park",
-   "sl": 19,
-   "file": "Udzungwa mountains-1.jpg",
-   "lat": -7.8,
-   "lon": 36.6833,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Udzungwa Mountains National Park"
-  },
-  {
    "id": "Q1059382",
    "name": "Lake Chala",
    "sl": 18,
@@ -611,38 +659,6 @@
     "KE"
    ],
    "cat": "Lake Chala"
-  },
-  {
-   "id": "Q2671889",
-   "name": "Mkomazi National Park",
-   "sl": 18,
-   "file": "Mkomazi National Park-3.jpg",
-   "lat": -4.2994,
-   "lon": 38.3894,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mkomazi National Park"
-  },
-  {
-   "id": "Q546537",
-   "name": "Mount Rungwe",
-   "sl": 18,
-   "file": "SüdTanHochland.jpg",
-   "lat": -9.135,
-   "lon": 33.6681,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Rungwe"
   },
   {
    "id": "Q392790",
@@ -699,6 +715,22 @@
    "cat": "Bukoba Airport"
   },
   {
+   "id": "Q2549607",
+   "name": "Jozani Chwaka Bay National Park",
+   "sl": 16,
+   "file": "Jozani forest, Zanzibar.jpg",
+   "lat": -6.233,
+   "lon": 39.404,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Jozani Chwaka Bay National Park"
+  },
+  {
    "id": "Q1101364",
    "name": "Lake Jipe",
    "sl": 16,
@@ -735,22 +767,6 @@
    "cat": "Lake Ngozi"
   },
   {
-   "id": "Q2549607",
-   "name": "Jozani Chwaka Bay National Park",
-   "sl": 15,
-   "file": "Jozani forest, Zanzibar.jpg",
-   "lat": -6.233,
-   "lon": 39.404,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Jozani Chwaka Bay National Park"
-  },
-  {
    "id": "Q3625294",
    "name": "Lake Babati",
    "sl": 15,
@@ -783,6 +799,38 @@
    "partOf": null,
    "also": [],
    "cat": "Pemba Airport"
+  },
+  {
+   "id": "Q4738976",
+   "name": "Amaan Stadium",
+   "sl": 14,
+   "file": "Amaan Stadium Zanzibar 3.jpg",
+   "lat": -6.1659,
+   "lon": 39.2238,
+   "kind": "built",
+   "types": [
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Amaan Stadium"
+  },
+  {
+   "id": "Q3321850",
+   "name": "Gelai Volcano",
+   "sl": 14,
+   "file": "NatronGelai2.jpg",
+   "lat": -2.6192,
+   "lon": 36.1003,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gelai Volcano"
   },
   {
    "id": "Q1137520",
@@ -901,22 +949,6 @@
    "partOf": null,
    "also": [],
    "cat": "Tanga Airport"
-  },
-  {
-   "id": "Q3321850",
-   "name": "Gelai Volcano",
-   "sl": 13,
-   "file": "NatronGelai2.jpg",
-   "lat": -2.6192,
-   "lon": 36.1003,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gelai Volcano"
   },
   {
    "id": "Q3437276",
@@ -1092,6 +1124,22 @@
    "cat": "Lake Manyara Airport"
   },
   {
+   "id": "Q25226860",
+   "name": "Mount Loolmalasin",
+   "sl": 12,
+   "file": "CraterHighlands Tanzania NASA.jpg",
+   "lat": -3.0517,
+   "lon": 35.8167,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q7220771",
    "name": "Tabora Airport",
    "sl": 12,
@@ -1108,22 +1156,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q4738976",
-   "name": "Amaan Stadium",
-   "sl": 11,
-   "file": "Amaan Stadium Zanzibar 3.jpg",
-   "lat": -6.1659,
-   "lon": 39.2238,
-   "kind": "built",
-   "types": [
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Amaan Stadium"
   },
   {
    "id": "Q2035513",
@@ -1194,8 +1226,8 @@
    "name": "Moshi Airport",
    "sl": 11,
    "file": "Moshi Airport.jpg",
-   "lat": -3.3633,
-   "lon": 37.3269,
+   "lat": -3.3628,
+   "lon": 37.3256,
    "kind": "built",
    "types": [
     "aerodrome",
@@ -1206,22 +1238,6 @@
    "partOf": null,
    "also": [],
    "cat": "Moshi Airport"
-  },
-  {
-   "id": "Q25226860",
-   "name": "Mount Loolmalasin",
-   "sl": 11,
-   "file": "CraterHighlands Tanzania NASA.jpg",
-   "lat": -3.06,
-   "lon": 35.82,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q1131056",
@@ -1339,25 +1355,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q2942370",
-   "name": "St. Joseph's Cathedral, Zanzibar",
-   "sl": 10,
-   "file": "Stone Town, St. Joseph Cathedral.jpg",
-   "lat": -6.1628,
-   "lon": 39.1888,
-   "kind": "built",
-   "types": [
-    "Catholic cathedral"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q844417",
-    "name": "Stone Town"
-   },
-   "also": [],
-   "cat": "St. Joseph's Cathedral, Zanzibar"
   }
  ]
 }

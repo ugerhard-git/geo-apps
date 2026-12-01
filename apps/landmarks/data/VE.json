@@ -72,7 +72,7 @@
   {
    "id": "Q213704",
    "name": "Pico Bolívar",
-   "sl": 46,
+   "sl": 47,
    "file": "PicoBolivarMerida.JPG",
    "lat": 8.5409,
    "lon": -71.0465,
@@ -106,7 +106,7 @@
   {
    "id": "Q1058344",
    "name": "Simón Bolívar International Airport",
-   "sl": 34,
+   "sl": 35,
    "file": "Maiquetiaairport.jpg",
    "lat": 10.6031,
    "lon": -66.9906,
@@ -128,9 +128,7 @@
    "lat": 10.4908,
    "lon": -66.8906,
    "kind": "built",
-   "types": [
-    "campus"
-   ],
+   "types": [],
    "whs": true,
    "partOf": null,
    "also": [],
@@ -238,6 +236,23 @@
    "cat": "Kukenan"
   },
   {
+   "id": "Q1335087",
+   "name": "La Chinita International Airport",
+   "sl": 22,
+   "file": "La Chinita International Airport.jpg",
+   "lat": 10.5581,
+   "lon": -71.7278,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "La Chinita International Airport"
+  },
+  {
    "id": "Q1244809",
    "name": "Médanos de Coro National Park",
    "sl": 22,
@@ -254,23 +269,6 @@
    "partOf": null,
    "also": [],
    "cat": "Médanos de Coro National Park"
-  },
-  {
-   "id": "Q1335087",
-   "name": "La Chinita International Airport",
-   "sl": 21,
-   "file": "La Chinita International Airport.jpg",
-   "lat": 10.5581,
-   "lon": -71.7278,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "La Chinita International Airport"
   },
   {
    "id": "Q546383",
@@ -485,6 +483,24 @@
    "cat": "Pico Bonpland"
   },
   {
+   "id": "Q1655978",
+   "name": "Santiago Mariño Caribbean International Airport",
+   "sl": 17,
+   "file": "TerminalSVMG.jpg",
+   "lat": 10.9131,
+   "lon": -63.9675,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "cultural property",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Santiago Mariño International Airport"
+  },
+  {
    "id": "Q2711269",
    "name": "Ankoko Island",
    "sl": 16,
@@ -532,23 +548,6 @@
    "partOf": null,
    "also": [],
    "cat": "Estadio José Antonio Anzoátegui"
-  },
-  {
-   "id": "Q1655978",
-   "name": "Santiago Mariño Caribbean International Airport",
-   "sl": 16,
-   "file": "TerminalSVMG.jpg",
-   "lat": 10.9131,
-   "lon": -63.9675,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Santiago Mariño International Airport"
   },
   {
    "id": "Q2097111",
@@ -618,6 +617,38 @@
    "cat": "General José Antonio Anzoátegui International Airport"
   },
   {
+   "id": "Q1736173",
+   "name": "Caracas Cathedral",
+   "sl": 14,
+   "file": "Catedral de Caracas 2013 001.JPG",
+   "lat": 10.5062,
+   "lon": -66.914,
+   "kind": "built",
+   "types": [
+    "Catholic cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Caracas Cathedral"
+  },
+  {
+   "id": "Q2630111",
+   "name": "Caracas Museum of Fine Arts",
+   "sl": 14,
+   "file": "Museo de Arte contemporáneo de Caracas, Venezuela.jpg",
+   "lat": 10.5006,
+   "lon": -66.897,
+   "kind": "built",
+   "types": [
+    "art museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Museo de Bellas Artes de Caracas"
+  },
+  {
    "id": "Q4845766",
    "name": "El Guacharo National Park",
    "sl": 14,
@@ -682,36 +713,37 @@
    "cat": "Observatorio Astronómico Nacional de Llano del Hato"
   },
   {
-   "id": "Q1736173",
-   "name": "Caracas Cathedral",
+   "id": "Q6079441",
+   "name": "Bolívar Square",
    "sl": 13,
-   "file": "Catedral de Caracas 2013 001.JPG",
-   "lat": 10.5062,
-   "lon": -66.914,
+   "file": "Fuente sur de la plaza Bolivar de Caracas 2013 001.JPG",
+   "lat": 10.506,
+   "lon": -66.9146,
    "kind": "built",
    "types": [
-    "Catholic cathedral"
+    "square"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Caracas Cathedral"
+   "cat": "Plaza Bolívar de Caracas"
   },
   {
-   "id": "Q2630111",
-   "name": "Caracas Museum of Fine Arts",
+   "id": "Q2231932",
+   "name": "Jacinto Lara International Airport",
    "sl": 13,
-   "file": "Museo de Arte contemporáneo de Caracas, Venezuela.jpg",
-   "lat": 10.5006,
-   "lon": -66.897,
+   "file": "Aeropuerto Jacinto Lara.JPG",
+   "lat": 10.0428,
+   "lon": -69.3586,
    "kind": "built",
    "types": [
-    "art museum"
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Museo de Bellas Artes de Caracas"
+   "cat": "Jacinto Lara International Airport"
   },
   {
    "id": "Q994694",
@@ -778,6 +810,22 @@
    "cat": "Pico La Concha (Sierra Nevada de Mérida)"
   },
   {
+   "id": "Q6079839",
+   "name": "Plaza Venezuela",
+   "sl": 13,
+   "file": "Plaza Venezuela Sunset.jpg",
+   "lat": 10.4975,
+   "lon": -66.8856,
+   "kind": "built",
+   "types": [
+    "urban park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Plaza Venezuela"
+  },
+  {
    "id": "Q1651329",
    "name": "Sierra Nevada National Park",
    "sl": 13,
@@ -792,22 +840,6 @@
    "partOf": null,
    "also": [],
    "cat": "Sierra Nevada de Mérida"
-  },
-  {
-   "id": "Q6079441",
-   "name": "Bolívar Square",
-   "sl": 12,
-   "file": "Fuente sur de la plaza Bolivar de Caracas 2013 001.JPG",
-   "lat": 10.506,
-   "lon": -66.9146,
-   "kind": "built",
-   "types": [
-    "square"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Plaza Bolívar de Caracas"
   },
   {
    "id": "Q668922",
@@ -825,6 +857,39 @@
    "partOf": null,
    "also": [],
    "cat": "Caruachi Dam"
+  },
+  {
+   "id": "Q4845607",
+   "name": "Cerro El Copey National Park",
+   "sl": 12,
+   "file": "En lo alto del Copey.JPG",
+   "lat": 11.0088,
+   "lon": -63.8864,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cerro El Copey National Park"
+  },
+  {
+   "id": "Q2184071",
+   "name": "Contemporary Art Museum of Caracas",
+   "sl": 12,
+   "file": "Museo arte Caracas.JPG",
+   "lat": 10.4985,
+   "lon": -66.8996,
+   "kind": "built",
+   "types": [
+    "art museum",
+    "contemporary art museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Museo de Arte Contemporáneo de Caracas"
   },
   {
    "id": "Q19966843",
@@ -857,23 +922,6 @@
    "partOf": null,
    "also": [],
    "cat": "El Helicoide"
-  },
-  {
-   "id": "Q2231932",
-   "name": "Jacinto Lara International Airport",
-   "sl": 12,
-   "file": "Aeropuerto Jacinto Lara.JPG",
-   "lat": 10.0428,
-   "lon": -69.3586,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Jacinto Lara International Airport"
   },
   {
    "id": "Q1932974",
@@ -909,20 +957,21 @@
    "cat": "Parque Nacional Morrocoy"
   },
   {
-   "id": "Q6079839",
-   "name": "Plaza Venezuela",
+   "id": "Q212281",
+   "name": "National Art Gallery",
    "sl": 12,
-   "file": "Plaza Venezuela Sunset.jpg",
-   "lat": 10.4975,
-   "lon": -66.8856,
+   "file": "Galería de Arte Nacional de Venezuela.jpg",
+   "lat": 10.5006,
+   "lon": -66.9025,
    "kind": "built",
    "types": [
-    "urban park"
+    "art museum",
+    "national museum"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Plaza Venezuela"
+   "cat": "Galería de Arte Nacional"
   },
   {
    "id": "Q849280",
@@ -989,39 +1038,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q4845607",
-   "name": "Cerro El Copey National Park",
-   "sl": 11,
-   "file": "En lo alto del Copey.JPG",
-   "lat": 11.0088,
-   "lon": -63.8864,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cerro El Copey National Park"
-  },
-  {
-   "id": "Q2184071",
-   "name": "Contemporary Art Museum of Caracas",
-   "sl": 11,
-   "file": "Museo arte Caracas.JPG",
-   "lat": 10.4985,
-   "lon": -66.8996,
-   "kind": "built",
-   "types": [
-    "art museum",
-    "contemporary art museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Museo de Arte Contemporáneo de Caracas"
   },
   {
    "id": "Q1322397",
@@ -1125,21 +1141,20 @@
    "cat": "Aeropuerto Internacional Manuel Piar"
   },
   {
-   "id": "Q212281",
-   "name": "National Art Gallery",
+   "id": "Q6396914",
+   "name": "Palacio Federal Legislativo",
    "sl": 11,
-   "file": "Galería de Arte Nacional de Venezuela.jpg",
-   "lat": 10.5006,
-   "lon": -66.9025,
+   "file": "LegislativoCentro.jpg",
+   "lat": 10.5055,
+   "lon": -66.9158,
    "kind": "built",
    "types": [
-    "art museum",
-    "national museum"
+    "palace"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Galería de Arte Nacional"
+   "cat": "Palacio Federal Legislativo, Venezuela"
   },
   {
    "id": "Q3047192",
@@ -1282,6 +1297,24 @@
    "cat": ""
   },
   {
+   "id": "Q257173",
+   "name": "Cerro Pintado",
+   "sl": 10,
+   "file": "Serrania del Perija - Cerro Pintao.jpg",
+   "lat": 10.4589,
+   "lon": -72.9036,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CO"
+   ],
+   "cat": ""
+  },
+  {
    "id": "Q65621655",
    "name": "Coro and its Port",
    "sl": 10,
@@ -1296,38 +1329,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q4845588",
-   "name": "Delta del Orinoco National Park",
-   "sl": 10,
-   "file": "Deltaorinoco.jpg",
-   "lat": 9.8059,
-   "lon": -61.4752,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mariusa National Park"
-  },
-  {
-   "id": "Q4845617",
-   "name": "Guatopo National Park",
-   "sl": 10,
-   "file": "Parque Nacional Guatopo Guárico.jpg",
-   "lat": 10.0764,
-   "lon": -66.4165,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Guatopo National Park"
   }
  ]
 }

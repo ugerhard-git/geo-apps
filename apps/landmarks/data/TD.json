@@ -36,7 +36,7 @@
   {
    "id": "Q979272",
    "name": "N'Djamena International Airport",
-   "sl": 31,
+   "sl": 33,
    "file": "N'Djamena International Airport, Chad.jpg",
    "lat": 12.125,
    "lon": 15.0247,
@@ -54,7 +54,7 @@
   {
    "id": "Q1561524",
    "name": "Zakouma National Park",
-   "sl": 27,
+   "sl": 28,
    "file": "Antilope Bubale.jpg",
    "lat": 10.8478,
    "lon": 19.6478,
@@ -401,6 +401,22 @@
    "partOf": null,
    "also": [],
    "cat": "Grande Mosquée Roi Fayçal de N'Djaména"
+  },
+  {
+   "id": "Q131343890",
+   "name": "Stade Olympique Maréchal Idriss Déby Itno",
+   "sl": 8,
+   "file": "Vue extérieur stade MIDI Tchad.jpg",
+   "lat": 12.0525,
+   "lon": 15.1572,
+   "kind": "built",
+   "types": [
+    "multi-purpose stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Stade Olympique Maréchal Idriss Déby Itno"
   },
   {
    "id": "Q2394632",

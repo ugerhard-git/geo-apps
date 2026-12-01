@@ -64,9 +64,7 @@
    "lon": 26.6917,
    "kind": "built",
    "types": [
-    "castle",
-    "fortress",
-    "palace"
+    "palace complex"
    ],
    "whs": true,
    "partOf": {
@@ -133,8 +131,8 @@
   {
    "id": "Q863096",
    "name": "Minsk-Arena",
-   "sl": 37,
-   "file": "Continental Cup 2011, Junost - Red Bull.JPG",
+   "sl": 38,
+   "file": "Минск-Арена 🇧🇾.jpg",
    "lat": 53.9365,
    "lon": 27.4829,
    "kind": "built",
@@ -326,12 +324,12 @@
    "id": "Q1742825",
    "name": "Church of Saints Simon and Helena",
    "sl": 28,
-   "file": "Belarus-Minsk-Church of Simon and Helena-3.jpg",
+   "file": "Church of Saints Simon and Helena (Aug 2019).jpg",
    "lat": 53.8965,
    "lon": 27.5475,
    "kind": "built",
    "types": [
-    "church building"
+    "Catholic church building"
    ],
    "whs": false,
    "partOf": null,
@@ -472,23 +470,6 @@
    "cat": "Cathedral of Holy Spirit in Minsk"
   },
   {
-   "id": "Q1967977",
-   "name": "National Academy of Sciences of Belarus",
-   "sl": 26,
-   "file": "Belarus-Minsk-Academy of Sciences-1.jpg",
-   "lat": 53.9205,
-   "lon": 27.5986,
-   "kind": "built",
-   "types": [
-    "academy of sciences",
-    "building of public administration"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National Academy of Sciences of Belarus"
-  },
-  {
    "id": "Q2465016",
    "name": "Saint Sophia Cathedral in Polotsk",
    "sl": 26,
@@ -498,7 +479,6 @@
    "kind": "built",
    "types": [
     "cathedral",
-    "church building",
     "Eastern Orthodox church building"
    ],
    "whs": true,
@@ -512,7 +492,7 @@
    "sl": 25,
    "file": "Гродно. Кафедральный собор Святого Франциска Ксаверия - panoramio.jpg",
    "lat": 53.6782,
-   "lon": 23.8311,
+   "lon": 23.8316,
    "kind": "built",
    "types": [
     "Catholic cathedral",
@@ -532,10 +512,9 @@
    "lon": 23.8186,
    "kind": "built",
    "types": [
-    "church building",
     "Eastern Orthodox church building"
    ],
-   "whs": true,
+   "whs": false,
    "partOf": null,
    "also": [],
    "cat": "Kaloža Church"
@@ -613,8 +592,7 @@
    "lon": 24.896,
    "kind": "built",
    "types": [
-    "palace",
-    "palace complex"
+    "palace"
    ],
    "whs": false,
    "partOf": null,
@@ -1004,8 +982,8 @@
    "name": "Great Synagogue",
    "sl": 15,
    "file": "Grodno Wielka Synagoga 03.jpg",
-   "lat": 53.6778,
-   "lon": 23.8295,
+   "lat": 53.6791,
+   "lon": 23.8251,
    "kind": "built",
    "types": [
     "synagogue"
@@ -1073,8 +1051,7 @@
    "lon": 23.8254,
    "kind": "built",
    "types": [
-    "castle",
-    "palace"
+    "castle"
    ],
    "whs": false,
    "partOf": null,
@@ -1169,12 +1146,11 @@
    "name": "Corpus Christi Church in Niasviž",
    "sl": 14,
    "file": "Нясвіж. Касцёл Божага Цела. 2022.jpg",
-   "lat": 53.2207,
-   "lon": 26.6837,
+   "lat": 53.2206,
+   "lon": 26.6838,
    "kind": "built",
    "types": [
-    "Catholic church building",
-    "church building"
+    "Catholic church building"
    ],
    "whs": false,
    "partOf": null,
@@ -1186,8 +1162,8 @@
    "name": "Gomel Palace",
    "sl": 14,
    "file": "Палацава-паркавы комплекс ў Гомелі. Фасад палаца.jpg",
-   "lat": 52.4222,
-   "lon": 31.0164,
+   "lat": 52.4223,
+   "lon": 31.0166,
    "kind": "built",
    "types": [
     "palace"
@@ -1300,8 +1276,8 @@
    "name": "Doŭhaje Lake",
    "sl": 13,
    "file": "Доўгае возера ў Глыбокім.jpg",
-   "lat": 55.2259,
-   "lon": 28.1748,
+   "lat": 55.2311,
+   "lon": 28.1681,
    "kind": "natural",
    "types": [
     "lake"
@@ -1342,6 +1318,22 @@
    "partOf": null,
    "also": [],
    "cat": "Liepieĺ Lake"
+  },
+  {
+   "id": "Q3919773",
+   "name": "Losvida",
+   "sl": 13,
+   "file": "Haradok District, Belarus - panoramio (1).jpg",
+   "lat": 55.3792,
+   "lon": 30.0333,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Losvida Lake"
   }
  ]
 }

@@ -4,7 +4,7 @@
   {
    "id": "Q194263",
    "name": "Tatra Mountains",
-   "sl": 73,
+   "sl": 74,
    "file": "Dolina Pieciu Stawow Polskich 2023-09-08.jpg",
    "lat": 49.2006,
    "lon": 19.9739,
@@ -80,7 +80,7 @@
   {
    "id": "Q205558",
    "name": "Spiš Castle",
-   "sl": 48,
+   "sl": 49,
    "file": "SK SN Spis castle 2024 1.jpg",
    "lat": 49.0006,
    "lon": 20.7683,
@@ -114,6 +114,23 @@
    "cat": "Bratislava Castle"
   },
   {
+   "id": "Q1080683",
+   "name": "Tatra National Park",
+   "sl": 44,
+   "file": "Tatra mountains western side 2.jpg",
+   "lat": 49.1803,
+   "lon": 19.9194,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "protected area"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tatra Mountains"
+  },
+  {
    "id": "Q1520849",
    "name": "Bojnice Castle",
    "sl": 43,
@@ -128,23 +145,6 @@
    "partOf": null,
    "also": [],
    "cat": "Bojnice Castle"
-  },
-  {
-   "id": "Q1080683",
-   "name": "Tatra National Park",
-   "sl": 43,
-   "file": "Tatra mountains western side 2.jpg",
-   "lat": 49.1803,
-   "lon": 19.9194,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "protected area"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tatra Mountains"
   },
   {
    "id": "Q828379",
@@ -354,7 +354,7 @@
    "id": "Q239560",
    "name": "St. Martin's Cathedral, Bratislava",
    "sl": 33,
-   "file": "Bratislava-Dom-sv-Martina.jpg",
+   "file": "Catedral de San Martín, Bratislava, Eslovaquia, 2020-02-01, DD 48.jpg",
    "lat": 48.1419,
    "lon": 17.1047,
    "kind": "built",
@@ -599,6 +599,26 @@
    "cat": "West Tatra Mountains"
   },
   {
+   "id": "Q1351150",
+   "name": "Slovak Karst National Park",
+   "sl": 27,
+   "file": "Zadielska tiesnava.jpg",
+   "lat": 48.579,
+   "lon": 20.544,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "protected area"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q608090",
+    "name": "Caves of Aggtelek Karst and Slovak Karst"
+   },
+   "also": [],
+   "cat": "Slovak Karst National Park"
+  },
+  {
    "id": "Q392291",
    "name": "Štadión Antona Malatinského",
    "sl": 27,
@@ -663,24 +683,20 @@
    "cat": "Orava Castle"
   },
   {
-   "id": "Q1351150",
-   "name": "Slovak Karst National Park",
+   "id": "Q1783680",
+   "name": "Pieniny National Park",
    "sl": 26,
-   "file": "Zadielska tiesnava.jpg",
-   "lat": 48.579,
-   "lon": 20.544,
+   "file": "Dunajec and Lesnica.jpg",
+   "lat": 49.4,
+   "lon": 20.4569,
    "kind": "natural",
    "types": [
-    "national park",
-    "protected area"
+    "national park"
    ],
-   "whs": true,
-   "partOf": {
-    "id": "Q608090",
-    "name": "Caves of Aggtelek Karst and Slovak Karst"
-   },
+   "whs": false,
+   "partOf": null,
    "also": [],
-   "cat": "Slovak Karst National Park"
+   "cat": "Pieniny National Park (Slovakia)"
   },
   {
    "id": "Q392323",
@@ -753,22 +769,6 @@
     "PL"
    ],
    "cat": "Kasprowy Wierch"
-  },
-  {
-   "id": "Q1783680",
-   "name": "Pieniny National Park",
-   "sl": 25,
-   "file": "Dunajec and Lesnica.jpg",
-   "lat": 49.4,
-   "lon": 20.4569,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Pieniny National Park (Slovakia)"
   },
   {
    "id": "Q1432421",
@@ -859,6 +859,25 @@
    "cat": "Ondrej Nepela Arena"
   },
   {
+   "id": "Q911014",
+   "name": "Dukla Pass",
+   "sl": 23,
+   "file": "Dukla Pass battle monument 2.jpg",
+   "lat": 49.4177,
+   "lon": 21.6958,
+   "kind": "natural",
+   "types": [
+    "mountain pass",
+    "tourist destination"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "PL"
+   ],
+   "cat": "Dukla Pass"
+  },
+  {
    "id": "Q1387301",
    "name": "Maple Mountains",
    "sl": 23,
@@ -880,7 +899,7 @@
   {
    "id": "Q1968946",
    "name": "Muránska planina National Park",
-   "sl": 22,
+   "sl": 23,
    "file": "Muráňská planina (2).JPG",
    "lat": 48.7833,
    "lon": 20.0333,
@@ -980,7 +999,7 @@
   },
   {
    "id": "Q937895",
-   "name": "Steel Aréna",
+   "name": "TIPOSBET ARENA",
    "sl": 21,
    "file": "Steel Arena Košice.jpg",
    "lat": 48.7147,
@@ -1051,7 +1070,7 @@
    "id": "Q899662",
    "name": "Bratislava hlavná stanica",
    "sl": 20,
-   "file": "Bratislava Main Station Bratislava hlavná stanica.jpg",
+   "file": "Bratislava hlavná stanica September 2019.jpg",
    "lat": 48.1583,
    "lon": 17.1069,
    "kind": "built",
@@ -1128,6 +1147,23 @@
    "partOf": null,
    "also": [],
    "cat": "Tehelné pole (football stadium)"
+  },
+  {
+   "id": "Q958003",
+   "name": "Veľká Fatra National Park",
+   "sl": 20,
+   "file": "Rakytov, Veľká Fatra (SVK) - southern side.jpg",
+   "lat": 49.0167,
+   "lon": 19.1167,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "protected area"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Veľká Fatra"
   },
   {
    "id": "Q618937",
@@ -1263,23 +1299,6 @@
    "cat": "Cathedral Basilica of St Emmeram, Nitra"
   },
   {
-   "id": "Q958003",
-   "name": "Veľká Fatra National Park",
-   "sl": 19,
-   "file": "Rakytov, Veľká Fatra (SVK) - southern side.jpg",
-   "lat": 49.0167,
-   "lon": 19.1167,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "protected area"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Veľká Fatra"
-  },
-  {
    "id": "Q1315015",
    "name": "Zvolen Castle",
    "sl": 19,
@@ -1362,22 +1381,6 @@
    "partOf": null,
    "also": [],
    "cat": "Morské oko"
-  },
-  {
-   "id": "Q439356",
-   "name": "Old Town Hall",
-   "sl": 18,
-   "file": "Bratislava Františkánské náměstí 2.jpg",
-   "lat": 48.1436,
-   "lon": 17.1089,
-   "kind": "built",
-   "types": [
-    "Rathaus"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Old Town Hall, Bratislava"
   }
  ]
 }

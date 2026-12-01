@@ -199,6 +199,22 @@
    "cat": "Shackleton Ice Shelf"
   },
   {
+   "id": "Q1929197",
+   "name": "Mount Kirkpatrick",
+   "sl": 30,
+   "file": "C84180s1 Ant.Map The Cloudmaker.jpg",
+   "lat": -84.3333,
+   "lon": 166.4167,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q384811",
    "name": "Don Juan Pond",
    "sl": 29,
@@ -248,22 +264,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lambert Glacier"
-  },
-  {
-   "id": "Q1929197",
-   "name": "Mount Kirkpatrick",
-   "sl": 29,
-   "file": "C84180s1 Ant.Map The Cloudmaker.jpg",
-   "lat": -84.3333,
-   "lon": 166.4167,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q924312",
@@ -351,6 +351,24 @@
    "cat": "Thwaites Ice Shelf"
   },
   {
+   "id": "Q1569514",
+   "name": "IceCube Neutrino Observatory",
+   "sl": 26,
+   "file": "IceCube Neutrino Observatory in 2023 02.jpg",
+   "lat": -89.99,
+   "lon": -63.4531,
+   "kind": "built",
+   "types": [
+    "astronomical observatory",
+    "neutrino detector",
+    "observatory"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "IceCube Neutrino Observatory"
+  },
+  {
    "id": "Q155135",
    "name": "Axel Heiberg Glacier",
    "sl": 25,
@@ -398,24 +416,6 @@
    "partOf": null,
    "also": [],
    "cat": "Gaußberg"
-  },
-  {
-   "id": "Q1569514",
-   "name": "IceCube Neutrino Observatory",
-   "sl": 25,
-   "file": "IceCube Neutrino Observatory in 2023 02.jpg",
-   "lat": -89.99,
-   "lon": -63.4531,
-   "kind": "built",
-   "types": [
-    "astronomical observatory",
-    "neutrino detector",
-    "observatory"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "IceCube Neutrino Observatory"
   },
   {
    "id": "Q645451",
@@ -809,6 +809,22 @@
    "cat": "Mount Bird"
   },
   {
+   "id": "Q1422550",
+   "name": "Mount Discovery",
+   "sl": 18,
+   "file": "McMurdo Sound und Ross-Insel.png",
+   "lat": -78.3667,
+   "lon": 165.0167,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Discovery"
+  },
+  {
    "id": "Q3321873",
    "name": "Mount Hope",
    "sl": 18,
@@ -823,6 +839,22 @@
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q3861688",
+   "name": "Mount Lister",
+   "sl": 18,
+   "file": "Mtlister.jpg",
+   "lat": -78.0667,
+   "lon": 162.6833,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Lister"
   },
   {
    "id": "Q1257646",
@@ -905,12 +937,12 @@
    "cat": ""
   },
   {
-   "id": "Q1422550",
-   "name": "Mount Discovery",
+   "id": "Q1950472",
+   "name": "Mount Foster",
    "sl": 17,
-   "file": "McMurdo Sound und Ross-Insel.png",
-   "lat": -78.3667,
-   "lon": 165.0167,
+   "file": "Mount-Foster.jpg",
+   "lat": -62.9967,
+   "lon": -62.5486,
    "kind": "natural",
    "types": [
     "mountain"
@@ -918,7 +950,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Mount Discovery"
+   "cat": ""
   },
   {
    "id": "Q8527810",
@@ -967,22 +999,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Hampton"
-  },
-  {
-   "id": "Q3861688",
-   "name": "Mount Lister",
-   "sl": 17,
-   "file": "Mtlister.jpg",
-   "lat": -78.0667,
-   "lon": 162.6833,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Lister"
   },
   {
    "id": "Q764134",
@@ -1067,39 +1083,6 @@
    "cat": ""
   },
   {
-   "id": "Q192448",
-   "name": "Mount Amundsen",
-   "sl": 16,
-   "file": "Belgica1web.jpg",
-   "lat": -67.2333,
-   "lon": 100.75,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "nunatak"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q1950472",
-   "name": "Mount Foster",
-   "sl": 16,
-   "file": "Mount-Foster.jpg",
-   "lat": -62.9967,
-   "lon": -62.5486,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q519736",
    "name": "Mount Shinn",
    "sl": 16,
@@ -1170,7 +1153,7 @@
    "sl": 15,
    "file": "Cape Hallett, Antarctica 07.jpg",
    "lat": -72.3167,
-   "lon": 170.267,
+   "lon": 170.2667,
    "kind": "natural",
    "types": [
     "cape",
@@ -1230,6 +1213,22 @@
    "cat": "Mount Herschel"
   },
   {
+   "id": "Q1707799",
+   "name": "Mount Irving",
+   "sl": 15,
+   "file": "Clarence Island, Antarctica (6018808983).jpg",
+   "lat": -61.2833,
+   "lon": -54.1333,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q380308",
    "name": "Mount Morning",
    "sl": 15,
@@ -1269,8 +1268,8 @@
    "name": "SANAE IV",
    "sl": 15,
    "file": "SANAE IV from above the northern buttress.jpg",
-   "lat": -71.6736,
-   "lon": -2.8286,
+   "lat": -71.6729,
+   "lon": -2.8403,
    "kind": "built",
    "types": [
     "Antarctic research station",

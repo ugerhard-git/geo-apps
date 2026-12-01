@@ -121,26 +121,9 @@
    "cat": "Belfries in Belgium and France"
   },
   {
-   "id": "Q622671",
-   "name": "King Baudouin Stadium",
-   "sl": 42,
-   "file": "Stade Roi Baudouin.JPG",
-   "lat": 50.8957,
-   "lon": 4.3341,
-   "kind": "built",
-   "types": [
-    "Multi-purpose stadium",
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "King Baudouin Stadium"
-  },
-  {
    "id": "Q1431012",
    "name": "Brussels South Charleroi Airport",
-   "sl": 40,
+   "sl": 41,
    "file": "Aeroport de Charleroi Bruxelles Sud.jpg",
    "lat": 50.4592,
    "lon": 4.4538,
@@ -154,9 +137,26 @@
    "cat": "Brussels South Charleroi Airport"
   },
   {
+   "id": "Q622671",
+   "name": "King Baudouin Stadium",
+   "sl": 41,
+   "file": "Stade Roi Baudouin.JPG",
+   "lat": 50.8957,
+   "lon": 4.3341,
+   "kind": "built",
+   "types": [
+    "multi-purpose stadium",
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "King Baudouin Stadium"
+  },
+  {
    "id": "Q322824",
    "name": "Signal de Botrange",
-   "sl": 40,
+   "sl": 41,
    "file": "Signal de Botrange - panoramio.jpg",
    "lat": 50.5017,
    "lon": 6.0931,
@@ -290,6 +290,27 @@
    "cat": "Fort d'Ében-Émael"
   },
   {
+   "id": "Q599193",
+   "name": "High Fens",
+   "sl": 32,
+   "file": "Helle River 01.jpg",
+   "lat": 50.5214,
+   "lon": 6.1028,
+   "kind": "natural",
+   "types": [
+    "mountain range",
+    "natural region",
+    "plateau",
+    "wetland"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "DE"
+   ],
+   "cat": "High Fens"
+  },
+  {
    "id": "Q846006",
    "name": "National Basilica of the Sacred Heart",
    "sl": 32,
@@ -375,27 +396,6 @@
    "cat": "Antwerp Airport"
   },
   {
-   "id": "Q599193",
-   "name": "High Fens",
-   "sl": 31,
-   "file": "Helle River 01.jpg",
-   "lat": 50.5214,
-   "lon": 6.1028,
-   "kind": "natural",
-   "types": [
-    "mountain range",
-    "natural region",
-    "plateau",
-    "wetland"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "DE"
-   ],
-   "cat": "High Fens"
-  },
-  {
    "id": "Q606067",
    "name": "Liege Airport",
    "sl": 31,
@@ -427,6 +427,23 @@
    "partOf": null,
    "also": [],
    "cat": "Royal Palace, Brussels"
+  },
+  {
+   "id": "Q821009",
+   "name": "Berlaymont building",
+   "sl": 30,
+   "file": "Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+   "lat": 50.8436,
+   "lon": 4.3828,
+   "kind": "built",
+   "types": [
+    "building of public administration",
+    "tower block"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Berlaymont building"
   },
   {
    "id": "Q917183",
@@ -481,23 +498,6 @@
    "cat": "Antwerp Central Station"
   },
   {
-   "id": "Q821009",
-   "name": "Berlaymont building",
-   "sl": 29,
-   "file": "Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
-   "lat": 50.8436,
-   "lon": 4.3828,
-   "kind": "built",
-   "types": [
-    "building of public administration",
-    "tower block"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Berlaymont building"
-  },
-  {
    "id": "Q1134872",
    "name": "Hoegaarden Brewery",
    "sl": 29,
@@ -512,6 +512,22 @@
    "partOf": null,
    "also": [],
    "cat": "Hoegaarden brewery"
+  },
+  {
+   "id": "Q1542585",
+   "name": "Royal Castle of Laeken",
+   "sl": 29,
+   "file": "Castle of Laeken.JPG",
+   "lat": 50.8864,
+   "lon": 4.3597,
+   "kind": "built",
+   "types": [
+    "château"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Royal Castle of Laeken"
   },
   {
    "id": "Q1255327",
@@ -546,26 +562,10 @@
    "cat": "Groeningemuseum"
   },
   {
-   "id": "Q1542585",
-   "name": "Royal Castle of Laeken",
-   "sl": 28,
-   "file": "Castle of Laeken.JPG",
-   "lat": 50.8864,
-   "lon": 4.3597,
-   "kind": "built",
-   "types": [
-    "château"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Royal Castle of Laeken"
-  },
-  {
    "id": "Q938154",
    "name": "St Bavo's Cathedral",
    "sl": 28,
-   "file": "27052005 - St Baafskathedraal.JPG",
+   "file": "Zicht op de Sint-Baafskathedraal Gent - Sint-Baafskathedraal Gent - buitenzicht Sint-Baafskathedraal (2).jpg",
    "lat": 51.053,
    "lon": 3.7271,
    "kind": "built",
@@ -611,6 +611,22 @@
    "cat": "Royal Museum of Fine Arts Antwerp"
   },
   {
+   "id": "Q1426014",
+   "name": "Major Town Houses of the Architect Victor Horta",
+   "sl": 26,
+   "file": "Tassel House stairway.JPG",
+   "lat": 50.8167,
+   "lon": 4.35,
+   "kind": "",
+   "types": [
+    "World Heritage Site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Major town houses of the architect Victor Horta (Brussels)"
+  },
+  {
    "id": "Q1086358",
    "name": "St. Rumbold's Cathedral",
    "sl": 26,
@@ -652,22 +668,6 @@
    "cat": "Belfry of Brugge"
   },
   {
-   "id": "Q1995367",
-   "name": "Horta Museum",
-   "sl": 25,
-   "file": "Hortamuseum.tif",
-   "lat": 50.8242,
-   "lon": 4.3556,
-   "kind": "built",
-   "types": [
-    "architectural museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Horta Museum"
-  },
-  {
    "id": "Q1921177",
    "name": "Major Mining Sites of Wallonia",
    "sl": 25,
@@ -682,22 +682,6 @@
    "partOf": null,
    "also": [],
    "cat": "Major Mining Sites of Wallonia"
-  },
-  {
-   "id": "Q1426014",
-   "name": "Major Town Houses of the Architect Victor Horta",
-   "sl": 25,
-   "file": "Tassel House stairway.JPG",
-   "lat": 50.8167,
-   "lon": 4.35,
-   "kind": "",
-   "types": [
-    "World Heritage Site"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Major town houses of the architect Victor Horta (Brussels)"
   },
   {
    "id": "Q2365880",
@@ -882,6 +866,22 @@
    "cat": "Cinquantenaire"
   },
   {
+   "id": "Q1995367",
+   "name": "Horta Museum",
+   "sl": 23,
+   "file": "Hortamuseum.tif",
+   "lat": 50.8242,
+   "lon": 4.3556,
+   "kind": "built",
+   "types": [
+    "architectural museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Horta Museum"
+  },
+  {
    "id": "Q1881679",
    "name": "Hôtel Tassel",
    "sl": 23,
@@ -958,6 +958,22 @@
    "cat": "Antwerp City Hall"
   },
   {
+   "id": "Q1375164",
+   "name": "Europa building",
+   "sl": 22,
+   "file": "Europa building February 2016.jpg",
+   "lat": 50.8425,
+   "lon": 4.3808,
+   "kind": "built",
+   "types": [
+    "headquarters"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Europa building"
+  },
+  {
    "id": "Q1543972",
    "name": "Gravensteen",
    "sl": 22,
@@ -972,6 +988,22 @@
    "partOf": null,
    "also": [],
    "cat": "Gravensteen (Ghent)"
+  },
+  {
+   "id": "Q46012",
+   "name": "House of European History",
+   "sl": 22,
+   "file": "House of European History, Brussels (sept. 2019).jpg",
+   "lat": 50.8399,
+   "lon": 4.3788,
+   "kind": "built",
+   "types": [
+    "history museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "House of European History"
   },
   {
    "id": "Q451",
@@ -1041,36 +1073,20 @@
    "cat": "Kalmthoutse Heide"
   },
   {
-   "id": "Q1375164",
-   "name": "Europa building",
+   "id": "Q1009271",
+   "name": "Ghent–Terneuzen Canal",
    "sl": 21,
-   "file": "Europa building February 2016.jpg",
-   "lat": 50.8425,
-   "lon": 4.3808,
+   "file": "LocationCanalGentTerneuzen.PNG",
+   "lat": 51.1466,
+   "lon": 3.7824,
    "kind": "built",
    "types": [
-    "headquarters"
+    "canal"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Europa building"
-  },
-  {
-   "id": "Q46012",
-   "name": "House of European History",
-   "sl": 21,
-   "file": "House of European History, Brussels (sept. 2019).jpg",
-   "lat": 50.8399,
-   "lon": 4.3788,
-   "kind": "built",
-   "types": [
-    "history museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "House of European History"
+   "cat": "Ghent–Terneuzen Canal"
   },
   {
    "id": "Q99495",
@@ -1087,6 +1103,22 @@
    "partOf": null,
    "also": [],
    "cat": "Strépy-Thieu boat lift"
+  },
+  {
+   "id": "Q2117579",
+   "name": "Brussels–Scheldt Maritime Canal",
+   "sl": 20,
+   "file": "Canal de Bruxelles depuis le pont Suzan Daniel..jpg",
+   "lat": 51.0275,
+   "lon": 4.3572,
+   "kind": "built",
+   "types": [
+    "canal"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Brussels-Scheldt Maritime Canal"
   },
   {
    "id": "Q925654",
@@ -1151,22 +1183,6 @@
    "partOf": null,
    "also": [],
    "cat": "Fort van Breendonk"
-  },
-  {
-   "id": "Q1009271",
-   "name": "Ghent–Terneuzen Canal",
-   "sl": 20,
-   "file": "LocationCanalGentTerneuzen.PNG",
-   "lat": 51.1466,
-   "lon": 3.7824,
-   "kind": "built",
-   "types": [
-    "canal"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ghent–Terneuzen Canal"
   },
   {
    "id": "Q1548310",
@@ -1248,22 +1264,6 @@
    "partOf": null,
    "also": [],
    "cat": "Boerentoren (Antwerp)"
-  },
-  {
-   "id": "Q2117579",
-   "name": "Brussels–Scheldt Maritime Canal",
-   "sl": 19,
-   "file": "Canal de Bruxelles depuis le pont Suzan Daniel..jpg",
-   "lat": 51.0275,
-   "lon": 4.3572,
-   "kind": "built",
-   "types": [
-    "canal"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Brussels-Scheldt Maritime Canal"
   },
   {
    "id": "Q571145",

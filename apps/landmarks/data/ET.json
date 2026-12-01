@@ -92,6 +92,24 @@
    "cat": "Fasil Ghebbi"
   },
   {
+   "id": "Q44923",
+   "name": "Addis Ababa Bole International Airport",
+   "sl": 48,
+   "file": "Aeropuerto Internacional Bole 2022 3.jpg",
+   "lat": 8.9778,
+   "lon": 38.7994,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bole International Airport"
+  },
+  {
    "id": "Q903",
    "name": "Erta Ale",
    "sl": 48,
@@ -106,24 +124,6 @@
    "partOf": null,
    "also": [],
    "cat": "Erta Ale"
-  },
-  {
-   "id": "Q44923",
-   "name": "Addis Ababa Bole International Airport",
-   "sl": 47,
-   "file": "Aeropuerto Internacional Bole 2022 3.jpg",
-   "lat": 8.9778,
-   "lon": 38.7994,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bole International Airport"
   },
   {
    "id": "Q275435",
@@ -213,6 +213,23 @@
    "cat": "Bale Mountains National Park"
   },
   {
+   "id": "Q791635",
+   "name": "Awash National Park",
+   "sl": 36,
+   "file": "Parc national d'Awash-Ethiopie-Chutes d'eau (2).jpg",
+   "lat": 9,
+   "lon": 40,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Awash National Park"
+  },
+  {
    "id": "Q304933",
    "name": "Lake Abaya",
    "sl": 36,
@@ -229,26 +246,9 @@
    "cat": "Lake Abaya"
   },
   {
-   "id": "Q791635",
-   "name": "Awash National Park",
-   "sl": 35,
-   "file": "Parc national d'Awash-Ethiopie-Chutes d'eau (2).jpg",
-   "lat": 9,
-   "lon": 40,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Awash National Park"
-  },
-  {
    "id": "Q642979",
    "name": "Monolithic churches in Lalibela",
-   "sl": 35,
+   "sl": 36,
    "file": "Lalibela, san giorgio, esterno 07.jpg",
    "lat": 12.0294,
    "lon": 39.0404,
@@ -284,6 +284,22 @@
    "cat": "Biete Ghiorgis"
   },
   {
+   "id": "Q1150986",
+   "name": "Church of Our Lady Mary of Zion",
+   "sl": 33,
+   "file": "ET Axum asv2018-01 img33 StMary of Zion Church.jpg",
+   "lat": 14.1303,
+   "lon": 38.7194,
+   "kind": "built",
+   "types": [
+    "church building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Church of Our Lady Mary of Zion, Axum"
+  },
+  {
    "id": "Q1266055",
    "name": "Blue Nile Falls",
    "sl": 32,
@@ -298,22 +314,6 @@
    "partOf": null,
    "also": [],
    "cat": "Blue Nile Falls"
-  },
-  {
-   "id": "Q1150986",
-   "name": "Church of Our Lady Mary of Zion",
-   "sl": 32,
-   "file": "ET Axum asv2018-01 img33 StMary of Zion Church.jpg",
-   "lat": 14.1303,
-   "lon": 38.7194,
-   "kind": "built",
-   "types": [
-    "church building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Church of Our Lady Mary of Zion, Axum"
   },
   {
    "id": "Q590742",
@@ -515,6 +515,22 @@
    "cat": "Lake Awasa"
   },
   {
+   "id": "Q321200",
+   "name": "Abijatta-Shalla National Park",
+   "sl": 22,
+   "file": "Lake Shalla Landscape.jpg",
+   "lat": 7.5,
+   "lon": 38.5,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Abijatta-Shalla National Park"
+  },
+  {
    "id": "Q352962",
    "name": "Addis Ababa Stadium",
    "sl": 22,
@@ -545,22 +561,6 @@
    "partOf": null,
    "also": [],
    "cat": "National Museum of Ethiopia"
-  },
-  {
-   "id": "Q321200",
-   "name": "Abijatta-Shalla National Park",
-   "sl": 21,
-   "file": "Lake Shalla Landscape.jpg",
-   "lat": 7.5,
-   "lon": 38.5,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Abijatta-Shalla National Park"
   },
   {
    "id": "Q383714",
@@ -693,6 +693,22 @@
    "cat": "Lake Ziway"
   },
   {
+   "id": "Q3502707",
+   "name": "Mount Tullu Demtu",
+   "sl": 20,
+   "file": "Bale Mountains National Park (49849653091).jpg",
+   "lat": 6.8265,
+   "lon": 39.8194,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q641447",
    "name": "St. George's Cathedral",
    "sl": 20,
@@ -757,22 +773,6 @@
    "partOf": null,
    "also": [],
    "cat": "Entoto"
-  },
-  {
-   "id": "Q3502707",
-   "name": "Mount Tullu Demtu",
-   "sl": 19,
-   "file": "Bale Mountains National Park (49849653091).jpg",
-   "lat": 6.8265,
-   "lon": 39.8194,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q591775",

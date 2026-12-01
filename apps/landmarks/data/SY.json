@@ -4,14 +4,14 @@
   {
    "id": "Q5747",
    "name": "Palmyra",
-   "sl": 107,
+   "sl": 108,
    "file": "Palmira al capvespre (2495033007).jpg",
    "lat": 34.5504,
    "lon": 38.2698,
    "kind": "built",
    "types": [
     "ancient city",
-    "Ancient Greek archaeological site",
+    "archaeological site",
     "ruins"
    ],
    "whs": true,
@@ -390,6 +390,26 @@
    "cat": "Sednaya Prison"
   },
   {
+   "id": "Q206231",
+   "name": "Citadel of Aleppo",
+   "sl": 31,
+   "file": "Citadel of Aleppo.jpg",
+   "lat": 36.1992,
+   "lon": 37.1625,
+   "kind": "both",
+   "types": [
+    "castle",
+    "tell"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q4115349",
+    "name": "Ancient City of Aleppo"
+   },
+   "also": [],
+   "cat": "Aleppo citadel"
+  },
+  {
    "id": "Q906516",
    "name": "Margat",
    "sl": 31,
@@ -405,6 +425,23 @@
    "partOf": null,
    "also": [],
    "cat": "Margat"
+  },
+  {
+   "id": "Q630734",
+   "name": "Qatna",
+   "sl": 31,
+   "file": "Qatna's landmarks.png",
+   "lat": 34.835,
+   "lon": 36.8658,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "tell"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Qatna"
   },
   {
    "id": "Q978443",
@@ -423,26 +460,6 @@
    "cat": "Tell Brak"
   },
   {
-   "id": "Q206231",
-   "name": "Citadel of Aleppo",
-   "sl": 30,
-   "file": "Citadel of Aleppo.jpg",
-   "lat": 36.1992,
-   "lon": 37.1625,
-   "kind": "both",
-   "types": [
-    "castle",
-    "tell"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q4115349",
-    "name": "Ancient City of Aleppo"
-   },
-   "also": [],
-   "cat": "Aleppo citadel"
-  },
-  {
    "id": "Q979315",
    "name": "Euphrates Lake",
    "sl": 30,
@@ -457,23 +474,6 @@
    "partOf": null,
    "also": [],
    "cat": "Euphrates Lake"
-  },
-  {
-   "id": "Q630734",
-   "name": "Qatna",
-   "sl": 30,
-   "file": "Qatna's landmarks.png",
-   "lat": 34.835,
-   "lon": 36.8658,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "tell"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Qatna"
   },
   {
    "id": "Q1357851",
@@ -548,6 +548,22 @@
    "cat": "Euphrates Dam"
   },
   {
+   "id": "Q1261879",
+   "name": "Mount Qasioun",
+   "sl": 27,
+   "file": "Qasiyon Damascus.JPG",
+   "lat": 33.5458,
+   "lon": 36.2864,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Qasioun"
+  },
+  {
    "id": "Q1112125",
    "name": "Church of Saint Simeon Stylites",
    "sl": 25,
@@ -584,23 +600,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Military aircraft at Latakia International Airport"
-  },
-  {
-   "id": "Q1261879",
-   "name": "Mount Qasioun",
-   "sl": 25,
-   "file": "Qasiyon Damascus.JPG",
-   "lat": 33.5458,
-   "lon": 36.2864,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Qasioun"
+   "cat": "Khmeimim Air Base"
   },
   {
    "id": "Q617254",
@@ -655,31 +655,16 @@
    "cat": "Tell Leilan"
   },
   {
-   "id": "Q1196243",
-   "name": "Emar",
-   "sl": 24,
-   "file": "View from the Byzantine Tower at Meskene, ancient Barbalissos.jpg",
-   "lat": 35.9872,
-   "lon": 38.1102,
-   "kind": "built",
-   "types": [
-    "archaeological site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Emar"
-  },
-  {
    "id": "Q644872",
    "name": "Terqa",
-   "sl": 24,
+   "sl": 25,
    "file": "Terqa - Ashara - Syrie.jpg",
    "lat": 34.9032,
    "lon": 40.5304,
-   "kind": "built",
+   "kind": "both",
    "types": [
     "archaeological site",
+    "mountain",
     "village"
    ],
    "whs": false,
@@ -690,7 +675,7 @@
   {
    "id": "Q1410413",
    "name": "Banyas",
-   "sl": 23,
+   "sl": 24,
    "file": "Banyas BW 9.jpg",
    "lat": 33.1959,
    "lon": 35.626,
@@ -705,6 +690,23 @@
     "IL"
    ],
    "cat": "Banias River"
+  },
+  {
+   "id": "Q1196243",
+   "name": "Emar",
+   "sl": 24,
+   "file": "View from the Byzantine Tower at Meskene, ancient Barbalissos.jpg",
+   "lat": 35.9872,
+   "lon": 38.1102,
+   "kind": "built",
+   "types": [
+    "ancient city",
+    "archaeological site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Emar"
   },
   {
    "id": "Q2277692",
@@ -813,6 +815,22 @@
    },
    "also": [],
    "cat": "Al-Bara"
+  },
+  {
+   "id": "Q6416473",
+   "name": "Mariamite Cathedral of Damascus",
+   "sl": 21,
+   "file": "Damasco cattedrale ortodossaHPIM3223.JPG",
+   "lat": 33.5094,
+   "lon": 36.3114,
+   "kind": "built",
+   "types": [
+    "Eastern Orthodox cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mariamite Cathedral of Damascus"
   },
   {
    "id": "Q257153",
@@ -935,22 +953,6 @@
    "partOf": null,
    "also": [],
    "cat": "Khalid ibn al-Walid Mosque (Homs)"
-  },
-  {
-   "id": "Q6416473",
-   "name": "Mariamite Cathedral of Damascus",
-   "sl": 20,
-   "file": "Damasco cattedrale ortodossaHPIM3223.JPG",
-   "lat": 33.5094,
-   "lon": 36.3114,
-   "kind": "built",
-   "types": [
-    "Eastern Orthodox cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mariamite Cathedral of Damascus"
   },
   {
    "id": "Q2622376",
@@ -1158,6 +1160,25 @@
    "cat": "Banias"
   },
   {
+   "id": "Q383473",
+   "name": "Hazzi",
+   "sl": 19,
+   "file": "Jebel Aqra (Kel Dağı, Mount Casius), 2008.jpg",
+   "lat": 35.9526,
+   "lon": 35.9684,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "sacred mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "TR"
+   ],
+   "cat": ""
+  },
+  {
    "id": "Q6476202",
    "name": "Lake Homs",
    "sl": 19,
@@ -1209,25 +1230,6 @@
    "partOf": null,
    "also": [],
    "cat": "Dura-Europos synagogue"
-  },
-  {
-   "id": "Q383473",
-   "name": "Hazzi",
-   "sl": 18,
-   "file": "Jebel Aqra (Kel Dağı, Mount Casius), 2008.jpg",
-   "lat": 35.9525,
-   "lon": 35.9693,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "sacred mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "TR"
-   ],
-   "cat": ""
   },
   {
    "id": "Q3056297",
@@ -1328,6 +1330,25 @@
    "cat": "Freedom Dam"
   },
   {
+   "id": "Q1404704",
+   "name": "Nimrod Fortress",
+   "sl": 17,
+   "file": "Nimrod-S-218.jpg",
+   "lat": 33.2528,
+   "lon": 35.7147,
+   "kind": "both",
+   "types": [
+    "castle",
+    "fortress",
+    "national park",
+    "qal'a"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nimrod Fortress"
+  },
+  {
    "id": "Q5868468",
    "name": "People's Palace, Damascus",
    "sl": 17,
@@ -1363,7 +1384,7 @@
    "id": "Q7401200",
    "name": "Saint Elias Cathedral",
    "sl": 17,
-   "file": "Cathedral of Saint Elijah, Aleppo, Syria.jpg",
+   "file": "Aleppo - Saint Elias Maronite Cathedral - facade 01.jpg",
    "lat": 36.2071,
    "lon": 37.1558,
    "kind": "built",
@@ -1406,24 +1427,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q176458",
-   "name": "Til Barsip",
-   "sl": 17,
-   "file": "Villes assyriennes.PNG",
-   "lat": 36.674,
-   "lon": 38.121,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "tell",
-    "village"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Til Barsip"
   }
  ]
 }

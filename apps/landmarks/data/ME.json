@@ -40,7 +40,7 @@
   {
    "id": "Q844825",
    "name": "Podgorica Airport",
-   "sl": 44,
+   "sl": 45,
    "file": "AerodromPodgorica.jpg",
    "lat": 42.3594,
    "lon": 19.2519,
@@ -298,7 +298,7 @@
    "id": "Q658743",
    "name": "Cathedral of the Resurrection of Christ",
    "sl": 22,
-   "file": "Blok 5, Podgorica, Montenegro - panoramio (2).jpg",
+   "file": "Novi Grad, Podgorica, Montenegro - panoramio - ines lukic (4).jpg",
    "lat": 42.4457,
    "lon": 19.2482,
    "kind": "built",
@@ -420,7 +420,7 @@
    "name": "Mala Rijeka Viaduct",
    "sl": 18,
    "file": "Wiadukt kolejowy Mala Rijeka w Czarnogórze.JPG",
-   "lat": 42.5525,
+   "lat": 42.5531,
    "lon": 19.3875,
    "kind": "built",
    "types": [

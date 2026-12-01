@@ -93,7 +93,7 @@
   {
    "id": "Q311330",
    "name": "Qurnat as Sawda'",
-   "sl": 31,
+   "sl": 32,
    "file": "Qurnat As Sawda top of Lebanon 9 June 1985-EF-Bild-33.JPG",
    "lat": 34.3,
    "lon": 36.1167,
@@ -196,7 +196,7 @@
   {
    "id": "Q616837",
    "name": "Sarepta",
-   "sl": 21,
+   "sl": 22,
    "file": "Sarepta April 27th 1839 - David Roberts, R.A. LCCN2002717517 (cropped).jpg",
    "lat": 33.4575,
    "lon": 35.2958,
@@ -264,6 +264,23 @@
    "cat": "St. George Greek Orthodox Cathedral, Beirut"
   },
   {
+   "id": "Q2918974",
+   "name": "Sidon Sea Castle",
+   "sl": 20,
+   "file": "SidonSeaCastle.jpg",
+   "lat": 33.567,
+   "lon": 35.3711,
+   "kind": "built",
+   "types": [
+    "castle",
+    "crusader castle"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sea Castle (Sidon)"
+  },
+  {
    "id": "Q1619788",
    "name": "Byblos Castle",
    "sl": 19,
@@ -300,23 +317,6 @@
    "cat": "Joub Jannine"
   },
   {
-   "id": "Q2918974",
-   "name": "Sidon Sea Castle",
-   "sl": 19,
-   "file": "SidonSeaCastle.jpg",
-   "lat": 33.567,
-   "lon": 35.3711,
-   "kind": "built",
-   "types": [
-    "castle",
-    "crusader castle"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sea Castle (Sidon)"
-  },
-  {
    "id": "Q38593",
    "name": "Baatara gorge waterfall",
    "sl": 18,
@@ -342,7 +342,7 @@
    "lon": 35.4961,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -366,6 +366,22 @@
    "cat": "Sursock Museum"
   },
   {
+   "id": "Q814899",
+   "name": "Beiteddine Palace",
+   "sl": 17,
+   "file": "Courtyard at Beiteddine Palace - 2009.jpg",
+   "lat": 33.6962,
+   "lon": 35.5799,
+   "kind": "built",
+   "types": [
+    "palace"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Beiteddine"
+  },
+  {
    "id": "Q681554",
    "name": "Toron",
    "sl": 17,
@@ -386,20 +402,24 @@
    "cat": "Toron des Chevaliers"
   },
   {
-   "id": "Q814899",
-   "name": "Beiteddine Palace",
+   "id": "Q662865",
+   "name": "Baalbek Stones",
    "sl": 16,
-   "file": "Courtyard at Beiteddine Palace - 2009.jpg",
-   "lat": 33.6962,
-   "lon": 35.5799,
+   "file": "Baalbek Stone 2.jpg",
+   "lat": 33.9985,
+   "lon": 36.1988,
    "kind": "built",
    "types": [
-    "palace"
+    "archaeological site",
+    "monolith"
    ],
-   "whs": false,
-   "partOf": null,
+   "whs": true,
+   "partOf": {
+    "id": "Q178835",
+    "name": "Baalbek"
+   },
    "also": [],
-   "cat": "Beiteddine"
+   "cat": "Stone of the Pregnant Woman"
   },
   {
    "id": "Q3457446",
@@ -418,26 +438,6 @@
    "cat": "Al Shouf Cedar Nature Reserve"
   },
   {
-   "id": "Q662865",
-   "name": "Baalbek Stones",
-   "sl": 15,
-   "file": "Baalbek Stone 2.jpg",
-   "lat": 33.9985,
-   "lon": 36.1988,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "monolith"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q178835",
-    "name": "Baalbek"
-   },
-   "also": [],
-   "cat": "Stone of the Pregnant Woman"
-  },
-  {
    "id": "Q6923461",
    "name": "Mount Sannine",
    "sl": 15,
@@ -452,6 +452,25 @@
    "partOf": null,
    "also": [],
    "cat": "Mount Sannine"
+  },
+  {
+   "id": "Q3346912",
+   "name": "Royal necropolis of Byblos",
+   "sl": 15,
+   "file": "Byblos(js) 10.jpg",
+   "lat": 34.1194,
+   "lon": 35.6453,
+   "kind": "built",
+   "types": [
+    "archaeological site"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q173532",
+    "name": "Byblos"
+   },
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q1991217",
@@ -528,6 +547,22 @@
    "cat": "Lake Qaraoun"
   },
   {
+   "id": "Q7401302",
+   "name": "Maronite Cathedral of Saint George, Beirut",
+   "sl": 14,
+   "file": "Saint George Maronite Cathedral and Mohammad Al-Amin Mosque by Lebnen18.jpg",
+   "lat": 33.8953,
+   "lon": 35.5053,
+   "kind": "built",
+   "types": [
+    "Catholic cathedral"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "St. George Maronite Cathedral, Beirut"
+  },
+  {
    "id": "Q1549519",
    "name": "Saida Municipal Stadium",
    "sl": 14,
@@ -599,22 +634,6 @@
    "cat": "Citadel of Tripoli"
   },
   {
-   "id": "Q7401302",
-   "name": "Maronite Cathedral of Saint George, Beirut",
-   "sl": 13,
-   "file": "Saint George Maronite Cathedral and Mohammad Al-Amin Mosque by Lebnen18.jpg",
-   "lat": 33.8953,
-   "lon": 35.5053,
-   "kind": "built",
-   "types": [
-    "cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "St. George Maronite Cathedral, Beirut"
-  },
-  {
    "id": "Q2640238",
    "name": "Moukhtara",
    "sl": 13,
@@ -632,23 +651,20 @@
    "cat": "Moukhtara"
   },
   {
-   "id": "Q3346912",
-   "name": "Royal necropolis of Byblos",
+   "id": "Q542263",
+   "name": "Qozhaya",
    "sl": 13,
-   "file": "Byblos(js) 10.jpg",
-   "lat": 34.1194,
-   "lon": 35.6453,
+   "file": "Qozhaya01072003.jpg",
+   "lat": 34.2831,
+   "lon": 35.9472,
    "kind": "built",
    "types": [
-    "archaeological site"
+    "monastery"
    ],
-   "whs": true,
-   "partOf": {
-    "id": "Q173532",
-    "name": "Byblos"
-   },
+   "whs": false,
+   "partOf": null,
    "also": [],
-   "cat": ""
+   "cat": "Monastery of Qozhaya"
   },
   {
    "id": "Q3906405",
@@ -697,22 +713,6 @@
    "partOf": null,
    "also": [],
    "cat": "Sanctuaire Notre-Dame du Liban"
-  },
-  {
-   "id": "Q542263",
-   "name": "Qozhaya",
-   "sl": 12,
-   "file": "Qozhaya01072003.jpg",
-   "lat": 34.2831,
-   "lon": 35.9472,
-   "kind": "built",
-   "types": [
-    "monastery"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Monastery of Qozhaya"
   },
   {
    "id": "Q7587821",
@@ -950,24 +950,6 @@
    "cat": "Hebbariye"
   },
   {
-   "id": "Q6109935",
-   "name": "Jabal es Saaïdé",
-   "sl": 10,
-   "file": "Reliefkarte Libanon.png",
-   "lat": 34.0344,
-   "lon": 36.0578,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "human settlement",
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q116448209",
    "name": "Rachid Karami International Fair",
    "sl": 10,
@@ -999,6 +981,25 @@
    "partOf": null,
    "also": [],
    "cat": "Rayak Air Base"
+  },
+  {
+   "id": "Q75207891",
+   "name": "Roman temple of Bziza",
+   "sl": 10,
+   "file": "Le temple sur les hauteurs du village.jpg",
+   "lat": 34.27,
+   "lon": 35.8216,
+   "kind": "built",
+   "types": [
+    "ancient Roman structure",
+    "archaeological site",
+    "Roman temple",
+    "temple"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Roman temple of Bziza"
   },
   {
    "id": "Q1128852",
@@ -1119,6 +1120,24 @@
    "cat": "Synagogues in Lebanon"
   },
   {
+   "id": "Q6109935",
+   "name": "Jabal es Saaïdé",
+   "sl": 9,
+   "file": "Reliefkarte Libanon.png",
+   "lat": 34.0344,
+   "lon": 36.0578,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "human settlement",
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q3906652",
    "name": "Mansouri Great Mosque",
    "sl": 9,
@@ -1151,23 +1170,20 @@
    "cat": "Mzaar Kfardebian"
   },
   {
-   "id": "Q75207891",
-   "name": "Roman temple of Bziza",
+   "id": "Q2967982",
+   "name": "Saint Louis Castle",
    "sl": 9,
-   "file": "Le temple sur les hauteurs du village.jpg",
-   "lat": 34.27,
-   "lon": 35.8216,
+   "file": "St. Louis Castle, Sidon.jpg",
+   "lat": 33.5603,
+   "lon": 35.3707,
    "kind": "built",
    "types": [
-    "ancient Roman structure",
-    "archaeological site",
-    "Roman temple",
-    "temple"
+    "crusader castle"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Roman temple of Bziza"
+   "cat": "Saint Louis Castle"
   },
   {
    "id": "Q9161495",
@@ -1349,22 +1365,6 @@
    "partOf": null,
    "also": [],
    "cat": "Saint Elias Greek Catholic Cathedral, Beirut"
-  },
-  {
-   "id": "Q2967982",
-   "name": "Saint Louis Castle",
-   "sl": 8,
-   "file": "St. Louis Castle, Sidon.jpg",
-   "lat": 33.5603,
-   "lon": 35.3707,
-   "kind": "built",
-   "types": [
-    "crusader castle"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Saint Louis Castle"
   }
  ]
 }

@@ -26,7 +26,7 @@
   {
    "id": "Q192981",
    "name": "Minaret of Jam",
-   "sl": 75,
+   "sl": 76,
    "file": "Minaret of jam 2009 ghor.jpg",
    "lat": 34.3964,
    "lon": 64.5159,
@@ -42,6 +42,25 @@
    },
    "also": [],
    "cat": "Minaret and archaeological remains of Jam"
+  },
+  {
+   "id": "Q191333",
+   "name": "Khyber Pass",
+   "sl": 73,
+   "file": "KhyberPassPakistan.jpg",
+   "lat": 34.11,
+   "lon": 71.1117,
+   "kind": "natural",
+   "types": [
+    "mountain pass",
+    "rail mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "PK"
+   ],
+   "cat": "Khyber Pass"
   },
   {
    "id": "Q271700",
@@ -115,6 +134,24 @@
    "cat": "Band-e Amir National Park"
   },
   {
+   "id": "Q226748",
+   "name": "Zorkul",
+   "sl": 40,
+   "file": "Lake Zorkul.jpg",
+   "lat": 37.4503,
+   "lon": 73.7251,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "TJ"
+   ],
+   "cat": "Zorkul Lake"
+  },
+  {
    "id": "Q974525",
    "name": "Panjshir Valley",
    "sl": 39,
@@ -129,24 +166,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q226748",
-   "name": "Zorkul",
-   "sl": 39,
-   "file": "Lake Zorkul.jpg",
-   "lat": 37.4503,
-   "lon": 73.7251,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "TJ"
-   ],
-   "cat": "Zorkul Lake"
   },
   {
    "id": "Q857845",
@@ -168,7 +187,7 @@
   {
    "id": "Q611729",
    "name": "Hamun Lake",
-   "sl": 34,
+   "sl": 36,
    "file": "Hamoun wetland 2020-05-09 05.jpg",
    "lat": 30.7653,
    "lon": 61.6372,
@@ -284,6 +303,22 @@
    "cat": "Darul-Aman Palace"
   },
   {
+   "id": "Q1194223",
+   "name": "Salang Pass",
+   "sl": 28,
+   "file": "Afghanistan passo del salang hindukush.jpg",
+   "lat": 35.3137,
+   "lon": 69.0373,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Salang Pass"
+  },
+  {
    "id": "Q721468",
    "name": "Mes Aynak",
    "sl": 26,
@@ -333,6 +368,24 @@
    "partOf": null,
    "also": [],
    "cat": "Herat International Airport"
+  },
+  {
+   "id": "Q2299685",
+   "name": "Wakhjir Pass",
+   "sl": 25,
+   "file": "Head of Ab-i-Panja Valley, Looking Towards Wakhjir Pass and Oxus Source Glaciers.jpg",
+   "lat": 37.0872,
+   "lon": 74.4842,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CN"
+   ],
+   "cat": ""
   },
   {
    "id": "Q509824",
@@ -718,6 +771,22 @@
    "cat": "Kabul Zoo"
   },
   {
+   "id": "Q1550221",
+   "name": "Shortugai",
+   "sl": 16,
+   "file": "Shorugai.jpg",
+   "lat": 37.325,
+   "lon": 69.525,
+   "kind": "built",
+   "types": [
+    "archaeological site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Shortugai"
+  },
+  {
    "id": "Q2736618",
    "name": "Tarin Kowt Airport",
    "sl": 16,
@@ -800,22 +869,6 @@
    "cat": "Qosh Tepa Canal"
   },
   {
-   "id": "Q1550221",
-   "name": "Shortugai",
-   "sl": 15,
-   "file": "Shorugai.jpg",
-   "lat": 37.325,
-   "lon": 69.525,
-   "kind": "built",
-   "types": [
-    "archaeological site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Shortugai"
-  },
-  {
    "id": "Q2820119",
    "name": "Ab-i Istada",
    "sl": 14,
@@ -849,6 +902,22 @@
    "cat": "Minarets in Ghazni"
   },
   {
+   "id": "Q2013950",
+   "name": "Gowd-e Zerah",
+   "sl": 14,
+   "file": "Goud-e-Zereh.JPG",
+   "lat": 29.8353,
+   "lon": 61.9417,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Godzareh Depression"
+  },
+  {
    "id": "Q1799523",
    "name": "Surkh Kotal",
    "sl": 14,
@@ -865,20 +934,22 @@
    "cat": "Surkh Kotal"
   },
   {
-   "id": "Q2013950",
-   "name": "Gowd-e Zerah",
+   "id": "Q58295438",
+   "name": "Citadel of Ghazni",
    "sl": 13,
-   "file": "Goud-e-Zereh.JPG",
-   "lat": 29.8353,
-   "lon": 61.9417,
-   "kind": "natural",
+   "file": "CH-NB - Afghanistan, Ghazni (Ghazna)- Menschen - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-21-155.jpg",
+   "lat": 33.5492,
+   "lon": 68.4233,
+   "kind": "built",
    "types": [
-    "lake"
+    "citadel",
+    "fortified town",
+    "military base"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Godzareh Depression"
+   "cat": "Citadel of Ghazni"
   },
   {
    "id": "Q6403410",
@@ -916,6 +987,22 @@
    "cat": "Mount Sikaram"
   },
   {
+   "id": "Q1128256",
+   "name": "Shibar Pass",
+   "sl": 13,
+   "file": "Shibar pass 02.jpg",
+   "lat": 34.9011,
+   "lon": 68.2519,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Shibar pass"
+  },
+  {
    "id": "Q7676856",
    "name": "Tajik–Afghan Friendship Bridge",
    "sl": 13,
@@ -951,22 +1038,37 @@
    "cat": ""
   },
   {
-   "id": "Q58295438",
-   "name": "Citadel of Ghazni",
-   "sl": 12,
-   "file": "CH-NB - Afghanistan, Ghazni (Ghazna)- Menschen - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-21-155.jpg",
-   "lat": 33.5492,
-   "lon": 68.4233,
-   "kind": "built",
+   "id": "Q2492456",
+   "name": "Unai Pass",
+   "sl": 13,
+   "file": "Mountain passes of Afghanistan2.png",
+   "lat": 34.4525,
+   "lon": 68.377,
+   "kind": "natural",
    "types": [
-    "citadel",
-    "fortified town",
-    "military base"
+    "mountain pass"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Citadel of Ghazni"
+   "cat": ""
+  },
+  {
+   "id": "Q10401099",
+   "name": "Alexandria Prophthasia",
+   "sl": 12,
+   "file": "Citadelo de Aleksandro la Granda en Farah, Afganio.jpg",
+   "lat": 31.6022,
+   "lon": 65.6589,
+   "kind": "built",
+   "types": [
+    "ancient city",
+    "city"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q967579",
@@ -984,7 +1086,7 @@
    "also": [
     "IR"
    ],
-   "cat": "Lake Hāmūn"
+   "cat": ""
   },
   {
    "id": "Q3408934",
@@ -1075,23 +1177,6 @@
     "TJ"
    ],
    "cat": "Sher Khan Border Crossing"
-  },
-  {
-   "id": "Q10401099",
-   "name": "Alexandria Prophthasia",
-   "sl": 11,
-   "file": "Citadelo de Aleksandro la Granda en Farah, Afganio.jpg",
-   "lat": 31.6022,
-   "lon": 65.6589,
-   "kind": "built",
-   "types": [
-    "ancient city",
-    "city"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q21760467",
@@ -1272,86 +1357,6 @@
    "partOf": null,
    "also": [],
    "cat": "Fondukistan"
-  },
-  {
-   "id": "Q5911615",
-   "name": "Hotel Inter-Continental Kabul",
-   "sl": 10,
-   "file": "Inter-Con Kabul.jpg",
-   "lat": 34.5369,
-   "lon": 69.1253,
-   "kind": "built",
-   "types": [
-    "hotel"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Hotel Intercontinental, Kabul"
-  },
-  {
-   "id": "Q2029851",
-   "name": "Lashkar Gah Mosque",
-   "sl": 10,
-   "file": "Mosque in Lashkar Gah.jpg",
-   "lat": 31.5905,
-   "lon": 64.3702,
-   "kind": "built",
-   "types": [
-    "mosque"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q15253520",
-   "name": "Mir Samir",
-   "sl": 10,
-   "file": "MIRSAMIR.jpg",
-   "lat": 35.5867,
-   "lon": 70.1646,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q16056534",
-   "name": "Parwan Detention Facility",
-   "sl": 10,
-   "file": "Aerial view of the new Bagram Theater Internment Facility.jpg",
-   "lat": 34.9425,
-   "lon": 69.2975,
-   "kind": "built",
-   "types": [
-    "detention center"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Parwan Detention Facility"
-  },
-  {
-   "id": "Q1798487",
-   "name": "Pul-e-Charkhi prison",
-   "sl": 10,
-   "file": "Afghan National Detention Facility in Kabul -a.jpg",
-   "lat": 34.5196,
-   "lon": 69.3476,
-   "kind": "built",
-   "types": [
-    "prison"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Afghan National Detention Facility"
   }
  ]
 }

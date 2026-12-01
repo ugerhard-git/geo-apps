@@ -4,7 +4,7 @@
   {
    "id": "Q32159",
    "name": "Singapore Changi Airport",
-   "sl": 75,
+   "sl": 76,
    "file": "Singapore Airport, Jewel Changi, 20230722 (1) (53337065497).jpg",
    "lat": 1.3592,
    "lon": 103.9894,
@@ -22,13 +22,13 @@
   {
    "id": "Q870844",
    "name": "Sentosa",
-   "sl": 49,
+   "sl": 50,
    "file": "Sentosa viewed from the Carlsberg Sky Tower, Singapore - 20060716-03.jpg",
    "lat": 1.248,
    "lon": 103.83,
    "kind": "natural",
    "types": [
-    "Administrative territorial entity of Singapore",
+    "administrative territorial entity of Singapore",
     "island"
    ],
    "whs": false,
@@ -39,7 +39,7 @@
   {
    "id": "Q3046409",
    "name": "Singapore Botanic Gardens",
-   "sl": 47,
+   "sl": 48,
    "file": "Singapore Botanic Gardens Palm Valley.jpg",
    "lat": 1.3151,
    "lon": 103.8162,
@@ -56,7 +56,7 @@
   {
    "id": "Q548679",
    "name": "Marina Bay Sands",
-   "sl": 41,
+   "sl": 42,
    "file": "Marina Bay Sands Hotel 3 (31345110894).jpg",
    "lat": 1.2825,
    "lon": 103.86,
@@ -74,7 +74,7 @@
   {
    "id": "Q630135",
    "name": "Gardens by the Bay",
-   "sl": 38,
+   "sl": 39,
    "file": "Supertree Grove, Gardens by the Bay, Singapore - 20120712-02.jpg",
    "lat": 1.2833,
    "lon": 103.8653,
@@ -286,6 +286,23 @@
    "cat": "Masjid Sultan"
   },
   {
+   "id": "Q1432865",
+   "name": "Seletar Airport",
+   "sl": 21,
+   "file": "Ramp Over View (4552227620).jpg",
+   "lat": 1.4169,
+   "lon": 103.8678,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Seletar Airport"
+  },
+  {
    "id": "Q6819812",
    "name": "Merlion Park",
    "sl": 20,
@@ -316,23 +333,6 @@
    "partOf": null,
    "also": [],
    "cat": "Republic Plaza"
-  },
-  {
-   "id": "Q1432865",
-   "name": "Seletar Airport",
-   "sl": 20,
-   "file": "Ramp Over View (4552227620).jpg",
-   "lat": 1.4169,
-   "lon": 103.8678,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Seletar Airport"
   },
   {
    "id": "Q1186714",
@@ -629,7 +629,7 @@
    "lon": 103.8515,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -911,6 +911,22 @@
    "cat": "Aljunied MRT station"
   },
   {
+   "id": "Q2660779",
+   "name": "Armenian Church of Saint Gregory the Illuminator",
+   "sl": 14,
+   "file": "Armenian Church 9, Singapore, Jan 06.JPG",
+   "lat": 1.2931,
+   "lon": 103.8493,
+   "kind": "built",
+   "types": [
+    "church building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Armenian Church, Singapore"
+  },
+  {
    "id": "Q3272378",
    "name": "Bedok MRT station",
    "sl": 14,
@@ -1046,6 +1062,23 @@
    "partOf": null,
    "also": [],
    "cat": "Joo Koon MRT Station"
+  },
+  {
+   "id": "Q6353550",
+   "name": "Kallang Airport",
+   "sl": 14,
+   "file": "Former People's Association headquarters at old Kallang Airport, Singapore.jpg",
+   "lat": 1.3074,
+   "lon": 103.8736,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kallang Airport"
   },
   {
    "id": "Q3272369",
@@ -1316,38 +1349,6 @@
    "partOf": null,
    "also": [],
    "cat": "The Float@Marina Bay"
-  },
-  {
-   "id": "Q4409125",
-   "name": "The Fullerton Hotel Singapore",
-   "sl": 14,
-   "file": "Aerial photographs of The Fullerton Hotel of Singapore at night.jpg",
-   "lat": 1.2856,
-   "lon": 103.8531,
-   "kind": "built",
-   "types": [
-    "hotel"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "The Fullerton Hotel Singapore"
-  },
-  {
-   "id": "Q843531",
-   "name": "The Istana",
-   "sl": 14,
-   "file": "Istana 20, Singapore, Jan 06.JPG",
-   "lat": 1.3069,
-   "lon": 103.8431,
-   "kind": "built",
-   "types": [
-    "palace"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Istana Singapore"
   }
  ]
 }

@@ -37,7 +37,7 @@
   {
    "id": "Q1432843",
    "name": "Seychelles International Airport",
-   "sl": 30,
+   "sl": 32,
    "file": "Mahe International Airport.jpg",
    "lat": -4.6743,
    "lon": 55.5219,
@@ -90,7 +90,7 @@
    "sl": 15,
    "file": "NASA Farquhar Atoll.jpg",
    "lat": -10.1667,
-   "lon": 51.1667,
+   "lon": 51.1333,
    "kind": "natural",
    "types": [
     "atoll"

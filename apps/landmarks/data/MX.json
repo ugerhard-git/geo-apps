@@ -60,6 +60,7 @@
    "lon": -92.0464,
    "kind": "built",
    "types": [
+    "ancient city",
     "archaeological site"
    ],
    "whs": true,
@@ -89,7 +90,7 @@
   {
    "id": "Q238147",
    "name": "Citlaltepetl",
-   "sl": 65,
+   "sl": 66,
    "file": "Pico de Orizaba desde Hidalgo, Puebla.jpg",
    "lat": 19.03,
    "lon": -97.27,
@@ -126,7 +127,7 @@
    "name": "Mexico City Metropolitan Cathedral",
    "sl": 61,
    "file": "Catedral Metropolitana de la Ciudad de México 1.jpg",
-   "lat": 19.4344,
+   "lat": 19.4342,
    "lon": -99.1331,
    "kind": "built",
    "types": [
@@ -281,7 +282,7 @@
   {
    "id": "Q664059",
    "name": "Iztaccihuatl",
-   "sl": 46,
+   "sl": 47,
    "file": "Mujerdormida 2018 1544.jpg",
    "lat": 19.178,
    "lon": -98.6418,
@@ -297,7 +298,7 @@
   {
    "id": "Q825347",
    "name": "Colima",
-   "sl": 45,
+   "sl": 46,
    "file": "Colima Landsat image.jpg",
    "lat": 19.5114,
    "lon": -103.6181,
@@ -313,7 +314,7 @@
   {
    "id": "Q725883",
    "name": "Maya Ruins of Tulum",
-   "sl": 45,
+   "sl": 46,
    "file": "Tulum 2006 2.jpg",
    "lat": 20.2147,
    "lon": -87.4289,
@@ -376,7 +377,7 @@
   },
   {
    "id": "Q13700",
-   "name": "Lake Texcoco",
+   "name": "Lake Texcocan",
    "sl": 41,
    "file": "Lake Texcoco (Lago de Texcoco) December 1855 map from Harper's New Monthly Magazine Volume 12 December 1855 to May 1856 (IA harpersnew12harper) (page 34 crop).jpg",
    "lat": 19.5,
@@ -629,6 +630,40 @@
    "cat": "International airport of Guadalajara, Mexico"
   },
   {
+   "id": "Q1517884",
+   "name": "National Palace",
+   "sl": 32,
+   "file": "Palacio Nacional, México D.F., México, 2013-10-16, DD 119.JPG",
+   "lat": 19.4325,
+   "lon": -99.1314,
+   "kind": "built",
+   "types": [
+    "museum",
+    "palace",
+    "political institution"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "National Palace (Mexico)"
+  },
+  {
+   "id": "Q673994",
+   "name": "Nevado de Toluca",
+   "sl": 32,
+   "file": "Vista del Nevado de Toluca.jpg",
+   "lat": 19.1088,
+   "lon": -99.7556,
+   "kind": "natural",
+   "types": [
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nevado de Toluca"
+  },
+  {
    "id": "Q767558",
    "name": "Universitary Olympic Stadium",
    "sl": 32,
@@ -681,6 +716,23 @@
    "cat": "El Vizcaíno Biosphere Reserve"
   },
   {
+   "id": "Q2663377",
+   "name": "Frida Kahlo Museum",
+   "sl": 31,
+   "file": "Museo Frida Kahlo.JPG",
+   "lat": 19.3551,
+   "lon": -99.1625,
+   "kind": "built",
+   "types": [
+    "art museum",
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Museo Frida Kahlo"
+  },
+  {
    "id": "Q28416",
    "name": "Hospicio Cabañas",
    "sl": 31,
@@ -696,40 +748,6 @@
    "partOf": null,
    "also": [],
    "cat": "Hospicio Cabañas in Guadalajara, Mexico"
-  },
-  {
-   "id": "Q1517884",
-   "name": "National Palace",
-   "sl": 31,
-   "file": "Palacio Nacional, México D.F., México, 2013-10-16, DD 119.JPG",
-   "lat": 19.4325,
-   "lon": -99.1314,
-   "kind": "built",
-   "types": [
-    "museum",
-    "palace",
-    "political institution"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National Palace (Mexico)"
-  },
-  {
-   "id": "Q673994",
-   "name": "Nevado de Toluca",
-   "sl": 31,
-   "file": "Vista del Nevado de Toluca.jpg",
-   "lat": 19.1088,
-   "lon": -99.7556,
-   "kind": "natural",
-   "types": [
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Nevado de Toluca"
   },
   {
    "id": "Q29240",
@@ -783,23 +801,6 @@
    "partOf": null,
    "also": [],
    "cat": "Archaeological Zone of Paquimé, Casas Grandes"
-  },
-  {
-   "id": "Q2663377",
-   "name": "Frida Kahlo Museum",
-   "sl": 30,
-   "file": "Museo Frida Kahlo.JPG",
-   "lat": 19.3551,
-   "lon": -99.1625,
-   "kind": "built",
-   "types": [
-    "art museum",
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Museo Frida Kahlo"
   },
   {
    "id": "Q568672",
@@ -961,9 +962,7 @@
    "lat": 19.3322,
    "lon": -99.1881,
    "kind": "built",
-   "types": [
-    "campus"
-   ],
+   "types": [],
    "whs": true,
    "partOf": null,
    "also": [],
@@ -1052,12 +1051,31 @@
    "cat": "Paseo de la Reforma"
   },
   {
+   "id": "Q1433064",
+   "name": "Tijuana International Airport",
+   "sl": 26,
+   "file": "Alpskwcrjuanew.jpg",
+   "lat": 32.5408,
+   "lon": -116.97,
+   "kind": "built",
+   "types": [
+    "airport",
+    "airport straddling borders",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "General Abelardo L. Rodríguez International Airport"
+  },
+  {
    "id": "Q928541",
    "name": "Angel of Independence",
    "sl": 25,
    "file": "Angel de la independencia170409.jpg",
-   "lat": 19.427,
-   "lon": -99.1677,
+   "lat": 19.4269,
+   "lon": -99.1675,
    "kind": "built",
    "types": [
     "monument"
@@ -1168,6 +1186,22 @@
    "cat": "Estadio Jalisco"
   },
   {
+   "id": "Q913166",
+   "name": "La Venta",
+   "sl": 25,
+   "file": "La Venta Pirámide cara norte.jpg",
+   "lat": 18.1053,
+   "lon": -94.0317,
+   "kind": "built",
+   "types": [
+    "archaeological site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "La Venta"
+  },
+  {
    "id": "Q2631595",
    "name": "Mexico–United States border wall",
    "sl": 25,
@@ -1184,25 +1218,6 @@
     "US"
    ],
    "cat": "Mexico–United States border wall"
-  },
-  {
-   "id": "Q1433064",
-   "name": "Tijuana International Airport",
-   "sl": 25,
-   "file": "Alpskwcrjuanew.jpg",
-   "lat": 32.5408,
-   "lon": -116.97,
-   "kind": "built",
-   "types": [
-    "airport",
-    "airport straddling borders",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "General Abelardo L. Rodríguez International Airport"
   },
   {
    "id": "Q1042074",
@@ -1238,26 +1253,10 @@
    "cat": "Puente Baluarte Bicentenario"
   },
   {
-   "id": "Q913166",
-   "name": "La Venta",
-   "sl": 24,
-   "file": "La Venta Pirámide cara norte.jpg",
-   "lat": 18.1053,
-   "lon": -94.0317,
-   "kind": "built",
-   "types": [
-    "archaeological site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "La Venta"
-  },
-  {
    "id": "Q1510389",
    "name": "Sanctuary of Atotonilco",
    "sl": 24,
-   "file": "NaveAtotonilco2.JPG",
+   "file": "SanctuaryAtotonilco.JPG",
    "lat": 21.005,
    "lon": -100.7946,
    "kind": "built",

@@ -77,7 +77,7 @@
   {
    "id": "Q48608",
    "name": "Darién National Park",
-   "sl": 40,
+   "sl": 41,
    "file": "Pteroglossus-torquatus-001.jpg",
    "lat": 7.7361,
    "lon": -77.5472,
@@ -297,6 +297,23 @@
    "cat": "Culebra Cut"
   },
   {
+   "id": "Q2035070",
+   "name": "Punta Mariato",
+   "sl": 16,
+   "file": "Azuero Peninsula NASA.jpg",
+   "lat": 7.2089,
+   "lon": -80.8861,
+   "kind": "natural",
+   "types": [
+    "cape",
+    "headland"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q1799249",
    "name": "La Yeguada",
    "sl": 15,
@@ -329,21 +346,20 @@
    "cat": "Lago Alajuela"
   },
   {
-   "id": "Q2035070",
-   "name": "Punta Mariato",
+   "id": "Q5758391",
+   "name": "Metropolitan Cathedral of Panama City",
    "sl": 15,
-   "file": "Azuero Peninsula NASA.jpg",
-   "lat": 7.2089,
-   "lon": -80.8861,
-   "kind": "natural",
+   "file": "Panama Catedral Metropolitana.jpg",
+   "lat": 8.9525,
+   "lon": -79.5352,
+   "kind": "built",
    "types": [
-    "cape",
-    "headland"
+    "Catholic cathedral"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": ""
+   "cat": "Metropolitan Cathedral of Panama City"
   },
   {
    "id": "Q7784787",
@@ -378,22 +394,6 @@
    "cat": "El Valle volcano"
   },
   {
-   "id": "Q5758391",
-   "name": "Metropolitan Cathedral of Panama City",
-   "sl": 14,
-   "file": "Panama Catedral Metropolitana.jpg",
-   "lat": 8.9525,
-   "lon": -79.5352,
-   "kind": "built",
-   "types": [
-    "Catholic cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Metropolitan Cathedral of Panama City"
-  },
-  {
    "id": "Q3496541",
    "name": "Albrook \"Marcos A. Gelabert\" International Airport",
    "sl": 12,
@@ -419,6 +419,7 @@
    "lon": -82.14,
    "kind": "natural",
    "types": [
+    "national park",
     "protected area"
    ],
    "whs": false,
@@ -557,6 +558,22 @@
    "cat": ""
   },
   {
+   "id": "Q3064689",
+   "name": "Palacio de las Garzas",
+   "sl": 11,
+   "file": "Una mañana tranquila en el Palacio de Las Garzas.JPG",
+   "lat": 8.954,
+   "lon": -79.5344,
+   "kind": "built",
+   "types": [
+    "palace"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Palacio de las Garzas"
+  },
+  {
    "id": "Q3058818",
    "name": "Estadio Nacional de Panamá",
    "sl": 10,
@@ -571,22 +588,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q3064689",
-   "name": "Palacio de las Garzas",
-   "sl": 10,
-   "file": "Una mañana tranquila en el Palacio de Las Garzas.JPG",
-   "lat": 8.954,
-   "lon": -79.5344,
-   "kind": "built",
-   "types": [
-    "palace"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Palacio de las Garzas"
   },
   {
    "id": "Q5379623",
@@ -703,6 +704,23 @@
    "partOf": null,
    "also": [],
    "cat": "Museo del Canal Interoceánico de Panamá"
+  },
+  {
+   "id": "Q21072127",
+   "name": "Panamá Pacífico International Airport",
+   "sl": 8,
+   "file": "DHS Secretary Alejandro Mayorkas Visits San Vicente Migration Center (52020445453).jpg",
+   "lat": 8.915,
+   "lon": -79.5994,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Panamá Pacífico Airport"
   }
  ]
 }

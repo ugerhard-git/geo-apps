@@ -4,8 +4,8 @@
   {
    "id": "Q35342",
    "name": "Titicaca",
-   "sl": 132,
-   "file": "00 1635 Reed Islands of Lake Titicaca.jpg",
+   "sl": 133,
+   "file": "Isla Taquile, 2023 (038).jpg",
    "lat": -15.825,
    "lon": -69.325,
    "kind": "natural",
@@ -24,7 +24,7 @@
   {
    "id": "Q157603",
    "name": "Pantanal",
-   "sl": 71,
+   "sl": 72,
    "file": "Pantanal, south-central South America 5170.jpg",
    "lat": -17.4,
    "lon": -57.5,
@@ -98,7 +98,7 @@
   {
    "id": "Q272593",
    "name": "Nevado Sajama",
-   "sl": 49,
+   "sl": 50,
    "file": "Nevado Sajama.jpg",
    "lat": -18.1081,
    "lon": -68.8831,
@@ -114,7 +114,7 @@
   {
    "id": "Q650710",
    "name": "Noel Kempff Mercado National Park",
-   "sl": 44,
+   "sl": 45,
    "file": "Cataratas Arcoiris Bolivia.png",
    "lat": -14.2303,
    "lon": -60.8467,
@@ -220,7 +220,7 @@
   {
    "id": "Q33211",
    "name": "Janq'u Uma",
-   "sl": 35,
+   "sl": 36,
    "file": "Bolivia Cordillera Real y Lago Titicaca.jpg",
    "lat": -15.8533,
    "lon": -68.5408,
@@ -236,7 +236,7 @@
   {
    "id": "Q1139395",
    "name": "Illampu",
-   "sl": 33,
+   "sl": 34,
    "file": "Mount Illampú in May 2007 (Cody H).jpg",
    "lat": -15.8117,
    "lon": -68.5429,
@@ -252,7 +252,7 @@
   {
    "id": "Q1142225",
    "name": "El Alto International Airport",
-   "sl": 32,
+   "sl": 33,
    "file": "00 1706 South America. - El Alto International Airport (La Paz).jpg",
    "lat": -16.5133,
    "lon": -68.1922,
@@ -265,6 +265,23 @@
    "partOf": null,
    "also": [],
    "cat": "El Alto International Airport"
+  },
+  {
+   "id": "Q852849",
+   "name": "Huayna Potosí",
+   "sl": 32,
+   "file": "Altiplano de La Paz Bolivia.jpg",
+   "lat": -16.2619,
+   "lon": -68.1489,
+   "kind": "natural",
+   "types": [
+    "climbing area",
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Huayna Potosí"
   },
   {
    "id": "Q33934",
@@ -283,26 +300,9 @@
    "cat": "Jesuit Missions of the Chiquitos"
   },
   {
-   "id": "Q852849",
-   "name": "Huayna Potosí",
-   "sl": 31,
-   "file": "Altiplano de La Paz Bolivia.jpg",
-   "lat": -16.2619,
-   "lon": -68.1489,
-   "kind": "natural",
-   "types": [
-    "climbing area",
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Huayna Potosí"
-  },
-  {
    "id": "Q1427782",
    "name": "Viru Viru International Airport",
-   "sl": 30,
+   "sl": 31,
    "file": "VVI 2011.jpg",
    "lat": -17.6447,
    "lon": -63.1353,
@@ -332,6 +332,22 @@
    "partOf": null,
    "also": [],
    "cat": "Chacaltaya"
+  },
+  {
+   "id": "Q639727",
+   "name": "Uturuncu",
+   "sl": 29,
+   "file": "Uturuncu.jpg",
+   "lat": -22.2645,
+   "lon": -67.1869,
+   "kind": "natural",
+   "types": [
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Uturuncu"
   },
   {
    "id": "Q1327873",
@@ -368,22 +384,6 @@
     "CL"
    ],
    "cat": "Pomerape"
-  },
-  {
-   "id": "Q639727",
-   "name": "Uturuncu",
-   "sl": 28,
-   "file": "Uturuncu.jpg",
-   "lat": -22.2645,
-   "lon": -67.1869,
-   "kind": "natural",
-   "types": [
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Uturuncu"
   },
   {
    "id": "Q647206",
@@ -441,6 +441,22 @@
    "cat": "Sajama National Park"
   },
   {
+   "id": "Q1514873",
+   "name": "Tata Sabaya",
+   "sl": 26,
+   "file": "Cabaray.jpg",
+   "lat": -19.1333,
+   "lon": -68.5,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tata Sabaya"
+  },
+  {
    "id": "Q1369261",
    "name": "Estadio Hernando Siles",
    "sl": 25,
@@ -476,22 +492,6 @@
    "cat": "Ollagüe Volcano"
   },
   {
-   "id": "Q1514873",
-   "name": "Tata Sabaya",
-   "sl": 25,
-   "file": "Cabaray.jpg",
-   "lat": -19.1333,
-   "lon": -68.5,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tata Sabaya"
-  },
-  {
    "id": "Q147206",
    "name": "Zapaleri",
    "sl": 24,
@@ -509,6 +509,23 @@
     "CL"
    ],
    "cat": ""
+  },
+  {
+   "id": "Q2671345",
+   "name": "Jorge Wilstermann International Airport",
+   "sl": 22,
+   "file": "JorgeWilstermannAirport.jpg",
+   "lat": -17.4179,
+   "lon": -66.1771,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Jorge Wilstermann International Airport"
   },
   {
    "id": "Q1062100",
@@ -561,6 +578,22 @@
    "cat": "Amboro National Park"
   },
   {
+   "id": "Q856875",
+   "name": "Cabaray",
+   "sl": 21,
+   "file": "Cabaray.jpg",
+   "lat": -19.1458,
+   "lon": -68.6983,
+   "kind": "natural",
+   "types": [
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cabaray"
+  },
+  {
    "id": "Q259633",
    "name": "Cristo de la Concordia",
    "sl": 21,
@@ -580,42 +613,9 @@
    "cat": "Cristo de la Concordia, Cochabamba"
   },
   {
-   "id": "Q2671345",
-   "name": "Jorge Wilstermann International Airport",
-   "sl": 21,
-   "file": "JorgeWilstermannAirport.jpg",
-   "lat": -17.4179,
-   "lon": -66.1771,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Jorge Wilstermann International Airport"
-  },
-  {
-   "id": "Q856875",
-   "name": "Cabaray",
-   "sl": 20,
-   "file": "Cabaray.jpg",
-   "lat": -19.1458,
-   "lon": -68.6983,
-   "kind": "natural",
-   "types": [
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cabaray"
-  },
-  {
    "id": "Q266404",
    "name": "Nevado Anallajsi",
-   "sl": 20,
+   "sl": 21,
    "file": "AnallajsiNevado.jpg",
    "lat": -17.9167,
    "lon": -68.9167,
@@ -663,6 +663,22 @@
    "cat": "Casa Grande del Pueblo"
   },
   {
+   "id": "Q169531",
+   "name": "Chachakumani",
+   "sl": 19,
+   "file": "Titicacameer1.jpg",
+   "lat": -15.9872,
+   "lon": -68.3831,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Chachakumani"
+  },
+  {
    "id": "Q3057711",
    "name": "Coipasa Lake",
    "sl": 19,
@@ -698,22 +714,6 @@
    "cat": "Sairecabur"
   },
   {
-   "id": "Q169531",
-   "name": "Chachakumani",
-   "sl": 18,
-   "file": "Titicacameer1.jpg",
-   "lat": -15.9872,
-   "lon": -68.3831,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Chachakumani"
-  },
-  {
    "id": "Q1068427",
    "name": "Chaupi Orco",
    "sl": 18,
@@ -730,22 +730,6 @@
     "PE"
    ],
    "cat": ""
-  },
-  {
-   "id": "Q780859",
-   "name": "Patilla Pata",
-   "sl": 18,
-   "file": "AnallajsiNevado.jpg",
-   "lat": -18.05,
-   "lon": -69.0333,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Patilla Pata"
   },
   {
    "id": "Q1382079",
@@ -779,6 +763,54 @@
    "partOf": null,
    "also": [],
    "cat": "Carrasco national park"
+  },
+  {
+   "id": "Q617676",
+   "name": "Ch'iyar Juqhu",
+   "sl": 17,
+   "file": "Titicacameer1.jpg",
+   "lat": -15.9514,
+   "lon": -68.4164,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ch'iyar Juqhu"
+  },
+  {
+   "id": "Q555944",
+   "name": "Juana Azurduy de Padilla International Airport",
+   "sl": 17,
+   "file": "Tam Bolivia (2).JPG",
+   "lat": -19.0124,
+   "lon": -65.2939,
+   "kind": "built",
+   "types": [
+    "airbase"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Juana Azurduy de Padilla International Airport"
+  },
+  {
+   "id": "Q780859",
+   "name": "Patilla Pata",
+   "sl": 17,
+   "file": "AnallajsiNevado.jpg",
+   "lat": -18.05,
+   "lon": -69.0333,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Patilla Pata"
   },
   {
    "id": "Q3411049",
@@ -834,22 +866,6 @@
    "cat": "Tocorpuri"
   },
   {
-   "id": "Q617676",
-   "name": "Ch'iyar Juqhu",
-   "sl": 16,
-   "file": "Titicacameer1.jpg",
-   "lat": -15.9514,
-   "lon": -68.4164,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ch'iyar Juqhu"
-  },
-  {
    "id": "Q2066185",
    "name": "Eduardo Abaroa Andean Fauna National Reserve",
    "sl": 16,
@@ -903,20 +919,39 @@
    "cat": "Isiboro Sécure National Park and Indigenous Territory"
   },
   {
-   "id": "Q555944",
-   "name": "Juana Azurduy de Padilla International Airport",
+   "id": "Q3087410",
+   "name": "Linzor",
    "sl": 16,
-   "file": "Tam Bolivia (2).JPG",
-   "lat": -19.0124,
-   "lon": -65.2939,
-   "kind": "built",
+   "file": "ElTatio8.jpg",
+   "lat": -22.15,
+   "lon": -67.9667,
+   "kind": "natural",
    "types": [
-    "airbase"
+    "mountain",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CL"
+   ],
+   "cat": "Linzor"
+  },
+  {
+   "id": "Q1428300",
+   "name": "Mururata",
+   "sl": 16,
+   "file": "MURURATA MOUNTAIN.jpg",
+   "lat": -16.5306,
+   "lon": -67.8275,
+   "kind": "natural",
+   "types": [
+    "mountain"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Juana Azurduy de Padilla International Airport"
+   "cat": "Mururata"
   },
   {
    "id": "Q716365",
@@ -1027,6 +1062,22 @@
    "cat": ""
   },
   {
+   "id": "Q1055888",
+   "name": "Cerro Lípes",
+   "sl": 15,
+   "file": "Cerro Lipez.jpg",
+   "lat": -21.9142,
+   "lon": -66.8847,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cerro Lipez"
+  },
+  {
    "id": "Q1651245",
    "name": "Cotapata National Park and Integrated Management Natural Area",
    "sl": 15,
@@ -1093,6 +1144,40 @@
    "cat": "Isla Incahuasi"
   },
   {
+   "id": "Q555858",
+   "name": "Juan Mendoza International Airport",
+   "sl": 15,
+   "file": "Aeropuerto de Oruro 01.jpg",
+   "lat": -17.9625,
+   "lon": -67.0761,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Oruro International Airport"
+  },
+  {
+   "id": "Q130145",
+   "name": "Kunturiri",
+   "sl": 15,
+   "file": "Condoriri2013.jpg",
+   "lat": -16.1667,
+   "lon": -68.2333,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "summit"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nevado Condoriri"
+  },
+  {
    "id": "Q2448710",
    "name": "Laguna Hedionda",
    "sl": 15,
@@ -1107,41 +1192,6 @@
    "partOf": null,
    "also": [],
    "cat": "Laguna Hedionda"
-  },
-  {
-   "id": "Q3087410",
-   "name": "Linzor",
-   "sl": 15,
-   "file": "ElTatio8.jpg",
-   "lat": -22.15,
-   "lon": -67.9667,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "CL"
-   ],
-   "cat": "Linzor"
-  },
-  {
-   "id": "Q1428300",
-   "name": "Mururata",
-   "sl": 15,
-   "file": "MURURATA MOUNTAIN.jpg",
-   "lat": -16.5306,
-   "lon": -67.8275,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mururata"
   },
   {
    "id": "Q2875911",
@@ -1178,22 +1228,6 @@
    "cat": ""
   },
   {
-   "id": "Q1055888",
-   "name": "Cerro Lípes",
-   "sl": 14,
-   "file": "Cerro Lipez.jpg",
-   "lat": -21.9142,
-   "lon": -66.8847,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cerro Lipez"
-  },
-  {
    "id": "Q288259",
    "name": "Isla del Pescado",
    "sl": 14,
@@ -1210,38 +1244,23 @@
    "cat": "Isla del Pescado"
   },
   {
-   "id": "Q555858",
-   "name": "Juan Mendoza International Airport",
+   "id": "Q1420308",
+   "name": "Juriques",
    "sl": 14,
-   "file": "Aeropuerto de Oruro 01.jpg",
-   "lat": -17.9625,
-   "lon": -67.0761,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Oruro International Airport"
-  },
-  {
-   "id": "Q130145",
-   "name": "Kunturiri",
-   "sl": 14,
-   "file": "Condoriri2013.jpg",
-   "lat": -16.1667,
-   "lon": -68.2333,
+   "file": "Volcán Juriques, Bolivia, 2016-02-02, DD 03.JPG",
+   "lat": -22.8464,
+   "lon": -67.8244,
    "kind": "natural",
    "types": [
     "mountain",
-    "summit"
+    "volcano"
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Nevado Condoriri"
+   "also": [
+    "CL"
+   ],
+   "cat": "Juriques"
   },
   {
    "id": "Q3645528",
@@ -1275,6 +1294,23 @@
    "partOf": null,
    "also": [],
    "cat": "Rogagua Lake"
+  },
+  {
+   "id": "Q849364",
+   "name": "Tunupa volcano",
+   "sl": 14,
+   "file": "Coquesa Tunupa 2013.jpg",
+   "lat": -19.83,
+   "lon": -67.64,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tunupa"
   },
   {
    "id": "Q1819768",
@@ -1342,39 +1378,6 @@
    "partOf": null,
    "also": [],
    "cat": "Cal Orcko"
-  },
-  {
-   "id": "Q176576",
-   "name": "Capitán Oriel Lea Plaza Airport",
-   "sl": 13,
-   "file": "Flughafen Tarija TJA (6).jpg",
-   "lat": -21.5557,
-   "lon": -64.7013,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Aeropuerto Capitán Oriel Lea Plaza"
-  },
-  {
-   "id": "Q970713",
-   "name": "Incallajta",
-   "sl": 13,
-   "file": "Incallajta.jpg",
-   "lat": -17.605,
-   "lon": -65.4158,
-   "kind": "built",
-   "types": [
-    "built structure"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Inkallaqta"
   }
  ]
 }

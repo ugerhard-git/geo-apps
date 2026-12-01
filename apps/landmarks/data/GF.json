@@ -22,7 +22,7 @@
   {
    "id": "Q665459",
    "name": "Guiana Amazonian Park",
-   "sl": 26,
+   "sl": 27,
    "file": "Parc naturel regional de guyane vue du dessus.JPG",
    "lat": 2.8383,
    "lon": -53.7722,
@@ -38,7 +38,7 @@
   {
    "id": "Q794542",
    "name": "Cayenne – Félix Eboué Airport",
-   "sl": 25,
+   "sl": 26,
    "file": "Nlletourrochambeau.jpg",
    "lat": 4.8197,
    "lon": -52.3619,
@@ -74,7 +74,7 @@
   {
    "id": "Q649881",
    "name": "Maripasoula Airport",
-   "sl": 11,
+   "sl": 12,
    "file": "Maripasoula airport 1.JPG",
    "lat": 3.6575,
    "lon": -54.0372,
@@ -97,7 +97,7 @@
    "lon": -52.3317,
    "kind": "built",
    "types": [
-    "cathedral"
+    "Catholic cathedral"
    ],
    "whs": false,
    "partOf": null,

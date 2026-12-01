@@ -94,7 +94,7 @@
   {
    "id": "Q1165280",
    "name": "Port Bouet Airport",
-   "sl": 34,
+   "sl": 37,
    "file": "Felix HOUPHOUET-BOIGNY INT. AIRPORT. ABIDJAN - panoramio.jpg",
    "lat": 5.2614,
    "lon": -3.9258,
@@ -177,7 +177,7 @@
   {
    "id": "Q2519198",
    "name": "Bouaké Airport",
-   "sl": 16,
+   "sl": 17,
    "file": "Aéroport de Bouaké.jpg",
    "lat": 7.7389,
    "lon": -5.0736,
@@ -256,6 +256,22 @@
    "cat": "Stade Charles-Konan-Banny"
   },
   {
+   "id": "Q2749744",
+   "name": "Îles Ehotilés National Park",
+   "sl": 13,
+   "file": "Parc National des Iles Ehotilé .jpg",
+   "lat": 5.177,
+   "lon": -3.229,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Îles Ehotilé National Park"
+  },
+  {
    "id": "Q48965473",
    "name": "Laurent Pokou Stadium",
    "sl": 13,
@@ -270,22 +286,6 @@
    "partOf": null,
    "also": [],
    "cat": "Stade Laurent Pokou"
-  },
-  {
-   "id": "Q2749744",
-   "name": "Îles Ehotilés National Park",
-   "sl": 12,
-   "file": "Parc National des Iles Ehotilé .jpg",
-   "lat": 5.177,
-   "lon": -3.229,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Îles Ehotilé National Park"
   },
   {
    "id": "Q1668658",

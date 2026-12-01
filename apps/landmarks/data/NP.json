@@ -4,7 +4,7 @@
   {
    "id": "Q513",
    "name": "Mount Everest",
-   "sl": 237,
+   "sl": 238,
    "file": "Mount Everest as seen from Drukair2 PLW edit.jpg",
    "lat": 27.9881,
    "lon": 86.925,
@@ -22,7 +22,7 @@
   {
    "id": "Q82019",
    "name": "Kanchenjunga",
-   "sl": 102,
+   "sl": 103,
    "file": "Kangchenjunga, India.jpg",
    "lat": 27.703,
    "lon": 88.1474,
@@ -175,7 +175,7 @@
   {
    "id": "Q613624",
    "name": "Sivalik Hills",
-   "sl": 49,
+   "sl": 51,
    "file": "Indo-Gangetic Plain.jpg",
    "lat": 27.7667,
    "lon": 82.4,
@@ -195,7 +195,7 @@
   {
    "id": "Q61066",
    "name": "Tribhuvan International Airport",
-   "sl": 47,
+   "sl": 48,
    "file": "2009-03 Kathmandu 10.jpg",
    "lat": 27.6972,
    "lon": 85.3578,
@@ -282,25 +282,9 @@
    "cat": "Ama Dablam"
   },
   {
-   "id": "Q1043277",
-   "name": "Tenzing-Hillary Airport",
-   "sl": 40,
-   "file": "RK 0602 00825 LuklaFlugplatz.jpg",
-   "lat": 27.6875,
-   "lon": 86.7314,
-   "kind": "built",
-   "types": [
-    "airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lukla Airport"
-  },
-  {
    "id": "Q1139538",
    "name": "Nuptse",
-   "sl": 39,
+   "sl": 41,
    "file": "Nuptse, Nepal, Himalayas.jpg",
    "lat": 27.9664,
    "lon": 86.89,
@@ -314,9 +298,25 @@
    "cat": "Nuptse"
   },
   {
+   "id": "Q1043277",
+   "name": "Tenzing-Hillary Airport",
+   "sl": 41,
+   "file": "RK 0602 00825 LuklaFlugplatz.jpg",
+   "lat": 27.6875,
+   "lon": 86.7314,
+   "kind": "built",
+   "types": [
+    "airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lukla Airport"
+  },
+  {
    "id": "Q1051394",
    "name": "Machhapuchhre",
-   "sl": 37,
+   "sl": 38,
    "file": "Ghorepani-Tadapani-34-Machhapuchhre-2013-gje.jpg",
    "lat": 28.495,
    "lon": 83.9492,
@@ -334,8 +334,8 @@
   {
    "id": "Q5269090",
    "name": "Dharahara",
-   "sl": 35,
-   "file": "Kathmandu Bhimsen Tower.jpg",
+   "sl": 36,
+   "file": "Dharahara धरहरा (2023) - IMG 01.jpg",
    "lat": 27.7006,
    "lon": 85.3117,
    "kind": "built",
@@ -434,6 +434,22 @@
    "cat": "Khumbu Glacier"
   },
   {
+   "id": "Q1551402",
+   "name": "Langtang Lirung",
+   "sl": 32,
+   "file": "Langtang-lirung-and-kimshung.jpg",
+   "lat": 28.2561,
+   "lon": 85.5194,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Langtang Lirung"
+  },
+  {
    "id": "Q4351267",
    "name": "Langtang National Park",
    "sl": 32,
@@ -452,7 +468,7 @@
   {
    "id": "Q1192928",
    "name": "Phewa Lake",
-   "sl": 30,
+   "sl": 31,
    "file": "Annapurna Range and the Phewa Lake.jpg",
    "lat": 28.2142,
    "lon": 83.9472,
@@ -484,7 +500,7 @@
   {
    "id": "Q1237414",
    "name": "Jannu",
-   "sl": 28,
+   "sl": 29,
    "file": "Jannu from South.jpg",
    "lat": 27.6667,
    "lon": 88.0333,
@@ -496,22 +512,6 @@
    "partOf": null,
    "also": [],
    "cat": "Jannu"
-  },
-  {
-   "id": "Q1551402",
-   "name": "Langtang Lirung",
-   "sl": 28,
-   "file": "Langtang-lirung-and-kimshung.jpg",
-   "lat": 28.2561,
-   "lon": 85.5194,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Langtang Lirung"
   },
   {
    "id": "Q964013",
@@ -562,6 +562,22 @@
    "cat": "Annapurna I"
   },
   {
+   "id": "Q808021",
+   "name": "Bardiya National Park",
+   "sl": 26,
+   "file": "Bardia National Park.JPG",
+   "lat": 28.47,
+   "lon": 81.47,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bardiya National Park"
+  },
+  {
    "id": "Q3161830",
    "name": "Janaki Mandir",
    "sl": 26,
@@ -576,6 +592,22 @@
    "partOf": null,
    "also": [],
    "cat": "Janaki Mandir"
+  },
+  {
+   "id": "Q1050042",
+   "name": "Narayanhiti Palace",
+   "sl": 26,
+   "file": "Narayanhiti Palace Museum, crop.jpg",
+   "lat": 27.7156,
+   "lon": 85.32,
+   "kind": "built",
+   "types": [
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Narayanhity Royal Palace"
   },
   {
    "id": "Q1432399",
@@ -595,20 +627,20 @@
    "cat": "Pokhara Airport"
   },
   {
-   "id": "Q808021",
-   "name": "Bardiya National Park",
+   "id": "Q449534",
+   "name": "Annapurna II",
    "sl": 25,
-   "file": "Bardia National Park.JPG",
-   "lat": 28.47,
-   "lon": 81.47,
+   "file": "アンナプルナⅢ、マチャプチャレ8.jpg",
+   "lat": 28.535,
+   "lon": 84.1222,
    "kind": "natural",
    "types": [
-    "national park"
+    "mountain"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Bardiya National Park"
+   "cat": "Annapurna II"
   },
   {
    "id": "Q1060898",
@@ -661,22 +693,6 @@
    "cat": "Maya Devi Temple, Lumbini"
   },
   {
-   "id": "Q449534",
-   "name": "Annapurna II",
-   "sl": 24,
-   "file": "アンナプルナⅢ、マチャプチャレ8.jpg",
-   "lat": 28.535,
-   "lon": 84.1222,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Annapurna II"
-  },
-  {
    "id": "Q6122177",
    "name": "Basantapur Durbar Square",
    "sl": 24,
@@ -694,22 +710,6 @@
    },
    "also": [],
    "cat": "Durbar Square, Kathmandu"
-  },
-  {
-   "id": "Q1050042",
-   "name": "Narayanhiti Palace",
-   "sl": 24,
-   "file": "Narayanhiti Palace Museum, crop.jpg",
-   "lat": 27.7156,
-   "lon": 85.32,
-   "kind": "built",
-   "types": [
-    "museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Narayanhity Royal Palace"
   },
   {
    "id": "Q619766",
@@ -812,6 +812,23 @@
    "cat": "Island Peak"
   },
   {
+   "id": "Q1431605",
+   "name": "Jomsom Airport",
+   "sl": 23,
+   "file": "Jomsom Airport, Mustang, Nepal.jpg",
+   "lat": 28.7811,
+   "lon": 83.7236,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Jomsom Airport"
+  },
+  {
    "id": "Q1631256",
    "name": "Langtang",
    "sl": 23,
@@ -876,23 +893,6 @@
    "cat": "Baruntse"
   },
   {
-   "id": "Q1431605",
-   "name": "Jomsom Airport",
-   "sl": 21,
-   "file": "Jomsom Airport, Mustang, Nepal.jpg",
-   "lat": 28.7811,
-   "lon": 83.7236,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Jomsom Airport"
-  },
-  {
    "id": "Q527197",
    "name": "Kangtega",
    "sl": 21,
@@ -907,6 +907,22 @@
    "partOf": null,
    "also": [],
    "cat": "Kangtega"
+  },
+  {
+   "id": "Q2625399",
+   "name": "Khaptad national park",
+   "sl": 20,
+   "file": "Khaptadnationalpark.jpg",
+   "lat": 29.27,
+   "lon": 80.99,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Khaptad National Park"
   },
   {
    "id": "Q4221152",
@@ -925,6 +941,25 @@
     "IN"
    ],
    "cat": "Kirat Chuli"
+  },
+  {
+   "id": "Q7144236",
+   "name": "Patan Durbar Square",
+   "sl": 20,
+   "file": "Patan Durbar Square at Night.jpg",
+   "lat": 27.6731,
+   "lon": 85.3257,
+   "kind": "built",
+   "types": [
+    "Durbar Square"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q970717",
+    "name": "Kathmandu Valley"
+   },
+   "also": [],
+   "cat": "Patan Durbar Square"
   },
   {
    "id": "Q3236458",
@@ -1010,20 +1045,36 @@
    "cat": "Bharatpur Airport"
   },
   {
-   "id": "Q2625399",
-   "name": "Khaptad national park",
+   "id": "Q764344",
+   "name": "Thorong La",
    "sl": 19,
-   "file": "Khaptadnationalpark.jpg",
-   "lat": 29.27,
-   "lon": 80.99,
+   "file": "Muktinath Valley, View of Thorong La Pass, Mountains, Nepal.jpg",
+   "lat": 28.7936,
+   "lon": 83.9389,
    "kind": "natural",
    "types": [
-    "national park"
+    "col"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Khaptad National Park"
+   "cat": "Thorong La"
+  },
+  {
+   "id": "Q2982581",
+   "name": "Annapurna Conservation Area",
+   "sl": 18,
+   "file": "Pokhara, Annapurna Himal, Machhapuchchhre, Nepal.jpg",
+   "lat": 28.7833,
+   "lon": 83.9667,
+   "kind": "natural",
+   "types": [
+    "conservation area"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Annapurna Conservation Area"
   },
   {
    "id": "Q620047",
@@ -1080,39 +1131,40 @@
    "cat": "Biratnagar Airport"
   },
   {
-   "id": "Q7144236",
-   "name": "Patan Durbar Square",
+   "id": "Q3457358",
+   "name": "Singha Durbar",
    "sl": 18,
-   "file": "Patan Durbar Square at Night.jpg",
-   "lat": 27.6731,
-   "lon": 85.3257,
+   "file": "Kathmandu-35.JPG",
+   "lat": 27.6983,
+   "lon": 85.3253,
    "kind": "built",
    "types": [
-    "Durbar Square"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q970717",
-    "name": "Kathmandu Valley"
-   },
-   "also": [],
-   "cat": "Patan Durbar Square"
-  },
-  {
-   "id": "Q764344",
-   "name": "Thorong La",
-   "sl": 18,
-   "file": "Muktinath Valley, View of Thorong La Pass, Mountains, Nepal.jpg",
-   "lat": 28.7936,
-   "lon": 83.9389,
-   "kind": "natural",
-   "types": [
-    "col"
+    "building of public administration",
+    "palace"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Thorong La"
+   "cat": "Singha Durbar, Kathmandu"
+  },
+  {
+   "id": "Q2598195",
+   "name": "South Col",
+   "sl": 18,
+   "file": "Everest, South Col, Himalayas.jpg",
+   "lat": 27.975,
+   "lon": 86.9319,
+   "kind": "natural",
+   "types": [
+    "col",
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CN"
+   ],
+   "cat": ""
   },
   {
    "id": "Q2143811",
@@ -1131,22 +1183,6 @@
    "cat": "Tilicho Peak"
   },
   {
-   "id": "Q2982581",
-   "name": "Annapurna Conservation Area",
-   "sl": 17,
-   "file": "Pokhara, Annapurna Himal, Machhapuchchhre, Nepal.jpg",
-   "lat": 28.7833,
-   "lon": 83.9667,
-   "kind": "natural",
-   "types": [
-    "conservation area"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Annapurna Conservation Area"
-  },
-  {
    "id": "Q3451677",
    "name": "Begnas Lake",
    "sl": 17,
@@ -1161,6 +1197,40 @@
    "partOf": null,
    "also": [],
    "cat": "Begnas Lake"
+  },
+  {
+   "id": "Q1133863",
+   "name": "Gangapurna",
+   "sl": 17,
+   "file": "Gangapurna.JPG",
+   "lat": 28.6047,
+   "lon": 83.9642,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "summit"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gangapurna"
+  },
+  {
+   "id": "Q6347940",
+   "name": "Kailashnath Mahadev Statue",
+   "sl": 17,
+   "file": "Kailashnath Mahadev Statue.jpg",
+   "lat": 27.646,
+   "lon": 85.4748,
+   "kind": "built",
+   "types": [
+    "colossal statue",
+    "monument"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kailashnath Mahadev Statue"
   },
   {
    "id": "Q1441337",
@@ -1196,40 +1266,21 @@
    "cat": "Nepalgunj Airport"
   },
   {
-   "id": "Q3457358",
-   "name": "Singha Durbar",
-   "sl": 17,
-   "file": "Kathmandu-35.JPG",
-   "lat": 27.6983,
-   "lon": 85.3253,
-   "kind": "built",
+   "id": "Q564576",
+   "name": "Annapurna III",
+   "sl": 16,
+   "file": "Nepal Annapurna III-Gangapurna-1.jpg",
+   "lat": 28.5853,
+   "lon": 83.99,
+   "kind": "natural",
    "types": [
-    "building of public administration",
-    "palace"
+    "mountain",
+    "summit"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Singha Durbar, Kathmandu"
-  },
-  {
-   "id": "Q2598195",
-   "name": "South Col",
-   "sl": 17,
-   "file": "Everest, South Col, Himalayas.jpg",
-   "lat": 27.975,
-   "lon": 86.9319,
-   "kind": "natural",
-   "types": [
-    "col",
-    "mountain pass"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "CN"
-   ],
-   "cat": ""
+   "cat": "Annapurna III"
   },
   {
    "id": "Q15114831",
@@ -1268,23 +1319,6 @@
    "cat": "Janakpur Airport"
   },
   {
-   "id": "Q6347940",
-   "name": "Kailashnath Mahadev Statue",
-   "sl": 16,
-   "file": "Kailashnath Mahadev Statue.jpg",
-   "lat": 27.646,
-   "lon": 85.4748,
-   "kind": "built",
-   "types": [
-    "colossal statue",
-    "monument"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kailashnath Mahadev Statue"
-  },
-  {
    "id": "Q4134792",
    "name": "Khartaphu",
    "sl": 16,
@@ -1317,41 +1351,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kyashar"
-  },
-  {
-   "id": "Q11752821",
-   "name": "Langtang Ri",
-   "sl": 16,
-   "file": "ShishapangmaandGangBenchen.jpg",
-   "lat": 28.3814,
-   "lon": 85.6836,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "summit"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "CN"
-   ],
-   "cat": "Langtang Ri"
-  },
-  {
-   "id": "Q2385286",
-   "name": "Manakamana Temple",
-   "sl": 16,
-   "file": "Gorkha Manakamana Temple (cropped).jpg",
-   "lat": 27.9,
-   "lon": 84.5833,
-   "kind": "built",
-   "types": [
-    "Hindu temple"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Manakamana Temple, Gorkha"
   }
  ]
 }

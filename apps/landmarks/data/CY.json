@@ -278,6 +278,23 @@
    "cat": "Cyprus museum (Nicosia)"
   },
   {
+   "id": "Q1672526",
+   "name": "Cape Greco",
+   "sl": 27,
+   "file": "FamagustaDistrict 01-2017 img10 Cape Greco.jpg",
+   "lat": 35,
+   "lon": 34.0167,
+   "kind": "natural",
+   "types": [
+    "cape",
+    "headland"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cape Greco"
+  },
+  {
    "id": "Q634112",
    "name": "Church of Saint Lazarus, Larnaca",
    "sl": 27,
@@ -292,23 +309,6 @@
    "partOf": null,
    "also": [],
    "cat": "St Lazarus Cathedral, Larnaca"
-  },
-  {
-   "id": "Q1672526",
-   "name": "Cape Greco",
-   "sl": 26,
-   "file": "FamagustaDistrict 01-2017 img10 Cape Greco.jpg",
-   "lat": 35,
-   "lon": 34.0167,
-   "kind": "natural",
-   "types": [
-    "cape",
-    "headland"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cape Greco"
   },
   {
    "id": "Q225373",
@@ -412,6 +412,24 @@
    "cat": "Cape Apostolos Andreas"
   },
   {
+   "id": "Q1757296",
+   "name": "Soli",
+   "sl": 25,
+   "file": "Amphitheater Soli C.jpg",
+   "lat": 35.1404,
+   "lon": 32.8126,
+   "kind": "built",
+   "types": [
+    "City-kingdom of Cyprus",
+    "historical country",
+    "polis"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Soloi"
+  },
+  {
    "id": "Q2505824",
    "name": "Paphos Castle",
    "sl": 24,
@@ -442,24 +460,6 @@
    "partOf": null,
    "also": [],
    "cat": "Petra Tou Romiou"
-  },
-  {
-   "id": "Q1757296",
-   "name": "Soli",
-   "sl": 24,
-   "file": "Amphitheater Soli C.jpg",
-   "lat": 35.1404,
-   "lon": 32.8126,
-   "kind": "built",
-   "types": [
-    "City-kingdom of Cyprus",
-    "historical country",
-    "polis"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Soloi"
   },
   {
    "id": "Q2332172",
@@ -526,6 +526,25 @@
    "cat": "Kolossi Castle"
   },
   {
+   "id": "Q1796353",
+   "name": "Tombs of the Kings",
+   "sl": 21,
+   "file": "Tombs of the Kings (Paphos).jpg",
+   "lat": 34.7761,
+   "lon": 32.4047,
+   "kind": "built",
+   "types": [
+    "necropolis"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q64433741",
+    "name": "Paphos"
+   },
+   "also": [],
+   "cat": "Tombs of the kings (Paphos)"
+  },
+  {
    "id": "Q7919752",
    "name": "Venetian walls of Nicosia",
    "sl": 21,
@@ -564,8 +583,8 @@
    "name": "Idalion",
    "sl": 20,
    "file": "Idalion.jpg",
-   "lat": 35.0158,
-   "lon": 33.4231,
+   "lat": 35.02,
+   "lon": 33.413,
    "kind": "built",
    "types": [
     "ancient city",
@@ -578,25 +597,6 @@
    "cat": "Idalion"
   },
   {
-   "id": "Q1796353",
-   "name": "Tombs of the Kings",
-   "sl": 20,
-   "file": "Tombs of the Kings (Paphos).jpg",
-   "lat": 34.7761,
-   "lon": 32.4047,
-   "kind": "built",
-   "types": [
-    "necropolis"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q64433741",
-    "name": "Paphos"
-   },
-   "also": [],
-   "cat": "Tombs of the kings (Paphos)"
-  },
-  {
    "id": "Q2029253",
    "name": "Tsirio Stadium",
    "sl": 20,
@@ -606,7 +606,7 @@
    "kind": "built",
    "types": [
     "association football venue",
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -836,7 +836,7 @@
    "kind": "built",
    "types": [
     "association football venue",
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -1125,7 +1125,7 @@
    "kind": "built",
    "types": [
     "association football venue",
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,

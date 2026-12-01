@@ -123,6 +123,25 @@
     "MA"
    ],
    "cat": "Our Lady of Mount Carmel Church, Dakhla"
+  },
+  {
+   "id": "Q3402443",
+   "name": "Península de Río de Oro",
+   "sl": 8,
+   "file": "Dakhla Peninsula Monument.jpg",
+   "lat": 23.7167,
+   "lon": -15.95,
+   "kind": "natural",
+   "types": [
+    "peninsula",
+    "presque-isle"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "MA"
+   ],
+   "cat": ""
   }
  ]
 }

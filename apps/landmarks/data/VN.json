@@ -38,24 +38,28 @@
   },
   {
    "id": "Q23513",
-   "name": "Phong Nha–Ke Bang National Park",
-   "sl": 125,
+   "name": "Phong Nha – Ke Bang National Park",
+   "sl": 126,
    "file": "Phongnhatourism.jpg",
    "lat": 17.5333,
    "lon": 106.15,
    "kind": "natural",
    "types": [
+    "biosphere reserve",
+    "national park",
     "national park of Vietnam"
    ],
    "whs": true,
    "partOf": null,
-   "also": [],
+   "also": [
+    "LA"
+   ],
    "cat": "Phong Nha-Ke Bang National Park"
   },
   {
    "id": "Q773330",
    "name": "Da Nang International Airport",
-   "sl": 115,
+   "sl": 116,
    "file": "DAD new terminal 2012 02.JPG",
    "lat": 16.0439,
    "lon": 108.1994,
@@ -73,7 +77,7 @@
   {
    "id": "Q25226",
    "name": "Cam Ranh International Airport",
-   "sl": 101,
+   "sl": 102,
    "file": "Cam Ranh International Airport Terminal 2.jpg",
    "lat": 11.9981,
    "lon": 109.2194,
@@ -91,7 +95,7 @@
   {
    "id": "Q900492",
    "name": "Cà Mau Airport",
-   "sl": 99,
+   "sl": 100,
    "file": "Cà Mau Airport.jpg",
    "lat": 9.1756,
    "lon": 105.1794,
@@ -142,7 +146,7 @@
   {
    "id": "Q1423325",
    "name": "Phu Quoc International Airport",
-   "sl": 64,
+   "sl": 65,
    "file": "Phu Quoc International Airport.JPG",
    "lat": 10.1717,
    "lon": 103.9911,
@@ -160,7 +164,7 @@
   {
    "id": "Q151846",
    "name": "Pleiku Airport",
-   "sl": 57,
+   "sl": 58,
    "file": "Pleiku Airport.jpg",
    "lat": 14.0044,
    "lon": 108.0172,
@@ -177,7 +181,7 @@
   {
    "id": "Q160094",
    "name": "Phu Bai International Airport",
-   "sl": 55,
+   "sl": 56,
    "file": "Phu Bai Airport (2006).jpg",
    "lat": 16.4017,
    "lon": 107.7028,
@@ -195,7 +199,7 @@
   {
    "id": "Q165146",
    "name": "Lien Khuong Airport",
-   "sl": 54,
+   "sl": 55,
    "file": "Lien Khuong Airport 04.jpg",
    "lat": 11.7506,
    "lon": 108.3736,
@@ -211,15 +215,16 @@
   },
   {
    "id": "Q391406",
-   "name": "Mỹ Sơn",
-   "sl": 54,
+   "name": "My Son Sanctuary",
+   "sl": 55,
    "file": "2024 - Mỹ Sơn Sanctuary Temple E7 - img 01.jpg",
    "lat": 15.7632,
    "lon": 108.1244,
    "kind": "built",
    "types": [
     "archaeological site",
-    "Hindu temple"
+    "architectural ensemble",
+    "historic site"
    ],
    "whs": true,
    "partOf": null,
@@ -229,7 +234,7 @@
   {
    "id": "Q170343",
    "name": "Can Tho International Airport",
-   "sl": 52,
+   "sl": 53,
    "file": "Nha Ga HK CHKQT Can Tho 2.jpg",
    "lat": 10.0853,
    "lon": 105.7119,
@@ -247,13 +252,15 @@
   {
    "id": "Q190060",
    "name": "Citadel of the Hồ Dynasty",
-   "sl": 52,
+   "sl": 53,
    "file": "Ho dynasty's citadel, Vietnam.jpg",
    "lat": 20.0781,
    "lon": 105.6047,
    "kind": "both",
    "types": [
+    "architectural ensemble",
     "citadel",
+    "historic site",
     "protected area"
    ],
    "whs": true,
@@ -264,7 +271,7 @@
   {
    "id": "Q59669",
    "name": "Tho Xuan Airport",
-   "sl": 52,
+   "sl": 53,
    "file": "Tho Xuan airport.jpg",
    "lat": 19.9017,
    "lon": 105.4678,
@@ -295,6 +302,22 @@
    "cat": "Cu Chi Tunnels"
   },
   {
+   "id": "Q123782",
+   "name": "Fansipan",
+   "sl": 46,
+   "file": "Fansipan Summit.jpg",
+   "lat": 22.3033,
+   "lon": 103.7753,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Fansipan"
+  },
+  {
    "id": "Q193408",
    "name": "Phu Cat Airport",
    "sl": 46,
@@ -312,32 +335,18 @@
    "cat": "Phu Cat Airport"
   },
   {
-   "id": "Q123782",
-   "name": "Fansipan",
-   "sl": 45,
-   "file": "Fansipan Summit.jpg",
-   "lat": 22.3033,
-   "lon": 103.7753,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Fansipan"
-  },
-  {
    "id": "Q206219",
    "name": "Imperial Citadel of Thang Long",
-   "sl": 42,
+   "sl": 43,
    "file": "Main Gate - Citadel of Hanoi.jpg",
    "lat": 21.0325,
    "lon": 105.8397,
    "kind": "built",
    "types": [
+    "archaeological site",
+    "architectural ensemble",
     "citadel",
-    "geographical feature"
+    "historic site"
    ],
    "whs": true,
    "partOf": null,
@@ -361,6 +370,24 @@
    "cat": "Landmark 81"
   },
   {
+   "id": "Q844098",
+   "name": "Noi Bai International Airport",
+   "sl": 42,
+   "file": "NoiBaioutside.jpg",
+   "lat": 21.2211,
+   "lon": 105.8072,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Noi Bai International Airport"
+  },
+  {
    "id": "Q47724",
    "name": "Con Dao Airport",
    "sl": 41,
@@ -376,24 +403,6 @@
    "partOf": null,
    "also": [],
    "cat": "Con Dao Airport"
-  },
-  {
-   "id": "Q844098",
-   "name": "Noi Bai International Airport",
-   "sl": 41,
-   "file": "NoiBaioutside.jpg",
-   "lat": 21.2211,
-   "lon": 105.8072,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Noi Bai International Airport"
   },
   {
    "id": "Q20025373",
@@ -429,23 +438,6 @@
    "cat": ""
   },
   {
-   "id": "Q342451",
-   "name": "Red River Delta",
-   "sl": 36,
-   "file": "Haiphong 106.70132E 20.84440N.jpg",
-   "lat": 21.0333,
-   "lon": 105.85,
-   "kind": "natural",
-   "types": [
-    "regions of Vietnam",
-    "river delta"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Red River Delta"
-  },
-  {
    "id": "Q1406198",
    "name": "Chu Lai Airport",
    "sl": 35,
@@ -478,7 +470,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Côn Đảo Islands"
+   "cat": "Côn Đảo"
   },
   {
    "id": "Q874234",
@@ -499,6 +491,23 @@
    "cat": "Ho Chi Minh Mausoleum"
   },
   {
+   "id": "Q28831",
+   "name": "Vinh Airport",
+   "sl": 33,
+   "file": "Vinh International Airport.jpg",
+   "lat": 18.7367,
+   "lon": 105.6708,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Vinh International Airport"
+  },
+  {
    "id": "Q638512",
    "name": "Bitexco Financial Tower",
    "sl": 32,
@@ -513,23 +522,6 @@
    "partOf": null,
    "also": [],
    "cat": "Bitexco Financial Tower"
-  },
-  {
-   "id": "Q28831",
-   "name": "Vinh Airport",
-   "sl": 32,
-   "file": "Vinh International Airport.jpg",
-   "lat": 18.7367,
-   "lon": 105.6708,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Vinh International Airport"
   },
   {
    "id": "Q695570",
@@ -547,6 +539,25 @@
    "partOf": null,
    "also": [],
    "cat": "Buon Ma Thuot Airport"
+  },
+  {
+   "id": "Q983252",
+   "name": "Ban Gioc–Detian Falls",
+   "sl": 30,
+   "file": "Ban Gioc - Detian Falls2.jpg",
+   "lat": 22.8564,
+   "lon": 106.7219,
+   "kind": "both",
+   "types": [
+    "Chinese AAAAA-rated tourist attraction",
+    "waterfall"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "CN"
+   ],
+   "cat": "Ban Gioc Waterfalls"
   },
   {
    "id": "Q1425356",
@@ -584,28 +595,9 @@
    "cat": "Temple of Literature, Hanoi"
   },
   {
-   "id": "Q983252",
-   "name": "Ban Gioc–Detian Falls",
-   "sl": 28,
-   "file": "Ban Gioc - Detian Falls2.jpg",
-   "lat": 22.8564,
-   "lon": 106.7219,
-   "kind": "both",
-   "types": [
-    "Chinese AAAAA-rated tourist attraction",
-    "waterfall"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "CN"
-   ],
-   "cat": "Ban Gioc Waterfalls"
-  },
-  {
    "id": "Q1421202",
    "name": "Cát Tiên National Park",
-   "sl": 27,
+   "sl": 28,
    "file": "Cat Tien National Park, Vietnam.jpg",
    "lat": 11.3472,
    "lon": 107.1514,
@@ -639,7 +631,7 @@
   {
    "id": "Q55954790",
    "name": "Golden Bridge",
-   "sl": 24,
+   "sl": 25,
    "file": "The Golden Bridge, Ba Na Hills, Vietnam.jpg",
    "lat": 15.9949,
    "lon": 107.9963,
@@ -651,6 +643,39 @@
    "partOf": null,
    "also": [],
    "cat": "Golden Bridge (Vietnam)"
+  },
+  {
+   "id": "Q478280",
+   "name": "Cuc Phuong National Park",
+   "sl": 24,
+   "file": "Cuc.Phuong.National.Park.jpg",
+   "lat": 20.3167,
+   "lon": 105.6083,
+   "kind": "natural",
+   "types": [
+    "national park of Vietnam",
+    "nature park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cuc Phuong National Park"
+  },
+  {
+   "id": "Q1151254",
+   "name": "Hoàn Kiếm Lake",
+   "sl": 24,
+   "file": "Ho Hoan Kiem (13574475044).jpg",
+   "lat": 21.0289,
+   "lon": 105.8525,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Hoan Kiem Lake"
   },
   {
    "id": "Q1150956",
@@ -669,37 +694,20 @@
    "cat": "My Dinh National Stadium"
   },
   {
-   "id": "Q478280",
-   "name": "Cuc Phuong National Park",
+   "id": "Q1968747",
+   "name": "Ba Bể National Park",
    "sl": 23,
-   "file": "Cuc.Phuong.National.Park.jpg",
-   "lat": 20.3167,
-   "lon": 105.6083,
+   "file": "Ba Be Lake 6464.jpg",
+   "lat": 22.4053,
+   "lon": 105.6153,
    "kind": "natural",
    "types": [
-    "national park of Vietnam",
-    "nature park"
+    "national park"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Cuc Phuong National Park"
-  },
-  {
-   "id": "Q1151254",
-   "name": "Hoàn Kiếm Lake",
-   "sl": 23,
-   "file": "Ho Hoan Kiem (13574475044).jpg",
-   "lat": 21.0289,
-   "lon": 105.8525,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Hoan Kiem Lake"
+   "cat": "Ba Be National Park"
   },
   {
    "id": "Q2344822",
@@ -710,8 +718,7 @@
    "lon": 105.163,
    "kind": "built",
    "types": [
-    "archaeological site",
-    "fixed construction"
+    "archaeological site"
    ],
    "whs": false,
    "partOf": null,
@@ -769,22 +776,6 @@
    "cat": "Presidential Palace, Hanoi"
   },
   {
-   "id": "Q1968747",
-   "name": "Ba Bể National Park",
-   "sl": 20,
-   "file": "Ba Be Lake 6464.jpg",
-   "lat": 22.4053,
-   "lon": 105.6153,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ba Be National Park"
-  },
-  {
    "id": "Q1359941",
    "name": "Hỏa Lò Prison",
    "sl": 20,
@@ -811,10 +802,15 @@
    "lon": 107.5778,
    "kind": "built",
    "types": [
-    "palace"
+    "architectural ensemble",
+    "palace",
+    "part of UNESCO World Heritage Site"
    ],
-   "whs": false,
-   "partOf": null,
+   "whs": true,
+   "partOf": {
+    "id": "Q10810560",
+    "name": "Complex of Huế Monuments"
+   },
    "also": [],
    "cat": "Imperial City, Huế"
   },
@@ -891,7 +887,7 @@
    "lon": 106.692,
    "kind": "built",
    "types": [
-    "military museum"
+    "museum"
    ],
    "whs": false,
    "partOf": null,
@@ -1004,16 +1000,35 @@
    "name": "One Pillar Pagoda",
    "sl": 17,
    "file": "Hanoi, Vietnam (12041825854).jpg",
-   "lat": 21.0357,
-   "lon": 105.8334,
+   "lat": 21.0359,
+   "lon": 105.8336,
    "kind": "built",
    "types": [
-    "Buddhist temple"
+    "architectural ensemble",
+    "Buddhist temple",
+    "historic site"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
    "cat": "One Pillar Pagoda"
+  },
+  {
+   "id": "Q1949129",
+   "name": "Saigon Opera House",
+   "sl": 17,
+   "file": "Municipal Theatre of Ho Chi Minh City, 2023 (01).jpg",
+   "lat": 10.7764,
+   "lon": 106.7028,
+   "kind": "built",
+   "types": [
+    "opera house",
+    "theatre building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Municipal Theatre of Ho Chi Minh City"
   },
   {
    "id": "Q975568",
@@ -1074,7 +1089,8 @@
    "lon": 105.9542,
    "kind": "built",
    "types": [
-    "ancient city"
+    "ancient city",
+    "former national capital"
    ],
    "whs": false,
    "partOf": null,
@@ -1116,23 +1132,6 @@
    "cat": "Ly Son Islands"
   },
   {
-   "id": "Q1949129",
-   "name": "Saigon Opera House",
-   "sl": 16,
-   "file": "Municipal Theatre of Ho Chi Minh City, 2023 (01).jpg",
-   "lat": 10.7764,
-   "lon": 106.7028,
-   "kind": "built",
-   "types": [
-    "opera house",
-    "theatre building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Municipal Theatre of Ho Chi Minh City"
-  },
-  {
    "id": "Q649680",
    "name": "Bach Ma National Park",
    "sl": 15,
@@ -1147,6 +1146,71 @@
    "partOf": null,
    "also": [],
    "cat": "Bach Ma National Park"
+  },
+  {
+   "id": "Q1537215",
+   "name": "Cat Ba National Park",
+   "sl": 15,
+   "file": "Cat Ba national park.JPG",
+   "lat": 20.795,
+   "lon": 107.0106,
+   "kind": "natural",
+   "types": [
+    "biosphere reserve",
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cat Ba National Park"
+  },
+  {
+   "id": "Q277837",
+   "name": "Christ of Vung Tau",
+   "sl": 15,
+   "file": "Statue of Jesus in Vung Tau.jpg",
+   "lat": 10.3264,
+   "lon": 107.0844,
+   "kind": "built",
+   "types": [
+    "colossal statue of Jesus"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Christ of Vung Tau"
+  },
+  {
+   "id": "Q798059",
+   "name": "Co Loa Citadel",
+   "sl": 15,
+   "file": "Citadelle de Cổ Loa.jpg",
+   "lat": 21.1134,
+   "lon": 105.8732,
+   "kind": "built",
+   "types": [
+    "archaeological site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cổ Loa Citadel"
+  },
+  {
+   "id": "Q2227195",
+   "name": "Ho Chi Minh City Hall",
+   "sl": 15,
+   "file": "Ayuntamiento, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 09.JPG",
+   "lat": 10.7765,
+   "lon": 106.701,
+   "kind": "built",
+   "types": [
+    "city hall"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "People's Committee Building of Ho Chi Minh City"
   },
   {
    "id": "Q1091054",
@@ -1198,52 +1262,36 @@
    "cat": "Vietnam National Museum of Fine Arts"
   },
   {
-   "id": "Q277837",
-   "name": "Christ of Vung Tau",
+   "id": "Q1328473",
+   "name": "Ba Bể Lake",
    "sl": 14,
-   "file": "Statue of Jesus in Vung Tau.jpg",
-   "lat": 10.3264,
-   "lon": 107.0844,
-   "kind": "built",
+   "file": "Babenp 2007 01 3.jpg",
+   "lat": 22.4053,
+   "lon": 105.6153,
+   "kind": "natural",
    "types": [
-    "colossal statue of Jesus"
+    "lake"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Christ of Vung Tau"
+   "cat": "Ba Be Lake"
   },
   {
-   "id": "Q798059",
-   "name": "Co Loa Citadel",
+   "id": "Q1477078",
+   "name": "Hai Van Pass",
    "sl": 14,
-   "file": "Citadelle de Cổ Loa.jpg",
-   "lat": 21.1134,
-   "lon": 105.8732,
-   "kind": "built",
+   "file": "Hai Van Pass under fog, Vietnam.jpg",
+   "lat": 16.1875,
+   "lon": 108.1308,
+   "kind": "natural",
    "types": [
-    "archaeological site"
+    "mountain pass"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Cổ Loa Citadel"
-  },
-  {
-   "id": "Q2227195",
-   "name": "Ho Chi Minh City Hall",
-   "sl": 14,
-   "file": "Ayuntamiento, Ciudad Ho Chi Minh, Vietnam, 2013-08-14, DD 09.JPG",
-   "lat": 10.7765,
-   "lon": 106.701,
-   "kind": "built",
-   "types": [
-    "city hall"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "People's Committee Building of Ho Chi Minh City"
+   "cat": "Hai Van Pass"
   },
   {
    "id": "Q1055897",
@@ -1278,6 +1326,22 @@
    "cat": "Lotte Center Hanoi"
   },
   {
+   "id": "Q1069757",
+   "name": "Po Klong Garai Temple",
+   "sl": 14,
+   "file": "Po Klong Garai.jpg",
+   "lat": 11.6018,
+   "lon": 108.9465,
+   "kind": "built",
+   "types": [
+    "Hindu temple"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Temple of Po Klong Garai"
+  },
+  {
    "id": "Q1076388",
    "name": "Saigon Port",
    "sl": 14,
@@ -1292,55 +1356,6 @@
    "partOf": null,
    "also": [],
    "cat": "Saigon Port"
-  },
-  {
-   "id": "Q1923783",
-   "name": "Saint Joseph Cathedral",
-   "sl": 14,
-   "file": "St. Joseph's Cathedral - 50129345872.jpg",
-   "lat": 21.0286,
-   "lon": 105.849,
-   "kind": "built",
-   "types": [
-    "cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "St. Joseph's Cathedral, Hanoi"
-  },
-  {
-   "id": "Q1328473",
-   "name": "Ba Bể Lake",
-   "sl": 13,
-   "file": "Babenp 2007 01 3.jpg",
-   "lat": 22.4053,
-   "lon": 105.6153,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ba Be Lake"
-  },
-  {
-   "id": "Q1537215",
-   "name": "Cat Ba National Park",
-   "sl": 13,
-   "file": "Cat Ba national park.JPG",
-   "lat": 20.795,
-   "lon": 107.0106,
-   "kind": "natural",
-   "types": [
-    "biosphere reserve",
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cat Ba National Park"
   }
  ]
 }

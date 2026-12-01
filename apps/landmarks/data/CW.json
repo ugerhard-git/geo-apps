@@ -4,7 +4,7 @@
   {
    "id": "Q1431168",
    "name": "Hato International Airport",
-   "sl": 26,
+   "sl": 28,
    "file": "Hato Airport.jpg",
    "lat": 12.1889,
    "lon": -68.9597,
@@ -126,7 +126,7 @@
    "lon": -68.9247,
    "kind": "built",
    "types": [
-    "cathedral"
+    "Catholic cathedral"
    ],
    "whs": false,
    "partOf": null,

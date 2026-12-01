@@ -75,7 +75,7 @@
   {
    "id": "Q721780",
    "name": "Lilongwe International Airport",
-   "sl": 31,
+   "sl": 33,
    "file": "2005-07-12 Lilongwe International Airport, Malawi.jpg",
    "lat": -13.7892,
    "lon": 33.7808,
@@ -109,7 +109,7 @@
   {
    "id": "Q2670307",
    "name": "Bakili Muluzi International Airport",
-   "sl": 24,
+   "sl": 25,
    "file": "2010-10-23 11-13-59 Malawi - Chileka.jpg",
    "lat": -15.6798,
    "lon": 34.9676,
@@ -126,7 +126,7 @@
   {
    "id": "Q2739189",
    "name": "Liwonde National Park",
-   "sl": 24,
+   "sl": 25,
    "file": "Liwonde Park - view of Shire River.jpg",
    "lat": -14.8333,
    "lon": 35.3333,
@@ -242,8 +242,8 @@
    "name": "Lengwe National Park",
    "sl": 12,
    "file": "Lengwe2.jpg",
-   "lat": -16.2578,
-   "lon": 34.7514,
+   "lat": -16.25,
+   "lon": 34.5,
    "kind": "natural",
    "types": [
     "national park"
@@ -318,6 +318,24 @@
    "cat": "Lake Kaulime"
   },
   {
+   "id": "Q18351462",
+   "name": "Mafinga Central",
+   "sl": 9,
+   "file": "Mafinga Central.jpg",
+   "lat": -9.9527,
+   "lon": 33.3524,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "ZM"
+   ],
+   "cat": ""
+  },
+  {
    "id": "Q8073720",
    "name": "Zomba Massif",
    "sl": 9,
@@ -366,24 +384,6 @@
    "partOf": null,
    "also": [],
    "cat": "Cultural & Museum Centre Karonga (CMCK)"
-  },
-  {
-   "id": "Q18351462",
-   "name": "Mafinga Central",
-   "sl": 8,
-   "file": "Mafinga Central.jpg",
-   "lat": -9.9527,
-   "lon": 33.3524,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "ZM"
-   ],
-   "cat": ""
   }
  ]
 }

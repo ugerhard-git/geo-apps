@@ -72,6 +72,23 @@
    "cat": "Los Glaciares National Park"
   },
   {
+   "id": "Q223385",
+   "name": "Cueva de las Manos",
+   "sl": 56,
+   "file": "SantaCruz-CuevaManos-P2210651b.jpg",
+   "lat": -47.15,
+   "lon": -70.6667,
+   "kind": "both",
+   "types": [
+    "cave",
+    "cave with prehistoric art"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Cueva de las Manos, Río Pinturas"
+  },
+  {
    "id": "Q214916",
    "name": "Llullaillaco",
    "sl": 56,
@@ -90,23 +107,6 @@
     "CL"
    ],
    "cat": "Llullaillaco"
-  },
-  {
-   "id": "Q223385",
-   "name": "Cueva de las Manos",
-   "sl": 55,
-   "file": "SantaCruz-CuevaManos-P2210651b.jpg",
-   "lat": -47.15,
-   "lon": -70.6667,
-   "kind": "both",
-   "types": [
-    "cave",
-    "cave with prehistoric art"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Cueva de las Manos, Río Pinturas"
   },
   {
    "id": "Q384788",
@@ -131,8 +131,8 @@
    "name": "Iguazú National Park",
    "sl": 51,
    "file": "43 - Iguazu - Décembre 2007.jpg",
-   "lat": -25.705,
-   "lon": -54.2483,
+   "lat": -25.6834,
+   "lon": -54.4548,
    "kind": "natural",
    "types": [
     "national park of Argentina",
@@ -290,25 +290,9 @@
    "cat": "Talampaya"
   },
   {
-   "id": "Q586212",
-   "name": "Monte Pissis",
-   "sl": 40,
-   "file": "Monte Pissis.jpg",
-   "lat": -27.7553,
-   "lon": -68.7992,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Monte Pissis"
-  },
-  {
    "id": "Q639503",
    "name": "Ischigualasto Provincial Park",
-   "sl": 39,
+   "sl": 40,
    "file": "A - Valle de la Luna, el hongo, San Juan, Argentina.jpg",
    "lat": -30.1168,
    "lon": -67.9118,
@@ -328,6 +312,38 @@
    "cat": "Parque Provincial de Ischigualasto"
   },
   {
+   "id": "Q586212",
+   "name": "Monte Pissis",
+   "sl": 40,
+   "file": "Monte Pissis.jpg",
+   "lat": -27.7553,
+   "lon": -68.7992,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Monte Pissis"
+  },
+  {
+   "id": "Q499855",
+   "name": "La Bombonera",
+   "sl": 39,
+   "file": "La Bombonera 2.jpg",
+   "lat": -34.6356,
+   "lon": -58.3646,
+   "kind": "built",
+   "types": [
+    "association football venue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "La Bombonera"
+  },
+  {
    "id": "Q498371",
    "name": "Nahuel Huapi Lake",
    "sl": 39,
@@ -342,22 +358,6 @@
    "partOf": null,
    "also": [],
    "cat": "Nahuel Huapi Lake"
-  },
-  {
-   "id": "Q499855",
-   "name": "La Bombonera",
-   "sl": 38,
-   "file": "La Bombonera 2.jpg",
-   "lat": -34.6356,
-   "lon": -58.3646,
-   "kind": "built",
-   "types": [
-    "association football venue"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "La Bombonera"
   },
   {
    "id": "Q756244",
@@ -411,6 +411,22 @@
    "cat": "Casa Rosada, Buenos Aires"
   },
   {
+   "id": "Q827401",
+   "name": "Colón Theater",
+   "sl": 37,
+   "file": "Fachada del Teatro Colón en Buenos Aires, Argentina.jpg",
+   "lat": -34.6011,
+   "lon": -58.3831,
+   "kind": "built",
+   "types": [
+    "opera house"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Teatro Colón"
+  },
+  {
    "id": "Q1056102",
    "name": "Cerro Torre",
    "sl": 36,
@@ -427,22 +443,6 @@
     "CL"
    ],
    "cat": "Cerro Torre"
-  },
-  {
-   "id": "Q827401",
-   "name": "Colón Theater",
-   "sl": 36,
-   "file": "Fachada del Teatro Colón en Buenos Aires, Argentina.jpg",
-   "lat": -34.6011,
-   "lon": -58.3831,
-   "kind": "built",
-   "types": [
-    "opera house"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Teatro Colón"
   },
   {
    "id": "Q1478849",
@@ -550,6 +550,23 @@
    "cat": "Cerro Tronador"
   },
   {
+   "id": "Q999047",
+   "name": "Jorge Newbery Airport",
+   "sl": 32,
+   "file": "Aeroparque Jorge Newberry-Overview (by Darío Crusafón).jpg",
+   "lat": -34.5589,
+   "lon": -58.4164,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Aeroparque Jorge Newbery"
+  },
+  {
    "id": "Q1062157",
    "name": "Mario Alberto Kempes Stadium",
    "sl": 32,
@@ -565,6 +582,28 @@
    "partOf": null,
    "also": [],
    "cat": "Estadio Córdoba"
+  },
+  {
+   "id": "Q868799",
+   "name": "San Ignacio Miní",
+   "sl": 32,
+   "file": "Ruinas-san-ignacio.jpg",
+   "lat": -27.2553,
+   "lon": -55.5317,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "heritage",
+    "Jesuit missions among the Guaraní",
+    "ruins"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q465960",
+    "name": "Jesuit missions among the Guaraní"
+   },
+   "also": [],
+   "cat": "San Ignacio Miní"
   },
   {
    "id": "Q389121",
@@ -584,28 +623,6 @@
     "CL"
    ],
    "cat": "Lanin"
-  },
-  {
-   "id": "Q868799",
-   "name": "San Ignacio Miní",
-   "sl": 31,
-   "file": "Ruinas-san-ignacio.jpg",
-   "lat": -27.2553,
-   "lon": -55.5315,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "heritage",
-    "Jesuit missions among the Guaraní",
-    "ruins"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q465960",
-    "name": "Jesuit missions among the Guaraní"
-   },
-   "also": [],
-   "cat": "San Ignacio Miní"
   },
   {
    "id": "Q828709",
@@ -642,21 +659,20 @@
    "cat": "Antofalla"
   },
   {
-   "id": "Q999047",
-   "name": "Jorge Newbery Airport",
+   "id": "Q906336",
+   "name": "Mercedario",
    "sl": 30,
-   "file": "Aeroparque Jorge Newberry-Overview (by Darío Crusafón).jpg",
-   "lat": -34.5589,
-   "lon": -58.4164,
-   "kind": "built",
+   "file": "Cerro Mercedario desde el Leoncito, San Juan.jpg",
+   "lat": -31.9789,
+   "lon": -70.1128,
+   "kind": "natural",
    "types": [
-    "airport",
-    "commercial traffic aerodrome"
+    "mountain"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Aeroparque Jorge Newbery"
+   "cat": "Mercedario"
   },
   {
    "id": "Q2005708",
@@ -713,12 +729,12 @@
    "cat": "Jesuit Block and Estancias of Córdoba"
   },
   {
-   "id": "Q906336",
-   "name": "Mercedario",
-   "sl": 29,
-   "file": "Cerro Mercedario desde el Leoncito, San Juan.jpg",
-   "lat": -31.9789,
-   "lon": -70.1128,
+   "id": "Q859712",
+   "name": "Cerro Bonete",
+   "sl": 28,
+   "file": "Cerro Bonete Chico.jpg",
+   "lat": -28.0186,
+   "lon": -68.7561,
    "kind": "natural",
    "types": [
     "mountain"
@@ -726,7 +742,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Mercedario"
+   "cat": "Cerro Bonete"
   },
   {
    "id": "Q1072265",
@@ -760,22 +776,6 @@
    "partOf": null,
    "also": [],
    "cat": "Plaza de Mayo, Buenos Aires"
-  },
-  {
-   "id": "Q859712",
-   "name": "Cerro Bonete",
-   "sl": 27,
-   "file": "Cerro Bonete Chico.jpg",
-   "lat": -28.0186,
-   "lon": -68.7561,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cerro Bonete"
   },
   {
    "id": "Q1196603",
@@ -816,7 +816,7 @@
    "id": "Q422765",
    "name": "Socompa",
    "sl": 27,
-   "file": "Volcán Socompa.jpg",
+   "file": "Socompa.jpg",
    "lat": -24.3933,
    "lon": -68.2561,
    "kind": "natural",
@@ -880,6 +880,22 @@
    "cat": "ESMA"
   },
   {
+   "id": "Q831389",
+   "name": "Obelisco de Buenos Aires",
+   "sl": 26,
+   "file": "ObeliscoBA2015.jpg",
+   "lat": -34.6038,
+   "lon": -58.3816,
+   "kind": "built",
+   "types": [
+    "obelisk"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Obelisk of Buenos Aires"
+  },
+  {
    "id": "Q1031467",
    "name": "Southern Patagonian Ice Field",
    "sl": 26,
@@ -898,20 +914,43 @@
    "cat": "Southern Patagonian Ice Field"
   },
   {
-   "id": "Q831389",
-   "name": "Obelisco de Buenos Aires",
+   "id": "Q829260",
+   "name": "Calilegua National Park",
    "sl": 25,
-   "file": "ObeliscoBA2015.jpg",
-   "lat": -34.6038,
-   "lon": -58.3816,
-   "kind": "built",
+   "file": "Calilegua National Park - View of San Lorenzo Rio.JPG",
+   "lat": -23.639,
+   "lon": -64.838,
+   "kind": "natural",
    "types": [
-    "obelisk"
+    "national park",
+    "national park of Argentina"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Obelisk of Buenos Aires"
+   "cat": "Calilegua National Park"
+  },
+  {
+   "id": "Q681861",
+   "name": "Nuestra Señora de Loreto",
+   "sl": 25,
+   "file": "Ruinas Loreto Capilla de la Virgen 02.jpg",
+   "lat": -27.3356,
+   "lon": -55.5172,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "heritage site",
+    "Jesuit missions among the Guaraní",
+    "ruins"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q465960",
+    "name": "Jesuit missions among the Guaraní"
+   },
+   "also": [],
+   "cat": "Nuestra Señora de Loreto"
   },
   {
    "id": "Q829305",
@@ -949,6 +988,23 @@
    "cat": "Estadio Ciudad de La Plata"
   },
   {
+   "id": "Q312862",
+   "name": "Aracar",
+   "sl": 24,
+   "file": "Aracar.jpg",
+   "lat": -24.29,
+   "lon": -67.7833,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Aracar"
+  },
+  {
    "id": "Q967929",
    "name": "Buenos Aires Cathedral",
    "sl": 24,
@@ -963,23 +1019,6 @@
    "partOf": null,
    "also": [],
    "cat": "Catedral Metropolitana, Buenos Aires"
-  },
-  {
-   "id": "Q829260",
-   "name": "Calilegua National Park",
-   "sl": 24,
-   "file": "Calilegua National Park - View of San Lorenzo Rio.JPG",
-   "lat": -23.639,
-   "lon": -64.838,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "national park of Argentina"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Calilegua National Park"
   },
   {
    "id": "Q995888",
@@ -1001,28 +1040,6 @@
    "cat": "Falso Azufre"
   },
   {
-   "id": "Q681861",
-   "name": "Nuestra Señora de Loreto",
-   "sl": 24,
-   "file": "Ruinas Loreto Capilla de la Virgen 02.jpg",
-   "lat": -27.3356,
-   "lon": -55.5172,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "heritage site",
-    "Jesuit missions among the Guaraní",
-    "ruins"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q465960",
-    "name": "Jesuit missions among the Guaraní"
-   },
-   "also": [],
-   "cat": "Nuestra Señora de Loreto"
-  },
-  {
    "id": "Q646142",
    "name": "Palace of the Argentine National Congress",
    "sl": 24,
@@ -1038,6 +1055,28 @@
    "partOf": null,
    "also": [],
    "cat": "Palacio del Congreso de la Nación Argentina"
+  },
+  {
+   "id": "Q2036701",
+   "name": "Santa María la Mayor",
+   "sl": 24,
+   "file": "Ruinas Santa Maria Capilla Interiores.jpg",
+   "lat": -27.8895,
+   "lon": -55.345,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "heritage site",
+    "Jesuit missions among the Guaraní",
+    "ruins"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q465960",
+    "name": "Jesuit missions among the Guaraní"
+   },
+   "also": [],
+   "cat": "Santa María la Mayor"
   },
   {
    "id": "Q147206",
@@ -1059,21 +1098,20 @@
    "cat": ""
   },
   {
-   "id": "Q312862",
-   "name": "Aracar",
+   "id": "Q312921",
+   "name": "Cerro El Cóndor",
    "sl": 23,
-   "file": "Aracar.jpg",
-   "lat": -24.29,
-   "lon": -67.7833,
+   "file": "CerroElCondor6532mSeenFromEast.jpg",
+   "lat": -26.6309,
+   "lon": -68.3614,
    "kind": "natural",
    "types": [
-    "mountain",
-    "volcano"
+    "stratovolcano"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Aracar"
+   "cat": "Cerro El Cóndor"
   },
   {
    "id": "Q1324394",
@@ -1162,44 +1200,6 @@
    "partOf": null,
    "also": [],
    "cat": "Puente de la Mujer"
-  },
-  {
-   "id": "Q2036701",
-   "name": "Santa María la Mayor",
-   "sl": 23,
-   "file": "Ruinas Santa Maria Capilla Interiores.jpg",
-   "lat": -27.8895,
-   "lon": -55.345,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "heritage site",
-    "Jesuit missions among the Guaraní",
-    "ruins"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q465960",
-    "name": "Jesuit missions among the Guaraní"
-   },
-   "also": [],
-   "cat": "Santa María la Mayor"
-  },
-  {
-   "id": "Q312921",
-   "name": "Cerro El Cóndor",
-   "sl": 22,
-   "file": "CerroElCondor6532mSeenFromEast.jpg",
-   "lat": -26.6309,
-   "lon": -68.3614,
-   "kind": "natural",
-   "types": [
-    "stratovolcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cerro El Cóndor"
   },
   {
    "id": "Q611989",
@@ -1373,6 +1373,28 @@
    "cat": "Marmolejo Volcano"
   },
   {
+   "id": "Q2092494",
+   "name": "Nuestra Señora de Santa Ana",
+   "sl": 22,
+   "file": "Santa Ana Jesuit-Guarani mission 1.jpg",
+   "lat": -27.3906,
+   "lon": -55.5807,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "heritage",
+    "Jesuit missions among the Guaraní",
+    "ruins"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q465960",
+    "name": "Jesuit missions among the Guaraní"
+   },
+   "also": [],
+   "cat": "Nuestra Señora de Santa Ana"
+  },
+  {
    "id": "Q827962",
    "name": "Perito Moreno National Park",
    "sl": 22,
@@ -1388,23 +1410,6 @@
    "partOf": null,
    "also": [],
    "cat": "Perito Moreno National Park"
-  },
-  {
-   "id": "Q422807",
-   "name": "Tipas",
-   "sl": 22,
-   "file": "Cazadero.jpg",
-   "lat": -27.2,
-   "lon": -68.55,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   }
  ]
 }

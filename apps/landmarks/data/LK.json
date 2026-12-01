@@ -73,7 +73,7 @@
   {
    "id": "Q45690",
    "name": "Dambulla cave temple",
-   "sl": 39,
+   "sl": 40,
    "file": "Dambulla-temple daurat1.jpg",
    "lat": 7.8566,
    "lon": 80.6483,
@@ -106,7 +106,7 @@
   {
    "id": "Q289175",
    "name": "Temple of the Tooth",
-   "sl": 34,
+   "sl": 35,
    "file": "SL Kandy asv2020-01 img33 Sacred Tooth Temple.jpg",
    "lat": 7.2936,
    "lon": 80.6414,
@@ -122,7 +122,7 @@
   {
    "id": "Q1530863",
    "name": "Yala National Park",
-   "sl": 32,
+   "sl": 33,
    "file": "Yala Beach.jpg",
    "lat": 6.55,
    "lon": 81.5,
@@ -138,7 +138,7 @@
   {
    "id": "Q2003663",
    "name": "Bundala National Park",
-   "sl": 29,
+   "sl": 30,
    "file": "SL Bundala NP asv2020-01 img05.jpg",
    "lat": 6.2139,
    "lon": 81.225,
@@ -151,6 +151,23 @@
    "partOf": null,
    "also": [],
    "cat": "Bundala National Park"
+  },
+  {
+   "id": "Q2033487",
+   "name": "National Museum of Colombo",
+   "sl": 25,
+   "file": "SL Colombo asv2020-01 img10 National Museum.jpg",
+   "lat": 6.91,
+   "lon": 79.8608,
+   "kind": "built",
+   "types": [
+    "national museum",
+    "organization"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Colombo National Museum"
   },
   {
    "id": "Q3491563",
@@ -169,23 +186,6 @@
    "partOf": null,
    "also": [],
    "cat": "Avukana Buddha Statue"
-  },
-  {
-   "id": "Q2033487",
-   "name": "National Museum of Colombo",
-   "sl": 24,
-   "file": "SL Colombo asv2020-01 img10 National Museum.jpg",
-   "lat": 6.91,
-   "lon": 79.8608,
-   "kind": "built",
-   "types": [
-    "national museum",
-    "organization"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Colombo National Museum"
   },
   {
    "id": "Q320543",
@@ -223,6 +223,25 @@
    "cat": "Horton Plains National Park"
   },
   {
+   "id": "Q2507050",
+   "name": "Galle Fort",
+   "sl": 20,
+   "file": "SL Galle Fort asv2020-01 img23.jpg",
+   "lat": 6.0275,
+   "lon": 80.2171,
+   "kind": "built",
+   "types": [
+    "fort"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q15830652",
+    "name": "Old Town of Galle and its Fortifications"
+   },
+   "also": [],
+   "cat": "Galle Fort"
+  },
+  {
    "id": "Q3449463",
    "name": "Lotus Tower",
    "sl": 20,
@@ -237,6 +256,22 @@
    "partOf": null,
    "also": [],
    "cat": "Lotus Tower"
+  },
+  {
+   "id": "Q3524793",
+   "name": "Wilpattu National Park",
+   "sl": 20,
+   "file": "Himantopus himantopus -Wilpattu National Park, Sri Lanka-8.jpg",
+   "lat": 8.4333,
+   "lon": 80,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wilpattu National Park"
   },
   {
    "id": "Q131875",
@@ -255,25 +290,6 @@
    "cat": "Uda Walawe National Park"
   },
   {
-   "id": "Q2507050",
-   "name": "Galle Fort",
-   "sl": 18,
-   "file": "SL Galle Fort asv2020-01 img23.jpg",
-   "lat": 6.0275,
-   "lon": 80.2171,
-   "kind": "built",
-   "types": [
-    "fort"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q15830652",
-    "name": "Old Town of Galle and its Fortifications"
-   },
-   "also": [],
-   "cat": "Galle Fort"
-  },
-  {
    "id": "Q6729657",
    "name": "Magampura Mahinda Rajapaksa Port",
    "sl": 18,
@@ -290,20 +306,37 @@
    "cat": "Magampura Mahinda Rajapaksa Port"
   },
   {
-   "id": "Q3524793",
-   "name": "Wilpattu National Park",
+   "id": "Q1101384",
+   "name": "Ratmalana Airport",
    "sl": 18,
-   "file": "Himantopus himantopus -Wilpattu National Park, Sri Lanka-8.jpg",
-   "lat": 8.4333,
-   "lon": 80,
-   "kind": "natural",
+   "file": "Colombo Airport Ratmalana Landside View.jpg",
+   "lat": 6.822,
+   "lon": 79.8862,
+   "kind": "built",
    "types": [
-    "national park"
+    "airport",
+    "commercial traffic aerodrome"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Wilpattu National Park"
+   "cat": "Ratmalana Airport"
+  },
+  {
+   "id": "Q1961579",
+   "name": "Jetavanaramaya",
+   "sl": 17,
+   "file": "SL Anuradhapura asv2020-01 img24 Jetavanaramaya Stupa.jpg",
+   "lat": 8.3517,
+   "lon": 80.4036,
+   "kind": "built",
+   "types": [
+    "stupa"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Jethawanaramaya Stupa"
   },
   {
    "id": "Q1478212",
@@ -338,37 +371,20 @@
    "cat": "Ranasinghe Premadasa Stadium"
   },
   {
-   "id": "Q1101384",
-   "name": "Ratmalana Airport",
-   "sl": 17,
-   "file": "Colombo Airport Ratmalana Landside View.jpg",
-   "lat": 6.822,
-   "lon": 79.8862,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ratmalana Airport"
-  },
-  {
-   "id": "Q1961579",
-   "name": "Jetavanaramaya",
+   "id": "Q814829",
+   "name": "Beira Lake",
    "sl": 16,
-   "file": "SL Anuradhapura asv2020-01 img24 Jetavanaramaya Stupa.jpg",
-   "lat": 8.3517,
-   "lon": 80.4036,
-   "kind": "built",
+   "file": "Colombo - Lake.jpg",
+   "lat": 6.9294,
+   "lon": 79.8542,
+   "kind": "both",
    "types": [
-    "stupa"
+    "reservoir"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Jethawanaramaya Stupa"
+   "cat": "Beira Lake"
   },
   {
    "id": "Q3271680",
@@ -388,20 +404,21 @@
    "cat": ""
   },
   {
-   "id": "Q814829",
-   "name": "Beira Lake",
+   "id": "Q5517744",
+   "name": "Gal Vihara",
    "sl": 15,
-   "file": "Colombo - Lake.jpg",
-   "lat": 6.9294,
-   "lon": 79.8542,
-   "kind": "both",
+   "file": "උත්තරාරාමය කළු ගල නෙලා.jpg",
+   "lat": 7.9659,
+   "lon": 81.005,
+   "kind": "built",
    "types": [
-    "reservoir"
+    "Buddhist temple",
+    "rock relief"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Beira Lake"
+   "cat": "Gal Viharaya"
   },
   {
    "id": "Q3119056",
@@ -434,23 +451,6 @@
    "partOf": null,
    "also": [],
    "cat": "Bambarakanda Falls"
-  },
-  {
-   "id": "Q5517744",
-   "name": "Gal Vihara",
-   "sl": 14,
-   "file": "උත්තරාරාමය කළු ගල නෙලා.jpg",
-   "lat": 7.9659,
-   "lon": 81.005,
-   "kind": "built",
-   "types": [
-    "Buddhist temple",
-    "rock relief"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gal Viharaya"
   },
   {
    "id": "Q2667449",
@@ -646,6 +646,22 @@
    "cat": "Bomburu Ella Falls"
   },
   {
+   "id": "Q5517737",
+   "name": "Gal Oya National Park",
+   "sl": 12,
+   "file": "Gal Oya National Park (Senanayake Samudhraya).JPG",
+   "lat": 7.2167,
+   "lon": 81.3667,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gal Oya National Park"
+  },
+  {
    "id": "Q3522487",
    "name": "Galle International Stadium",
    "sl": 12,
@@ -702,6 +718,7 @@
    "lon": 80.81,
    "kind": "natural",
    "types": [
+    "mountain range",
     "non-geologically related mountain range",
     "protected area"
    ],
@@ -712,6 +729,23 @@
    },
    "also": [],
    "cat": "Knuckles Mountain Range"
+  },
+  {
+   "id": "Q3534755",
+   "name": "Ruwanweli Maha Saya",
+   "sl": 12,
+   "file": "Ruwanweli Saya 1.jpg",
+   "lat": 8.35,
+   "lon": 80.3964,
+   "kind": "built",
+   "types": [
+    "Buddhist temple",
+    "stupa"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ruwanwelisaya Stupa"
   },
   {
    "id": "Q3522793",
@@ -844,6 +878,38 @@
    "cat": "Kaudulla National Park"
   },
   {
+   "id": "Q15253488",
+   "name": "Minneriya National Park",
+   "sl": 11,
+   "file": "At Minneriya National Park, certain elephants are known to be more aggressive as a result of past encounters with humans - Flickr - Al Jazeera English.jpg",
+   "lat": 7.9789,
+   "lon": 80.8489,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Minneriya National Park"
+  },
+  {
+   "id": "Q7193301",
+   "name": "Pigeon Island National Park",
+   "sl": 11,
+   "file": "Sri Lanka-Trincomalee-Pigeon Island.JPG",
+   "lat": 8.7167,
+   "lon": 81.2,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Pigeon Island, Sri Lanka"
+  },
+  {
    "id": "Q2672104",
    "name": "Pinnawala Elephant Orphanage",
    "sl": 11,
@@ -859,23 +925,6 @@
    "partOf": null,
    "also": [],
    "cat": "Pinnawala Elephant Orphanage"
-  },
-  {
-   "id": "Q3534755",
-   "name": "Ruwanweli Maha Saya",
-   "sl": 11,
-   "file": "Ruwanweli Saya 1.jpg",
-   "lat": 8.35,
-   "lon": 80.3964,
-   "kind": "built",
-   "types": [
-    "Buddhist temple",
-    "stupa"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ruwanwelisaya Stupa"
   },
   {
    "id": "Q7390732",
@@ -943,22 +992,6 @@
    "cat": "Diyaluma Falls"
   },
   {
-   "id": "Q5517737",
-   "name": "Gal Oya National Park",
-   "sl": 10,
-   "file": "Gal Oya National Park (Senanayake Samudhraya).JPG",
-   "lat": 7.2167,
-   "lon": 81.3667,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gal Oya National Park"
-  },
-  {
    "id": "Q5518911",
    "name": "Galle Lighthouse",
    "sl": 10,
@@ -973,6 +1006,22 @@
    "partOf": null,
    "also": [],
    "cat": "Galle lighthouse"
+  },
+  {
+   "id": "Q5760601",
+   "name": "Hikkaduwa National Park",
+   "sl": 10,
+   "file": "Name board, Hikkaduwa National Park.jpg",
+   "lat": 6.145,
+   "lon": 80.0925,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Hikkaduwa National Park"
   },
   {
    "id": "Q15962212",
@@ -991,6 +1040,22 @@
    "cat": "Jaffna library"
   },
   {
+   "id": "Q5966035",
+   "name": "Kandy Lake",
+   "sl": 10,
+   "file": "SL Kandy asv2020-01 img10 Arthurs Seat view.jpg",
+   "lat": 7.2917,
+   "lon": 80.6396,
+   "kind": "both",
+   "types": [
+    "reservoir"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kandy Lake"
+  },
+  {
    "id": "Q840346",
    "name": "Koneswaram Temple",
    "sl": 10,
@@ -1007,12 +1072,12 @@
    "cat": "Koneswaram temple"
   },
   {
-   "id": "Q15253488",
-   "name": "Minneriya National Park",
+   "id": "Q6728863",
+   "name": "Maduru Oya National Park",
    "sl": 10,
-   "file": "At Minneriya National Park, certain elephants are known to be more aggressive as a result of past encounters with humans - Flickr - Al Jazeera English.jpg",
-   "lat": 7.9789,
-   "lon": 80.8489,
+   "file": "Maduru Oya National Park grassland.jpg",
+   "lat": 7.5758,
+   "lon": 81.1428,
    "kind": "natural",
    "types": [
     "national park"
@@ -1020,7 +1085,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Minneriya National Park"
+   "cat": "Maduru Oya National Park"
   },
   {
    "id": "Q7134855",
@@ -1037,22 +1102,6 @@
    "partOf": null,
    "also": [],
    "cat": "Parakrama Samudra"
-  },
-  {
-   "id": "Q7193301",
-   "name": "Pigeon Island National Park",
-   "sl": 10,
-   "file": "Sri Lanka-Trincomalee-Pigeon Island.JPG",
-   "lat": 8.7167,
-   "lon": 81.2,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Pigeon Island, Sri Lanka"
   },
   {
    "id": "Q37481",
@@ -1085,6 +1134,22 @@
    "partOf": null,
    "also": [],
    "cat": "Kaluwella Catholic Church"
+  },
+  {
+   "id": "Q7971410",
+   "name": "Wasgamuwa National Park",
+   "sl": 10,
+   "file": "WasgamuwaNationalPark-September2014 (1).JPG",
+   "lat": 7.7167,
+   "lon": 80.9333,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wasgamuwa National Park"
   },
   {
    "id": "Q16736534",
@@ -1201,38 +1266,6 @@
    "cat": "Hakgala Botanical Garden"
   },
   {
-   "id": "Q5760601",
-   "name": "Hikkaduwa National Park",
-   "sl": 9,
-   "file": "Name board, Hikkaduwa National Park.jpg",
-   "lat": 6.145,
-   "lon": 80.0925,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Hikkaduwa National Park"
-  },
-  {
-   "id": "Q5966035",
-   "name": "Kandy Lake",
-   "sl": 9,
-   "file": "SL Kandy asv2020-01 img10 Arthurs Seat view.jpg",
-   "lat": 7.2917,
-   "lon": 80.6396,
-   "kind": "both",
-   "types": [
-    "reservoir"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kandy Lake"
-  },
-  {
    "id": "Q3610575",
    "name": "Kelaniya Raja Maha Vihara",
    "sl": 9,
@@ -1249,12 +1282,12 @@
    "cat": "Kelaniya Raja Maha Vihara"
   },
   {
-   "id": "Q6728863",
-   "name": "Maduru Oya National Park",
+   "id": "Q6704482",
+   "name": "Lunugamvehera National Park",
    "sl": 9,
-   "file": "Maduru Oya National Park grassland.jpg",
-   "lat": 7.5758,
-   "lon": 81.1428,
+   "file": "Landscape with elephant at Lunugamvehera National Park.JPG",
+   "lat": 6.4522,
+   "lon": 81.1975,
    "kind": "natural",
    "types": [
     "national park"
@@ -1262,7 +1295,7 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Maduru Oya National Park"
+   "cat": "Lunugamvehera National Park"
   },
   {
    "id": "Q6743492",
@@ -1275,39 +1308,6 @@
    "types": [
     "colossal statue",
     "statue"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q3534773",
-   "name": "Rangiri Dambulla International Stadium",
-   "sl": 9,
-   "file": "RDICS.jpg",
-   "lat": 7.8594,
-   "lon": 80.6339,
-   "kind": "built",
-   "types": [
-    "cricket field"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Rangiri Dambulla International Stadium"
-  },
-  {
-   "id": "Q4802366",
-   "name": "SLAF Koggala",
-   "sl": 9,
-   "file": "Koggala test flight 1944.jpg",
-   "lat": 5.9939,
-   "lon": 80.3206,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
    ],
    "whs": false,
    "partOf": null,

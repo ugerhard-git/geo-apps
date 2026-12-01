@@ -2,6 +2,23 @@
  "country": "SS",
  "items": [
   {
+   "id": "Q1122958",
+   "name": "Juba International Airport",
+   "sl": 33,
+   "file": "SPAF Mi17 helicopters at Juba Airport January 2011.jpg",
+   "lat": 4.872,
+   "lon": 31.6011,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Juba Airport"
+  },
+  {
    "id": "Q948298",
    "name": "Kinyeti",
    "sl": 33,
@@ -16,23 +33,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kinyeti"
-  },
-  {
-   "id": "Q1122958",
-   "name": "Juba International Airport",
-   "sl": 31,
-   "file": "SPAF Mi17 helicopters at Juba Airport January 2011.jpg",
-   "lat": 4.872,
-   "lon": 31.6011,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Juba Airport"
   },
   {
    "id": "Q1432004",

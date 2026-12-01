@@ -23,7 +23,7 @@
   {
    "id": "Q1132561",
    "name": "Lahemaa National Park",
-   "sl": 52,
+   "sl": 53,
    "file": "EE-Lahemaa-Bagno Viru.jpg",
    "lat": 59.5711,
    "lon": 25.8003,
@@ -462,23 +462,6 @@
    "partOf": null,
    "also": [],
    "cat": "Freedom Square (Tallinn)"
-  },
-  {
-   "id": "Q919611",
-   "name": "Kumu",
-   "sl": 30,
-   "file": "Õhuvaade Kumule ja Kadrioru pargile.png",
-   "lat": 59.4364,
-   "lon": 24.7964,
-   "kind": "built",
-   "types": [
-    "art museum",
-    "museum building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kumu (museum)"
   },
   {
    "id": "Q892425",
@@ -1317,6 +1300,22 @@
    "partOf": null,
    "also": [],
    "cat": "Town Hall Square (Tallinn)"
+  },
+  {
+   "id": "Q373326",
+   "name": "Viljandi Castle",
+   "sl": 19,
+   "file": "Viljandi castle convent wall.jpg",
+   "lat": 58.3592,
+   "lon": 25.5953,
+   "kind": "built",
+   "types": [
+    "castle"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Viljandi Castle"
   }
  ]
 }

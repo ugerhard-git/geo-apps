@@ -63,7 +63,7 @@
   {
    "id": "Q1047206",
    "name": "Lake Kariba",
-   "sl": 43,
+   "sl": 44,
    "file": "Kariba, Zimbabwe 04.JPG",
    "lat": -16.9,
    "lon": 28,
@@ -116,6 +116,23 @@
    "cat": "Kariba Dam"
   },
   {
+   "id": "Q760897",
+   "name": "Robert Gabriel Mugabe International Airport",
+   "sl": 34,
+   "file": "Harare International Airport.jpg",
+   "lat": -17.9318,
+   "lon": 31.0928,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Harare International Airport"
+  },
+  {
    "id": "Q604422",
    "name": "Great Limpopo Transfrontier Park",
    "sl": 33,
@@ -133,23 +150,6 @@
     "ZA"
    ],
    "cat": "Great Limpopo Transfrontier Park"
-  },
-  {
-   "id": "Q760897",
-   "name": "Robert Gabriel Mugabe International Airport",
-   "sl": 32,
-   "file": "Harare International Airport.jpg",
-   "lat": -17.9318,
-   "lon": 31.0928,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Harare International Airport"
   },
   {
    "id": "Q152294",
@@ -287,6 +287,24 @@
    "cat": "Mutarazi Falls"
   },
   {
+   "id": "Q1433189",
+   "name": "Victoria Falls Airport",
+   "sl": 20,
+   "file": "VictoriaFallsAirport arrivals.jpg",
+   "lat": -18.0959,
+   "lon": 25.839,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Victoria Falls Airport"
+  },
+  {
    "id": "Q317323",
    "name": "Victoria Falls Bridge",
    "sl": 20,
@@ -323,27 +341,9 @@
    "cat": "Gonarezhou National Park"
   },
   {
-   "id": "Q1433189",
-   "name": "Victoria Falls Airport",
-   "sl": 19,
-   "file": "VictoriaFallsAirport arrivals.jpg",
-   "lat": -18.0959,
-   "lon": 25.839,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Victoria Falls Airport"
-  },
-  {
    "id": "Q24235830",
    "name": "Zambezi National Park",
-   "sl": 17,
+   "sl": 18,
    "file": "Victoria Falls 2012 05 24 1629 (7421900826).jpg",
    "lat": -17.9265,
    "lon": 25.6344,
@@ -598,8 +598,8 @@
    "name": "Ziwa",
    "sl": 8,
    "file": "Ziwa ruins pitentrance.JPG",
-   "lat": -18.1383,
-   "lon": 32.6544,
+   "lat": -18.1333,
+   "lon": 32.6333,
    "kind": "natural",
    "types": [
     "mountain"

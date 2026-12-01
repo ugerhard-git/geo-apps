@@ -4,7 +4,7 @@
   {
    "id": "Q513",
    "name": "Mount Everest",
-   "sl": 237,
+   "sl": 238,
    "file": "Mount Everest as seen from Drukair2 PLW edit.jpg",
    "lat": 27.9881,
    "lon": 86.925,
@@ -22,7 +22,7 @@
   {
    "id": "Q12501",
    "name": "Great Wall of China",
-   "sl": 194,
+   "sl": 195,
    "file": "The Great Wall of China at Jinshanling-edit.jpg",
    "lat": 40.4314,
    "lon": 116.5644,
@@ -54,28 +54,9 @@
    "cat": "Gobi Desert"
   },
   {
-   "id": "Q12514",
-   "name": "Three Gorges Dam",
-   "sl": 106,
-   "file": "ThreeGorgesDam-China2009.jpg",
-   "lat": 30.8239,
-   "lon": 111.0037,
-   "kind": "built",
-   "types": [
-    "boat lift",
-    "Chinese AAAAA-rated tourist attraction",
-    "gravity dam",
-    "hydroelectric power station"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Three Gorges Dam"
-  },
-  {
    "id": "Q80290",
    "name": "Forbidden City",
-   "sl": 105,
+   "sl": 107,
    "file": "Hall of Supreme Harmony (20241127120000).jpg",
    "lat": 39.9158,
    "lon": 116.3908,
@@ -93,6 +74,25 @@
    },
    "also": [],
    "cat": "Forbidden City"
+  },
+  {
+   "id": "Q12514",
+   "name": "Three Gorges Dam",
+   "sl": 106,
+   "file": "ThreeGorgesDam-China2009.jpg",
+   "lat": 30.8239,
+   "lon": 111.0037,
+   "kind": "built",
+   "types": [
+    "boat lift",
+    "Chinese AAAAA-rated tourist attraction",
+    "gravity dam",
+    "hydroelectric power station"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Three Gorges Dam"
   },
   {
    "id": "Q132956",
@@ -131,7 +131,7 @@
   {
    "id": "Q47672",
    "name": "Terracotta Army",
-   "sl": 90,
+   "sl": 91,
    "file": "51714-Terracota-Army.jpg",
    "lat": 34.385,
    "lon": 109.2731,
@@ -188,7 +188,7 @@
   {
    "id": "Q71229",
    "name": "Potala Palace",
-   "sl": 85,
+   "sl": 86,
    "file": "Potala.jpg",
    "lat": 29.6578,
    "lon": 91.1169,
@@ -335,6 +335,22 @@
    "cat": "Beijing Capital International Airport"
   },
   {
+   "id": "Q216059",
+   "name": "Mount Tai",
+   "sl": 72,
+   "file": "泰山 南天门.jpg",
+   "lat": 36.2667,
+   "lon": 117.1,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Tai"
+  },
+  {
    "id": "Q201294",
    "name": "Qinghai Lake",
    "sl": 72,
@@ -371,21 +387,21 @@
    "cat": "Gasherbrum I"
   },
   {
-   "id": "Q216059",
-   "name": "Mount Tai",
+   "id": "Q125445",
+   "name": "Temple of Heaven",
    "sl": 71,
-   "file": "泰山 南天门.jpg",
-   "lat": 36.2667,
-   "lon": 117.1,
-   "kind": "both",
+   "file": "Temple of Heaven 20160323 01.jpg",
+   "lat": 39.8822,
+   "lon": 116.4066,
+   "kind": "built",
    "types": [
     "Chinese AAAAA-rated tourist attraction",
-    "mountain"
+    "temple"
    ],
    "whs": true,
    "partOf": null,
    "also": [],
-   "cat": "Mount Tai"
+   "cat": "Temple of Heaven"
   },
   {
    "id": "Q186853",
@@ -420,23 +436,6 @@
    "partOf": null,
    "also": [],
    "cat": "Grand Canal of China"
-  },
-  {
-   "id": "Q125445",
-   "name": "Temple of Heaven",
-   "sl": 69,
-   "file": "Temple of Heaven 20160323 01.jpg",
-   "lat": 39.8822,
-   "lon": 116.4066,
-   "kind": "built",
-   "types": [
-    "Chinese AAAAA-rated tourist attraction",
-    "temple"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Temple of Heaven"
   },
   {
    "id": "Q17704",
@@ -475,25 +474,9 @@
    "cat": "Huangshan"
   },
   {
-   "id": "Q207690",
-   "name": "Poyang Lake",
-   "sl": 66,
-   "file": "Satelites image of Lake Poyang.png",
-   "lat": 29.0667,
-   "lon": 116.3833,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Poyang Lake"
-  },
-  {
    "id": "Q43286",
    "name": "Mogao Caves",
-   "sl": 65,
+   "sl": 66,
    "file": "Dunhuang Mogao Ku 2013.12.31 12-30-18.jpg",
    "lat": 40.0372,
    "lon": 94.8042,
@@ -510,9 +493,25 @@
    "cat": "Mogao Caves"
   },
   {
+   "id": "Q207690",
+   "name": "Poyang Lake",
+   "sl": 66,
+   "file": "Satelites image of Lake Poyang.png",
+   "lat": 29.0667,
+   "lon": 116.3833,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Poyang Lake"
+  },
+  {
    "id": "Q36420",
    "name": "Shanghai Pudong International Airport",
-   "sl": 65,
+   "sl": 66,
    "file": "Shanghai Pudong Airport 2024 (cropped).jpg",
    "lat": 31.1433,
    "lon": 121.8053,
@@ -744,26 +743,9 @@
    "cat": "Guangzhou Baiyun International Airport"
   },
   {
-   "id": "Q274388",
-   "name": "Paracel Islands",
-   "sl": 56,
-   "file": "ParacelIslands.png",
-   "lat": 16.5,
-   "lon": 112,
-   "kind": "natural",
-   "types": [
-    "archipelago",
-    "disputed territory"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Paracel Islands"
-  },
-  {
    "id": "Q332762",
    "name": "Jengish Chokusu",
-   "sl": 55,
+   "sl": 56,
    "file": "Jengish Chokusu from BC.jpg",
    "lat": 42.0347,
    "lon": 80.1287,
@@ -777,6 +759,22 @@
     "KG"
    ],
    "cat": "Jengish Chokusu"
+  },
+  {
+   "id": "Q4187",
+   "name": "Wulingyuan",
+   "sl": 56,
+   "file": "1 zhangjiajie huangshizhai wulingyuan panorama 2012.jpg",
+   "lat": 29.3456,
+   "lon": 110.4667,
+   "kind": "natural",
+   "types": [
+    "protected area"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Wulingyuan"
   },
   {
    "id": "Q134927",
@@ -796,22 +794,6 @@
    },
    "also": [],
    "cat": "Mount Emei"
-  },
-  {
-   "id": "Q4187",
-   "name": "Wulingyuan",
-   "sl": 55,
-   "file": "1 zhangjiajie huangshizhai wulingyuan panorama 2012.jpg",
-   "lat": 29.3456,
-   "lon": 110.4667,
-   "kind": "natural",
-   "types": [
-    "protected area"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Wulingyuan"
   },
   {
    "id": "Q207692",
@@ -897,6 +879,22 @@
    "cat": "Jin Mao Tower"
   },
   {
+   "id": "Q140712",
+   "name": "Lake Tai",
+   "sl": 52,
+   "file": "Lake Tai, China ESA21456724.jpeg",
+   "lat": 31.1667,
+   "lon": 120.15,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Tai"
+  },
+  {
    "id": "Q273834",
    "name": "Longmen Grottoes",
    "sl": 52,
@@ -951,22 +949,6 @@
    "cat": "Beijing Daxing International Airport"
   },
   {
-   "id": "Q140712",
-   "name": "Lake Tai",
-   "sl": 51,
-   "file": "Lake Tai, China ESA21456724.jpeg",
-   "lat": 31.1667,
-   "lon": 120.15,
-   "kind": "natural",
-   "types": [
-    "lake"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Lake Tai"
-  },
-  {
    "id": "Q308805",
    "name": "Yungang Grottoes",
    "sl": 51,
@@ -1002,6 +984,23 @@
    "cat": "Danyang–Kunshan Grand Bridge"
   },
   {
+   "id": "Q4034",
+   "name": "Wudang Mountains",
+   "sl": 50,
+   "file": "Wudangshan 2003 10.jpg",
+   "lat": 32.4008,
+   "lon": 111.0039,
+   "kind": "both",
+   "types": [
+    "Chinese AAAAA-rated tourist attraction",
+    "mountain range"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wudang Mountains"
+  },
+  {
    "id": "Q120314",
    "name": "Mount Wutai",
    "sl": 49,
@@ -1033,23 +1032,6 @@
    "partOf": null,
    "also": [],
    "cat": "Namtso"
-  },
-  {
-   "id": "Q4034",
-   "name": "Wudang Mountains",
-   "sl": 49,
-   "file": "Wudangshan 2003 10.jpg",
-   "lat": 32.4008,
-   "lon": 111.0039,
-   "kind": "both",
-   "types": [
-    "Chinese AAAAA-rated tourist attraction",
-    "mountain range"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Wudang Mountains"
   },
   {
    "id": "Q622616",
@@ -1106,6 +1088,22 @@
    "cat": "Yinxu"
   },
   {
+   "id": "Q317034",
+   "name": "International Commerce Centre",
+   "sl": 47,
+   "file": "International Commerce Centre 200911.jpg",
+   "lat": 22.3034,
+   "lon": 114.1602,
+   "kind": "built",
+   "types": [
+    "skyscraper"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "International Commerce Centre"
+  },
+  {
    "id": "Q41135",
    "name": "Ming tombs",
    "sl": 47,
@@ -1124,6 +1122,24 @@
    },
    "also": [],
    "cat": "Thirteen Tombs of the Ming Dynasty"
+  },
+  {
+   "id": "Q873358",
+   "name": "Mount Sanqing",
+   "sl": 47,
+   "file": "19190-SanQingShan (45434925915).jpg",
+   "lat": 28.9519,
+   "lon": 118.0519,
+   "kind": "both",
+   "types": [
+    "Chinese AAAAA-rated tourist attraction",
+    "geopark",
+    "mountain"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Sanqing"
   },
   {
    "id": "Q1032254",
@@ -1145,43 +1161,9 @@
    "cat": "Pangong Tso"
   },
   {
-   "id": "Q317034",
-   "name": "International Commerce Centre",
-   "sl": 46,
-   "file": "International Commerce Centre 200911.jpg",
-   "lat": 22.3034,
-   "lon": 114.1602,
-   "kind": "built",
-   "types": [
-    "skyscraper"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "International Commerce Centre"
-  },
-  {
-   "id": "Q873358",
-   "name": "Mount Sanqing",
-   "sl": 46,
-   "file": "19190-SanQingShan (45434925915).jpg",
-   "lat": 28.9519,
-   "lon": 118.0519,
-   "kind": "both",
-   "types": [
-    "Chinese AAAAA-rated tourist attraction",
-    "geopark",
-    "mountain"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Sanqing"
-  },
-  {
    "id": "Q421811",
    "name": "Shanghai Hongqiao International Airport",
-   "sl": 46,
+   "sl": 47,
    "file": "Shanghai Hongqiao 2024 (cropped).jpg",
    "lat": 31.1981,
    "lon": 121.3364,
@@ -1240,7 +1222,6 @@
    "kind": "built",
    "types": [
     "national museum",
-    "square",
     "vice-ministerial level institution"
    ],
    "whs": false,
@@ -1306,7 +1287,7 @@
    "file": "Nathu La, a mountain pass in the Himalayas on the Indo-China Border.jpg",
    "lat": 27.3868,
    "lon": 88.8309,
-   "kind": "built",
+   "kind": "both",
    "types": [
     "boundary point",
     "mountain pass"
@@ -1359,7 +1340,6 @@
    "lon": 128.057,
    "kind": "natural",
    "types": [
-    "lake",
     "volcanic crater lake"
    ],
    "whs": false,
@@ -1368,6 +1348,22 @@
     "KP"
    ],
    "cat": "Heaven Lake"
+  },
+  {
+   "id": "Q630579",
+   "name": "Muztagh Ata",
+   "sl": 43,
+   "file": "Muztagh Ata Xinjiang China.jpg",
+   "lat": 38.2783,
+   "lon": 75.1158,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Muztagh Ata"
   },
   {
    "id": "Q1137644",

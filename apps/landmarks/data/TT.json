@@ -20,7 +20,7 @@
   {
    "id": "Q788810",
    "name": "Piarco International Airport",
-   "sl": 22,
+   "sl": 23,
    "file": "Piarco International Airport, 2010.jpg",
    "lat": 10.5953,
    "lon": -61.3372,
@@ -68,6 +68,24 @@
    "cat": "Queen's Park Oval"
   },
   {
+   "id": "Q1431143",
+   "name": "A. N. R. Robinson International Airport",
+   "sl": 16,
+   "file": "TOBAGO-Crownpoint-airport-abflugh.jpg",
+   "lat": 11.1497,
+   "lon": -60.8322,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Arthur Napoleon Raymond Robinson International Airport"
+  },
+  {
    "id": "Q1056103",
    "name": "El Cerro del Aripo",
    "sl": 16,
@@ -82,24 +100,6 @@
    "partOf": null,
    "also": [],
    "cat": "El Cerro del Aripo"
-  },
-  {
-   "id": "Q1431143",
-   "name": "A. N. R. Robinson International Airport",
-   "sl": 15,
-   "file": "TOBAGO-Crownpoint-airport-abflugh.jpg",
-   "lat": 11.1497,
-   "lon": -60.8322,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Arthur Napoleon Raymond Robinson International Airport"
   },
   {
    "id": "Q1268520",

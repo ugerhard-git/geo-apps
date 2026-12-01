@@ -75,6 +75,22 @@
    "cat": "Khan Tengri"
   },
   {
+   "id": "Q46069",
+   "name": "Mausoleum of Khoja Ahmed Yasawi",
+   "sl": 50,
+   "file": "Ханака Ахмеда Ясави 2010 003.jpg",
+   "lat": 43.2976,
+   "lon": 68.271,
+   "kind": "built",
+   "types": [
+    "mausoleum"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Mausoleum of Khoja Ahmed Yasawi"
+  },
+  {
    "id": "Q280158",
    "name": "Aralkum",
    "sl": 47,
@@ -109,22 +125,6 @@
    "cat": "Lake Zaysan"
   },
   {
-   "id": "Q46069",
-   "name": "Mausoleum of Khoja Ahmed Yasawi",
-   "sl": 47,
-   "file": "Ханака Ахмеда Ясави 2010 003.jpg",
-   "lat": 43.2976,
-   "lon": 68.271,
-   "kind": "built",
-   "types": [
-    "mausoleum"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Mausoleum of Khoja Ahmed Yasawi"
-  },
-  {
    "id": "Q746559",
    "name": "Astana Arena",
    "sl": 45,
@@ -139,6 +139,22 @@
    "partOf": null,
    "also": [],
    "cat": "Astana Arena"
+  },
+  {
+   "id": "Q943327",
+   "name": "Tamgaly",
+   "sl": 44,
+   "file": "Tanbaly.jpg",
+   "lat": 43.8033,
+   "lon": 75.535,
+   "kind": "built",
+   "types": [
+    "archaeological site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Tamgaly"
   },
   {
    "id": "Q858844",
@@ -157,22 +173,6 @@
    "partOf": null,
    "also": [],
    "cat": "Almaty International Airport"
-  },
-  {
-   "id": "Q943327",
-   "name": "Tamgaly",
-   "sl": 43,
-   "file": "Tanbaly.jpg",
-   "lat": 43.8033,
-   "lon": 75.535,
-   "kind": "built",
-   "types": [
-    "archaeological site"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Tamgaly"
   },
   {
    "id": "Q1359850",
@@ -209,31 +209,12 @@
    "cat": "Nursultan Nazarbayev International Airport"
   },
   {
-   "id": "Q956911",
-   "name": "Otrar",
-   "sl": 38,
-   "file": "Ovidio Guaita 16.jpg",
-   "lat": 42.8515,
-   "lon": 68.303,
-   "kind": "built",
-   "types": [
-    "ancient city",
-    "archaeological site",
-    "city",
-    "ruins"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Otrar"
-  },
-  {
    "id": "Q310547",
    "name": "Lake Alakol",
    "sl": 36,
    "file": "Озеро Алаколь возле Кабанбай (Жарбулак) сверху-1.jpg",
-   "lat": 46.0811,
-   "lon": 81.7642,
+   "lat": 46.1203,
+   "lon": 81.7278,
    "kind": "natural",
    "types": [
     "lake",
@@ -266,8 +247,8 @@
    "name": "Lake Tengiz",
    "sl": 35,
    "file": "Tengiz and Korgaljinski Lakes, Kazakhstan.jpg",
-   "lat": 50.4,
-   "lon": 68.95,
+   "lat": 50.4397,
+   "lon": 68.9,
    "kind": "natural",
    "types": [
     "lake"
@@ -318,8 +299,8 @@
    "name": "Kyrgyz Alatau",
    "sl": 31,
    "file": "Kyrgyzstan Mounts Kyrgyz Ala Too 001.jpg",
-   "lat": 42.3412,
-   "lon": 76.1437,
+   "lat": 42.5,
+   "lon": 73,
    "kind": "natural",
    "types": [
     "mountain",
@@ -347,9 +328,43 @@
    "whs": false,
    "partOf": null,
    "also": [
-    "RU"
+    "RU",
+    "SU"
    ],
    "cat": ""
+  },
+  {
+   "id": "Q413579",
+   "name": "Ak Orda Presidential Palace",
+   "sl": 30,
+   "file": "Astana-2021-10 - 25.jpg",
+   "lat": 51.1258,
+   "lon": 71.4464,
+   "kind": "built",
+   "types": [
+    "official residence"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ak Orda Presidential Palace"
+  },
+  {
+   "id": "Q1430826",
+   "name": "Aktau Airport",
+   "sl": 30,
+   "file": "Aktau Airport.jpg",
+   "lat": 43.86,
+   "lon": 51.0919,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Aktau"
   },
   {
    "id": "Q3358037",
@@ -369,39 +384,6 @@
    "cat": "North Aral Sea"
   },
   {
-   "id": "Q413579",
-   "name": "Ak Orda Presidential Palace",
-   "sl": 29,
-   "file": "Astana-2021-10 - 25.jpg",
-   "lat": 51.1258,
-   "lon": 71.4464,
-   "kind": "built",
-   "types": [
-    "official residence"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ak Orda Presidential Palace"
-  },
-  {
-   "id": "Q1430826",
-   "name": "Aktau Airport",
-   "sl": 29,
-   "file": "Aktau Airport.jpg",
-   "lat": 43.86,
-   "lon": 51.0919,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Aktau"
-  },
-  {
    "id": "Q804210",
    "name": "Bayterek",
    "sl": 29,
@@ -417,6 +399,25 @@
    "partOf": null,
    "also": [],
    "cat": "Bayterek Tower"
+  },
+  {
+   "id": "Q17277933",
+   "name": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
+   "sl": 29,
+   "file": "Yumenguan.jpg",
+   "lat": 34.3044,
+   "lon": 108.8572,
+   "kind": "natural",
+   "types": [
+    "transboundary site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [
+    "CN",
+    "KG"
+   ],
+   "cat": "Silk Roads (World Heritage)"
   },
   {
    "id": "Q2216473",
@@ -470,41 +471,6 @@
    "cat": "Kaindy Lake"
   },
   {
-   "id": "Q17277933",
-   "name": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
-   "sl": 28,
-   "file": "Yumenguan.jpg",
-   "lat": 34.3044,
-   "lon": 108.8572,
-   "kind": "natural",
-   "types": [
-    "transboundary site"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [
-    "CN",
-    "KG"
-   ],
-   "cat": "Silk Roads (World Heritage)"
-  },
-  {
-   "id": "Q2231598",
-   "name": "Charyn Canyon",
-   "sl": 27,
-   "file": "Charyn Canyon, Kazakhstan 03.jpg",
-   "lat": 43.3619,
-   "lon": 79.0906,
-   "kind": "natural",
-   "types": [
-    "canyon"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sharyn canyon"
-  },
-  {
    "id": "Q2039551",
    "name": "Lake Sasykkol",
    "sl": 27,
@@ -538,6 +504,23 @@
    "cat": "Almaty Central Stadium"
   },
   {
+   "id": "Q447047",
+   "name": "Altyn-Emel National Park",
+   "sl": 26,
+   "file": "Кербулакский район, дождь в степи.jpg",
+   "lat": 44,
+   "lon": 78.8,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "protected area of Kazakhstan of republican significance"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Altyn-Emel"
+  },
+  {
    "id": "Q286640",
    "name": "Chuy Valley",
    "sl": 26,
@@ -551,7 +534,8 @@
    "whs": false,
    "partOf": null,
    "also": [
-    "KG"
+    "KG",
+    "SU"
    ],
    "cat": ""
   },
@@ -608,23 +592,6 @@
    "cat": "Aral Sea"
   },
   {
-   "id": "Q447047",
-   "name": "Altyn-Emel National Park",
-   "sl": 25,
-   "file": "Кербулакский район, дождь в степи.jpg",
-   "lat": 44,
-   "lon": 78.8,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "protected area of Kazakhstan of republican significance"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Altyn-Emel"
-  },
-  {
    "id": "Q21371563",
    "name": "Astana Opera",
    "sl": 25,
@@ -639,6 +606,39 @@
    "partOf": null,
    "also": [],
    "cat": "Astana Opera"
+  },
+  {
+   "id": "Q1430894",
+   "name": "Atyrau Airport",
+   "sl": 25,
+   "file": "GUWterminal.jpg",
+   "lat": 47.1222,
+   "lon": 51.8294,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Atyrau Airport"
+  },
+  {
+   "id": "Q2231598",
+   "name": "Charyn Canyon",
+   "sl": 25,
+   "file": "Charyn Canyon, Kazakhstan 03.jpg",
+   "lat": 43.3619,
+   "lon": 79.0906,
+   "kind": "natural",
+   "types": [
+    "canyon"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sharyn canyon"
   },
   {
    "id": "Q4494668",
@@ -690,21 +690,22 @@
    "cat": "Shymkent International Airport"
   },
   {
-   "id": "Q1430894",
-   "name": "Atyrau Airport",
+   "id": "Q4507523",
+   "name": "Charyn National Park",
    "sl": 24,
-   "file": "GUWterminal.jpg",
-   "lat": 47.1222,
-   "lon": 51.8294,
-   "kind": "built",
+   "file": "Весенний Чарынский каньон.jpg",
+   "lat": 43.3502,
+   "lon": 79.0696,
+   "kind": "natural",
    "types": [
-    "airport",
-    "commercial traffic aerodrome"
+    "national park",
+    "protected area",
+    "protected area of Kazakhstan of republican significance"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Atyrau Airport"
+   "cat": "Charyn national park"
   },
   {
    "id": "Q1166032",
@@ -772,6 +773,23 @@
    "cat": ""
   },
   {
+   "id": "Q2619449",
+   "name": "Turgay Plateau",
+   "sl": 23,
+   "file": "Ishim.jpg",
+   "lat": 51,
+   "lon": 63,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "plateau"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q1078589",
    "name": "Ascension Cathedral",
    "sl": 22,
@@ -785,7 +803,9 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
+   "also": [
+    "SU"
+   ],
    "cat": "Ascension Cathedral, Almaty"
   },
   {
@@ -826,21 +846,39 @@
    "cat": ""
   },
   {
-   "id": "Q2619449",
-   "name": "Turgay Plateau",
-   "sl": 22,
-   "file": "Ishim.jpg",
-   "lat": 51,
-   "lon": 63,
+   "id": "Q960515",
+   "name": "Almaty Tower",
+   "sl": 21,
+   "file": "TV-Turm Almaty - 3.jpg",
+   "lat": 43.2289,
+   "lon": 76.9761,
+   "kind": "built",
+   "types": [
+    "television tower"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "SU"
+   ],
+   "cat": "Almaty Tower"
+  },
+  {
+   "id": "Q4228940",
+   "name": "Kölsay Lakes National Park",
+   "sl": 21,
+   "file": "Kolsay Lake.jpeg",
+   "lat": 42.9645,
+   "lon": 77.5823,
    "kind": "natural",
    "types": [
-    "mountain",
-    "plateau"
+    "national park",
+    "protected area of Kazakhstan of republican significance"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": ""
+   "cat": "Kolsay Lakes national park"
   },
   {
    "id": "Q1430836",
@@ -860,28 +898,12 @@
    "cat": "Aktobe Airport"
   },
   {
-   "id": "Q960515",
-   "name": "Almaty Tower",
+   "id": "Q4099294",
+   "name": "Burabay National Park",
    "sl": 20,
-   "file": "TV-Turm Almaty - 3.jpg",
-   "lat": 43.2289,
-   "lon": 76.9761,
-   "kind": "built",
-   "types": [
-    "television tower"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Almaty Tower"
-  },
-  {
-   "id": "Q4507523",
-   "name": "Charyn National Park",
-   "sl": 20,
-   "file": "Весенний Чарынский каньон.jpg",
-   "lat": 43.3502,
-   "lon": 79.0696,
+   "file": "Окжетпес Боровое.jpg",
+   "lat": 53.0833,
+   "lon": 70.3,
    "kind": "natural",
    "types": [
     "national park",
@@ -891,7 +913,24 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Charyn national park"
+   "cat": "Burabay National Park"
+  },
+  {
+   "id": "Q4199195",
+   "name": "Ile-Alatau National Park",
+   "sl": 20,
+   "file": "Ущелье Туристов.jpg",
+   "lat": 43.0667,
+   "lon": 77.1667,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "protected area of Kazakhstan of republican significance"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ile-Alatau national park"
   },
   {
    "id": "Q1112158",
@@ -910,29 +949,12 @@
    "cat": "Kapchagay Reservoir"
   },
   {
-   "id": "Q4228940",
-   "name": "Kölsay Lakes National Park",
-   "sl": 20,
-   "file": "Kolsay Lake.jpeg",
-   "lat": 42.9645,
-   "lon": 77.5823,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "protected area of Kazakhstan of republican significance"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kolsay Lakes national park"
-  },
-  {
    "id": "Q608494",
    "name": "Talgar peak",
    "sl": 20,
    "file": "Piktalgar.jpg",
-   "lat": 43.1178,
-   "lon": 77.3413,
+   "lat": 43.1183,
+   "lon": 77.3408,
    "kind": "natural",
    "types": [
     "mountain"
@@ -958,7 +980,9 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
+   "also": [
+    "SU"
+   ],
    "cat": "Aksu-Zhabagly Nature Reserve"
   },
   {
@@ -976,24 +1000,6 @@
    "partOf": null,
    "also": [],
    "cat": "Bukhtarminskoe Reservoir"
-  },
-  {
-   "id": "Q4099294",
-   "name": "Burabay National Park",
-   "sl": 19,
-   "file": "Окжетпес Боровое.jpg",
-   "lat": 53.0833,
-   "lon": 70.3,
-   "kind": "natural",
-   "types": [
-    "national park",
-    "protected area",
-    "protected area of Kazakhstan of republican significance"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Burabay National Park"
   },
   {
    "id": "Q190682",
@@ -1028,21 +1034,20 @@
    "cat": "Central State Museum of the Republic of Kazakhstan"
   },
   {
-   "id": "Q4199195",
-   "name": "Ile-Alatau National Park",
+   "id": "Q588769",
+   "name": "Irtysh–Karaganda Canal",
    "sl": 19,
-   "file": "Ущелье Туристов.jpg",
-   "lat": 43.0667,
-   "lon": 77.1667,
-   "kind": "natural",
+   "file": "Канал Иртыш-Караганда - panoramio (1).jpg",
+   "lat": 49.9268,
+   "lon": 73.2337,
+   "kind": "built",
    "types": [
-    "national park",
-    "protected area of Kazakhstan of republican significance"
+    "canal"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Ile-Alatau national park"
+   "cat": "Irtysh–Karaganda Canal"
   },
   {
    "id": "Q864796",
@@ -1057,7 +1062,9 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
+   "also": [
+    "SU"
+   ],
    "cat": "Medeu"
   },
   {
@@ -1141,7 +1148,9 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
+   "also": [
+    "SU"
+   ],
    "cat": "Aisha Bibi"
   },
   {
@@ -1160,22 +1169,6 @@
    "partOf": null,
    "also": [],
    "cat": "Cold Winter Deserts of Turan"
-  },
-  {
-   "id": "Q588769",
-   "name": "Irtysh–Karaganda Canal",
-   "sl": 18,
-   "file": "Канал Иртыш-Караганда - panoramio (1).jpg",
-   "lat": 49.9268,
-   "lon": 73.2337,
-   "kind": "built",
-   "types": [
-    "canal"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Irtysh–Karaganda Canal"
   },
   {
    "id": "Q1432328",
@@ -1225,6 +1218,24 @@
    "partOf": null,
    "also": [],
    "cat": "Siletiteniz"
+  },
+  {
+   "id": "Q4217451",
+   "name": "Katon-Karagay National Park",
+   "sl": 17,
+   "file": "Kazakhstan Altay.jpg",
+   "lat": 49.3,
+   "lon": 86.6,
+   "kind": "natural",
+   "types": [
+    "national park",
+    "protected area",
+    "protected area of Kazakhstan of republican significance"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Katon-Karagay national park"
   },
   {
    "id": "Q2454806",
@@ -1309,7 +1320,9 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
+   "also": [
+    "SU"
+   ],
    "cat": "Almaty Opera & Ballet Theatre"
   },
   {
@@ -1360,7 +1373,9 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
+   "also": [
+    "SU"
+   ],
    "cat": "Bayanaul National Park"
   }
  ]

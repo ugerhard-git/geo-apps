@@ -4,7 +4,7 @@
   {
    "id": "Q277441",
    "name": "Mount Wilhelm",
-   "sl": 41,
+   "sl": 42,
    "file": "Mount Wilhelm.jpg",
    "lat": -5.78,
    "lon": 145.0296,
@@ -70,7 +70,7 @@
   {
    "id": "Q74158",
    "name": "Ulawun",
-   "sl": 25,
+   "sl": 26,
    "file": "Ulawun.jpg",
    "lat": -5.05,
    "lon": 151.3333,
@@ -205,8 +205,8 @@
    "name": "Ambitle",
    "sl": 16,
    "file": "Feni Islands NASA.jpg",
-   "lat": -4.0833,
-   "lon": 153.95,
+   "lat": -4.0808,
+   "lon": 153.6214,
    "kind": "natural",
    "types": [
     "island",
@@ -305,8 +305,8 @@
    "name": "Sakar Island",
    "sl": 13,
    "file": "Dampier Strait NASA.jpg",
-   "lat": -5.4167,
-   "lon": 148.1,
+   "lat": -5.409,
+   "lon": 148.0814,
    "kind": "natural",
    "types": [
     "island",
@@ -437,6 +437,22 @@
    "cat": "Mount Hagen Airport"
   },
   {
+   "id": "Q1633327",
+   "name": "Sir Hubert Murray Stadium",
+   "sl": 10,
+   "file": "Sir Hubert Murray Stadium (1993, cropped).jpg",
+   "lat": -9.4669,
+   "lon": 147.1567,
+   "kind": "built",
+   "types": [
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q806022",
    "name": "Bamus",
    "sl": 9,
@@ -552,12 +568,12 @@
    "cat": ""
   },
   {
-   "id": "Q1633327",
-   "name": "Sir Hubert Murray Stadium",
+   "id": "Q2289928",
+   "name": "Sir John Guise Stadium",
    "sl": 9,
-   "file": "Sir Hubert Murray Stadium (1993, cropped).jpg",
-   "lat": -9.4669,
-   "lon": 147.1567,
+   "file": "Sir. John Guise Stadium.jpg",
+   "lat": -9.44,
+   "lon": 147.1836,
    "kind": "built",
    "types": [
     "stadium"
@@ -631,22 +647,6 @@
    "partOf": null,
    "also": [],
    "cat": "Seeadler Harbor"
-  },
-  {
-   "id": "Q2289928",
-   "name": "Sir John Guise Stadium",
-   "sl": 8,
-   "file": "Sir. John Guise Stadium.jpg",
-   "lat": -9.44,
-   "lon": 147.1836,
-   "kind": "built",
-   "types": [
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q7673600",

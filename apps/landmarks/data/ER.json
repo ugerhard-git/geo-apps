@@ -21,6 +21,24 @@
    "cat": "Danakil Desert"
   },
   {
+   "id": "Q522898",
+   "name": "Asmara International Airport",
+   "sl": 30,
+   "file": "Eritrean Airlines Boeing 767-200ER UR-SDV-1.jpg",
+   "lat": 15.285,
+   "lon": 38.9017,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Asmara International Airport"
+  },
+  {
    "id": "Q1951029",
    "name": "Mousa Ali",
    "sl": 29,
@@ -38,24 +56,6 @@
     "ET"
    ],
    "cat": "Mousa Ali"
-  },
-  {
-   "id": "Q522898",
-   "name": "Asmara International Airport",
-   "sl": 28,
-   "file": "Eritrean Airlines Boeing 767-200ER UR-SDV-1.jpg",
-   "lat": 15.285,
-   "lon": 38.9017,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Asmara International Airport"
   },
   {
    "id": "Q596806",

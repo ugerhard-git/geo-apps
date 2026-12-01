@@ -21,6 +21,23 @@
    "cat": "Drakensberg"
   },
   {
+   "id": "Q645462",
+   "name": "Moshoeshoe I International Airport",
+   "sl": 30,
+   "file": "Maseru airport (4019614223).jpg",
+   "lat": -29.4622,
+   "lon": 27.5525,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Moshoeshoe I International Airport"
+  },
+  {
    "id": "Q733132",
    "name": "Thabana Ntlenyana",
    "sl": 30,
@@ -39,7 +56,7 @@
   {
    "id": "Q37683",
    "name": "Maletsunyane Falls",
-   "sl": 27,
+   "sl": 28,
    "file": "Maletsunyanefalls.JPG",
    "lat": -29.8686,
    "lon": 28.0517,
@@ -51,23 +68,6 @@
    "partOf": null,
    "also": [],
    "cat": "Maletsunyane Falls"
-  },
-  {
-   "id": "Q645462",
-   "name": "Moshoeshoe I International Airport",
-   "sl": 27,
-   "file": "Maseru airport (4019614223).jpg",
-   "lat": -29.4622,
-   "lon": 27.5525,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Moshoeshoe I International Airport"
   },
   {
    "id": "Q6744547",
@@ -204,6 +204,24 @@
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q127968",
+   "name": "Sani Pass",
+   "sl": 13,
+   "file": "Sani Pass heading into Lesotho.jpg",
+   "lat": -29.5881,
+   "lon": 29.2927,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "ZA"
+   ],
+   "cat": "Sani Pass"
   },
   {
    "id": "Q4118189",

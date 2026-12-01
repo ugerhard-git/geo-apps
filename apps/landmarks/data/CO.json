@@ -4,7 +4,7 @@
   {
    "id": "Q233351",
    "name": "Nevado del Ruiz",
-   "sl": 53,
+   "sl": 54,
    "file": "Nevado del Ruiz 1985.jpg",
    "lat": 4.8953,
    "lon": -75.3225,
@@ -21,7 +21,7 @@
   {
    "id": "Q235062",
    "name": "Galeras",
-   "sl": 45,
+   "sl": 46,
    "file": "Volcán Galeras (cropped).jpg",
    "lat": 1.2167,
    "lon": -77.3667,
@@ -34,6 +34,25 @@
    "partOf": null,
    "also": [],
    "cat": "Galeras"
+  },
+  {
+   "id": "Q201785",
+   "name": "El Dorado International Airport",
+   "sl": 41,
+   "file": "Vista aérea Aeropuerto Internacional Eldorado Bogotá (SKBO-BOG) (8204598528).jpg",
+   "lat": 4.7014,
+   "lon": -74.1469,
+   "kind": "built",
+   "types": [
+    "aerodrome",
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "El Dorado International Airport"
   },
   {
    "id": "Q578862",
@@ -52,28 +71,9 @@
    "cat": "Pico Cristóbal Colón"
   },
   {
-   "id": "Q201785",
-   "name": "El Dorado International Airport",
-   "sl": 40,
-   "file": "Vista aérea Aeropuerto Internacional Eldorado Bogotá (SKBO-BOG) (8204598528).jpg",
-   "lat": 4.7014,
-   "lon": -74.1469,
-   "kind": "built",
-   "types": [
-    "aerodrome",
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "El Dorado International Airport"
-  },
-  {
    "id": "Q648551",
    "name": "Nevado del Huila",
-   "sl": 39,
+   "sl": 40,
    "file": "Nevado del Huila (5321495400).jpg",
    "lat": 2.9333,
    "lon": -76.0333,
@@ -153,6 +153,23 @@
    "cat": "Mosques in Colombia"
   },
   {
+   "id": "Q144327",
+   "name": "Nevado del Tolima",
+   "sl": 31,
+   "file": "Nevado del tolima.jpg",
+   "lat": 4.6667,
+   "lon": -75.3333,
+   "kind": "natural",
+   "types": [
+    "glacier",
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nevado del Tolima"
+  },
+  {
    "id": "Q179506",
    "name": "Tierradentro",
    "sl": 31,
@@ -167,23 +184,6 @@
    "partOf": null,
    "also": [],
    "cat": "Tierradentro"
-  },
-  {
-   "id": "Q144327",
-   "name": "Nevado del Tolima",
-   "sl": 30,
-   "file": "Nevado del tolima.jpg",
-   "lat": 4.6667,
-   "lon": -75.3333,
-   "kind": "natural",
-   "types": [
-    "glacier",
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Nevado del Tolima"
   },
   {
    "id": "Q2887224",
@@ -220,25 +220,9 @@
    "cat": "Museo del Oro, Bogotá"
   },
   {
-   "id": "Q1094367",
-   "name": "Ciudad Perdida",
-   "sl": 27,
-   "file": "Lost City Ruins.jpg",
-   "lat": 11.038,
-   "lon": -73.9252,
-   "kind": "built",
-   "types": [
-    "archaeological site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ciudad Perdida"
-  },
-  {
    "id": "Q535161",
    "name": "José María Córdova International Airport",
-   "sl": 27,
+   "sl": 28,
    "file": "Aeropuerto JMC-Vista aerea.JPG",
    "lat": 6.1672,
    "lon": -75.4267,
@@ -253,6 +237,23 @@
    "partOf": null,
    "also": [],
    "cat": "José María Córdova International Airport"
+  },
+  {
+   "id": "Q1094367",
+   "name": "Ciudad Perdida",
+   "sl": 27,
+   "file": "Lost City Ruins.jpg",
+   "lat": 11.038,
+   "lon": -73.9252,
+   "kind": "built",
+   "types": [
+    "ancient city",
+    "archaeological site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ciudad Perdida"
   },
   {
    "id": "Q179027",
@@ -274,7 +275,7 @@
    "id": "Q1369387",
    "name": "Estadio Metropolitano Roberto Meléndez",
    "sl": 26,
-   "file": "Estadio Metropolitano de Baranquilla 2011.jpg",
+   "file": "HXhYbdSWwAAk5iV.jpg",
    "lat": 10.9269,
    "lon": -74.8007,
    "kind": "built",
@@ -304,8 +305,25 @@
    "cat": ""
   },
   {
+   "id": "Q794264",
+   "name": "Volcán Azufral",
+   "sl": 26,
+   "file": "Azufral.jpg",
+   "lat": 1.0853,
+   "lon": -77.7188,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Azufral"
+  },
+  {
    "id": "Q338790",
-   "name": "Pico Cristóbal Colón",
+   "name": "Pico Simón Bolívar",
    "sl": 25,
    "file": "Pico Simon Bolivar.webp",
    "lat": 10.8344,
@@ -320,12 +338,12 @@
    "cat": "Pico Simón Bolívar"
   },
   {
-   "id": "Q794264",
-   "name": "Volcán Azufral",
+   "id": "Q1330927",
+   "name": "Puracé",
    "sl": 25,
-   "file": "Azufral.jpg",
-   "lat": 1.0853,
-   "lon": -77.7188,
+   "file": "Volcán Puracé from Popayán - 2006.jpg",
+   "lat": 2.3142,
+   "lon": -76.3942,
    "kind": "natural",
    "types": [
     "mountain",
@@ -334,7 +352,24 @@
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Azufral"
+   "cat": "Puracé volcano"
+  },
+  {
+   "id": "Q2019666",
+   "name": "Cumbal",
+   "sl": 24,
+   "file": "Cumbal 20071102 001.jpg",
+   "lat": 0.9558,
+   "lon": -77.8833,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cumbal Volcano"
   },
   {
    "id": "Q637508",
@@ -355,23 +390,6 @@
    "cat": "La Guajira desert"
   },
   {
-   "id": "Q1330927",
-   "name": "Puracé",
-   "sl": 24,
-   "file": "Volcán Puracé from Popayán - 2006.jpg",
-   "lat": 2.3142,
-   "lon": -76.3942,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Puracé volcano"
-  },
-  {
    "id": "Q1225209",
    "name": "Tayrona National Natural Park",
    "sl": 24,
@@ -388,21 +406,23 @@
    "cat": "Parque Nacional Natural Tayrona"
   },
   {
-   "id": "Q2019666",
-   "name": "Cumbal",
+   "id": "Q645151",
+   "name": "Ernesto Cortissoz International Airport",
    "sl": 23,
-   "file": "Cumbal 20071102 001.jpg",
-   "lat": 0.9558,
-   "lon": -77.8833,
-   "kind": "natural",
+   "file": "Pista del Aeropuerto Internacional Ernesto Cortissoz - panoramio.jpg",
+   "lat": 10.8886,
+   "lon": -74.7818,
+   "kind": "built",
    "types": [
-    "mountain",
-    "volcano"
+    "aerodrome",
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Cumbal Volcano"
+   "cat": "Ernesto Cortissoz International Airport"
   },
   {
    "id": "Q1552915",
@@ -437,28 +457,9 @@
    "cat": "Lake Tota"
   },
   {
-   "id": "Q645151",
-   "name": "Ernesto Cortissoz International Airport",
-   "sl": 22,
-   "file": "Pista del Aeropuerto Internacional Ernesto Cortissoz - panoramio.jpg",
-   "lat": 10.8886,
-   "lon": -74.7818,
-   "kind": "built",
-   "types": [
-    "aerodrome",
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ernesto Cortissoz International Airport"
-  },
-  {
    "id": "Q2670003",
    "name": "Rafael Núñez International Airport",
-   "sl": 22,
+   "sl": 23,
    "file": "77 - Carthagène - Décembre 2008.JPG",
    "lat": 10.442,
    "lon": -75.5128,
@@ -473,25 +474,28 @@
    "cat": "Rafael Núñez International Airport"
   },
   {
-   "id": "Q1369545",
-   "name": "Estadio Olímpico Pascual Guerrero",
-   "sl": 21,
-   "file": "Pascual Guerrero Stadium.jpg",
-   "lat": 3.4299,
-   "lon": -76.5411,
+   "id": "Q2308547",
+   "name": "Alfonso Bonilla Aragón International Airport",
+   "sl": 22,
+   "file": "Terminal de pasajeros del aeropuerto Alfonso Bonilla Aragon.JPG",
+   "lat": 3.5431,
+   "lon": -76.3814,
    "kind": "built",
    "types": [
-    "association football venue"
+    "aerodrome",
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Estadio Olímpico Pascual Guerrero"
+   "cat": "Alfonso Bonilla Aragón International Airport"
   },
   {
    "id": "Q2732053",
    "name": "Gustavo Rojas Pinilla International Airport",
-   "sl": 21,
+   "sl": 22,
    "file": "El Aeropuerto Internacional Gustavo Rojas Pinilla.JPG",
    "lat": 12.5836,
    "lon": -81.7111,
@@ -510,7 +514,7 @@
   {
    "id": "Q2648857",
    "name": "Ritacuba Blanco",
-   "sl": 21,
+   "sl": 22,
    "file": "Sierra Nevada del Cocuy Ritacuba Blanco 23.01.2009.jpg",
    "lat": 6.4942,
    "lon": -72.2975,
@@ -524,23 +528,36 @@
    "cat": "Ritacuba Blanco"
   },
   {
-   "id": "Q2308547",
-   "name": "Alfonso Bonilla Aragón International Airport",
-   "sl": 20,
-   "file": "Terminal de pasajeros del aeropuerto Alfonso Bonilla Aragon.JPG",
-   "lat": 3.5431,
-   "lon": -76.3814,
+   "id": "Q1369545",
+   "name": "Estadio Olímpico Pascual Guerrero",
+   "sl": 21,
+   "file": "Pascual Guerrero Stadium.jpg",
+   "lat": 3.4299,
+   "lon": -76.5411,
    "kind": "built",
    "types": [
-    "aerodrome",
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
+    "association football venue"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Alfonso Bonilla Aragón International Airport"
+   "cat": "Estadio Olímpico Pascual Guerrero"
+  },
+  {
+   "id": "Q152073",
+   "name": "Monserrate",
+   "sl": 21,
+   "file": "2017 Bogotá Basílica del Señor Caído de Monserrate.jpg",
+   "lat": 4.6058,
+   "lon": -74.0564,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Monserrate"
   },
   {
    "id": "Q1094889",
@@ -578,22 +595,6 @@
    "cat": "Matecaña International Airport"
   },
   {
-   "id": "Q152073",
-   "name": "Monserrate",
-   "sl": 20,
-   "file": "2017 Bogotá Basílica del Señor Caído de Monserrate.jpg",
-   "lat": 4.6058,
-   "lon": -74.0564,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Monserrate"
-  },
-  {
    "id": "Q2942872",
    "name": "Primary Cathedral of Bogotá",
    "sl": 20,
@@ -602,7 +603,7 @@
    "lon": -74.0752,
    "kind": "built",
    "types": [
-    "cathedral",
+    "Catholic cathedral",
     "church building"
    ],
    "whs": false,
@@ -678,6 +679,24 @@
    "cat": "Estadio Deportivo Cali"
   },
   {
+   "id": "Q2956713",
+   "name": "Santa Isabel",
+   "sl": 19,
+   "file": "Vista Panorámica del Nevado Santa Isabel.JPG",
+   "lat": 4.8167,
+   "lon": -75.3667,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "shield volcano",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nevado de Santa Isabel"
+  },
+  {
    "id": "Q490295",
    "name": "Tequendama Falls",
    "sl": 19,
@@ -692,6 +711,25 @@
    "partOf": null,
    "also": [],
    "cat": "Salto del Tequendama"
+  },
+  {
+   "id": "Q2648864",
+   "name": "Chiles volcano",
+   "sl": 18,
+   "file": "Nevado Chiles 465.JPG",
+   "lat": 0.8211,
+   "lon": -77.935,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "stratovolcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "EC"
+   ],
+   "cat": "Chiles volcano"
   },
   {
    "id": "Q2670008",
@@ -747,24 +785,6 @@
    "cat": "Catedral de Sal"
   },
   {
-   "id": "Q2956713",
-   "name": "Santa Isabel",
-   "sl": 18,
-   "file": "Vista Panorámica del Nevado Santa Isabel.JPG",
-   "lat": 4.8167,
-   "lon": -75.3667,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "shield volcano",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Nevado de Santa Isabel"
-  },
-  {
    "id": "Q3120855",
    "name": "Torre Colpatria",
    "sl": 18,
@@ -817,23 +837,38 @@
    "cat": "Cabo de la Vela"
   },
   {
-   "id": "Q2648864",
-   "name": "Chiles volcano",
+   "id": "Q671264",
+   "name": "Colombian National Museum",
    "sl": 17,
-   "file": "Nevado Chiles 465.JPG",
-   "lat": 0.8211,
-   "lon": -77.935,
-   "kind": "natural",
+   "file": "Entrada Principal del Museo Nacional de Colombia.jpg",
+   "lat": 4.6155,
+   "lon": -74.0683,
+   "kind": "built",
    "types": [
-    "mountain",
-    "stratovolcano"
+    "museum",
+    "national museum"
    ],
    "whs": false,
    "partOf": null,
-   "also": [
-    "EC"
+   "also": [],
+   "cat": "Museo Nacional de Colombia"
+  },
+  {
+   "id": "Q26546",
+   "name": "Doña Juana",
+   "sl": 17,
+   "file": "CV Dona Juana.jpg",
+   "lat": 1.4708,
+   "lon": -76.9249,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "volcano"
    ],
-   "cat": "Chiles volcano"
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Doña Juana (volcano)"
   },
   {
    "id": "Q1068068",
@@ -855,6 +890,23 @@
    "cat": "Sierra Nevada El Cocuy ó Güicán"
   },
   {
+   "id": "Q2648183",
+   "name": "Nevado del Quindío",
+   "sl": 17,
+   "file": "Nevado del Quindío, Colombia.jpg",
+   "lat": 4.7156,
+   "lon": -75.3883,
+   "kind": "natural",
+   "types": [
+    "glacier",
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q2876055",
    "name": "Simón Bolívar International Airport",
    "sl": 17,
@@ -872,6 +924,23 @@
    "partOf": null,
    "also": [],
    "cat": "Simón Bolívar International Airport, Santa Marta"
+  },
+  {
+   "id": "Q2108921",
+   "name": "Sotará",
+   "sl": 17,
+   "file": "Vocan sotara.jpg",
+   "lat": 2.1081,
+   "lon": -76.5919,
+   "kind": "natural",
+   "types": [
+    "mountain",
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sotará (volcano)"
   },
   {
    "id": "Q1817955",
@@ -928,8 +997,8 @@
    "name": "Cocora Valley",
    "sl": 16,
    "file": "Valle del cocora - general view.jpg",
-   "lat": 4.6369,
-   "lon": -75.4865,
+   "lat": 4.6411,
+   "lon": -75.5414,
    "kind": "natural",
    "types": [
     "valley"
@@ -938,40 +1007,6 @@
    "partOf": null,
    "also": [],
    "cat": "Valle de Cocora"
-  },
-  {
-   "id": "Q671264",
-   "name": "Colombian National Museum",
-   "sl": 16,
-   "file": "Entrada Principal del Museo Nacional de Colombia.jpg",
-   "lat": 4.6155,
-   "lon": -74.0683,
-   "kind": "built",
-   "types": [
-    "museum",
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Museo Nacional de Colombia"
-  },
-  {
-   "id": "Q26546",
-   "name": "Doña Juana",
-   "sl": 16,
-   "file": "CV Dona Juana.jpg",
-   "lat": 1.4708,
-   "lon": -76.9249,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Doña Juana (volcano)"
   },
   {
    "id": "Q1619360",
@@ -990,23 +1025,6 @@
    "cat": "La Catedral"
   },
   {
-   "id": "Q2648183",
-   "name": "Nevado del Quindío",
-   "sl": 16,
-   "file": "Nevado del Quindío, Colombia.jpg",
-   "lat": 4.7156,
-   "lon": -75.3883,
-   "kind": "natural",
-   "types": [
-    "glacier",
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q3090480",
    "name": "Plaza de Bolívar",
    "sl": 16,
@@ -1021,23 +1039,6 @@
    "partOf": null,
    "also": [],
    "cat": "Plaza de Bolívar"
-  },
-  {
-   "id": "Q2108921",
-   "name": "Sotará",
-   "sl": 16,
-   "file": "Vocan sotara.jpg",
-   "lat": 2.1081,
-   "lon": -76.5919,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sotará (volcano)"
   },
   {
    "id": "Q2940775",
@@ -1073,6 +1074,22 @@
    },
    "also": [],
    "cat": "Castillo de San Felipe de Barajas"
+  },
+  {
+   "id": "Q590920",
+   "name": "Cerro Bravo",
+   "sl": 15,
+   "file": "Cerro Bravo.jpg",
+   "lat": 5.0892,
+   "lon": -75.2922,
+   "kind": "natural",
+   "types": [
+    "volcano"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cerro Bravo"
   },
   {
    "id": "Q1369239",
@@ -1162,6 +1179,22 @@
    "cat": "Puracé National Natural Park"
   },
   {
+   "id": "Q2491597",
+   "name": "Romeral",
+   "sl": 15,
+   "file": "Volcán Romeral.jpg",
+   "lat": 5.206,
+   "lon": -75.364,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q3498820",
    "name": "Antonio Roldán Betancourt Airport",
    "sl": 14,
@@ -1196,22 +1229,6 @@
    "partOf": null,
    "also": [],
    "cat": "Museo Botero"
-  },
-  {
-   "id": "Q590920",
-   "name": "Cerro Bravo",
-   "sl": 14,
-   "file": "Cerro Bravo.jpg",
-   "lat": 5.0892,
-   "lon": -75.2922,
-   "kind": "natural",
-   "types": [
-    "volcano"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cerro Bravo"
   },
   {
    "id": "Q3051411",
@@ -1294,22 +1311,6 @@
    "partOf": null,
    "also": [],
    "cat": "Catedral Metropolitana de Medellín"
-  },
-  {
-   "id": "Q2491597",
-   "name": "Romeral",
-   "sl": 14,
-   "file": "Volcán Romeral.jpg",
-   "lat": 5.206,
-   "lon": -75.364,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q1936968",

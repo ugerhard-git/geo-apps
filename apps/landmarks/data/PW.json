@@ -22,13 +22,14 @@
    "id": "Q263422",
    "name": "Jellyfish Lake",
    "sl": 22,
-   "file": "Jellyfish Lake aerial (March 2008).jpg",
+   "file": "Jellyfish Lake Palau.jpg",
    "lat": 7.1611,
    "lon": 134.3761,
-   "kind": "natural",
+   "kind": "both",
    "types": [
     "meromictic lake",
-    "salt lake"
+    "salt lake",
+    "tourist attraction"
    ],
    "whs": false,
    "partOf": null,

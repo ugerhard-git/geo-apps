@@ -21,7 +21,7 @@
   {
    "id": "Q1945432",
    "name": "Mont Panié",
-   "sl": 22,
+   "sl": 23,
    "file": "Montpanie.jpg",
    "lat": -20.5883,
    "lon": 164.7706,
@@ -33,6 +33,23 @@
    "partOf": null,
    "also": [],
    "cat": "Mont Panié"
+  },
+  {
+   "id": "Q656777",
+   "name": "Nouméa Magenta Airport",
+   "sl": 17,
+   "file": "Aerial view of Nouméa Magenta Airport.jpg",
+   "lat": -22.2583,
+   "lon": 166.4728,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nouméa Magenta Airport"
   },
   {
    "id": "Q1909475",
@@ -54,23 +71,6 @@
    "cat": "Matthew and Hunter Islands"
   },
   {
-   "id": "Q656777",
-   "name": "Nouméa Magenta Airport",
-   "sl": 16,
-   "file": "Aerial view of Nouméa Magenta Airport.jpg",
-   "lat": -22.2583,
-   "lon": 166.4728,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Nouméa Magenta Airport"
-  },
-  {
    "id": "Q2039568",
    "name": "Amédée lighthouse",
    "sl": 11,
@@ -85,6 +85,24 @@
    "partOf": null,
    "also": [],
    "cat": "Le Phare Amédée"
+  },
+  {
+   "id": "Q144278",
+   "name": "Lifou Airport",
+   "sl": 10,
+   "file": "Landing Wanaham Lifou New Caledonia Air Caledonie.jpg",
+   "lat": -20.7748,
+   "lon": 167.2399,
+   "kind": "built",
+   "types": [
+    "aerodrome",
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q2942368",
@@ -113,24 +131,6 @@
    "types": [
     "sports venue",
     "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
-   "id": "Q144278",
-   "name": "Lifou Airport",
-   "sl": 9,
-   "file": "Landing Wanaham Lifou New Caledonia Air Caledonie.jpg",
-   "lat": -20.7748,
-   "lon": 167.2399,
-   "kind": "built",
-   "types": [
-    "aerodrome",
-    "airport",
-    "commercial traffic aerodrome"
    ],
    "whs": false,
    "partOf": null,

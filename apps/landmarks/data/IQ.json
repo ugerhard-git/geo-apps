@@ -4,7 +4,7 @@
   {
    "id": "Q5680",
    "name": "Nineveh",
-   "sl": 86,
+   "sl": 87,
    "file": "Nineveh mashki gate from west.JPG",
    "lat": 36.3594,
    "lon": 43.1528,
@@ -43,7 +43,7 @@
   {
    "id": "Q200200",
    "name": "Assur",
-   "sl": 79,
+   "sl": 80,
    "file": "Ashur (Qal'at Sherqat)-115188.jpg",
    "lat": 35.4567,
    "lon": 43.2625,
@@ -100,7 +100,7 @@
   {
    "id": "Q466614",
    "name": "Hatra",
-   "sl": 62,
+   "sl": 63,
    "file": "Hatra ruins.jpg",
    "lat": 35.5881,
    "lon": 42.7183,
@@ -146,9 +146,7 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [
-    "DE"
-   ],
+   "also": [],
    "cat": "Ishtar Gate"
   },
   {
@@ -240,6 +238,23 @@
    "cat": "Baghdad International Airport"
   },
   {
+   "id": "Q1136681",
+   "name": "Seleucia",
+   "sl": 44,
+   "file": "Karte Seleucia Ktesiphon-it.png",
+   "lat": 33.1,
+   "lon": 44.52,
+   "kind": "built",
+   "types": [
+    "ancient city",
+    "archaeological site"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Seleucia on the Tigris"
+  },
+  {
    "id": "Q740952",
    "name": "Umma",
    "sl": 44,
@@ -279,23 +294,6 @@
    "cat": "Great Mosque of Samarra"
   },
   {
-   "id": "Q1136681",
-   "name": "Seleucia",
-   "sl": 43,
-   "file": "Karte Seleucia Ktesiphon-it.png",
-   "lat": 33.1,
-   "lon": 44.52,
-   "kind": "built",
-   "types": [
-    "ancient city",
-    "archaeological site"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Seleucia on the Tigris"
-  },
-  {
    "id": "Q202927",
    "name": "Ziggurat of Ur",
    "sl": 43,
@@ -310,6 +308,24 @@
    "partOf": null,
    "also": [],
    "cat": "Great Ziggurat of Ur"
+  },
+  {
+   "id": "Q375685",
+   "name": "Eshnunna",
+   "sl": 42,
+   "file": "Woman head Tell Asmas Louvre AO12434.jpg",
+   "lat": 33.75,
+   "lon": 44.75,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "city-state",
+    "human settlement"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Eshnunna"
   },
   {
    "id": "Q909799",
@@ -327,24 +343,6 @@
    "partOf": null,
    "also": [],
    "cat": "Shanidar Cave"
-  },
-  {
-   "id": "Q375685",
-   "name": "Eshnunna",
-   "sl": 41,
-   "file": "Woman head Tell Asmas Louvre AO12434.jpg",
-   "lat": 33.75,
-   "lon": 44.75,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "city-state",
-    "human settlement"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Eshnunna"
   },
   {
    "id": "Q392725",
@@ -366,7 +364,7 @@
   {
    "id": "Q309484",
    "name": "Al-Askari Shrine",
-   "sl": 38,
+   "sl": 39,
    "file": "Samarra - Oct 2018 01.jpg",
    "lat": 34.1989,
    "lon": 43.8736,
@@ -397,6 +395,23 @@
    "partOf": null,
    "also": [],
    "cat": "Jarmo"
+  },
+  {
+   "id": "Q206236",
+   "name": "Citadel of Erbil",
+   "sl": 36,
+   "file": "Hawler Castle.jpg",
+   "lat": 36.191,
+   "lon": 44.009,
+   "kind": "both",
+   "types": [
+    "citadel",
+    "tell"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": ""
   },
   {
    "id": "Q773704",
@@ -484,23 +499,6 @@
    "partOf": null,
    "also": [],
    "cat": "Girsu"
-  },
-  {
-   "id": "Q206236",
-   "name": "Citadel of Erbil",
-   "sl": 34,
-   "file": "Hawler Castle.jpg",
-   "lat": 36.191,
-   "lon": 44.009,
-   "kind": "both",
-   "types": [
-    "citadel",
-    "tell"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Citadel of Erbil"
   },
   {
    "id": "Q285788",
@@ -606,6 +604,22 @@
    "cat": ""
   },
   {
+   "id": "Q1068860",
+   "name": "Cheekha Dar",
+   "sl": 28,
+   "file": "Cheekhedar.jpg",
+   "lat": 36.7753,
+   "lon": 44.9186,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Cheekha Dar"
+  },
+  {
    "id": "Q622719",
    "name": "Dur-Kurigalzu",
    "sl": 28,
@@ -672,22 +686,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q1068860",
-   "name": "Cheekha Dar",
-   "sl": 27,
-   "file": "Cheekhedar.jpg",
-   "lat": 36.7753,
-   "lon": 44.9186,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cheekha Dar"
   },
   {
    "id": "Q1640519",
@@ -1123,6 +1121,23 @@
    "cat": "Dukan Dam"
   },
   {
+   "id": "Q1567496",
+   "name": "Haditha Dam",
+   "sl": 17,
+   "file": "Haditha Dam 01.jpg",
+   "lat": 34.2069,
+   "lon": 42.355,
+   "kind": "both",
+   "types": [
+    "embankment dam",
+    "hydroelectric power station"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Haditha Dam"
+  },
+  {
    "id": "Q2062054",
    "name": "Mar Mattai monastery",
    "sl": 17,
@@ -1190,6 +1205,41 @@
    "cat": "Zabala (Sumer)"
   },
   {
+   "id": "Q22686625",
+   "name": "Abu Delf Mosque",
+   "sl": 16,
+   "file": "ملوية ابي دلف في سامرا.jpg",
+   "lat": 34.3608,
+   "lon": 43.8019,
+   "kind": "built",
+   "types": [
+    "mosque"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q170047",
+    "name": "Samarra"
+   },
+   "also": [],
+   "cat": "Abu Dulaf Mosque"
+  },
+  {
+   "id": "Q19968534",
+   "name": "Bash Tapia Castle",
+   "sl": 16,
+   "file": "Bashtabia.jpg",
+   "lat": 36.3554,
+   "lon": 43.1216,
+   "kind": "built",
+   "types": [
+    "castle"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bash Tapia Castle"
+  },
+  {
    "id": "Q28114309",
    "name": "Basrah Museum",
    "sl": 16,
@@ -1206,21 +1256,21 @@
    "cat": "Basrah Museum"
   },
   {
-   "id": "Q1567496",
-   "name": "Haditha Dam",
+   "id": "Q1144137",
+   "name": "Kirkuk Citadel",
    "sl": 16,
-   "file": "Haditha Dam 01.jpg",
-   "lat": 34.2069,
-   "lon": 42.355,
-   "kind": "both",
+   "file": "Kirkuk citadel.jpg",
+   "lat": 35.4697,
+   "lon": 44.3958,
+   "kind": "built",
    "types": [
-    "embankment dam",
-    "hydroelectric power station"
+    "fort",
+    "monument"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Haditha Dam"
+   "cat": "Citadel of Kirkuk"
   },
   {
    "id": "Q2539972",
@@ -1305,22 +1355,6 @@
    "cat": "Baghdad tower"
   },
   {
-   "id": "Q19968534",
-   "name": "Bash Tapia Castle",
-   "sl": 15,
-   "file": "Bashtabia.jpg",
-   "lat": 36.3554,
-   "lon": 43.1216,
-   "kind": "built",
-   "types": [
-    "castle"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bash Tapia Castle"
-  },
-  {
    "id": "Q2261799",
    "name": "Darbandikhan Dam",
    "sl": 15,
@@ -1336,40 +1370,6 @@
    "partOf": null,
    "also": [],
    "cat": "Darbandikhan Dam"
-  },
-  {
-   "id": "Q1305112",
-   "name": "Khafajah",
-   "sl": 15,
-   "file": "Votive wall plaque from Khafajah showing a wine drinking scene, Iraq, 2600-2370 BCE. Iraq Museum.jpg",
-   "lat": 33.75,
-   "lon": 44.75,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "tell"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Khafajah"
-  },
-  {
-   "id": "Q1144137",
-   "name": "Kirkuk Citadel",
-   "sl": 15,
-   "file": "Kirkuk citadel.jpg",
-   "lat": 35.4697,
-   "lon": 44.3958,
-   "kind": "built",
-   "types": [
-    "fort",
-    "monument"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Citadel of Kirkuk"
   }
  ]
 }

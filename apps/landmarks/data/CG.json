@@ -55,6 +55,23 @@
    "cat": "Trinational de la Sangha"
   },
   {
+   "id": "Q644963",
+   "name": "Maya-Maya Airport",
+   "sl": 30,
+   "file": "Aeroport maya-maya.jpg",
+   "lat": -4.2517,
+   "lon": 15.253,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Maya-Maya Airport"
+  },
+  {
    "id": "Q263883",
    "name": "Odzala National Park",
    "sl": 29,
@@ -69,23 +86,6 @@
    "partOf": null,
    "also": [],
    "cat": "Odzala-Kokoua National Park"
-  },
-  {
-   "id": "Q644963",
-   "name": "Maya-Maya Airport",
-   "sl": 27,
-   "file": "Aeroport maya-maya.jpg",
-   "lat": -4.2517,
-   "lon": 15.253,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Maya-Maya Airport"
   },
   {
    "id": "Q659596",

@@ -4,7 +4,7 @@
   {
    "id": "Q1150557",
    "name": "Nadi International Airport",
-   "sl": 31,
+   "sl": 32,
    "file": "Aerial view of Nadi Airport from southwest.jpg",
    "lat": -17.7553,
    "lon": 177.4433,
@@ -22,7 +22,7 @@
   {
    "id": "Q1513944",
    "name": "Mount Tomanivi",
-   "sl": 26,
+   "sl": 27,
    "file": "Vitilevu topo.jpg",
    "lat": -17.6331,
    "lon": 178.0167,
@@ -38,7 +38,7 @@
   {
    "id": "Q1188985",
    "name": "Nausori International Airport",
-   "sl": 22,
+   "sl": 23,
    "file": "Sunflower Airlines Short 330 Spijkers-1.jpg",
    "lat": -18.0433,
    "lon": 178.5592,
@@ -61,7 +61,7 @@
    "lon": 178.4491,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "stadium"
    ],
    "whs": false,
@@ -90,6 +90,23 @@
    "cat": "Minerva Reefs"
   },
   {
+   "id": "Q651562",
+   "name": "Matei Airport",
+   "sl": 14,
+   "file": "Matei Taveuni Airport in 2006.JPG",
+   "lat": -16.6906,
+   "lon": -179.8769,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Matei Airport"
+  },
+  {
    "id": "Q2652153",
    "name": "Fiji Museum",
    "sl": 13,
@@ -106,26 +123,9 @@
    "cat": "Fiji Museum"
   },
   {
-   "id": "Q651562",
-   "name": "Matei Airport",
-   "sl": 13,
-   "file": "Matei Taveuni Airport in 2006.JPG",
-   "lat": -16.6906,
-   "lon": -179.8769,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Matei Airport"
-  },
-  {
    "id": "Q6387085",
    "name": "Labasa Airport",
-   "sl": 12,
+   "sl": 13,
    "file": "Labasa airport (5744700848).jpg",
    "lat": -16.4667,
    "lon": 179.3397,
@@ -142,7 +142,7 @@
   {
    "id": "Q6331537",
    "name": "Rotuma Airport",
-   "sl": 12,
+   "sl": 13,
    "file": "RotumaMap.png",
    "lat": -12.4825,
    "lon": 177.0711,
@@ -159,7 +159,7 @@
   {
    "id": "Q1288635",
    "name": "Vunisea Airport",
-   "sl": 12,
+   "sl": 13,
    "file": "Kadavu and Great Astrolabe Reef.jpg",
    "lat": -19.0581,
    "lon": 178.1569,
@@ -190,6 +190,23 @@
    "cat": ""
   },
   {
+   "id": "Q6379205",
+   "name": "Savusavu Airport",
+   "sl": 11,
+   "file": "SavusavuArirportCrop.jpg",
+   "lat": -16.8028,
+   "lon": 179.3406,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Savusavu Airport"
+  },
+  {
    "id": "Q18416905",
    "name": "Sacred Heart Cathedral, Suva",
    "sl": 10,
@@ -204,23 +221,6 @@
    "partOf": null,
    "also": [],
    "cat": "Sacred Heart Cathedral, Suva"
-  },
-  {
-   "id": "Q6379205",
-   "name": "Savusavu Airport",
-   "sl": 10,
-   "file": "SavusavuArirportCrop.jpg",
-   "lat": -16.8028,
-   "lon": 179.3406,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Savusavu Airport"
   },
   {
    "id": "Q5144771",

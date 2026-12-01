@@ -171,6 +171,23 @@
    "cat": "Chief Roi Mata's Domain"
   },
   {
+   "id": "Q123038290",
+   "name": "Freshwater Stadium",
+   "sl": 10,
+   "file": "Freshwater Stadium.jpg",
+   "lat": -17.7218,
+   "lon": 168.3207,
+   "kind": "built",
+   "types": [
+    "sports venue",
+    "stadium"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q3274812",
    "name": "Gaua Airport",
    "sl": 10,
@@ -252,23 +269,6 @@
    "partOf": null,
    "also": [],
    "cat": "Craig Cove Airport"
-  },
-  {
-   "id": "Q123038290",
-   "name": "Freshwater Stadium",
-   "sl": 9,
-   "file": "Freshwater Stadium.jpg",
-   "lat": -17.7218,
-   "lon": 168.3207,
-   "kind": "built",
-   "types": [
-    "sports venue",
-    "stadium"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q2942912",

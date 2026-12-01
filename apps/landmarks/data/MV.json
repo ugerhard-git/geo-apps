@@ -4,7 +4,7 @@
   {
    "id": "Q29104",
    "name": "Velana International Airport",
-   "sl": 37,
+   "sl": 38,
    "file": "Hulele-airport.jpg",
    "lat": 4.1918,
    "lon": 73.5291,
@@ -42,8 +42,8 @@
    "name": "Galolhu National Stadium",
    "sl": 17,
    "file": "Galolhu Dhandu.jpg",
-   "lat": 4.1684,
-   "lon": 73.5368,
+   "lat": 4.1741,
+   "lon": 73.5131,
    "kind": "built",
    "types": [
     "sports venue",

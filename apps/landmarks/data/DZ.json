@@ -4,7 +4,7 @@
   {
    "id": "Q190048",
    "name": "Tassili n'Ajjer",
-   "sl": 69,
+   "sl": 70,
    "file": "Tassili Desert Algeria.jpg",
    "lat": 25.6667,
    "lon": 9,
@@ -21,8 +21,8 @@
   {
    "id": "Q459629",
    "name": "Timgad",
-   "sl": 59,
-   "file": "Timgad Ruins Panorama.jpg",
+   "sl": 60,
+   "file": "Timgad تيمقاد 10.jpg",
    "lat": 35.4842,
    "lon": 6.4687,
    "kind": "built",
@@ -39,7 +39,7 @@
   {
    "id": "Q457362",
    "name": "Djemila",
-   "sl": 55,
+   "sl": 56,
    "file": "Roman Ruins of Djemila in Sétif, Algeria.jpg",
    "lat": 36.3206,
    "lon": 5.7367,
@@ -93,7 +93,7 @@
   {
    "id": "Q822326",
    "name": "Mount Tahat",
-   "sl": 41,
+   "sl": 42,
    "file": "Tahat matin.jpg",
    "lat": 23.2889,
    "lon": 5.5336,
@@ -109,7 +109,7 @@
   {
    "id": "Q623452",
    "name": "Algiers Houari Boumediene Airport",
-   "sl": 36,
+   "sl": 38,
    "file": "Aeroport Houari Boumediene IMG 1362.JPG",
    "lat": 36.6944,
    "lon": 3.2169,
@@ -317,6 +317,22 @@
    "cat": ""
   },
   {
+   "id": "Q650992",
+   "name": "El Kala National Park",
+   "sl": 24,
+   "file": "GM Parc national El Kala01.jpg",
+   "lat": 36.8167,
+   "lon": 8.4167,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "El Kala National Park"
+  },
+  {
    "id": "Q979270",
    "name": "Annaba Rabah Bitat Airport",
    "sl": 23,
@@ -353,20 +369,20 @@
    "cat": "Cirta"
   },
   {
-   "id": "Q650992",
-   "name": "El Kala National Park",
-   "sl": 23,
-   "file": "GM Parc national El Kala01.jpg",
-   "lat": 36.8167,
-   "lon": 8.4167,
-   "kind": "natural",
+   "id": "Q1951782",
+   "name": "Aguenar–Hadj Bey Akhamok Airport",
+   "sl": 22,
+   "file": "AeroportTamanrasset.jpg",
+   "lat": 22.8111,
+   "lon": 5.4508,
+   "kind": "built",
    "types": [
-    "national park"
+    "airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "El Kala National Park"
+   "cat": "Tamanrasset Airport"
   },
   {
    "id": "Q3643226",
@@ -383,6 +399,22 @@
    "partOf": null,
    "also": [],
    "cat": "Chott Ech Chergui"
+  },
+  {
+   "id": "Q2580089",
+   "name": "Djurdjura National Park",
+   "sl": 22,
+   "file": "Parc national djurdjura, Bouira, Algerie.jpg",
+   "lat": 36.4667,
+   "lon": 4.1333,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Djurdjura National Park"
   },
   {
    "id": "Q1535159",
@@ -405,8 +437,8 @@
    "name": "Tipasa",
    "sl": 22,
    "file": "View of Tipasa 01.jpg",
-   "lat": 36.5942,
-   "lon": 2.4419,
+   "lat": 36.5951,
+   "lon": 2.4408,
    "kind": "built",
    "types": [
     "ancient city",
@@ -435,22 +467,6 @@
    "cat": "Abdallah Ibn Salam Mosque"
   },
   {
-   "id": "Q1951782",
-   "name": "Aguenar–Hadj Bey Akhamok Airport",
-   "sl": 21,
-   "file": "AeroportTamanrasset.jpg",
-   "lat": 22.8111,
-   "lon": 5.4508,
-   "kind": "built",
-   "types": [
-    "airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tamanrasset Airport"
-  },
-  {
    "id": "Q1309744",
    "name": "Castra Lambaesis",
    "sl": 21,
@@ -470,22 +486,6 @@
    "cat": "Lambese"
   },
   {
-   "id": "Q2580089",
-   "name": "Djurdjura National Park",
-   "sl": 21,
-   "file": "Parc national djurdjura, Bouira, Algerie.jpg",
-   "lat": 36.4667,
-   "lon": 4.1333,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Djurdjura National Park"
-  },
-  {
    "id": "Q1384782",
    "name": "Tanezrouft",
    "sl": 21,
@@ -502,6 +502,22 @@
    "cat": "Tanezrouft"
   },
   {
+   "id": "Q2664184",
+   "name": "Belezma National Park",
+   "sl": 20,
+   "file": "Pic des Cèdres – High Point of the Bélezma National Park 9.jpg",
+   "lat": 35.5833,
+   "lon": 6.0333,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Belezma National Park"
+  },
+  {
    "id": "Q745975",
    "name": "Chott el Hodna",
    "sl": 20,
@@ -516,22 +532,6 @@
    "partOf": null,
    "also": [],
    "cat": "Chott el Hodna"
-  },
-  {
-   "id": "Q2664184",
-   "name": "Belezma National Park",
-   "sl": 19,
-   "file": "Pic des Cèdres – High Point of the Bélezma National Park 9.jpg",
-   "lat": 35.5833,
-   "lon": 6.0333,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Belezma National Park"
   },
   {
    "id": "Q598215",
@@ -601,6 +601,55 @@
    "partOf": null,
    "also": [],
    "cat": ""
+  },
+  {
+   "id": "Q2228220",
+   "name": "Chlef International Airport",
+   "sl": 18,
+   "file": "Façade Nord de l'aéroport de Chlef.jpg",
+   "lat": 36.2148,
+   "lon": 1.3356,
+   "kind": "built",
+   "types": [
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Chlef International Airport"
+  },
+  {
+   "id": "Q2671600",
+   "name": "Chrea National Park",
+   "sl": 18,
+   "file": "Pinars.JPG",
+   "lat": 36.4,
+   "lon": 2.8667,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Chrea National Park"
+  },
+  {
+   "id": "Q2664193",
+   "name": "Gouraya National Park",
+   "sl": 18,
+   "file": "Les Aiguades.jpg",
+   "lat": 36.7667,
+   "lon": 5.1,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gouraya National Park"
   },
   {
    "id": "Q2265566",
@@ -691,55 +740,6 @@
    "cat": "Ben Farès Mosque"
   },
   {
-   "id": "Q2228220",
-   "name": "Chlef International Airport",
-   "sl": 17,
-   "file": "Façade Nord de l'aéroport de Chlef.jpg",
-   "lat": 36.2148,
-   "lon": 1.3356,
-   "kind": "built",
-   "types": [
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Chlef International Airport"
-  },
-  {
-   "id": "Q2671600",
-   "name": "Chrea National Park",
-   "sl": 17,
-   "file": "Pinars.JPG",
-   "lat": 36.4,
-   "lon": 2.8667,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Chrea National Park"
-  },
-  {
-   "id": "Q2664193",
-   "name": "Gouraya National Park",
-   "sl": 17,
-   "file": "Les Aiguades.jpg",
-   "lat": 36.7667,
-   "lon": 5.1,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gouraya National Park"
-  },
-  {
    "id": "Q2989371",
    "name": "Great Mosque of Tlemcen",
    "sl": 17,
@@ -806,6 +806,38 @@
    "partOf": null,
    "also": [],
    "cat": "Hassi Messaoud Oued Irara - Krim Belkacem Airport"
+  },
+  {
+   "id": "Q2671615",
+   "name": "Taza National Park",
+   "sl": 17,
+   "file": "Tazza algeria2.jpg",
+   "lat": 36.7002,
+   "lon": 5.5594,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Taza National Park"
+  },
+  {
+   "id": "Q2664197",
+   "name": "Tlemcen National Park",
+   "sl": 17,
+   "file": "Tlemcen, Algeria - Ruin of Mansoura.jpg",
+   "lat": 34.7063,
+   "lon": -1.4597,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tlemcen National Park"
   },
   {
    "id": "Q2005498",
@@ -911,36 +943,38 @@
    "cat": "Basilica of Saint Augustine"
   },
   {
-   "id": "Q2671615",
-   "name": "Taza National Park",
+   "id": "Q1324444",
+   "name": "Thagaste",
    "sl": 16,
-   "file": "Tazza algeria2.jpg",
-   "lat": 36.7002,
-   "lon": 5.5594,
-   "kind": "natural",
+   "file": "Mileve Hippo Thagaste in Numidia (83193756).jpg",
+   "lat": 36.2667,
+   "lon": 7.9333,
+   "kind": "built",
    "types": [
-    "national park"
+    "ancient city"
    ],
    "whs": false,
    "partOf": null,
-   "also": [],
-   "cat": "Taza National Park"
+   "also": [
+    "FR"
+   ],
+   "cat": ""
   },
   {
-   "id": "Q2664197",
-   "name": "Tlemcen National Park",
-   "sl": 16,
-   "file": "Tlemcen, Algeria - Ruin of Mansoura.jpg",
-   "lat": 34.7063,
-   "lon": -1.4597,
+   "id": "Q2877938",
+   "name": "Babors",
+   "sl": 15,
+   "file": "Bougaa.jpg",
+   "lat": 36.55,
+   "lon": 5.4667,
    "kind": "natural",
    "types": [
-    "national park"
+    "mountain"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Tlemcen National Park"
+   "cat": "Babor Mountains"
   },
   {
    "id": "Q2365220",
@@ -1042,24 +1076,6 @@
    "cat": "Sidi-Okba Mosque"
   },
   {
-   "id": "Q1324444",
-   "name": "Thagaste",
-   "sl": 15,
-   "file": "Mileve Hippo Thagaste in Numidia (83193756).jpg",
-   "lat": 36.2667,
-   "lon": 7.9333,
-   "kind": "built",
-   "types": [
-    "ancient city"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "FR"
-   ],
-   "cat": ""
-  },
-  {
    "id": "Q2875952",
    "name": "Timimoun Airport",
    "sl": 15,
@@ -1094,22 +1110,6 @@
    },
    "also": [],
    "cat": "Ali Bitchin Mosque"
-  },
-  {
-   "id": "Q2877938",
-   "name": "Babors",
-   "sl": 14,
-   "file": "Bougaa.jpg",
-   "lat": 36.55,
-   "lon": 5.4667,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Babor Mountains"
   },
   {
    "id": "Q5285370",

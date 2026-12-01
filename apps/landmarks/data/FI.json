@@ -2,6 +2,26 @@
  "country": "FI",
  "items": [
   {
+   "id": "Q122574",
+   "name": "Gulf of Bothnia",
+   "sl": 87,
+   "file": "Solis Occasus in Sino Bothnico.jpg",
+   "lat": 63,
+   "lon": 20,
+   "kind": "natural",
+   "types": [
+    "bay",
+    "gulf",
+    "tautological place names"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "SE"
+   ],
+   "cat": "Gulf of Bothnia"
+  },
+  {
    "id": "Q192770",
    "name": "Saimaa",
    "sl": 77,
@@ -38,7 +58,7 @@
   {
    "id": "Q215327",
    "name": "Helsinki Airport",
-   "sl": 58,
+   "sl": 59,
    "file": "Helsinki Airport (17087444118).jpg",
    "lat": 60.3172,
    "lon": 24.9633,
@@ -92,7 +112,7 @@
   {
    "id": "Q216035",
    "name": "Halti",
-   "sl": 45,
+   "sl": 44,
    "file": "Haltitunturi.jpg",
    "lat": 69.3128,
    "lon": 21.2856,
@@ -128,7 +148,7 @@
    "id": "Q332219",
    "name": "Helsinki Olympic Stadium",
    "sl": 43,
-   "file": "Olympiastadion 2 2020-08-12.jpg",
+   "file": "Helsinki Olympic Stadium in Taka-Töölö, Helsinki, Finland, 2026 July.jpg",
    "lat": 60.1869,
    "lon": 24.9261,
    "kind": "built",
@@ -271,7 +291,7 @@
   {
    "id": "Q850269",
    "name": "Ivalo Airport",
-   "sl": 34,
+   "sl": 36,
    "file": "Ivalon lentoasema kesällä.jpg",
    "lat": 68.6108,
    "lon": 27.4139,
@@ -303,23 +323,6 @@
    "cat": "Näsijärvi"
   },
   {
-   "id": "Q845891",
-   "name": "Pielinen",
-   "sl": 34,
-   "file": "Pielinen-SU.jpg",
-   "lat": 63.251,
-   "lon": 29.6994,
-   "kind": "natural",
-   "types": [
-    "lake",
-    "lake or pond"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Pielinen"
-  },
-  {
    "id": "Q1126306",
    "name": "Tampere-Pirkkala Airport",
    "sl": 34,
@@ -338,7 +341,7 @@
   {
    "id": "Q1347310",
    "name": "Kittilä Airport",
-   "sl": 32,
+   "sl": 33,
    "file": "Kittilä.jpg",
    "lat": 67.6986,
    "lon": 24.8481,
@@ -355,7 +358,7 @@
   {
    "id": "Q938172",
    "name": "Lemmenjoki National Park",
-   "sl": 32,
+   "sl": 33,
    "file": "Lemmenjoki Autumn.JPG",
    "lat": 68.6119,
    "lon": 25.8715,
@@ -367,6 +370,23 @@
    "partOf": null,
    "also": [],
    "cat": "Lemmenjoki National Park"
+  },
+  {
+   "id": "Q845891",
+   "name": "Pielinen",
+   "sl": 33,
+   "file": "Pielinen-SU.jpg",
+   "lat": 63.251,
+   "lon": 29.6994,
+   "kind": "natural",
+   "types": [
+    "lake",
+    "lake or pond"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Pielinen"
   },
   {
    "id": "Q1131604",
@@ -385,6 +405,22 @@
    "partOf": null,
    "also": [],
    "cat": "Oulu Airport"
+  },
+  {
+   "id": "Q1323139",
+   "name": "Rovaniemi Airport",
+   "sl": 32,
+   "file": "Rovaniemi Airport March 6 2009 01.jpg",
+   "lat": 66.5617,
+   "lon": 25.8308,
+   "kind": "built",
+   "types": [
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Rovaniemi Airport"
   },
   {
    "id": "Q1130231",
@@ -456,22 +492,6 @@
    "partOf": null,
    "also": [],
    "cat": "Fasta Åland"
-  },
-  {
-   "id": "Q1323139",
-   "name": "Rovaniemi Airport",
-   "sl": 31,
-   "file": "Rovaniemi Airport March 6 2009 01.jpg",
-   "lat": 66.5617,
-   "lon": 25.8308,
-   "kind": "built",
-   "types": [
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Rovaniemi Airport"
   },
   {
    "id": "Q1129324",
@@ -580,6 +600,25 @@
    "cat": "Finlandia Hall"
   },
   {
+   "id": "Q1418136",
+   "name": "National Museum of Finland",
+   "sl": 29,
+   "file": "FinlandNationalMuseum.jpg",
+   "lat": 60.175,
+   "lon": 24.9316,
+   "kind": "built",
+   "types": [
+    "cultural history museum",
+    "museum",
+    "museum building",
+    "national museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "National Museum of Finland"
+  },
+  {
    "id": "Q1329554",
    "name": "Senate Square",
    "sl": 29,
@@ -630,25 +669,6 @@
    "cat": "Havis Amanda"
   },
   {
-   "id": "Q1418136",
-   "name": "National Museum of Finland",
-   "sl": 28,
-   "file": "FinlandNationalMuseum.jpg",
-   "lat": 60.175,
-   "lon": 24.9316,
-   "kind": "built",
-   "types": [
-    "cultural history museum",
-    "museum",
-    "museum building",
-    "national museum"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "National Museum of Finland"
-  },
-  {
    "id": "Q135379",
    "name": "Santa Claus Village",
    "sl": 28,
@@ -684,6 +704,23 @@
    "cat": "Temppeliaukio Church"
   },
   {
+   "id": "Q739238",
+   "name": "Kajaani Airport",
+   "sl": 27,
+   "file": "Flughafen Kajaani 04.jpg",
+   "lat": 64.2842,
+   "lon": 27.6875,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kajaani Airport"
+  },
+  {
    "id": "Q1737079",
    "name": "Kauhaneva–Pohjankangas National Park",
    "sl": 27,
@@ -698,6 +735,23 @@
    "partOf": null,
    "also": [],
    "cat": "Kauhaneva–Pohjankangas National Park"
+  },
+  {
+   "id": "Q1413172",
+   "name": "Kemi-Tornio Airport",
+   "sl": 27,
+   "file": "Kemi-Tornio airport runway.jpg",
+   "lat": 65.7792,
+   "lon": 24.5847,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kemi-Tornio Airport"
   },
   {
    "id": "Q1633361",
@@ -805,6 +859,22 @@
    "cat": "Uspenski Cathedral"
   },
   {
+   "id": "Q662933",
+   "name": "Enontekiö Airport",
+   "sl": 26,
+   "file": "Enontekiön lentoasema.JPG",
+   "lat": 68.3644,
+   "lon": 23.4275,
+   "kind": "built",
+   "types": [
+    "airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Enontekiö Airport"
+  },
+  {
    "id": "Q370924",
    "name": "Joensuu Airport",
    "sl": 26,
@@ -820,40 +890,6 @@
    "partOf": null,
    "also": [],
    "cat": "Joensuu Airport"
-  },
-  {
-   "id": "Q739238",
-   "name": "Kajaani Airport",
-   "sl": 26,
-   "file": "Flughafen Kajaani 04.jpg",
-   "lat": 64.2842,
-   "lon": 27.6875,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kajaani Airport"
-  },
-  {
-   "id": "Q1413172",
-   "name": "Kemi-Tornio Airport",
-   "sl": 26,
-   "file": "Kemi-Tornio airport runway.jpg",
-   "lat": 65.7792,
-   "lon": 24.5847,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kemi-Tornio Airport"
   },
   {
    "id": "Q890537",
@@ -877,8 +913,8 @@
    "name": "Levi",
    "sl": 26,
    "file": "Levi - panoramio.jpg",
-   "lat": 67.7992,
-   "lon": 24.8214,
+   "lat": 67.7858,
+   "lon": 24.8562,
    "kind": "built",
    "types": [
     "ski resort"
@@ -887,6 +923,57 @@
    "partOf": null,
    "also": [],
    "cat": "Levi, Finland"
+  },
+  {
+   "id": "Q762945",
+   "name": "Rukatunturi",
+   "sl": 26,
+   "file": "Ruka from southeast.jpg",
+   "lat": 66.1656,
+   "lon": 29.1517,
+   "kind": "both",
+   "types": [
+    "fell",
+    "ski resort"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ruka"
+  },
+  {
+   "id": "Q954725",
+   "name": "Savonlinna Airport",
+   "sl": 26,
+   "file": "Savonlinna Airport AB.JPG",
+   "lat": 61.9428,
+   "lon": 28.945,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Savonlinna Airport"
+  },
+  {
+   "id": "Q1322467",
+   "name": "Vaasa Airport",
+   "sl": 26,
+   "file": "Vaasan lentoasema.jpg",
+   "lat": 63.0453,
+   "lon": 21.7642,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Vaasa Airport"
   },
   {
    "id": "Q303806",
@@ -909,22 +996,6 @@
    "cat": "Aavasaksa"
   },
   {
-   "id": "Q662933",
-   "name": "Enontekiö Airport",
-   "sl": 25,
-   "file": "Enontekiön lentoasema.JPG",
-   "lat": 68.3644,
-   "lon": 23.4275,
-   "kind": "built",
-   "types": [
-    "airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Enontekiö Airport"
-  },
-  {
    "id": "Q890532",
    "name": "Kallavesi",
    "sl": 25,
@@ -939,6 +1010,22 @@
    "partOf": null,
    "also": [],
    "cat": "Kallavesi"
+  },
+  {
+   "id": "Q375387",
+   "name": "Koli National Park",
+   "sl": 25,
+   "file": "Koli hill view.jpg",
+   "lat": 63.0575,
+   "lon": 29.8872,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Koli National Park"
   },
   {
    "id": "Q1784850",
@@ -958,6 +1045,23 @@
     "RU"
    ],
    "cat": "Korvatunturi"
+  },
+  {
+   "id": "Q18682083",
+   "name": "Kummakivi",
+   "sl": 25,
+   "file": "Kummakivi balancing rock in Ruokolahti, Finland.jpg",
+   "lat": 61.4933,
+   "lon": 28.4294,
+   "kind": "natural",
+   "types": [
+    "balancing rock",
+    "glacial erratic"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Kummakivi"
   },
   {
    "id": "Q891569",
@@ -991,57 +1095,6 @@
    "partOf": null,
    "also": [],
    "cat": "Pallas-Yllästunturi National Park"
-  },
-  {
-   "id": "Q762945",
-   "name": "Rukatunturi",
-   "sl": 25,
-   "file": "Ruka from southeast.jpg",
-   "lat": 66.1656,
-   "lon": 29.1517,
-   "kind": "both",
-   "types": [
-    "fell",
-    "ski resort"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ruka"
-  },
-  {
-   "id": "Q954725",
-   "name": "Savonlinna Airport",
-   "sl": 25,
-   "file": "Savonlinna Airport AB.JPG",
-   "lat": 61.9428,
-   "lon": 28.945,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Savonlinna Airport"
-  },
-  {
-   "id": "Q1322467",
-   "name": "Vaasa Airport",
-   "sl": 25,
-   "file": "Vaasan lentoasema.jpg",
-   "lat": 63.0453,
-   "lon": 21.7642,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Vaasa Airport"
   },
   {
    "id": "Q1542451",
@@ -1093,39 +1146,6 @@
    "cat": "Häme Castle"
   },
   {
-   "id": "Q375387",
-   "name": "Koli National Park",
-   "sl": 24,
-   "file": "Koli hill view.jpg",
-   "lat": 63.0575,
-   "lon": 29.8872,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Koli National Park"
-  },
-  {
-   "id": "Q18682083",
-   "name": "Kummakivi",
-   "sl": 24,
-   "file": "Kummakivi balancing rock in Ruokolahti, Finland.jpg",
-   "lat": 61.4933,
-   "lon": 28.4294,
-   "kind": "natural",
-   "types": [
-    "balancing rock",
-    "glacial erratic"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Kummakivi"
-  },
-  {
    "id": "Q1815268",
    "name": "Nuuksio National Park",
    "sl": 24,
@@ -1147,8 +1167,8 @@
    "name": "Pyhä-Luosto National Park",
    "sl": 24,
    "file": "Isokuru.JPG",
-   "lat": 67.0167,
-   "lon": 27.15,
+   "lat": 67.0664,
+   "lon": 26.9736,
    "kind": "natural",
    "types": [
     "national park"
@@ -1173,22 +1193,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Pyhäjärvi (Tampere)"
-  },
-  {
-   "id": "Q594263",
-   "name": "Archipelago National Park",
-   "sl": 23,
-   "file": "Gullkrona-överblick.jpg",
-   "lat": 60,
-   "lon": 22,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Archipelago National Park"
   },
   {
    "id": "Q937131",
@@ -1291,6 +1295,23 @@
    "cat": "Oulanka National Park"
   },
   {
+   "id": "Q1432445",
+   "name": "Pori Airport",
+   "sl": 23,
+   "file": "Porin lentoasema 2.jpg",
+   "lat": 61.4614,
+   "lon": 21.7978,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Pori Airport"
+  },
+  {
    "id": "Q608346",
    "name": "Presidential Palace",
    "sl": 23,
@@ -1356,24 +1377,6 @@
    "partOf": null,
    "also": [],
    "cat": "Siilitie metro station"
-  },
-  {
-   "id": "Q1236638",
-   "name": "Tampere Cathedral",
-   "sl": 23,
-   "file": "Tampereen tuomiokirkko (T03).jpg",
-   "lat": 61.5025,
-   "lon": 23.7697,
-   "kind": "built",
-   "types": [
-    "cathedral",
-    "church building",
-    "Lutheran cathedral"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tampere Cathedral"
   }
  ]
 }

@@ -4,7 +4,7 @@
   {
    "id": "Q5505",
    "name": "Lake Victoria",
-   "sl": 162,
+   "sl": 163,
    "file": "Getting out to fish at dusk.jpg",
    "lat": -1,
    "lon": 33,
@@ -78,7 +78,7 @@
   {
    "id": "Q206349",
    "name": "Jomo Kenyatta International Airport",
-   "sl": 50,
+   "sl": 52,
    "file": "Jomo Kenyatta International Airport (JKIA).jpg",
    "lat": -1.3192,
    "lon": 36.9275,
@@ -303,6 +303,22 @@
    "cat": "Sacred Mijikenda Kaya Forests"
   },
   {
+   "id": "Q319356",
+   "name": "Aberdare National Park",
+   "sl": 31,
+   "file": "Aberdare gate.JPG",
+   "lat": -0.38,
+   "lon": 36.6992,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Aberdare National Park"
+  },
+  {
    "id": "Q1135655",
    "name": "Lake Magadi",
    "sl": 31,
@@ -319,20 +335,39 @@
    "cat": "Lake Magadi"
   },
   {
-   "id": "Q319356",
-   "name": "Aberdare National Park",
-   "sl": 30,
-   "file": "Aberdare gate.JPG",
-   "lat": -0.38,
-   "lon": 36.6992,
+   "id": "Q1520750",
+   "name": "Mount Longonot",
+   "sl": 31,
+   "file": "MtLongonot1.jpg",
+   "lat": -0.9153,
+   "lon": 36.4569,
    "kind": "natural",
    "types": [
-    "national park"
+    "mountain",
+    "stratovolcano"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Aberdare National Park"
+   "cat": "Mount Longonot"
+  },
+  {
+   "id": "Q392784",
+   "name": "Moi International Airport",
+   "sl": 28,
+   "file": "Moi International Airport terminal building, 2025 (01).jpg",
+   "lat": -4.0347,
+   "lon": 39.5942,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Moi International Airport"
   },
   {
    "id": "Q3524629",
@@ -366,24 +401,6 @@
    "partOf": null,
    "also": [],
    "cat": "Kenya lake system in the Great Rift Valley"
-  },
-  {
-   "id": "Q392784",
-   "name": "Moi International Airport",
-   "sl": 26,
-   "file": "Moi International Airport terminal building, 2025 (01).jpg",
-   "lat": -4.0347,
-   "lon": 39.5942,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Moi International Airport"
   },
   {
    "id": "Q1368818",
@@ -521,8 +538,8 @@
    "name": "Kakamega Forest",
    "sl": 21,
    "file": "KakamegaForest.jpg",
-   "lat": 0.2668,
-   "lon": 34.8944,
+   "lat": 0.2917,
+   "lon": 34.8561,
    "kind": "natural",
    "types": [
     "forest",
@@ -548,6 +565,24 @@
    "partOf": null,
    "also": [],
    "cat": "Meru National Park"
+  },
+  {
+   "id": "Q1273335",
+   "name": "Mount Elgon National Park",
+   "sl": 21,
+   "file": "Mount Elgon Forest.jpg",
+   "lat": 1.1333,
+   "lon": 34.5833,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "UG"
+   ],
+   "cat": "Mount Elgon National Park"
   },
   {
    "id": "Q1258402",
@@ -603,12 +638,12 @@
    "cat": ""
   },
   {
-   "id": "Q1273335",
-   "name": "Mount Elgon National Park",
+   "id": "Q2032704",
+   "name": "Saadani National Park",
    "sl": 20,
-   "file": "Mount Elgon Forest.jpg",
-   "lat": 1.1333,
-   "lon": 34.5833,
+   "file": "Saadani National Park road.jpg",
+   "lat": -6,
+   "lon": 38.75,
    "kind": "natural",
    "types": [
     "national park"
@@ -616,9 +651,26 @@
    "whs": false,
    "partOf": null,
    "also": [
-    "UG"
+    "TZ"
    ],
-   "cat": "Mount Elgon National Park"
+   "cat": "Saadani National Park"
+  },
+  {
+   "id": "Q1049288",
+   "name": "Wilson Airport",
+   "sl": 20,
+   "file": "Aerial view of Wilson Airport Nairobi.jpg",
+   "lat": -1.3217,
+   "lon": 36.8148,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Wilson Airport"
   },
   {
    "id": "Q624443",
@@ -687,24 +739,6 @@
    "cat": "National museums of Kenya"
   },
   {
-   "id": "Q2032704",
-   "name": "Saadani National Park",
-   "sl": 19,
-   "file": "Saadani National Park road.jpg",
-   "lat": -6,
-   "lon": 38.75,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "TZ"
-   ],
-   "cat": "Saadani National Park"
-  },
-  {
    "id": "Q1817380",
    "name": "Samburu National Reserve",
    "sl": 19,
@@ -720,23 +754,6 @@
    "partOf": null,
    "also": [],
    "cat": "Samburu National Reserve"
-  },
-  {
-   "id": "Q1049288",
-   "name": "Wilson Airport",
-   "sl": 19,
-   "file": "Aerial view of Wilson Airport Nairobi.jpg",
-   "lat": -1.3217,
-   "lon": 36.8148,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Wilson Airport"
   },
   {
    "id": "Q1059382",
@@ -755,6 +772,24 @@
     "TZ"
    ],
    "cat": "Lake Chala"
+  },
+  {
+   "id": "Q1385710",
+   "name": "Moi International Sports Centre",
+   "sl": 18,
+   "file": "A few minutes before the match, Kasarani, Nairobi.jpg",
+   "lat": -1.2281,
+   "lon": 36.8906,
+   "kind": "built",
+   "types": [
+    "association football venue",
+    "multi-purpose stadium",
+    "pitch"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Moi International Sports Centre"
   },
   {
    "id": "Q1106320",
@@ -790,6 +825,22 @@
    "cat": ""
   },
   {
+   "id": "Q1602738",
+   "name": "Tsavo West National Park",
+   "sl": 18,
+   "file": "TsavoDawn.jpg",
+   "lat": -3.3167,
+   "lon": 38.1333,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tsavo West National Park"
+  },
+  {
    "id": "Q5118629",
    "name": "Chyulu Hills",
    "sl": 17,
@@ -823,24 +874,6 @@
    "cat": "Lake Nakuru National Park"
   },
   {
-   "id": "Q1385710",
-   "name": "Moi International Sports Centre",
-   "sl": 17,
-   "file": "A few minutes before the match, Kasarani, Nairobi.jpg",
-   "lat": -1.2281,
-   "lon": 36.8906,
-   "kind": "built",
-   "types": [
-    "association football venue",
-    "Multi-purpose stadium",
-    "pitch"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Moi International Sports Centre"
-  },
-  {
    "id": "Q1636810",
    "name": "Saiwa Swamp National Park",
    "sl": 17,
@@ -855,22 +888,6 @@
    "partOf": null,
    "also": [],
    "cat": "Saiwa Swamp National Park"
-  },
-  {
-   "id": "Q1602738",
-   "name": "Tsavo West National Park",
-   "sl": 17,
-   "file": "TsavoDawn.jpg",
-   "lat": -3.3167,
-   "lon": 38.1333,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tsavo West National Park"
   },
   {
    "id": "Q4451415",
@@ -1009,8 +1026,8 @@
    "name": "Lokichogio Airport",
    "sl": 14,
    "file": "Lokichogio Airport Potters-1.jpg",
-   "lat": 4.2041,
-   "lon": 34.3472,
+   "lat": 4.205,
+   "lon": 34.345,
    "kind": "built",
    "types": [
     "airport",
@@ -1185,6 +1202,57 @@
    "cat": "Kitum Cave"
   },
   {
+   "id": "Q3625323",
+   "name": "Lake Logipi",
+   "sl": 12,
+   "file": "Lake Logipi-4.jpg",
+   "lat": 2.2333,
+   "lon": 36.5667,
+   "kind": "natural",
+   "types": [
+    "lake"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Logipi"
+  },
+  {
+   "id": "Q1582845",
+   "name": "Nyayo National Stadium",
+   "sl": 12,
+   "file": "Nyayo stadium.jpg",
+   "lat": -1.3036,
+   "lon": 36.8242,
+   "kind": "built",
+   "types": [
+    "association football venue",
+    "multi-purpose stadium",
+    "pitch"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
+   "id": "Q2277725",
+   "name": "Amboseli Airport",
+   "sl": 11,
+   "file": "Amboseli Airstrip 2017 02 crop.jpg",
+   "lat": -2.6358,
+   "lon": 37.2508,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Amboseli Airport"
+  },
+  {
    "id": "Q8526587",
    "name": "Cherangany Hills",
    "sl": 11,
@@ -1239,7 +1307,7 @@
    "name": "Manda Airport",
    "sl": 11,
    "file": "Airkenya De Havilland Canada DHC-8-100 Dash 8 Potters-1.jpg",
-   "lat": -2.2523,
+   "lat": -2.2522,
    "lon": 40.9131,
    "kind": "built",
    "types": [
@@ -1268,24 +1336,6 @@
    "cat": "Nairobi National Museum"
   },
   {
-   "id": "Q1582845",
-   "name": "Nyayo National Stadium",
-   "sl": 11,
-   "file": "Nyayo stadium.jpg",
-   "lat": -1.3036,
-   "lon": 36.8242,
-   "kind": "built",
-   "types": [
-    "association football venue",
-    "Multi-purpose stadium",
-    "pitch"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
-  },
-  {
    "id": "Q1549127",
    "name": "Ruma National Park",
    "sl": 11,
@@ -1300,55 +1350,6 @@
    "partOf": null,
    "also": [],
    "cat": ""
-  },
-  {
-   "id": "Q4384864",
-   "name": "Times Tower",
-   "sl": 11,
-   "file": "Times tower.jpg",
-   "lat": -1.2903,
-   "lon": 36.8239,
-   "kind": "built",
-   "types": [
-    "skyscraper"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Times Tower"
-  },
-  {
-   "id": "Q2277725",
-   "name": "Amboseli Airport",
-   "sl": 10,
-   "file": "Amboseli Airstrip 2017 02 crop.jpg",
-   "lat": -2.6358,
-   "lon": 37.2508,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Amboseli Airport"
-  },
-  {
-   "id": "Q28223286",
-   "name": "Britam Tower",
-   "sl": 10,
-   "file": "Britam tower.jpg",
-   "lat": -1.3001,
-   "lon": 36.813,
-   "kind": "built",
-   "types": [
-    "skyscraper"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Britam Tower"
   }
  ]
 }

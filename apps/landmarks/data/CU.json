@@ -55,7 +55,7 @@
   {
    "id": "Q381677",
    "name": "José Martí International Airport",
-   "sl": 39,
+   "sl": 40,
    "file": "Aeroport de l'Havana.jpg",
    "lat": 22.9889,
    "lon": -82.4089,
@@ -104,7 +104,7 @@
   {
    "id": "Q1145743",
    "name": "Pico Turquino",
-   "sl": 34,
+   "sl": 35,
    "file": "PicoTurquino.jpg",
    "lat": 19.9894,
    "lon": -76.8358,
@@ -120,7 +120,7 @@
   {
    "id": "Q671602",
    "name": "USS Maine",
-   "sl": 34,
+   "sl": 35,
    "file": "USS Maine entering Havana harbor HD-SN-99-01929.JPEG",
    "lat": 23.2025,
    "lon": -82.355,
@@ -340,6 +340,24 @@
    "cat": "Presidio Modelo"
   },
   {
+   "id": "Q1432764",
+   "name": "Antonio Maceo Airport",
+   "sl": 19,
+   "file": "Cubana in SdC.JPG",
+   "lat": 19.97,
+   "lon": -75.8356,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Antonio Maceo Airport"
+  },
+  {
    "id": "Q527031",
    "name": "Frank País Airport",
    "sl": 19,
@@ -394,24 +412,6 @@
    "cat": "Jardines del Rey Airport"
   },
   {
-   "id": "Q1432764",
-   "name": "Antonio Maceo Airport",
-   "sl": 18,
-   "file": "Cubana in SdC.JPG",
-   "lat": 19.97,
-   "lon": -75.8356,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Antonio Maceo Airport"
-  },
-  {
    "id": "Q3086164",
    "name": "Ignacio Agramonte International Airport",
    "sl": 18,
@@ -451,8 +451,8 @@
    "name": "Hotel Nacional de Cuba",
    "sl": 17,
    "file": "Havana - National Hotel.jpg",
-   "lat": 23.1431,
-   "lon": -82.3806,
+   "lat": 23.1435,
+   "lon": -82.381,
    "kind": "built",
    "types": [
     "hotel"
@@ -490,11 +490,8 @@
    "types": [
     "fortress"
    ],
-   "whs": true,
-   "partOf": {
-    "id": "Q65121255",
-    "name": "Old Havana and its Fortification System"
-   },
+   "whs": false,
+   "partOf": null,
    "also": [],
    "cat": "Castillo de los Tres Reyes del Morro"
   },
@@ -798,6 +795,23 @@
    "cat": ""
   },
   {
+   "id": "Q1783672",
+   "name": "Tropicana",
+   "sl": 11,
+   "file": "Havana - Tropicana Night Club (1955).jpg",
+   "lat": 23.0942,
+   "lon": -82.4189,
+   "kind": "built",
+   "types": [
+    "cabaret",
+    "nightclub"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tropicana Club (Havana)"
+  },
+  {
    "id": "Q611031",
    "name": "Baconao",
    "sl": 10,
@@ -854,7 +868,7 @@
    "lon": -82.3167,
    "kind": "built",
    "types": [
-    "Multi-purpose stadium"
+    "multi-purpose stadium"
    ],
    "whs": false,
    "partOf": null,
@@ -900,7 +914,7 @@
    "file": "Tren Blindado memorial in Santa Clara (inside park).jpg",
    "lat": 22.4098,
    "lon": -79.9603,
-   "kind": "built",
+   "kind": "both",
    "types": [
     "national monument"
    ],
@@ -908,23 +922,6 @@
    "partOf": null,
    "also": [],
    "cat": "Tren Blindado"
-  },
-  {
-   "id": "Q1783672",
-   "name": "Tropicana",
-   "sl": 10,
-   "file": "Havana - Tropicana Night Club (1955).jpg",
-   "lat": 23.0942,
-   "lon": -82.4189,
-   "kind": "built",
-   "types": [
-    "cabaret",
-    "nightclub"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tropicana Club (Havana)"
   },
   {
    "id": "Q4711997",

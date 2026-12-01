@@ -53,7 +53,7 @@
   {
    "id": "Q652545",
    "name": "Douglas–Charles Airport",
-   "sl": 23,
+   "sl": 24,
    "file": "Melville Hall Airport.jpg",
    "lat": 15.5469,
    "lon": -61.3,
@@ -122,8 +122,8 @@
    "name": "Morne aux Diables",
    "sl": 9,
    "file": "Morne aux Diables.jpg",
-   "lat": 15.6125,
-   "lon": -61.436,
+   "lat": 15.6167,
+   "lon": -61.45,
    "kind": "natural",
    "types": [
     "mountain",

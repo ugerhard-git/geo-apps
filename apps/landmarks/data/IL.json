@@ -43,7 +43,7 @@
   {
    "id": "Q162843",
    "name": "Negev",
-   "sl": 97,
+   "sl": 98,
    "file": "Negev-2005-1.JPG",
    "lat": 30.5,
    "lon": 34.9167,
@@ -182,7 +182,7 @@
   {
    "id": "Q186312",
    "name": "Masada",
-   "sl": 70,
+   "sl": 71,
    "file": "Israel-2013-Aerial 21-Masada.jpg",
    "lat": 31.3156,
    "lon": 35.3539,
@@ -335,7 +335,7 @@
   {
    "id": "Q193785",
    "name": "Mount Tabor",
-   "sl": 58,
+   "sl": 59,
    "file": "COLOR PHOTO OF MOUNT TABOR TAKEN IN THE LATE 19TH CENTURY BY FRENCH PHOTOGRAPHER, BONFILS. צילום צבע מסוף המאה ה19 של הצלם הצרפתי בונפיס אשר תעד במצלמD311-041.jpg",
    "lat": 32.6863,
    "lon": 35.3929,
@@ -490,6 +490,22 @@
    "cat": "Mini Israel"
   },
   {
+   "id": "Q540520",
+   "name": "Meron",
+   "sl": 42,
+   "file": "Northern slope of Mount Meron.jpg",
+   "lat": 32.9975,
+   "lon": 35.4122,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Meron"
+  },
+  {
    "id": "Q740138",
    "name": "Tel Hazor",
    "sl": 42,
@@ -512,22 +528,6 @@
    "cat": "Hatzor"
   },
   {
-   "id": "Q540520",
-   "name": "Meron",
-   "sl": 41,
-   "file": "Northern slope of Mount Meron.jpg",
-   "lat": 32.9975,
-   "lon": 35.4122,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Meron"
-  },
-  {
    "id": "Q524253",
    "name": "Israeli West Bank barrier",
    "sl": 40,
@@ -541,9 +541,7 @@
    ],
    "whs": false,
    "partOf": null,
-   "also": [
-    "PS"
-   ],
+   "also": [],
    "cat": "Israeli West Bank barrier"
   },
   {
@@ -589,7 +587,6 @@
    "lon": 34.8092,
    "kind": "built",
    "types": [
-    "campus",
     "institute"
    ],
    "whs": false,
@@ -612,6 +609,24 @@
    "partOf": null,
    "also": [],
    "cat": "Western Wall Plaza"
+  },
+  {
+   "id": "Q2463859",
+   "name": "Jordan Valley",
+   "sl": 37,
+   "file": "Satellite image of Israel in January 2003.jpg",
+   "lat": 32.3172,
+   "lon": 35.57,
+   "kind": "natural",
+   "types": [
+    "valley"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "JO"
+   ],
+   "cat": "Jordan Valley (Middle East)"
   },
   {
    "id": "Q2916616",
@@ -649,7 +664,7 @@
   {
    "id": "Q955139",
    "name": "Hula Valley",
-   "sl": 35,
+   "sl": 36,
    "file": "Hula Valley Israel.jpg",
    "lat": 33.1033,
    "lon": 35.6092,
@@ -699,6 +714,23 @@
    "cat": "Pool of Bethesda"
   },
   {
+   "id": "Q1177765",
+   "name": "Tower of David",
+   "sl": 34,
+   "file": "מגדל -דוד.jpg",
+   "lat": 31.7761,
+   "lon": 35.2278,
+   "kind": "built",
+   "types": [
+    "citadel",
+    "museum"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tower of David"
+  },
+  {
    "id": "Q573379",
    "name": "Jerusalem International Airport",
    "sl": 33,
@@ -729,6 +761,25 @@
    "partOf": null,
    "also": [],
    "cat": "Church of the Annunciation"
+  },
+  {
+   "id": "Q1466687",
+   "name": "Gezer",
+   "sl": 31,
+   "file": "Gezer0809.jpg",
+   "lat": 31.8592,
+   "lon": 34.9192,
+   "kind": "both",
+   "types": [
+    "ancient city",
+    "archaeological site",
+    "national park",
+    "tell"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gezer"
   },
   {
    "id": "Q4880851",
@@ -832,6 +883,24 @@
    "cat": "Eilat Airport"
   },
   {
+   "id": "Q1323557",
+   "name": "Ekron",
+   "sl": 30,
+   "file": "PikiWiki Israel 5617 phillistine street in revadim.jpg",
+   "lat": 31.7789,
+   "lon": 34.8511,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "biblical place",
+    "tell"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ekron"
+  },
+  {
    "id": "Q1348441",
    "name": "Gath",
    "sl": 30,
@@ -848,25 +917,6 @@
    "partOf": null,
    "also": [],
    "cat": "Tel Zafit"
-  },
-  {
-   "id": "Q1466687",
-   "name": "Gezer",
-   "sl": 30,
-   "file": "Gezer0809.jpg",
-   "lat": 31.8592,
-   "lon": 34.9192,
-   "kind": "both",
-   "types": [
-    "ancient city",
-    "archaeological site",
-    "national park",
-    "tell"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gezer"
   },
   {
    "id": "Q796764",
@@ -963,24 +1013,6 @@
    "cat": "Bet Shearim"
   },
   {
-   "id": "Q1323557",
-   "name": "Ekron",
-   "sl": 29,
-   "file": "PikiWiki Israel 5617 phillistine street in revadim.jpg",
-   "lat": 31.7789,
-   "lon": 34.8511,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "biblical place",
-    "tell"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ekron"
-  },
-  {
    "id": "Q855110",
    "name": "Expo Tel Aviv",
    "sl": 29,
@@ -995,6 +1027,23 @@
    "partOf": null,
    "also": [],
    "cat": "Israel Trade Fairs & Convention Center"
+  },
+  {
+   "id": "Q555750",
+   "name": "Habima Theatre",
+   "sl": 29,
+   "file": "Habima Theatre (cropped).jpg",
+   "lat": 32.0727,
+   "lon": 34.779,
+   "kind": "built",
+   "types": [
+    "theatre building",
+    "theatre company"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Habima National Theatre"
   },
   {
    "id": "Q643113",
@@ -1046,6 +1095,24 @@
    "partOf": null,
    "also": [],
    "cat": "King David Hotel"
+  },
+  {
+   "id": "Q848509",
+   "name": "Lachish",
+   "sl": 29,
+   "file": "LachishFrontGate.jpg",
+   "lat": 31.5653,
+   "lon": 34.8492,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "former settlement",
+    "tell"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tel Lachish"
   },
   {
    "id": "Q573524",
@@ -1101,23 +1168,6 @@
    "cat": "Carmelit"
   },
   {
-   "id": "Q555750",
-   "name": "Habima Theatre",
-   "sl": 28,
-   "file": "Habima Theatre (cropped).jpg",
-   "lat": 32.0727,
-   "lon": 34.779,
-   "kind": "built",
-   "types": [
-    "theatre building",
-    "theatre company"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Habima National Theatre"
-  },
-  {
    "id": "Q33224",
    "name": "International Convention Center",
    "sl": 28,
@@ -1134,30 +1184,12 @@
    "cat": "ICC Jerusalem"
   },
   {
-   "id": "Q848509",
-   "name": "Lachish",
-   "sl": 28,
-   "file": "LachishFrontGate.jpg",
-   "lat": 31.5653,
-   "lon": 34.8492,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "former settlement",
-    "tell"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tel Lachish"
-  },
-  {
    "id": "Q1483483",
    "name": "Pool of Siloam",
    "sl": 28,
    "file": "Brockhaus and Efron Jewish Encyclopedia e14 213-0.jpg",
-   "lat": 31.7601,
-   "lon": 35.2475,
+   "lat": 31.7706,
+   "lon": 35.235,
    "kind": "both",
    "types": [
     "biblical place",
@@ -1237,6 +1269,39 @@
     "PS"
    ],
    "cat": "Church of All Nations (Jerusalem)"
+  },
+  {
+   "id": "Q588849",
+   "name": "Church of the Pater Noster",
+   "sl": 27,
+   "file": "Eglise Pater Noster1.JPG",
+   "lat": 31.7781,
+   "lon": 35.2452,
+   "kind": "built",
+   "types": [
+    "church building"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Church of the Pater Noster"
+  },
+  {
+   "id": "Q1346856",
+   "name": "Dan",
+   "sl": 27,
+   "file": "Tel Dan - Israelite Gate.jpg",
+   "lat": 33.249,
+   "lon": 35.652,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "tell"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tel Dan"
   },
   {
    "id": "Q840618",
@@ -1322,78 +1387,6 @@
    "partOf": null,
    "also": [],
    "cat": "Ottoman fortress at Antipatris"
-  },
-  {
-   "id": "Q588849",
-   "name": "Church of the Pater Noster",
-   "sl": 26,
-   "file": "Eglise Pater Noster1.JPG",
-   "lat": 31.7781,
-   "lon": 35.2452,
-   "kind": "built",
-   "types": [
-    "church building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Church of the Pater Noster"
-  },
-  {
-   "id": "Q1346856",
-   "name": "Dan",
-   "sl": 26,
-   "file": "Tel Dan - Israelite Gate.jpg",
-   "lat": 33.249,
-   "lon": 35.652,
-   "kind": "both",
-   "types": [
-    "archaeological site",
-    "tell"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Tel Dan"
-  },
-  {
-   "id": "Q204719",
-   "name": "Dung Gate",
-   "sl": 26,
-   "file": "Jerusalem Dungtor BW 1.JPG",
-   "lat": 31.7747,
-   "lon": 35.2339,
-   "kind": "built",
-   "types": [
-    "city gate"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q121610806",
-    "name": "Masjid Al-Aqsa"
-   },
-   "also": [
-    "PS"
-   ],
-   "cat": "Dung Gate"
-  },
-  {
-   "id": "Q1274674",
-   "name": "Makhtesh Ramon National Park",
-   "sl": 26,
-   "file": "Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg",
-   "lat": 30.5786,
-   "lon": 34.8178,
-   "kind": "natural",
-   "types": [
-    "cirque",
-    "depression",
-    "makhtesh"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Makhtesh Ramon"
   }
  ]
 }

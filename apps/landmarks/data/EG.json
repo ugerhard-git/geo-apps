@@ -21,7 +21,7 @@
    "id": "Q37200",
    "name": "Great Pyramid of Giza",
    "sl": 126,
-   "file": "Kheops-Pyramid.jpg",
+   "file": "Great Pyramid of Giza - Pyramid of Khufu.jpg",
    "lat": 29.9792,
    "lon": 31.1342,
    "kind": "built",
@@ -75,7 +75,7 @@
   {
    "id": "Q134140",
    "name": "Abu Simbel",
-   "sl": 93,
+   "sl": 94,
    "file": "Großer Tempel (Abu Simbel) 31.jpg",
    "lat": 22.3369,
    "lon": 31.6256,
@@ -112,9 +112,25 @@
    "cat": "Giza pyramid complex"
   },
   {
+   "id": "Q377485",
+   "name": "Mount Sinai",
+   "sl": 90,
+   "file": "Sinai-Katharinenberg-162-Abstieg-Oase-2009-gje.jpg",
+   "lat": 28.5384,
+   "lon": 33.9752,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Sinai"
+  },
+  {
    "id": "Q133423",
    "name": "Valley of the Kings",
-   "sl": 88,
+   "sl": 89,
    "file": "Luxor, Tal der Könige (1995, 860x605).jpg",
    "lat": 25.7403,
    "lon": 32.6024,
@@ -130,20 +146,24 @@
    "cat": "Valley of the Kings"
   },
   {
-   "id": "Q377485",
-   "name": "Mount Sinai",
+   "id": "Q5715",
+   "name": "Memphis",
    "sl": 87,
-   "file": "Sinai-Katharinenberg-162-Abstieg-Oase-2009-gje.jpg",
-   "lat": 28.5384,
-   "lon": 33.9752,
-   "kind": "natural",
+   "file": "Memphis, Ramses II, Ancient Egypt.jpg",
+   "lat": 29.8447,
+   "lon": 31.2509,
+   "kind": "built",
    "types": [
-    "mountain"
+    "ancient city",
+    "Ancient Egyptian archaeological site"
    ],
-   "whs": false,
-   "partOf": null,
+   "whs": true,
+   "partOf": {
+    "id": "Q1175856",
+    "name": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur"
+   },
    "also": [],
-   "cat": "Mount Sinai"
+   "cat": "Memphis, Egypt"
   },
   {
    "id": "Q13217298",
@@ -162,26 +182,6 @@
    "cat": "Giza Necropolis"
   },
   {
-   "id": "Q5715",
-   "name": "Memphis",
-   "sl": 86,
-   "file": "Memphis, Ramses II, Ancient Egypt.jpg",
-   "lat": 29.8447,
-   "lon": 31.2509,
-   "kind": "built",
-   "types": [
-    "ancient city",
-    "Ancient Egyptian archaeological site"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q1175856",
-    "name": "Memphis and its Necropolis – the Pyramid Fields from Giza to Dahshur"
-   },
-   "also": [],
-   "cat": "Memphis, Egypt"
-  },
-  {
    "id": "Q130958",
    "name": "The Great Sphinx",
    "sl": 85,
@@ -191,7 +191,7 @@
    "kind": "built",
    "types": [
     "archaeological site",
-    "sphinx"
+    "sphinx statue"
    ],
    "whs": false,
    "partOf": null,
@@ -254,6 +254,25 @@
    "cat": "Karnak temple complex"
   },
   {
+   "id": "Q192134",
+   "name": "Saqqara",
+   "sl": 66,
+   "file": "Saqqara, Ancient Egypt.jpg",
+   "lat": 29.85,
+   "lon": 31.2333,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "necropolis",
+    "village",
+    "village in Egypt"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Saqqara"
+  },
+  {
    "id": "Q181528",
    "name": "Libyan Desert",
    "sl": 65,
@@ -271,25 +290,6 @@
     "SD"
    ],
    "cat": "Libyan Desert"
-  },
-  {
-   "id": "Q192134",
-   "name": "Saqqara",
-   "sl": 65,
-   "file": "Saqqara, Ancient Egypt.jpg",
-   "lat": 29.85,
-   "lon": 31.2333,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "necropolis",
-    "village",
-    "village in Egypt"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Saqqara"
   },
   {
    "id": "Q9278",
@@ -365,7 +365,7 @@
   {
    "id": "Q319841",
    "name": "Luxor Temple",
-   "sl": 58,
+   "sl": 59,
    "file": "Pylons and obelisk Luxor temple.JPG",
    "lat": 25.7,
    "lon": 32.6392,
@@ -379,6 +379,24 @@
    "partOf": null,
    "also": [],
    "cat": "Luxor Temple"
+  },
+  {
+   "id": "Q5736",
+   "name": "Amarna",
+   "sl": 58,
+   "file": "Amarna 1 llegenda.jpg",
+   "lat": 27.6617,
+   "lon": 30.9056,
+   "kind": "both",
+   "types": [
+    "ancient city",
+    "archaeological site",
+    "tell"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Amarna"
   },
   {
    "id": "Q192268",
@@ -398,22 +416,22 @@
    "cat": "Abydos"
   },
   {
-   "id": "Q5736",
-   "name": "Amarna",
+   "id": "Q461793",
+   "name": "Cairo International Airport",
    "sl": 57,
-   "file": "Amarna 1 llegenda.jpg",
-   "lat": 27.6617,
-   "lon": 30.9056,
-   "kind": "both",
+   "file": "Cairo Int. Airport - NASA.JPG",
+   "lat": 30.1219,
+   "lon": 31.4056,
+   "kind": "built",
    "types": [
-    "ancient city",
-    "archaeological site",
-    "tell"
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Amarna"
+   "cat": "Cairo International Airport"
   },
   {
    "id": "Q192418",
@@ -432,24 +450,6 @@
    "partOf": null,
    "also": [],
    "cat": "Pyramid of Djoser"
-  },
-  {
-   "id": "Q461793",
-   "name": "Cairo International Airport",
-   "sl": 54,
-   "file": "Cairo Int. Airport - NASA.JPG",
-   "lat": 30.1219,
-   "lon": 31.4056,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Cairo International Airport"
   },
   {
    "id": "Q208358",
@@ -578,6 +578,25 @@
    "cat": "Grand Egyptian Museum"
   },
   {
+   "id": "Q613037",
+   "name": "Temple of Edfu",
+   "sl": 47,
+   "file": "Temple of Edfu 02.jpg",
+   "lat": 24.9778,
+   "lon": 32.8733,
+   "kind": "built",
+   "types": [
+    "archaeological site",
+    "Egyptian temple",
+    "ruins",
+    "temple"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Edfu Temple"
+  },
+  {
    "id": "Q915413",
    "name": "Mosque of Ibn Tulun",
    "sl": 46,
@@ -612,42 +631,6 @@
    "cat": "Pyramid of Menkaure"
   },
   {
-   "id": "Q613037",
-   "name": "Temple of Edfu",
-   "sl": 46,
-   "file": "Temple of Edfu 02.jpg",
-   "lat": 24.9778,
-   "lon": 32.8733,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "Egyptian temple",
-    "ruins",
-    "temple"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Edfu Temple"
-  },
-  {
-   "id": "Q835309",
-   "name": "tomb of Tutankhamun",
-   "sl": 46,
-   "file": "Inside Pharaoh Tutankhamun's tomb, 18th dynasty.jpg",
-   "lat": 25.7404,
-   "lon": 32.6014,
-   "kind": "built",
-   "types": [
-    "hypogeum",
-    "tomb"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "KV62"
-  },
-  {
    "id": "Q260386",
    "name": "Valley of the Queens",
    "sl": 46,
@@ -672,14 +655,51 @@
    "file": "Templo funerario de Hatshepsut, Luxor, Egipto, 2022-04-03, DD 13.jpg",
    "lat": 25.7375,
    "lon": 32.6075,
-   "kind": "built",
+   "kind": "both",
    "types": [
-    "archaeological site"
+    "Ancient Egyptian necropolis",
+    "archaeological site",
+    "cirque"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
    "cat": "Deir el-Bahari"
+  },
+  {
+   "id": "Q326268",
+   "name": "Sharm el-Sheikh International Airport",
+   "sl": 45,
+   "file": "Terminal 2 Sharm el-Sheikh Airport.JPG",
+   "lat": 27.9772,
+   "lon": 34.3947,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Sharm el-Sheikh International Airport"
+  },
+  {
+   "id": "Q835309",
+   "name": "tomb of Tutankhamun",
+   "sl": 45,
+   "file": "Inside Pharaoh Tutankhamun's tomb, 18th dynasty.jpg",
+   "lat": 25.7404,
+   "lon": 32.6014,
+   "kind": "built",
+   "types": [
+    "hypogeum",
+    "tomb"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "KV62"
   },
   {
    "id": "Q603841",
@@ -718,27 +738,9 @@
    "cat": "Colossi of Memnon"
   },
   {
-   "id": "Q326268",
-   "name": "Sharm el-Sheikh International Airport",
-   "sl": 44,
-   "file": "Terminal 2 Sharm el-Sheikh Airport.JPG",
-   "lat": 27.9772,
-   "lon": 34.3947,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Sharm el-Sheikh International Airport"
-  },
-  {
    "id": "Q385191",
    "name": "Hurghada International Airport",
-   "sl": 43,
+   "sl": 44,
    "file": "Hurghada-Airport.jpg",
    "lat": 27.1781,
    "lon": 33.7992,
@@ -752,6 +754,22 @@
    "partOf": null,
    "also": [],
    "cat": "Hurghada International Airport"
+  },
+  {
+   "id": "Q29223",
+   "name": "Theban Necropolis",
+   "sl": 44,
+   "file": "SFEC AEH -ThebesNecropolis-2010-FULL-Overview-039.jpg",
+   "lat": 25.7333,
+   "lon": 32.6,
+   "kind": "built",
+   "types": [
+    "Ancient Egyptian necropolis"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Theban Necropolis"
   },
   {
    "id": "Q278988",
@@ -787,22 +805,6 @@
    "partOf": null,
    "also": [],
    "cat": "Red Pyramid"
-  },
-  {
-   "id": "Q29223",
-   "name": "Theban Necropolis",
-   "sl": 43,
-   "file": "SFEC AEH -ThebesNecropolis-2010-FULL-Overview-039.jpg",
-   "lat": 25.7333,
-   "lon": 32.6,
-   "kind": "built",
-   "types": [
-    "Ancient Egyptian necropolis"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Theban Necropolis"
   },
   {
    "id": "Q459608",
@@ -845,7 +847,7 @@
   },
   {
    "id": "Q312342",
-   "name": "Al-Azhar Mosque",
+   "name": "al-Azhar Mosque",
    "sl": 41,
    "file": "Cairo - Islamic district - Al Azhar Mosque and University.JPG",
    "lat": 30.0457,
@@ -915,20 +917,23 @@
    "cat": "Avaris"
   },
   {
-   "id": "Q46291",
-   "name": "Isthmus of Suez",
+   "id": "Q750212",
+   "name": "Deir el-Medina",
    "sl": 39,
-   "file": "Nile River and delta from orbit.jpg",
-   "lat": 30.4917,
-   "lon": 32.7083,
-   "kind": "natural",
+   "file": "Deir el-Medina, Luxor, Egipto, 2022-04-03, DD 18.jpg",
+   "lat": 25.7283,
+   "lon": 32.6014,
+   "kind": "built",
    "types": [
-    "isthmus"
+    "archaeological site",
+    "cultural heritage",
+    "human settlement",
+    "necropolis"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": ""
+   "cat": "Deir el-Medina"
   },
   {
    "id": "Q622640",
@@ -963,25 +968,6 @@
    "partOf": null,
    "also": [],
    "cat": "Ramesseum"
-  },
-  {
-   "id": "Q750212",
-   "name": "Deir el-Medina",
-   "sl": 38,
-   "file": "Deir el-Medina, Luxor, Egipto, 2022-04-03, DD 18.jpg",
-   "lat": 25.7283,
-   "lon": 32.6014,
-   "kind": "built",
-   "types": [
-    "archaeological site",
-    "cultural heritage",
-    "human settlement",
-    "necropolis"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Deir el-Medina"
   },
   {
    "id": "Q1330952",
@@ -1033,6 +1019,22 @@
    "cat": "Great Bitter Lake"
   },
   {
+   "id": "Q1140642",
+   "name": "Mount Catherine",
+   "sl": 37,
+   "file": "Sinai-Mosesberg-168-Blick zum Katharinenberg-2009-gje.jpg",
+   "lat": 28.5108,
+   "lon": 33.9553,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Mount Catherine"
+  },
+  {
    "id": "Q683511",
    "name": "Mosque of Amr ibn al-As",
    "sl": 36,
@@ -1047,22 +1049,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mosque of Amr ibn al-As"
-  },
-  {
-   "id": "Q1140642",
-   "name": "Mount Catherine",
-   "sl": 36,
-   "file": "Sinai-Mosesberg-168-Blick zum Katharinenberg-2009-gje.jpg",
-   "lat": 28.5108,
-   "lon": 33.9553,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Mount Catherine"
   },
   {
    "id": "Q937930",
@@ -1135,8 +1121,8 @@
    "name": "Naucratis",
    "sl": 35,
    "file": "Plate sphinx BM GR1965.9-30.705.jpg",
-   "lat": 30.9,
-   "lon": 30.6167,
+   "lat": 30.9007,
+   "lon": 30.5918,
    "kind": "built",
    "types": [
     "ancient city",
@@ -1414,6 +1400,23 @@
    "partOf": null,
    "also": [],
    "cat": "Abu Rawash"
+  },
+  {
+   "id": "Q2082231",
+   "name": "Lake Mariout",
+   "sl": 29,
+   "file": "Salt refining-Lake Mariout.JPG",
+   "lat": 31.1531,
+   "lon": 29.8986,
+   "kind": "natural",
+   "types": [
+    "brackish water",
+    "lagoon"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Lake Mariout"
   }
  ]
 }

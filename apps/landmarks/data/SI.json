@@ -59,7 +59,7 @@
   {
    "id": "Q15903",
    "name": "Postojna Cave",
-   "sl": 51,
+   "sl": 52,
    "file": "Burger PostojnskaJama.jpg",
    "lat": 45.7828,
    "lon": 14.2037,
@@ -128,7 +128,7 @@
   {
    "id": "Q831903",
    "name": "Lake Bohinj",
-   "sl": 41,
+   "sl": 42,
    "file": "Aerial image of Lake Bohinj (view from the south).jpg",
    "lat": 46.2834,
    "lon": 13.8589,
@@ -177,6 +177,22 @@
    "cat": "Predjama Castle"
   },
   {
+   "id": "Q2075156",
+   "name": "Ljubljana Castle",
+   "sl": 32,
+   "file": "Ljubljanski grad in Grajski grič.jpg",
+   "lat": 46.0487,
+   "lon": 14.5086,
+   "kind": "built",
+   "types": [
+    "castle"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Ljubljana Castle"
+  },
+  {
    "id": "Q609634",
    "name": "Southern Limestone Alps",
    "sl": 32,
@@ -194,22 +210,6 @@
     "IT"
    ],
    "cat": "Southern Limestone Alps"
-  },
-  {
-   "id": "Q2075156",
-   "name": "Ljubljana Castle",
-   "sl": 31,
-   "file": "Ljubljanski grad in Grajski grič.jpg",
-   "lat": 46.0487,
-   "lon": 14.5086,
-   "kind": "built",
-   "types": [
-    "castle"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ljubljana Castle"
   },
   {
    "id": "Q975819",
@@ -277,6 +277,22 @@
    "cat": "Ljubljana Cathedral"
   },
   {
+   "id": "Q2049047",
+   "name": "Bled Castle",
+   "sl": 27,
+   "file": "4260 Bled, Slovenia - panoramio.jpg",
+   "lat": 46.3697,
+   "lon": 14.1006,
+   "kind": "built",
+   "types": [
+    "spur castle"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bled Castle"
+  },
+  {
    "id": "Q205836",
    "name": "Lake Cerknica",
    "sl": 27,
@@ -292,22 +308,6 @@
    "partOf": null,
    "also": [],
    "cat": "Lake Cerknica"
-  },
-  {
-   "id": "Q2049047",
-   "name": "Bled Castle",
-   "sl": 26,
-   "file": "4260 Bled, Slovenia - panoramio.jpg",
-   "lat": 46.3697,
-   "lon": 14.1006,
-   "kind": "built",
-   "types": [
-    "spur castle"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Bled Castle"
   },
   {
    "id": "Q660029",
@@ -380,6 +380,24 @@
    "cat": "Stol (Karawanks)"
   },
   {
+   "id": "Q676315",
+   "name": "Triple Bridge",
+   "sl": 25,
+   "file": "COVID-19 pandemic in Slovenia (Ljubljana downtown, center).jpg",
+   "lat": 46.0511,
+   "lon": 14.5062,
+   "kind": "built",
+   "types": [
+    "arch bridge",
+    "road bridge",
+    "stone bridge"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Triple Bridge"
+  },
+  {
    "id": "Q218853",
    "name": "Pohorje",
    "sl": 24,
@@ -411,24 +429,6 @@
    "partOf": null,
    "also": [],
    "cat": "Snežnik"
-  },
-  {
-   "id": "Q676315",
-   "name": "Triple Bridge",
-   "sl": 24,
-   "file": "COVID-19 pandemic in Slovenia (Ljubljana downtown, center).jpg",
-   "lat": 46.0511,
-   "lon": 14.5062,
-   "kind": "built",
-   "types": [
-    "arch bridge",
-    "road bridge",
-    "stone bridge"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Triple Bridge"
   },
   {
    "id": "Q671860",
@@ -562,6 +562,22 @@
    "cat": "Stožice Arena"
   },
   {
+   "id": "Q1785618",
+   "name": "Franciscan Church of the Annunciation",
+   "sl": 22,
+   "file": "Ljubljana - Annunciation Church 2.jpg",
+   "lat": 46.0519,
+   "lon": 14.5061,
+   "kind": "built",
+   "types": [
+    "parish church"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Annunciation Church (Ljubljana)"
+  },
+  {
    "id": "Q588460",
    "name": "Grintovec",
    "sl": 22,
@@ -594,20 +610,24 @@
    "cat": "Prešeren Square"
   },
   {
-   "id": "Q1785618",
-   "name": "Franciscan Church of the Annunciation",
+   "id": "Q12034073",
+   "name": "Arch. Plečnik's Marketplace",
    "sl": 21,
-   "file": "Ljubljana - Annunciation Church 2.jpg",
-   "lat": 46.0519,
-   "lon": 14.5061,
+   "file": "Ljubljana - Central Market.jpg",
+   "lat": 46.0514,
+   "lon": 14.5086,
    "kind": "built",
    "types": [
-    "parish church"
+    "market",
+    "square"
    ],
-   "whs": false,
-   "partOf": null,
+   "whs": true,
+   "partOf": {
+    "id": "Q64494878",
+    "name": "The works of Jože Plečnik in Ljubljana – Human Centred Urban Design"
+   },
    "also": [],
-   "cat": "Annunciation Church (Ljubljana)"
+   "cat": "Arch. Plečnik's Marketplace"
   },
   {
    "id": "Q3436372",
@@ -657,26 +677,6 @@
    "partOf": null,
    "also": [],
    "cat": "Škrlatica"
-  },
-  {
-   "id": "Q12034073",
-   "name": "Arch. Plečnik's Marketplace",
-   "sl": 20,
-   "file": "Ljubljana - Central Market.jpg",
-   "lat": 46.0514,
-   "lon": 14.5086,
-   "kind": "built",
-   "types": [
-    "market",
-    "square"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q64494878",
-    "name": "The works of Jože Plečnik in Ljubljana – Human Centred Urban Design"
-   },
-   "also": [],
-   "cat": "Arch. Plečnik's Marketplace"
   },
   {
    "id": "Q619970",
@@ -749,6 +749,22 @@
    "cat": "Mittagskogel"
   },
   {
+   "id": "Q4178650",
+   "name": "Nebotičnik",
+   "sl": 18,
+   "file": "Neboticnik Tower 2.jpg",
+   "lat": 46.0532,
+   "lon": 14.5036,
+   "kind": "built",
+   "types": [
+    "tower block"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Nebotičnik"
+  },
+  {
    "id": "Q478048",
    "name": "Port of Koper",
    "sl": 18,
@@ -782,6 +798,22 @@
    "cat": "Arena Petrol"
   },
   {
+   "id": "Q2428528",
+   "name": "Tivoli City Park",
+   "sl": 18,
+   "file": "Liubliana 16.jpg",
+   "lat": 46.0539,
+   "lon": 14.4967,
+   "kind": "built",
+   "types": [
+    "urban park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Tivoli City Park"
+  },
+  {
    "id": "Q1430355",
    "name": "Krn",
    "sl": 17,
@@ -798,20 +830,20 @@
    "cat": "Krn"
   },
   {
-   "id": "Q4178650",
-   "name": "Nebotičnik",
+   "id": "Q3444329",
+   "name": "Ljubljana Town Hall",
    "sl": 17,
-   "file": "Neboticnik Tower 2.jpg",
-   "lat": 46.0532,
-   "lon": 14.5036,
+   "file": "Ljubljana BW 2014-10-09 11-34-41.jpg",
+   "lat": 46.0497,
+   "lon": 14.5071,
    "kind": "built",
    "types": [
-    "tower block"
+    "Rathaus"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Nebotičnik"
+   "cat": "Ljubljana Town Hall"
   },
   {
    "id": "Q1432473",
@@ -832,20 +864,39 @@
    "cat": "Portorož Airport"
   },
   {
-   "id": "Q2428528",
-   "name": "Tivoli City Park",
+   "id": "Q281217",
+   "name": "Slovene Hills",
    "sl": 17,
-   "file": "Liubliana 16.jpg",
-   "lat": 46.0539,
-   "lon": 14.4967,
+   "file": "Jeruzalem-trte.jpg",
+   "lat": 46.5833,
+   "lon": 15.9167,
+   "kind": "natural",
+   "types": [
+    "hill chain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "AT"
+   ],
+   "cat": "Slovene Hills"
+  },
+  {
+   "id": "Q12363",
+   "name": "Solkan Bridge",
+   "sl": 17,
+   "file": "Solkanski most čez Sočo2.jpg",
+   "lat": 45.9785,
+   "lon": 13.6518,
    "kind": "built",
    "types": [
-    "urban park"
+    "arch bridge",
+    "stone bridge"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Tivoli City Park"
+   "cat": "Solkan Bridge"
   },
   {
    "id": "Q3112317",
@@ -863,6 +914,25 @@
    "partOf": null,
    "also": [],
    "cat": "Big Pasture Plateau"
+  },
+  {
+   "id": "Q650987",
+   "name": "Aljaž Tower",
+   "sl": 16,
+   "file": "AljazevStolp3039.jpg",
+   "lat": 46.3783,
+   "lon": 13.8366,
+   "kind": "built",
+   "types": [
+    "cultural heritage site in Slovenia",
+    "mountain hut",
+    "tower",
+    "triangulation station"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Aljaž Tower"
   },
   {
    "id": "Q970178",
@@ -885,8 +955,8 @@
    "name": "Cross Cave",
    "sl": 16,
    "file": "Burger KriznaJama 02.jpg",
-   "lat": 45.7422,
-   "lon": 14.4603,
+   "lat": 45.82,
+   "lon": 14.2458,
    "kind": "both",
    "types": [
     "archaeological site",
@@ -918,20 +988,38 @@
    "cat": "Golica"
   },
   {
-   "id": "Q3444329",
-   "name": "Ljubljana Town Hall",
+   "id": "Q3034795",
+   "name": "Ljubljana Botanical Garden",
    "sl": 16,
-   "file": "Ljubljana BW 2014-10-09 11-34-41.jpg",
-   "lat": 46.0497,
-   "lon": 14.5071,
+   "file": "Botanični vrt Ljubljana (Ižanska, 2025).jpg",
+   "lat": 46.0402,
+   "lon": 14.5144,
    "kind": "built",
    "types": [
-    "Rathaus"
+    "botanical garden"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Ljubljana Town Hall"
+   "cat": "University of Ljubljana Botanical Garden"
+  },
+  {
+   "id": "Q569522",
+   "name": "Loibl Pass",
+   "sl": 16,
+   "file": "Ferlach Loibltal Alter Loiblpass mit Obelisken 24052011 555.jpg",
+   "lat": 46.4392,
+   "lon": 14.2666,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "AT"
+   ],
+   "cat": "Loiblpass/Ljubelj"
   },
   {
    "id": "Q2617274",
@@ -950,6 +1038,22 @@
    "cat": "Maribor Cathedral"
   },
   {
+   "id": "Q4281383",
+   "name": "Maribor Synagogue",
+   "sl": 16,
+   "file": "Maribor Synagogue 02.JPG",
+   "lat": 46.5567,
+   "lon": 15.6477,
+   "kind": "built",
+   "types": [
+    "synagogue"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Maribor Synagogue"
+  },
+  {
    "id": "Q128857",
    "name": "Rogla",
    "sl": 16,
@@ -966,39 +1070,20 @@
    "cat": "Rogla"
   },
   {
-   "id": "Q281217",
-   "name": "Slovene Hills",
+   "id": "Q1366155",
+   "name": "Sečovlje Saltworks",
    "sl": 16,
-   "file": "Jeruzalem-trte.jpg",
-   "lat": 46.5833,
-   "lon": 15.9167,
+   "file": "Secoveljske soline - Lera3.jpg",
+   "lat": 45.4814,
+   "lon": 13.6029,
    "kind": "natural",
    "types": [
-    "hill chain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "AT"
-   ],
-   "cat": "Slovene Hills"
-  },
-  {
-   "id": "Q12363",
-   "name": "Solkan Bridge",
-   "sl": 16,
-   "file": "Solkanski most čez Sočo2.jpg",
-   "lat": 45.9785,
-   "lon": 13.6518,
-   "kind": "built",
-   "types": [
-    "arch bridge",
-    "stone bridge"
+    "salt evaporation pond"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Solkan Bridge"
+   "cat": "Sečovlje Salina"
   },
   {
    "id": "Q3234894",
@@ -1017,6 +1102,22 @@
    "cat": "Tartini Square"
   },
   {
+   "id": "Q1089225",
+   "name": "Vršič Pass",
+   "sl": 16,
+   "file": "Passo della Moistrocca 2018-09-29 12.36.56.jpg",
+   "lat": 46.436,
+   "lon": 13.7448,
+   "kind": "natural",
+   "types": [
+    "mountain pass"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Vršič Pass"
+  },
+  {
    "id": "Q3110294",
    "name": "Wild Lake",
    "sl": 16,
@@ -1033,25 +1134,6 @@
    "partOf": null,
    "also": [],
    "cat": "Divje jezero"
-  },
-  {
-   "id": "Q650987",
-   "name": "Aljaž Tower",
-   "sl": 15,
-   "file": "AljazevStolp3039.jpg",
-   "lat": 46.3783,
-   "lon": 13.8366,
-   "kind": "built",
-   "types": [
-    "cultural heritage site in Slovenia",
-    "mountain hut",
-    "tower",
-    "triangulation station"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Aljaž Tower"
   },
   {
    "id": "Q2477997",
@@ -1089,7 +1171,7 @@
    "id": "Q1085897",
    "name": "Črni Kal Viaduct",
    "sl": 15,
-   "file": "Črni Kal gradnja 2002.JPG",
+   "file": "Viadukt Črni Kal.jpg",
    "lat": 45.5575,
    "lon": 13.8712,
    "kind": "built",
@@ -1101,22 +1183,6 @@
    "partOf": null,
    "also": [],
    "cat": "Črni Kal Viaduct"
-  },
-  {
-   "id": "Q3034795",
-   "name": "Ljubljana Botanical Garden",
-   "sl": 15,
-   "file": "Ljubljana Botanic Garden - pond.jpg",
-   "lat": 46.0402,
-   "lon": 14.5144,
-   "kind": "built",
-   "types": [
-    "botanical garden"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "University of Ljubljana Botanical Garden"
   },
   {
    "id": "Q1890215",
@@ -1137,20 +1203,20 @@
    "cat": "Mangart"
   },
   {
-   "id": "Q4281383",
-   "name": "Maribor Synagogue",
+   "id": "Q7541826",
+   "name": "Opera Ljubljana",
    "sl": 15,
-   "file": "Maribor Synagogue 02.JPG",
-   "lat": 46.5567,
-   "lon": 15.6477,
+   "file": "Slovensko narodno gledališče Opera in balet Ljubljana (Ljubljana Opera and Ballet, Slovenia).jpg",
+   "lat": 46.0526,
+   "lon": 14.5007,
    "kind": "built",
    "types": [
-    "synagogue"
+    "opera house"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Maribor Synagogue"
+   "cat": "Ljubljana Opera House"
   },
   {
    "id": "Q1040008",
@@ -1169,20 +1235,37 @@
    "cat": "Razor (mountain)"
   },
   {
-   "id": "Q1366155",
-   "name": "Sečovlje Saltworks",
+   "id": "Q506046",
+   "name": "Stična abbey",
    "sl": 15,
-   "file": "Secoveljske soline - Lera3.jpg",
-   "lat": 45.4814,
-   "lon": 13.6029,
-   "kind": "natural",
+   "file": "Cistercijanski samostan Stična (Stična Abbey, Slovenia).jpg",
+   "lat": 45.9569,
+   "lon": 14.8045,
+   "kind": "built",
    "types": [
-    "salt evaporation pond"
+    "Cistercian monastery"
    ],
    "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Sečovlje Salina"
+   "cat": "Stična Abbey"
+  },
+  {
+   "id": "Q2722886",
+   "name": "Vilenica Cave",
+   "sl": 15,
+   "file": "Vilenica.jpg",
+   "lat": 45.6744,
+   "lon": 13.9119,
+   "kind": "both",
+   "types": [
+    "archaeological site",
+    "show cave"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Vilenica Cave"
   },
   {
    "id": "Q3790872",
@@ -1250,22 +1333,6 @@
    "cat": "Museum of Modern Art (Ljubljana)"
   },
   {
-   "id": "Q7541826",
-   "name": "Opera Ljubljana",
-   "sl": 14,
-   "file": "Slovensko narodno gledališče Opera in balet Ljubljana (Ljubljana Opera and Ballet, Slovenia).jpg",
-   "lat": 46.0526,
-   "lon": 14.5007,
-   "kind": "built",
-   "types": [
-    "opera house"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Ljubljana Opera House"
-  },
-  {
    "id": "Q4863757",
    "name": "Potok Cave",
    "sl": 14,
@@ -1281,72 +1348,6 @@
    "partOf": null,
    "also": [],
    "cat": "Potok Cave"
-  },
-  {
-   "id": "Q238644",
-   "name": "Prisojnik",
-   "sl": 14,
-   "file": "Prisank 05082007 02.jpg",
-   "lat": 46.426,
-   "lon": 13.7691,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Prisojnik"
-  },
-  {
-   "id": "Q909998",
-   "name": "Russian Chapel",
-   "sl": 14,
-   "file": "Vršič-228087.jpg",
-   "lat": 46.4425,
-   "lon": 13.768,
-   "kind": "built",
-   "types": [
-    "Orthodox chapel"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Russian Chapel on the Vršič Pass"
-  },
-  {
-   "id": "Q3861947",
-   "name": "Sabotin",
-   "sl": 14,
-   "file": "Sabotin hill, Slovenia.jpg",
-   "lat": 45.9884,
-   "lon": 13.6348,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "IT"
-   ],
-   "cat": "Sabotin"
-  },
-  {
-   "id": "Q506046",
-   "name": "Stična abbey",
-   "sl": 14,
-   "file": "Cistercijanski samostan Stična (Stična Abbey, Slovenia).jpg",
-   "lat": 45.9569,
-   "lon": 14.8045,
-   "kind": "built",
-   "types": [
-    "Cistercian monastery"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Stična Abbey"
   }
  ]
 }

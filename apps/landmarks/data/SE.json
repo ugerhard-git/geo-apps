@@ -2,6 +2,26 @@
  "country": "SE",
  "items": [
   {
+   "id": "Q122574",
+   "name": "Gulf of Bothnia",
+   "sl": 87,
+   "file": "Solis Occasus in Sino Bothnico.jpg",
+   "lat": 63,
+   "lon": 20,
+   "kind": "natural",
+   "types": [
+    "bay",
+    "gulf",
+    "tautological place names"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "FI"
+   ],
+   "cat": "Gulf of Bothnia"
+  },
+  {
    "id": "Q173596",
    "name": "Vänern",
    "sl": 79,
@@ -116,8 +136,8 @@
    "name": "Kebnekaise",
    "sl": 56,
    "file": "Kebnekaise view of the tops from the south.jpg",
-   "lat": 67.8833,
-   "lon": 18.55,
+   "lat": 67.9046,
+   "lon": 18.5284,
    "kind": "natural",
    "types": [
     "highest point",
@@ -186,25 +206,9 @@
    "cat": "Avicii Arena"
   },
   {
-   "id": "Q213988",
-   "name": "Skogskyrkogården",
-   "sl": 44,
-   "file": "Skogskyrk Grav 2006.jpg",
-   "lat": 59.2756,
-   "lon": 18.0994,
-   "kind": "",
-   "types": [
-    "cemetery"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Skogskyrkogården"
-  },
-  {
    "id": "Q750444",
    "name": "Stockholm Palace",
-   "sl": 44,
+   "sl": 45,
    "file": "Stockholms slott (Stockholm Palace) (24831039126).jpg",
    "lat": 59.3267,
    "lon": 18.0717,
@@ -219,6 +223,40 @@
    "partOf": null,
    "also": [],
    "cat": "Royal Palace, Stockholm"
+  },
+  {
+   "id": "Q936884",
+   "name": "Engelsberg Ironworks",
+   "sl": 44,
+   "file": "Engelsberg-Huettenwerk-01.jpg",
+   "lat": 59.9692,
+   "lon": 16.0103,
+   "kind": "built",
+   "types": [
+    "architectural ensemble",
+    "ironworks",
+    "working life museum"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Engelsbergs bruk"
+  },
+  {
+   "id": "Q213988",
+   "name": "Skogskyrkogården",
+   "sl": 44,
+   "file": "Skogskyrk Grav 2006.jpg",
+   "lat": 59.2756,
+   "lon": 18.0994,
+   "kind": "",
+   "types": [
+    "cemetery"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Skogskyrkogården"
   },
   {
    "id": "Q206435",
@@ -236,24 +274,6 @@
    "partOf": null,
    "also": [],
    "cat": "Turning Torso"
-  },
-  {
-   "id": "Q936884",
-   "name": "Engelsberg Ironworks",
-   "sl": 43,
-   "file": "Engelsberg-Huettenwerk-01.jpg",
-   "lat": 59.9692,
-   "lon": 16.0103,
-   "kind": "built",
-   "types": [
-    "architectural ensemble",
-    "ironworks",
-    "working life museum"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Engelsbergs bruk"
   },
   {
    "id": "Q211425",
@@ -308,6 +328,24 @@
    "cat": "Uppsala domkyrka"
   },
   {
+   "id": "Q1137115",
+   "name": "Gothenburg-Landvetter Airport",
+   "sl": 41,
+   "file": "GOT D-AEMD.jpg",
+   "lat": 57.66,
+   "lon": 12.2911,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gothenburg-Landvetter Airport"
+  },
+  {
    "id": "Q727078",
    "name": "Stockholm Olympic Stadium",
    "sl": 41,
@@ -334,7 +372,7 @@
    "kind": "built",
    "types": [
     "multi-purpose hall",
-    "Multi-purpose stadium",
+    "multi-purpose stadium",
     "stadium"
    ],
    "whs": false,
@@ -357,24 +395,6 @@
    "partOf": null,
    "also": [],
    "cat": "Göta Canal"
-  },
-  {
-   "id": "Q1137115",
-   "name": "Gothenburg-Landvetter Airport",
-   "sl": 40,
-   "file": "GOT D-AEMD.jpg",
-   "lat": 57.66,
-   "lon": 12.2911,
-   "kind": "built",
-   "types": [
-    "airport",
-    "commercial traffic aerodrome",
-    "international airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Gothenburg-Landvetter Airport"
   },
   {
    "id": "Q901371",
@@ -499,25 +519,9 @@
    "cat": "Stockholm City Hall"
   },
   {
-   "id": "Q953092",
-   "name": "Abisko National Park",
-   "sl": 36,
-   "file": "Abiskojåkka.jpg",
-   "lat": 68.3243,
-   "lon": 18.6807,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Abisko National Park"
-  },
-  {
    "id": "Q920206",
    "name": "Grimeton VLF transmitter",
-   "sl": 36,
+   "sl": 37,
    "file": "Varberg Radio Station.jpg",
    "lat": 57.114,
    "lon": 12.4044,
@@ -536,7 +540,7 @@
   {
    "id": "Q1916655",
    "name": "Hovgården",
-   "sl": 36,
+   "sl": 37,
    "file": "Hovgården Royal Tumuli & Adelsö Church 2009.jpg",
    "lat": 59.36,
    "lon": 17.52,
@@ -554,6 +558,22 @@
    "cat": "Hovgården"
   },
   {
+   "id": "Q953092",
+   "name": "Abisko National Park",
+   "sl": 36,
+   "file": "Abiskojåkka.jpg",
+   "lat": 68.3243,
+   "lon": 18.6807,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Abisko National Park"
+  },
+  {
    "id": "Q1968711",
    "name": "Nobel Prize Museum",
    "sl": 36,
@@ -568,6 +588,25 @@
    "partOf": null,
    "also": [],
    "cat": "Nobel Prize Museum"
+  },
+  {
+   "id": "Q945780",
+   "name": "Sarek National Park",
+   "sl": 36,
+   "file": "Sarek aerial 1.jpg",
+   "lat": 67.2883,
+   "lon": 17.6691,
+   "kind": "natural",
+   "types": [
+    "national park"
+   ],
+   "whs": true,
+   "partOf": {
+    "id": "Q1137314",
+    "name": "Laponian National Park"
+   },
+   "also": [],
+   "cat": "Sarek National Park"
   },
   {
    "id": "Q664946",
@@ -602,25 +641,6 @@
    "partOf": null,
    "also": [],
    "cat": "Råsunda Stadium"
-  },
-  {
-   "id": "Q945780",
-   "name": "Sarek National Park",
-   "sl": 35,
-   "file": "Rapadalen-mittre-25.jpg",
-   "lat": 67.2883,
-   "lon": 17.6691,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q1137314",
-    "name": "Laponian National Park"
-   },
-   "also": [],
-   "cat": "Sarek National Park"
   },
   {
    "id": "Q1133075",
@@ -831,6 +851,22 @@
    "cat": "Nordiska museet"
   },
   {
+   "id": "Q1761052",
+   "name": "Rock Carvings in Tanum",
+   "sl": 33,
+   "file": "Tanumshede 2005 rock carvings 7.jpg",
+   "lat": 58.7,
+   "lon": 11.3364,
+   "kind": "built",
+   "types": [
+    "archaeological site"
+   ],
+   "whs": true,
+   "partOf": null,
+   "also": [],
+   "cat": "Rock carvings in Tanum"
+  },
+  {
    "id": "Q29863",
    "name": "Stockholm Bromma Airport",
    "sl": 33,
@@ -864,20 +900,21 @@
    "cat": "Hornavan"
   },
   {
-   "id": "Q1761052",
-   "name": "Rock Carvings in Tanum",
+   "id": "Q898922",
+   "name": "Malmö Airport",
    "sl": 32,
-   "file": "Tanumshede 2005 rock carvings 7.jpg",
-   "lat": 58.7,
-   "lon": 11.3364,
+   "file": "Sturup airport.jpg",
+   "lat": 55.53,
+   "lon": 13.3714,
    "kind": "built",
    "types": [
-    "archaeological site"
+    "airport",
+    "commercial traffic aerodrome"
    ],
-   "whs": true,
+   "whs": false,
    "partOf": null,
    "also": [],
-   "cat": "Rock carvings in Tanum"
+   "cat": "Malmö Airport"
   },
   {
    "id": "Q472975",
@@ -915,21 +952,22 @@
    "cat": "Swedish Museum of Natural History"
   },
   {
-   "id": "Q898922",
-   "name": "Malmö Airport",
+   "id": "Q1756286",
+   "name": "Gammelstad Church Town",
    "sl": 31,
-   "file": "Sturup airport.jpg",
-   "lat": 55.53,
-   "lon": 13.3714,
-   "kind": "built",
+   "file": "Gammelstad.jpg",
+   "lat": 65.6461,
+   "lon": 22.0286,
+   "kind": "",
    "types": [
-    "airport",
-    "commercial traffic aerodrome"
+    "church town of Sweden",
+    "cultural property",
+    "heritage site in Sweden"
    ],
-   "whs": false,
+   "whs": true,
    "partOf": null,
    "also": [],
-   "cat": "Malmö Airport"
+   "cat": "Church village of Gammelstad, Luleå"
   },
   {
    "id": "Q657118",
@@ -997,24 +1035,6 @@
    "partOf": null,
    "also": [],
    "cat": "Gamla bron, Umeå"
-  },
-  {
-   "id": "Q1756286",
-   "name": "Gammelstad Church Town",
-   "sl": 30,
-   "file": "Gammelstad.jpg",
-   "lat": 65.6461,
-   "lon": 22.0286,
-   "kind": "",
-   "types": [
-    "church town of Sweden",
-    "cultural property",
-    "heritage site in Sweden"
-   ],
-   "whs": true,
-   "partOf": null,
-   "also": [],
-   "cat": "Church village of Gammelstad, Luleå"
   },
   {
    "id": "Q1413270",
@@ -1116,6 +1136,22 @@
    "partOf": null,
    "also": [],
    "cat": "Kiruna Airport"
+  },
+  {
+   "id": "Q1431971",
+   "name": "Luleå/Kallax Airport",
+   "sl": 29,
+   "file": "Luleå airport entrance.jpg",
+   "lat": 65.5436,
+   "lon": 22.1219,
+   "kind": "built",
+   "types": [
+    "airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Luleå Airport"
   },
   {
    "id": "Q175960",
@@ -1234,6 +1270,24 @@
    "cat": "Statens historiska museum"
   },
   {
+   "id": "Q1433148",
+   "name": "Umeå Airport",
+   "sl": 28,
+   "file": "Umeå Flygplats-20080726.jpg",
+   "lat": 63.7931,
+   "lon": 20.28,
+   "kind": "built",
+   "types": [
+    "airport",
+    "commercial traffic aerodrome",
+    "international airport"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Umeå Airport"
+  },
+  {
    "id": "Q1433208",
    "name": "Visby Airport",
    "sl": 28,
@@ -1267,6 +1321,24 @@
    "cat": "Eleda Stadion"
   },
   {
+   "id": "Q2376772",
+   "name": "Gävle goat",
+   "sl": 27,
+   "file": "Gavle goat 2019.jpg",
+   "lat": 60.6728,
+   "lon": 17.1465,
+   "kind": "built",
+   "types": [
+    "Christmas tradition",
+    "nonbuilding structure",
+    "Yule Goat"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Gävle goat"
+  },
+  {
    "id": "Q571624",
    "name": "Idrottsparken",
    "sl": 27,
@@ -1281,22 +1353,6 @@
    "partOf": null,
    "also": [],
    "cat": "Norrköping idrottspark"
-  },
-  {
-   "id": "Q1431971",
-   "name": "Luleå/Kallax Airport",
-   "sl": 27,
-   "file": "Luleå airport entrance.jpg",
-   "lat": 65.5436,
-   "lon": 22.1219,
-   "kind": "built",
-   "types": [
-    "airport"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Luleå Airport"
   },
   {
    "id": "Q1236689",
@@ -1332,63 +1388,6 @@
    },
    "also": [],
    "cat": "Muddus National Park"
-  },
-  {
-   "id": "Q54315",
-   "name": "Stockholm Central Station",
-   "sl": 27,
-   "file": "The facade of Stockholms Centralstation, seen from Centralplan, Photo 2.jpg",
-   "lat": 59.33,
-   "lon": 18.0561,
-   "kind": "built",
-   "types": [
-    "architectural ensemble",
-    "central station",
-    "station building"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": "Stockholm Central Station"
-  },
-  {
-   "id": "Q1505447",
-   "name": "Stora Sjöfallet National Park",
-   "sl": 27,
-   "file": "Storasjoefallet1.jpg",
-   "lat": 67.5669,
-   "lon": 17.9937,
-   "kind": "natural",
-   "types": [
-    "national park"
-   ],
-   "whs": true,
-   "partOf": {
-    "id": "Q1137314",
-    "name": "Laponian National Park"
-   },
-   "also": [],
-   "cat": "Stora Sjöfallet National Park"
-  },
-  {
-   "id": "Q1139153",
-   "name": "Three-Country Cairn",
-   "sl": 27,
-   "file": "Cairn des trois royaumes - close up.jpg",
-   "lat": 69.06,
-   "lon": 20.5486,
-   "kind": "built",
-   "types": [
-    "boundary marker",
-    "international tripoint"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "FI",
-    "NO"
-   ],
-   "cat": "Tripoint Norway Sweden Finland"
   }
  ]
 }

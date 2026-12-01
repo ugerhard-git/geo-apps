@@ -4,7 +4,7 @@
   {
    "id": "Q643783",
    "name": "Pristina International Airport Adem Jashari",
-   "sl": 46,
+   "sl": 47,
    "file": "PIIAJ - Limak Kosovo.jpg",
    "lat": 42.5728,
    "lon": 21.0358,
@@ -97,7 +97,7 @@
   {
    "id": "Q1115637",
    "name": "Cathedral of Saint Mother Teresa in Pristina",
-   "sl": 30,
+   "sl": 31,
    "file": "Catedral de la Madre Teresa, Pristina, Kosovo, 2014-04-16, DD 11.JPG",
    "lat": 42.6564,
    "lon": 21.1593,
@@ -419,6 +419,25 @@
    "cat": "Kosovo Museum"
   },
   {
+   "id": "Q20568528",
+   "name": "Velika Rudoka",
+   "sl": 18,
+   "file": "Рудока.jpg",
+   "lat": 41.9185,
+   "lon": 20.7765,
+   "kind": "natural",
+   "types": [
+    "plateau",
+    "summit"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [
+    "MK"
+   ],
+   "cat": ""
+  },
+  {
    "id": "Q15062919",
    "name": "Fierza Reservoir",
    "sl": 17,
@@ -488,25 +507,6 @@
    "cat": "Pashtrik"
   },
   {
-   "id": "Q20568528",
-   "name": "Velika Rudoka",
-   "sl": 17,
-   "file": "Рудока.jpg",
-   "lat": 41.9185,
-   "lon": 20.7765,
-   "kind": "natural",
-   "types": [
-    "plateau",
-    "summit"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "MK"
-   ],
-   "cat": ""
-  },
-  {
    "id": "Q3078443",
    "name": "Fortress of Prizren",
    "sl": 16,
@@ -563,6 +563,22 @@
    "cat": "Terzijski Bridge"
   },
   {
+   "id": "Q25463698",
+   "name": "Mirusha Park",
+   "sl": 15,
+   "file": "Unseen Mirusha.jpg",
+   "lat": 42.5239,
+   "lon": 20.583,
+   "kind": "natural",
+   "types": [
+    "regional park"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q1520663",
    "name": "Radoniq Lake",
    "sl": 15,
@@ -615,22 +631,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mitrovica Bridge"
-  },
-  {
-   "id": "Q25463698",
-   "name": "Mirusha Park",
-   "sl": 14,
-   "file": "Unseen Mirusha.jpg",
-   "lat": 42.5239,
-   "lon": 20.583,
-   "kind": "natural",
-   "types": [
-    "regional park"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q279689",
@@ -692,7 +692,7 @@
    "sl": 13,
    "file": "Erzengelkloster1.jpg",
    "lat": 42.2003,
-   "lon": 20.7636,
+   "lon": 20.7625,
    "kind": "built",
    "types": [
     "archaeological site",
@@ -921,8 +921,8 @@
    "name": "Miruša Waterfalls",
    "sl": 11,
    "file": "KosovoMirusha.jpg",
-   "lat": 42.523,
-   "lon": 20.6028,
+   "lat": 42.5239,
+   "lon": 20.583,
    "kind": "natural",
    "types": [
     "waterfall"
@@ -1253,6 +1253,22 @@
    "cat": "Jazhincë Lake"
   },
   {
+   "id": "Q4908498",
+   "name": "Bill Clinton Boulevard",
+   "sl": 9,
+   "file": "Statut-Clinton-Pristina.JPG",
+   "lat": 42.6563,
+   "lon": 21.1589,
+   "kind": "built",
+   "types": [
+    "square"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": "Bill Clinton Boulevard"
+  },
+  {
    "id": "Q3065266",
    "name": "Church of Saint Nicholas in Prizren",
    "sl": 9,
@@ -1397,25 +1413,6 @@
    "partOf": null,
    "also": [],
    "cat": "Mosque of Kuklibeu"
-  },
-  {
-   "id": "Q7542972",
-   "name": "Small Vraca",
-   "sl": 9,
-   "file": "Мала Враца.jpg",
-   "lat": 41.8861,
-   "lon": 20.7375,
-   "kind": "natural",
-   "types": [
-    "mountain",
-    "summit"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [
-    "MK"
-   ],
-   "cat": ""
   }
  ]
 }

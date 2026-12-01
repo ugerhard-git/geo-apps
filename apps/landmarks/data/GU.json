@@ -4,7 +4,7 @@
   {
    "id": "Q1136355",
    "name": "Antonio B. Won Pat International Airport",
-   "sl": 26,
+   "sl": 27,
    "file": "GuamAntonioWonPatAirport.jpg",
    "lat": 13.485,
    "lon": 144.7975,
@@ -36,6 +36,22 @@
    "cat": "Andersen Air Force Base"
   },
   {
+   "id": "Q4380977",
+   "name": "Mount Lamlam",
+   "sl": 15,
+   "file": "Mount Lamlam.jpg",
+   "lat": 13.3386,
+   "lon": 144.6628,
+   "kind": "natural",
+   "types": [
+    "mountain"
+   ],
+   "whs": false,
+   "partOf": null,
+   "also": [],
+   "cat": ""
+  },
+  {
    "id": "Q621760",
    "name": "Apra Harbor",
    "sl": 14,
@@ -52,22 +68,6 @@
    "partOf": null,
    "also": [],
    "cat": "Apra Harbor"
-  },
-  {
-   "id": "Q4380977",
-   "name": "Mount Lamlam",
-   "sl": 14,
-   "file": "Mount Lamlam.jpg",
-   "lat": 13.3386,
-   "lon": 144.6628,
-   "kind": "natural",
-   "types": [
-    "mountain"
-   ],
-   "whs": false,
-   "partOf": null,
-   "also": [],
-   "cat": ""
   },
   {
    "id": "Q16556041",
