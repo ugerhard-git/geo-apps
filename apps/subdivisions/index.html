@@ -72,13 +72,23 @@
             </div>
           </div>
           <div class="field">
-            <label for="count">How many to show <span id="countOut"></span></label>
-            <input type="range" id="count" min="1" max="1" value="1" step="1" disabled />
-            <div class="hint" id="countHint"></div>
+            <label>Which to show</label>
+            <div class="seg" role="group">
+              <button id="pickRandom" aria-pressed="true">A random handful</button>
+              <button id="pickHand" aria-pressed="false">Chosen by you</button>
+            </div>
           </div>
-          <div class="actions">
-            <button class="ghost" id="shuffle" disabled>Shuffle the selection</button>
+          <div id="randomControls">
+            <div class="field">
+              <label for="count">How many to show <span id="countOut"></span></label>
+              <input type="range" id="count" min="1" max="1" value="1" step="1" disabled />
+            </div>
+            <div class="actions">
+              <button class="ghost" id="shuffle" disabled>Shuffle the selection</button>
+            </div>
           </div>
+          <div class="hint" id="handHint" hidden>Tick the subdivisions to show in the list under the cloud.</div>
+          <div class="hint" id="countHint"></div>
         </div>
 
         <div class="group">
@@ -211,6 +221,39 @@
         <div class="bar" id="bar"><i></i></div>
         <div class="loading" id="loadLabel"></div>
         <div class="note" id="note"></div>
+
+        <section class="card chooser" id="chooser" hidden>
+          <header>
+            <h2>Choose the subdivisions</h2>
+            <p id="chooseCount"></p>
+            <span class="spacer"></span>
+            <button type="button" class="linkish" id="chooseAll">All</button>
+            <button type="button" class="linkish" id="chooseNone">None</button>
+          </header>
+          <div class="body"><div class="chips" id="chooseList"></div></div>
+        </section>
+
+        <section class="card astext" id="asText" hidden>
+          <header>
+            <h2>As text</h2>
+            <div class="seg small" role="group">
+              <button id="textShown" aria-pressed="true">On the sheet</button>
+              <button id="textAll" aria-pressed="false">All</button>
+            </div>
+            <span class="spacer"></span>
+            <button type="button" class="linkish" id="copyText">Copy</button>
+          </header>
+          <div class="body">
+            <textarea
+              id="plainList"
+              readonly
+              rows="6"
+              spellcheck="false"
+              aria-label="Subdivisions, one per line"
+            ></textarea>
+            <div class="hint" id="copyNote" aria-live="polite"></div>
+          </div>
+        </section>
 
         <section class="card sources" id="sources" hidden>
           <header><h2>Sources</h2></header>

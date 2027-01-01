@@ -103,7 +103,8 @@ select {
   font-size: 12.5px;
   color: var(--muted);
 }
-.field .hint {
+.field .hint,
+.group > .hint {
   font-size: 11.5px;
   color: var(--muted);
   margin-top: 4px;
@@ -450,4 +451,90 @@ input[type="color"]:disabled {
   color: var(--muted);
   font-size: 12.5px;
   max-width: 70ch;
+}
+
+/* ── choosing the subdivisions by hand ─────────────────────── */
+#handHint,
+#countHint {
+  margin-top: 8px;
+}
+.chooser > header,
+.astext > header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.chooser > header p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.chooser .spacer,
+.astext .spacer {
+  flex: 1;
+}
+.linkish {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent);
+  font: inherit;
+  font-size: 12.5px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.chips label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px 4px 8px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: var(--panel-2);
+  font-size: 13px;
+  cursor: pointer;
+}
+.chips label:has(input:checked) {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--panel));
+}
+.chips input {
+  margin: 0;
+  accent-color: var(--accent);
+}
+.chips input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ── the list as plain text ───────────────────────────────── */
+.seg.small {
+  width: auto;
+  flex: none;
+}
+.seg.small button {
+  flex: none;
+  white-space: nowrap;
+  padding: 4px 10px;
+  font-size: 12px;
+}
+#plainList {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink);
+  font: 13px/1.5 var(--sans);
+  resize: vertical;
+}
+#copyNote {
+  margin-top: 6px;
+  font-size: 11.5px;
+  color: var(--muted);
 }
