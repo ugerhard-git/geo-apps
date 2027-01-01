@@ -45,20 +45,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # status, not diff: a new file (a country seen for the first time)
-          # counts as a change too.
-          if [ -z "$(git status --porcelain -- apps/names/data)" ]; then
-            echo "No changes."
-            exit 0
-          fi
-          branch="names-data-$(date -u +%Y-%m-%d)"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$branch"
-          git add apps/names/data
-          git commit -m "Names data: monthly refresh $(date -u +%Y-%m-%d)"
-          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$branch"
-          gh pr create --base main --head "$branch" \
-            --title "Names data: monthly refresh $(date -u +%Y-%m-%d)" \
-            --body "Refreshed from Wikipedia by the Names data workflow (run ${GITHUB_RUN_ID}). Check the changed countries, then merge to publish." \
-          || echo "::warning::Couldn't open the pull request; open one from the $branch branch."
+          .github/scripts/refresh-pr.sh apps/names/data \
+            "names-data-$(date -u +%Y-%m-%d)" \
+            "Names data: monthly refresh $(date -u +%Y-%m-%d)" \
+            "Refreshed from Wikipedia by the Names data workflow (run ${GITHUB_RUN_ID}). Check the changed countries, then merge to publish."

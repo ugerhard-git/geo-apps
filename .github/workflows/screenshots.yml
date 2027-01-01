@@ -71,18 +71,7 @@ jobs:
         run: |
           # Only pictures and their list: nothing else may come from the artifact.
           find site/shots -type f ! -name '*.webp' ! -name 'shots.json' -delete
-          if [ -z "$(git status --porcelain -- site/shots)" ]; then
-            echo "No changes."
-            exit 0
-          fi
-          branch="screenshots-$(date -u +%Y-%m-%d-%H%M)"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$branch"
-          git add site/shots
-          git commit -m "App screenshots: new pictures for the overview"
-          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$branch"
-          gh pr create --base main --head "$branch" \
-            --title "App screenshots: new pictures for the overview" \
-            --body "Taken by the App screenshots workflow (run ${GITHUB_RUN_ID}). Look at each picture, then merge to publish." \
-          || echo "::warning::Couldn't open the pull request; open one from the $branch branch."
+          .github/scripts/refresh-pr.sh site/shots \
+            "screenshots-$(date -u +%Y-%m-%d-%H%M)" \
+            "App screenshots: new pictures for the overview" \
+            "Taken by the App screenshots workflow (run ${GITHUB_RUN_ID}). Look at each picture, then merge to publish."
