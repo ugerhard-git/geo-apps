@@ -3,8 +3,8 @@
  * cloud, sized by population or area.
  *
  * Flow: pick a country → Wikidata lists its first-level divisions with their
- * figures (wikidata.js) → a random selection is drawn as a cloud (cloud.js,
- * render.js) → shuffle, resize, export.
+ * figures (wikidata.js) → a random selection, or the ones the user ticks, is
+ * drawn as a cloud (cloud.js, render.js) → shuffle, resize, export.
  */
 
 import { CLDR_VERSION, loadTerritories } from "../../shared/cldr.js";
@@ -54,8 +54,10 @@ let chosen = null;
 let subdivisions = [];
 /** @type {Subdivision[]} those that can be drawn */
 let usable = [];
-/** @type {Subdivision[]} the current random selection */
+/** @type {Subdivision[]} the current selection, random or chosen by hand */
 let picked = [];
+/** @type {Set<string>} the Q-ids ticked in the list, when they are chosen by hand */
+let handPicked = new Set();
 /** @type {import("./names.js").Affix | null} a word every name repeats, if there is one */
 let affix = null;
 /** Whether a complete measure exists to size by. */
@@ -67,6 +69,8 @@ let busy = 0;
 
 /** @returns {"area" | "population"} */
 const metric = () => (isPressed("byArea") ? "area" : "population");
+/** Whether the user picks the subdivisions themselves. */
+const byHand = () => isPressed("pickHand");
 /** @returns {"spiral" | "wrapped"} */
 const layout = () => (isPressed("laySpiral") ? "spiral" : "wrapped");
 
@@ -183,8 +187,8 @@ function updateCountOut() {
   $("countOut").textContent = usable.length ? `— ${$("count").value} of ${usable.length}` : "";
 }
 
-/** A fixed draw: changing colours or the caption must not reshuffle it. */
-function repick() {
+/** A fixed random draw: changing colours or the caption must not reshuffle it. */
+function randomDraw() {
   const n = clamp(parseInt($("count").value, 10) || 1, 1, Math.max(1, usable.length));
   const pool = usable.slice();
   const rand = rng(seed);
@@ -192,7 +196,12 @@ function repick() {
     const j = Math.floor(rand() * (i + 1));
     [pool[i], pool[j]] = [pool[j], pool[i]];
   }
-  picked = pool.slice(0, n);
+  return pool.slice(0, n);
+}
+
+/** The selection: the ticked subdivisions, in the list's order, or the random draw. */
+function repick() {
+  picked = byHand() ? usable.filter((s) => handPicked.has(s.id)) : randomDraw();
 }
 
 /* ═══════════════════════════════════════════════════════════
@@ -250,6 +259,53 @@ function renderSources() {
   $("sources").hidden = !picked.length;
 }
 
+/** The list to tick subdivisions in, sorted by name. */
+function renderChooser() {
+  const list = $("chooseList");
+  const sorted = usable.slice().sort((a, b) => a.name.localeCompare(b.name));
+  list.replaceChildren(
+    ...sorted.map((s) => {
+      const label = document.createElement("label");
+      const box = document.createElement("input");
+      box.type = "checkbox";
+      box.value = s.id;
+      box.checked = handPicked.has(s.id);
+      const name = document.createElement("span");
+      name.textContent = s.name; // text, never markup
+      label.append(box, name);
+      return label;
+    }),
+  );
+  updateChooser();
+}
+
+/** Show or hide the list and the controls that belong to each way of choosing. */
+function updateChooser() {
+  const hand = byHand();
+  $("chooser").hidden = !hand || !usable.length;
+  $("randomControls").hidden = hand;
+  $("handHint").hidden = !hand || !usable.length;
+  const n = usable.filter((s) => handPicked.has(s.id)).length;
+  $("chooseCount").textContent = n
+    ? `${n} of ${usable.length} chosen`
+    : `None chosen yet: tick some to draw the cloud`;
+}
+
+/**
+ * The subdivisions as plain text, one per line, to select or copy: those on
+ * the sheet, or all of them, sorted by name either way.
+ */
+function renderPlainText() {
+  const all = isPressed("textAll");
+  const list = (all ? usable : picked).map((s) => s.name).sort((a, b) => a.localeCompare(b));
+  const area = /** @type {HTMLTextAreaElement} */ ($("plainList"));
+  area.value = list.join("\n");
+  area.rows = Math.min(12, Math.max(3, list.length));
+  $("textAll").textContent = usable.length ? `All ${usable.length}` : "All";
+  $("asText").hidden = !usable.length;
+  $("copyNote").textContent = "";
+}
+
 /** The colour chips next to the palette menu. */
 function renderSwatches() {
   $("swatches").replaceChildren(
@@ -286,7 +342,9 @@ async function pickCountry(c) {
   subdivisions = [];
   usable = [];
   picked = [];
+  handPicked = new Set();
   affix = null;
+  renderChooser();
   note("");
   refresh();
   progress("Asking Wikidata for the subdivisions", true);
@@ -301,7 +359,10 @@ async function pickCountry(c) {
     progress(null);
   }
   recomputeUsable(true);
+  // A new country starts from a random handful, which is also what's ticked.
+  handPicked = new Set(randomDraw().map((s) => s.id));
   repick();
+  renderChooser();
   if (subdivisions.length && !weighted)
     note(
       "Wikidata has no complete set of figures for this country, so the regions are shown at one size with no numbers. The names are unaffected.",
@@ -317,6 +378,7 @@ async function pickCountry(c) {
 function refresh() {
   const token = ++busy;
   syncExportState();
+  renderPlainText();
   if (!picked.length) {
     $("sheetWrap").hidden = true;
     $("empty").style.display = chosen ? "none" : "block";
@@ -392,6 +454,63 @@ $("byArea").addEventListener("click", () => {
   repick();
   refresh();
 });
+$("pickRandom").addEventListener("click", () => {
+  setSeg($("pickRandom"), $("pickHand"));
+  updateChooser();
+  repick();
+  refresh();
+});
+$("pickHand").addEventListener("click", () => {
+  // Start from what is showing, so switching changes nothing until a box is ticked.
+  handPicked = new Set(picked.map((s) => s.id));
+  setSeg($("pickHand"), $("pickRandom"));
+  renderChooser();
+  repick();
+  refresh();
+});
+$("chooseList").addEventListener("change", (e) => {
+  const box = /** @type {HTMLInputElement} */ (e.target);
+  if (box.type !== "checkbox") return;
+  if (box.checked) handPicked.add(box.value);
+  else handPicked.delete(box.value);
+  updateChooser();
+  repick();
+  refresh();
+});
+/** @param {boolean} on */
+function chooseEvery(on) {
+  handPicked = new Set(on ? usable.map((s) => s.id) : []);
+  for (const box of /** @type {NodeListOf<HTMLInputElement>} */ (
+    $("chooseList").querySelectorAll("input")
+  ))
+    box.checked = on;
+  updateChooser();
+  repick();
+  refresh();
+}
+$("chooseAll").addEventListener("click", () => chooseEvery(true));
+$("chooseNone").addEventListener("click", () => chooseEvery(false));
+
+$("textShown").addEventListener("click", () => {
+  setSeg($("textShown"), $("textAll"));
+  renderPlainText();
+});
+$("textAll").addEventListener("click", () => {
+  setSeg($("textAll"), $("textShown"));
+  renderPlainText();
+});
+$("copyText").addEventListener("click", async () => {
+  const area = /** @type {HTMLTextAreaElement} */ ($("plainList"));
+  try {
+    await navigator.clipboard.writeText(area.value);
+    $("copyNote").textContent = "Copied.";
+  } catch {
+    // Some browsers refuse the clipboard: select the text so it can be copied by hand.
+    area.select();
+    $("copyNote").textContent = "Selected: press Ctrl+C (⌘C on a Mac) to copy.";
+  }
+});
+
 $("layWrap").addEventListener("click", () => {
   setSeg($("layWrap"), $("laySpiral"));
   refresh();
