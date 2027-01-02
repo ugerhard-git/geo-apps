@@ -77,20 +77,7 @@ jobs:
         run: |
           # Only data files may come from the parts.
           find apps/landmarks/data -type f ! -name '*.json' -delete
-          # status, not diff: a new file (a country seen for the first time)
-          # counts as a change too.
-          if [ -z "$(git status --porcelain -- apps/landmarks/data)" ]; then
-            echo "No changes."
-            exit 0
-          fi
-          branch="landmarks-data-$(date -u +%Y-%m-%d)"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git switch -c "$branch"
-          git add apps/landmarks/data
-          git commit -m "Landmarks data: monthly refresh $(date -u +%Y-%m-%d)"
-          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$branch"
-          gh pr create --base main --head "$branch" \
-            --title "Landmarks data: monthly refresh $(date -u +%Y-%m-%d)" \
-            --body "Refreshed by the Landmarks data workflow (run ${GITHUB_RUN_ID}). Check the changed countries, then merge to publish." \
-          || echo "::warning::Couldn't open the pull request. Enable Settings → Actions → General → 'Allow GitHub Actions to create and approve pull requests', or open one from the $branch branch."
+          .github/scripts/refresh-pr.sh apps/landmarks/data \
+            "landmarks-data-$(date -u +%Y-%m-%d)" \
+            "Landmarks data: monthly refresh $(date -u +%Y-%m-%d)" \
+            "Refreshed by the Landmarks data workflow (run ${GITHUB_RUN_ID}). Check the changed countries, then merge to publish."
